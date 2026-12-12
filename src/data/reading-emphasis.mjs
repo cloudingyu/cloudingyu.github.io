@@ -6,7 +6,7 @@ export const READING_EMPHASIS = {
     "schemaVersion": 2,
     "method": "luna-sentence-word-v1",
     "offsetEncoding": "utf16",
-    "snapshotHash": "8b937c1254cf29f1d683be067c76d2970c0a74104c7837c829bf5a901a68ff5c",
+    "snapshotHash": "fd0f47c0a1e2709a0bb23229409b2ef04faab4b1ffc5e10ac099fa34bfe3b9d3",
     "blocks": [
       {
         "id": "b1",
@@ -100,23 +100,23 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b2",
-        "text": "本节课由实验室多位同学分别分享各自近期的前沿科研工作。第一位分享者是应恺英同学，主题聚焦于￼（Interactive World Model）的客观评测基准研究，包含多轮交互评测基准 ￼ 与一小时长时程评测基准 ￼。",
+        "text": "本节课由实验室多位同学分别分享各自近期的前沿科研工作。第一位分享者是应恺英同学，主题聚焦于 ￼ （Interactive World Model）的客观评测基准研究，包含多轮交互评测基准 ￼ 与一小时长时程评测基准 ￼ 。",
         "ranges": [
           {
             "start": 0,
-            "end": 45
+            "end": 46
           },
           {
-            "start": 46,
-            "end": 92
+            "start": 47,
+            "end": 94
           },
           {
-            "start": 93,
-            "end": 106
-          },
-          {
-            "start": 107,
+            "start": 95,
             "end": 108
+          },
+          {
+            "start": 109,
+            "end": 111
           }
         ],
         "sentences": [
@@ -136,31 +136,31 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 27,
-            "end": 108,
-            "text": "第一位分享者是应恺英同学，主题聚焦于￼（Interactive World Model）的客观评测基准研究，包含多轮交互评测基准 ￼ 与一小时长时程评测基准 ￼。",
+            "end": 111,
+            "text": "第一位分享者是应恺英同学，主题聚焦于 ￼ （Interactive World Model）的客观评测基准研究，包含多轮交互评测基准 ￼ 与一小时长时程评测基准 ￼ 。",
             "importance": 75,
             "words": [
               {
-                "start": 47,
-                "end": 70,
+                "start": 49,
+                "end": 72,
                 "text": "Interactive World Model",
                 "information": 75
               },
               {
-                "start": 72,
-                "end": 78,
+                "start": 74,
+                "end": 80,
                 "text": "客观评测基准",
                 "information": 75
               },
               {
-                "start": 83,
-                "end": 91,
+                "start": 85,
+                "end": 93,
                 "text": "多轮交互评测基准",
                 "information": 50
               },
               {
-                "start": 95,
-                "end": 105,
+                "start": 97,
+                "end": 107,
                 "text": "一小时长时程评测基准",
                 "information": 50
               }
@@ -324,35 +324,35 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b5",
-        "text": "￼：与图像分类或编程题可以通过可验证指标直接判分不同，视频生成面对同一条指令可以生成多种不同但同样合理的画面。",
+        "text": "￼ ：与图像分类或编程题可以通过可验证指标直接判分不同，视频生成面对同一条指令可以生成多种不同但同样合理的画面。",
         "ranges": [
           {
             "start": 1,
-            "end": 55
+            "end": 56
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 55,
-            "text": "￼：与图像分类或编程题可以通过可验证指标直接判分不同，视频生成面对同一条指令可以生成多种不同但同样合理的画面。",
+            "end": 56,
+            "text": "￼ ：与图像分类或编程题可以通过可验证指标直接判分不同，视频生成面对同一条指令可以生成多种不同但同样合理的画面。",
             "importance": 75,
             "words": [
               {
-                "start": 15,
-                "end": 20,
+                "start": 16,
+                "end": 21,
                 "text": "可验证指标",
                 "information": 50
               },
               {
-                "start": 33,
-                "end": 38,
+                "start": 34,
+                "end": 39,
                 "text": "同一条指令",
                 "information": 50
               },
               {
-                "start": 42,
-                "end": 51,
+                "start": 43,
+                "end": 52,
                 "text": "多种不同但同样合理",
                 "information": 75
               }
@@ -362,47 +362,47 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b6",
-        "text": "￼：官方发布时的演示视频（demo）往往经过精挑细选，如同“让学生自己出题、自己批卷、自己发奖状”，无法反映模型在统一标准下对交互指令的真实遵循能力。",
+        "text": "￼ ：官方发布时的演示视频（demo）往往经过精挑细选，如同“让学生自己出题、自己批卷、自己发奖状”，无法反映模型在统一标准下对交互指令的真实遵循能力。",
         "ranges": [
           {
             "start": 1,
-            "end": 75
+            "end": 76
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 75,
-            "text": "￼：官方发布时的演示视频（demo）往往经过精挑细选，如同“让学生自己出题、自己批卷、自己发奖状”，无法反映模型在统一标准下对交互指令的真实遵循能力。",
+            "end": 76,
+            "text": "￼ ：官方发布时的演示视频（demo）往往经过精挑细选，如同“让学生自己出题、自己批卷、自己发奖状”，无法反映模型在统一标准下对交互指令的真实遵循能力。",
             "importance": 75,
             "words": [
               {
-                "start": 8,
-                "end": 12,
+                "start": 9,
+                "end": 13,
                 "text": "演示视频",
                 "information": 50
               },
               {
-                "start": 22,
-                "end": 26,
+                "start": 23,
+                "end": 27,
                 "text": "精挑细选",
                 "information": 50
               },
               {
-                "start": 50,
-                "end": 54,
+                "start": 51,
+                "end": 55,
                 "text": "无法反映",
                 "information": 75
               },
               {
-                "start": 57,
-                "end": 61,
+                "start": 58,
+                "end": 62,
                 "text": "统一标准",
                 "information": 75
               },
               {
-                "start": 68,
-                "end": 74,
+                "start": 69,
+                "end": 75,
                 "text": "真实遵循能力",
                 "information": 75
               }
@@ -412,41 +412,41 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b7",
-        "text": "￼：现有世界模型的稳定生成时间有限，时间一长就容易出现画质崩坏、忘记走过的路或不再听从指挥等问题。",
+        "text": "￼ ：现有世界模型的稳定生成时间有限，时间一长就容易出现画质崩坏、忘记走过的路或不再听从指挥等问题。",
         "ranges": [
           {
             "start": 1,
-            "end": 49
+            "end": 50
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 49,
-            "text": "￼：现有世界模型的稳定生成时间有限，时间一长就容易出现画质崩坏、忘记走过的路或不再听从指挥等问题。",
+            "end": 50,
+            "text": "￼ ：现有世界模型的稳定生成时间有限，时间一长就容易出现画质崩坏、忘记走过的路或不再听从指挥等问题。",
             "importance": 75,
             "words": [
               {
-                "start": 9,
-                "end": 17,
+                "start": 10,
+                "end": 18,
                 "text": "稳定生成时间有限",
                 "information": 75
               },
               {
-                "start": 27,
-                "end": 31,
+                "start": 28,
+                "end": 32,
                 "text": "画质崩坏",
                 "information": 50
               },
               {
-                "start": 32,
-                "end": 38,
+                "start": 33,
+                "end": 39,
                 "text": "忘记走过的路",
                 "information": 50
               },
               {
-                "start": 39,
-                "end": 45,
+                "start": 40,
+                "end": 46,
                 "text": "不再听从指挥",
                 "information": 50
               }
@@ -456,7 +456,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b8",
-        "text": "针对上述前两个难点，团队推出了交互世界模型多轮评测基准 ￼（简称 W-Bench）。WorldBench 共包含 289 个评测样例（289 道大题、一千多个连环小问），例如连续执行“走两步、转个弯、再变个天”来检验模型的稳定性。",
+        "text": "针对上述前两个难点，团队推出了交互世界模型多轮评测基准 ￼ （简称 W-Bench）。WorldBench 共包含 289 个评测样例（289 道大题、一千多个连环小问），例如连续执行“走两步、转个弯、再变个天”来检验模型的稳定性。",
         "ranges": [
           {
             "start": 0,
@@ -464,14 +464,14 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 29,
-            "end": 115
+            "end": 116
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 42,
-            "text": "针对上述前两个难点，团队推出了交互世界模型多轮评测基准 ￼（简称 W-Bench）。",
+            "end": 43,
+            "text": "针对上述前两个难点，团队推出了交互世界模型多轮评测基准 ￼ （简称 W-Bench）。",
             "importance": 75,
             "words": [
               {
@@ -481,34 +481,34 @@ export const READING_EMPHASIS = {
                 "information": 75
               },
               {
-                "start": 33,
-                "end": 40,
+                "start": 34,
+                "end": 41,
                 "text": "W-Bench",
                 "information": 50
               }
             ]
           },
           {
-            "start": 42,
-            "end": 115,
+            "start": 43,
+            "end": 116,
             "text": "WorldBench 共包含 289 个评测样例（289 道大题、一千多个连环小问），例如连续执行“走两步、转个弯、再变个天”来检验模型的稳定性。",
             "importance": 50,
             "words": [
               {
-                "start": 42,
-                "end": 52,
+                "start": 43,
+                "end": 53,
                 "text": "WorldBench",
                 "information": 50
               },
               {
-                "start": 57,
-                "end": 66,
+                "start": 58,
+                "end": 67,
                 "text": "289 个评测样例",
                 "information": 50
               },
               {
-                "start": 111,
-                "end": 114,
+                "start": 112,
+                "end": 115,
                 "text": "稳定性",
                 "information": 50
               }
@@ -580,39 +580,39 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b10",
-        "text": "￼：使用与人类偏好对齐的回归模型 ￼（Human Preference Score v3）衡量生成画面的视觉质量。",
+        "text": "￼ ：使用与人类偏好对齐的回归模型 ￼ （Human Preference Score v3）衡量生成画面的视觉质量。",
         "ranges": [
           {
             "start": 1,
-            "end": 17
+            "end": 18
           },
           {
-            "start": 18,
-            "end": 57
+            "start": 19,
+            "end": 59
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 57,
-            "text": "￼：使用与人类偏好对齐的回归模型 ￼（Human Preference Score v3）衡量生成画面的视觉质量。",
+            "end": 59,
+            "text": "￼ ：使用与人类偏好对齐的回归模型 ￼ （Human Preference Score v3）衡量生成画面的视觉质量。",
             "importance": 50,
             "words": [
               {
-                "start": 5,
-                "end": 11,
+                "start": 6,
+                "end": 12,
                 "text": "人类偏好对齐",
                 "information": 50
               },
               {
-                "start": 12,
-                "end": 16,
+                "start": 13,
+                "end": 17,
                 "text": "回归模型",
                 "information": 50
               },
               {
-                "start": 52,
-                "end": 56,
+                "start": 54,
+                "end": 58,
                 "text": "视觉质量",
                 "information": 75
               }
@@ -622,29 +622,29 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b11",
-        "text": "￼：例如题目要求镜头一直跟踪红队 12 号球员，评估模型是否全程跟住而未跟丢。",
+        "text": "￼ ：例如题目要求镜头一直跟踪红队 12 号球员，评估模型是否全程跟住而未跟丢。",
         "ranges": [
           {
             "start": 1,
-            "end": 39
+            "end": 40
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 39,
-            "text": "￼：例如题目要求镜头一直跟踪红队 12 号球员，评估模型是否全程跟住而未跟丢。",
+            "end": 40,
+            "text": "￼ ：例如题目要求镜头一直跟踪红队 12 号球员，评估模型是否全程跟住而未跟丢。",
             "importance": 50,
             "words": [
               {
-                "start": 30,
-                "end": 34,
+                "start": 31,
+                "end": 35,
                 "text": "全程跟住",
                 "information": 75
               },
               {
-                "start": 35,
-                "end": 38,
+                "start": 36,
+                "end": 39,
                 "text": "未跟丢",
                 "information": 75
               }
@@ -654,29 +654,29 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b12",
-        "text": "￼：在同一条街道给出相同的四个口令，考察模型是否“指哪走哪”而不是假装没听见。",
+        "text": "￼ ：在同一条街道给出相同的四个口令，考察模型是否“指哪走哪”而不是假装没听见。",
         "ranges": [
           {
             "start": 1,
-            "end": 39
+            "end": 40
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 39,
-            "text": "￼：在同一条街道给出相同的四个口令，考察模型是否“指哪走哪”而不是假装没听见。",
+            "end": 40,
+            "text": "￼ ：在同一条街道给出相同的四个口令，考察模型是否“指哪走哪”而不是假装没听见。",
             "importance": 50,
             "words": [
               {
-                "start": 25,
-                "end": 29,
+                "start": 26,
+                "end": 30,
                 "text": "指哪走哪",
                 "information": 75
               },
               {
-                "start": 30,
-                "end": 38,
+                "start": 31,
+                "end": 39,
                 "text": "而不是假装没听见",
                 "information": 50
               }
@@ -686,55 +686,55 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b13",
-        "text": "￼：让模型控制视角绕行一圈再回到原地，检验周围环境是否依然保持原来的样子；若模型干脆站着不动试图蒙混过关，则会被识破并判低分。",
+        "text": "￼ ：让模型控制视角绕行一圈再回到原地，检验周围环境是否依然保持原来的样子；若模型干脆站着不动试图蒙混过关，则会被识破并判低分。",
         "ranges": [
           {
             "start": 1,
-            "end": 63
+            "end": 64
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 37,
-            "text": "￼：让模型控制视角绕行一圈再回到原地，检验周围环境是否依然保持原来的样子；",
+            "end": 38,
+            "text": "￼ ：让模型控制视角绕行一圈再回到原地，检验周围环境是否依然保持原来的样子；",
             "importance": 75,
             "words": [
               {
-                "start": 9,
-                "end": 18,
+                "start": 10,
+                "end": 19,
                 "text": "绕行一圈再回到原地",
                 "information": 50
               },
               {
-                "start": 21,
-                "end": 25,
+                "start": 22,
+                "end": 26,
                 "text": "周围环境",
                 "information": 50
               },
               {
-                "start": 29,
-                "end": 36,
+                "start": 30,
+                "end": 37,
                 "text": "保持原来的样子",
                 "information": 75
               }
             ]
           },
           {
-            "start": 37,
-            "end": 63,
+            "start": 38,
+            "end": 64,
             "text": "若模型干脆站着不动试图蒙混过关，则会被识破并判低分。",
             "importance": 50,
             "words": [
               {
-                "start": 42,
-                "end": 46,
+                "start": 43,
+                "end": 47,
                 "text": "站着不动",
                 "information": 75
               },
               {
-                "start": 59,
-                "end": 62,
+                "start": 60,
+                "end": 63,
                 "text": "判低分",
                 "information": 50
               }
@@ -744,29 +744,29 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b14",
-        "text": "￼：例如企鹅走过雪地时是否会留下脚印，而非“踏雪无痕”。",
+        "text": "￼ ：例如企鹅走过雪地时是否会留下脚印，而非“踏雪无痕”。",
         "ranges": [
           {
             "start": 1,
-            "end": 28
+            "end": 29
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 28,
-            "text": "￼：例如企鹅走过雪地时是否会留下脚印，而非“踏雪无痕”。",
+            "end": 29,
+            "text": "￼ ：例如企鹅走过雪地时是否会留下脚印，而非“踏雪无痕”。",
             "importance": 50,
             "words": [
               {
-                "start": 14,
-                "end": 18,
+                "start": 15,
+                "end": 19,
                 "text": "留下脚印",
                 "information": 75
               },
               {
-                "start": 19,
-                "end": 27,
+                "start": 20,
+                "end": 28,
                 "text": "而非“踏雪无痕”",
                 "information": 50
               }
@@ -776,22 +776,22 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b15",
-        "text": "其中，主体动作、事件编辑和视角切换三类语义交互及物理规律均通过￼（Vision-Language Model, VLM）进行自动化评估。截至 2026 年 12 月，WorldBench 榜单已有 46 个模型上榜，涵盖京东、字节、英伟达、阿里、腾讯、高德以及一批创业公司和高校。",
+        "text": "其中，主体动作、事件编辑和视角切换三类语义交互及物理规律均通过 ￼ （Vision-Language Model, VLM）进行自动化评估。截至 2026 年 12 月，WorldBench 榜单已有 46 个模型上榜，涵盖京东、字节、英伟达、阿里、腾讯、高德以及一批创业公司和高校。",
         "ranges": [
           {
             "start": 0,
-            "end": 31
+            "end": 32
           },
           {
-            "start": 32,
-            "end": 140
+            "start": 33,
+            "end": 142
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 68,
-            "text": "其中，主体动作、事件编辑和视角切换三类语义交互及物理规律均通过￼（Vision-Language Model, VLM）进行自动化评估。",
+            "end": 70,
+            "text": "其中，主体动作、事件编辑和视角切换三类语义交互及物理规律均通过 ￼ （Vision-Language Model, VLM）进行自动化评估。",
             "importance": 75,
             "words": [
               {
@@ -807,28 +807,28 @@ export const READING_EMPHASIS = {
                 "information": 50
               },
               {
-                "start": 56,
-                "end": 59,
+                "start": 58,
+                "end": 61,
                 "text": "VLM",
                 "information": 75
               },
               {
-                "start": 62,
-                "end": 67,
+                "start": 64,
+                "end": 69,
                 "text": "自动化评估",
                 "information": 75
               }
             ]
           },
           {
-            "start": 68,
-            "end": 140,
+            "start": 70,
+            "end": 142,
             "text": "截至 2026 年 12 月，WorldBench 榜单已有 46 个模型上榜，涵盖京东、字节、英伟达、阿里、腾讯、高德以及一批创业公司和高校。",
             "importance": 25,
             "words": [
               {
-                "start": 99,
-                "end": 105,
+                "start": 101,
+                "end": 107,
                 "text": "46 个模型",
                 "information": 50
               }
@@ -960,41 +960,41 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b18",
-        "text": "￼：商业 API、开源模型与内测模型各有所长，没有任何一个模型在全部 5 个维度上都取得领先（画面最漂亮的往往不听话，最听话的画面又差点意思）。",
+        "text": "￼ ：商业 API、开源模型与内测模型各有所长，没有任何一个模型在全部 5 个维度上都取得领先（画面最漂亮的往往不听话，最听话的画面又差点意思）。",
         "ranges": [
           {
             "start": 1,
-            "end": 72
+            "end": 73
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 72,
-            "text": "￼：商业 API、开源模型与内测模型各有所长，没有任何一个模型在全部 5 个维度上都取得领先（画面最漂亮的往往不听话，最听话的画面又差点意思）。",
+            "end": 73,
+            "text": "￼ ：商业 API、开源模型与内测模型各有所长，没有任何一个模型在全部 5 个维度上都取得领先（画面最漂亮的往往不听话，最听话的画面又差点意思）。",
             "importance": 100,
             "words": [
               {
-                "start": 18,
-                "end": 22,
+                "start": 19,
+                "end": 23,
                 "text": "各有所长",
                 "information": 50
               },
               {
-                "start": 23,
-                "end": 31,
+                "start": 24,
+                "end": 32,
                 "text": "没有任何一个模型",
                 "information": 100
               },
               {
-                "start": 32,
-                "end": 40,
+                "start": 33,
+                "end": 41,
                 "text": "全部 5 个维度",
                 "information": 75
               },
               {
-                "start": 44,
-                "end": 46,
+                "start": 45,
+                "end": 47,
                 "text": "领先",
                 "information": 50
               }
@@ -1004,18 +1004,18 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b19",
-        "text": "￼。",
+        "text": "￼ 。",
         "ranges": [
           {
             "start": 1,
-            "end": 2
+            "end": 3
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 2,
-            "text": "￼。",
+            "end": 3,
+            "text": "￼ 。",
             "importance": 75,
             "words": []
           }
@@ -1023,18 +1023,18 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b20",
-        "text": "￼。",
+        "text": "￼ 。",
         "ranges": [
           {
             "start": 1,
-            "end": 2
+            "end": 3
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 2,
-            "text": "￼。",
+            "end": 3,
+            "text": "￼ 。",
             "importance": 75,
             "words": []
           }
@@ -1042,53 +1042,53 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b21",
-        "text": "￼：物理得分与画质得分相关度极高，而与控制能力几乎无关，这可能与模型训练数据的分布有关。",
+        "text": "￼ ：物理得分与画质得分相关度极高，而与控制能力几乎无关，这可能与模型训练数据的分布有关。",
         "ranges": [
           {
             "start": 1,
-            "end": 44
+            "end": 45
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 44,
-            "text": "￼：物理得分与画质得分相关度极高，而与控制能力几乎无关，这可能与模型训练数据的分布有关。",
+            "end": 45,
+            "text": "￼ ：物理得分与画质得分相关度极高，而与控制能力几乎无关，这可能与模型训练数据的分布有关。",
             "importance": 100,
             "words": [
               {
-                "start": 2,
-                "end": 6,
+                "start": 3,
+                "end": 7,
                 "text": "物理得分",
                 "information": 75
               },
               {
-                "start": 7,
-                "end": 11,
+                "start": 8,
+                "end": 12,
                 "text": "画质得分",
                 "information": 75
               },
               {
-                "start": 11,
-                "end": 16,
+                "start": 12,
+                "end": 17,
                 "text": "相关度极高",
                 "information": 75
               },
               {
-                "start": 19,
-                "end": 23,
+                "start": 20,
+                "end": 24,
                 "text": "控制能力",
                 "information": 50
               },
               {
-                "start": 23,
-                "end": 27,
+                "start": 24,
+                "end": 28,
                 "text": "几乎无关",
                 "information": 100
               },
               {
-                "start": 34,
-                "end": 41,
+                "start": 35,
+                "end": 42,
                 "text": "训练数据的分布",
                 "information": 50
               }
@@ -1098,18 +1098,18 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b22",
-        "text": "￼。",
+        "text": "￼ 。",
         "ranges": [
           {
             "start": 1,
-            "end": 2
+            "end": 3
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 2,
-            "text": "￼。",
+            "end": 3,
+            "text": "￼ 。",
             "importance": 75,
             "words": []
           }
@@ -1257,7 +1257,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b24",
-        "text": "虽然 WorldBench 考察了多轮交互，但单次测试时长通常不到一分钟（约四五十秒）。为了检验世界模型在长时程下的稳定性，团队进一步提出了将评测时长从 1 分钟拓展到 1 小时的长程评测基准 ￼（W-Bench Long）。",
+        "text": "虽然 WorldBench 考察了多轮交互，但单次测试时长通常不到一分钟（约四五十秒）。为了检验世界模型在长时程下的稳定性，团队进一步提出了将评测时长从 1 分钟拓展到 1 小时的长程评测基准 ￼ （W-Bench Long）。",
         "ranges": [
           {
             "start": 0,
@@ -1265,7 +1265,7 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 98,
-            "end": 113
+            "end": 114
           }
         ],
         "sentences": [
@@ -1291,8 +1291,8 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 44,
-            "end": 113,
-            "text": "为了检验世界模型在长时程下的稳定性，团队进一步提出了将评测时长从 1 分钟拓展到 1 小时的长程评测基准 ￼（W-Bench Long）。",
+            "end": 114,
+            "text": "为了检验世界模型在长时程下的稳定性，团队进一步提出了将评测时长从 1 分钟拓展到 1 小时的长程评测基准 ￼ （W-Bench Long）。",
             "importance": 75,
             "words": [
               {
@@ -1383,35 +1383,35 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b26",
-        "text": "￼：设计等时长的往返脚本，确保模型在理论上有机会回到出发原点。",
+        "text": "￼ ：设计等时长的往返脚本，确保模型在理论上有机会回到出发原点。",
         "ranges": [
           {
             "start": 1,
-            "end": 31
+            "end": 32
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 31,
-            "text": "￼：设计等时长的往返脚本，确保模型在理论上有机会回到出发原点。",
+            "end": 32,
+            "text": "￼ ：设计等时长的往返脚本，确保模型在理论上有机会回到出发原点。",
             "importance": 75,
             "words": [
               {
-                "start": 4,
-                "end": 7,
+                "start": 5,
+                "end": 8,
                 "text": "等时长",
                 "information": 75
               },
               {
-                "start": 8,
-                "end": 12,
+                "start": 9,
+                "end": 13,
                 "text": "往返脚本",
                 "information": 75
               },
               {
-                "start": 24,
-                "end": 30,
+                "start": 25,
+                "end": 31,
                 "text": "回到出发原点",
                 "information": 50
               }
@@ -1421,29 +1421,29 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b27",
-        "text": "￼：设计统一的重启机制以支持跑满 1 小时。",
+        "text": "￼ ：设计统一的重启机制以支持跑满 1 小时。",
         "ranges": [
           {
             "start": 1,
-            "end": 22
+            "end": 23
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 22,
-            "text": "￼：设计统一的重启机制以支持跑满 1 小时。",
+            "end": 23,
+            "text": "￼ ：设计统一的重启机制以支持跑满 1 小时。",
             "importance": 75,
             "words": [
               {
-                "start": 4,
-                "end": 11,
+                "start": 5,
+                "end": 12,
                 "text": "统一的重启机制",
                 "information": 75
               },
               {
-                "start": 14,
-                "end": 21,
+                "start": 15,
+                "end": 22,
                 "text": "跑满 1 小时",
                 "information": 50
               }
@@ -1453,35 +1453,35 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b28",
-        "text": "￼：提出分段的局部估计（local estimation）代替全局位姿估计。",
+        "text": "￼ ：提出分段的局部估计（local estimation）代替全局位姿估计。",
         "ranges": [
           {
             "start": 1,
-            "end": 38
+            "end": 39
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 38,
-            "text": "￼：提出分段的局部估计（local estimation）代替全局位姿估计。",
+            "end": 39,
+            "text": "￼ ：提出分段的局部估计（local estimation）代替全局位姿估计。",
             "importance": 75,
             "words": [
               {
-                "start": 4,
-                "end": 11,
+                "start": 5,
+                "end": 12,
                 "text": "分段的局部估计",
                 "information": 100
               },
               {
-                "start": 29,
-                "end": 31,
+                "start": 30,
+                "end": 32,
                 "text": "代替",
                 "information": 50
               },
               {
-                "start": 31,
-                "end": 37,
+                "start": 32,
+                "end": 38,
                 "text": "全局位姿估计",
                 "information": 50
               }
@@ -1491,41 +1491,41 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b29",
-        "text": "￼：提出带门控的重放指标（gated revisit metric），站着不动或画面糊掉的情况一律不计入有效重访。",
+        "text": "￼ ：提出带门控的重放指标（gated revisit metric），站着不动或画面糊掉的情况一律不计入有效重访。",
         "ranges": [
           {
             "start": 1,
-            "end": 57
+            "end": 58
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 57,
-            "text": "￼：提出带门控的重放指标（gated revisit metric），站着不动或画面糊掉的情况一律不计入有效重访。",
+            "end": 58,
+            "text": "￼ ：提出带门控的重放指标（gated revisit metric），站着不动或画面糊掉的情况一律不计入有效重访。",
             "importance": 75,
             "words": [
               {
-                "start": 4,
-                "end": 12,
+                "start": 5,
+                "end": 13,
                 "text": "带门控的重放指标",
                 "information": 100
               },
               {
-                "start": 35,
-                "end": 39,
+                "start": 36,
+                "end": 40,
                 "text": "站着不动",
                 "information": 50
               },
               {
-                "start": 40,
-                "end": 44,
+                "start": 41,
+                "end": 45,
                 "text": "画面糊掉",
                 "information": 50
               },
               {
-                "start": 49,
-                "end": 56,
+                "start": 50,
+                "end": 57,
                 "text": "不计入有效重访",
                 "information": 75
               }
@@ -1611,61 +1611,61 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b31",
-        "text": "￼：17 个选手中，近一半（8 个）撑不过 10 分钟，最短的模型仅支撑 150 秒；到达极限后只能重启，而重启就会导致“失忆”，忘掉之前去过的地方。",
+        "text": "￼ ：17 个选手中，近一半（8 个）撑不过 10 分钟，最短的模型仅支撑 150 秒；到达极限后只能重启，而重启就会导致“失忆”，忘掉之前去过的地方。",
         "ranges": [
           {
             "start": 1,
-            "end": 75
+            "end": 76
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 43,
-            "text": "￼：17 个选手中，近一半（8 个）撑不过 10 分钟，最短的模型仅支撑 150 秒；",
+            "end": 44,
+            "text": "￼ ：17 个选手中，近一半（8 个）撑不过 10 分钟，最短的模型仅支撑 150 秒；",
             "importance": 100,
             "words": [
               {
-                "start": 10,
-                "end": 13,
+                "start": 11,
+                "end": 14,
                 "text": "近一半",
                 "information": 75
               },
               {
-                "start": 18,
-                "end": 27,
+                "start": 19,
+                "end": 28,
                 "text": "撑不过 10 分钟",
                 "information": 100
               },
               {
-                "start": 37,
-                "end": 42,
+                "start": 38,
+                "end": 43,
                 "text": "150 秒",
                 "information": 50
               }
             ]
           },
           {
-            "start": 43,
-            "end": 75,
+            "start": 44,
+            "end": 76,
             "text": "到达极限后只能重启，而重启就会导致“失忆”，忘掉之前去过的地方。",
             "importance": 75,
             "words": [
               {
-                "start": 50,
-                "end": 52,
+                "start": 51,
+                "end": 53,
                 "text": "重启",
                 "information": 50
               },
               {
-                "start": 61,
-                "end": 63,
+                "start": 62,
+                "end": 64,
                 "text": "失忆",
                 "information": 75
               },
               {
-                "start": 65,
-                "end": 74,
+                "start": 66,
+                "end": 75,
                 "text": "忘掉之前去过的地方",
                 "information": 50
               }
@@ -1675,41 +1675,41 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b32",
-        "text": "￼：能够跑满 1 小时的 9 个模型中，有 6 个在最后 10 分钟的控制误差比开头大了一截，越跑越不听话。",
+        "text": "￼ ：能够跑满 1 小时的 9 个模型中，有 6 个在最后 10 分钟的控制误差比开头大了一截，越跑越不听话。",
         "ranges": [
           {
             "start": 1,
-            "end": 54
+            "end": 55
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 54,
-            "text": "￼：能够跑满 1 小时的 9 个模型中，有 6 个在最后 10 分钟的控制误差比开头大了一截，越跑越不听话。",
+            "end": 55,
+            "text": "￼ ：能够跑满 1 小时的 9 个模型中，有 6 个在最后 10 分钟的控制误差比开头大了一截，越跑越不听话。",
             "importance": 100,
             "words": [
               {
-                "start": 26,
-                "end": 34,
+                "start": 27,
+                "end": 35,
                 "text": "最后 10 分钟",
                 "information": 50
               },
               {
-                "start": 35,
-                "end": 39,
+                "start": 36,
+                "end": 40,
                 "text": "控制误差",
                 "information": 75
               },
               {
-                "start": 42,
-                "end": 46,
+                "start": 43,
+                "end": 47,
                 "text": "大了一截",
                 "information": 75
               },
               {
-                "start": 47,
-                "end": 53,
+                "start": 48,
+                "end": 54,
                 "text": "越跑越不听话",
                 "information": 50
               }
@@ -1719,41 +1719,41 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b33",
-        "text": "￼：即便是记忆能力最强的模型，在 2 分钟内回来有八成能认出原处，但间隔超过 10 分钟后只剩不到两成。",
+        "text": "￼ ：即便是记忆能力最强的模型，在 2 分钟内回来有八成能认出原处，但间隔超过 10 分钟后只剩不到两成。",
         "ranges": [
           {
             "start": 1,
-            "end": 52
+            "end": 53
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 52,
-            "text": "￼：即便是记忆能力最强的模型，在 2 分钟内回来有八成能认出原处，但间隔超过 10 分钟后只剩不到两成。",
+            "end": 53,
+            "text": "￼ ：即便是记忆能力最强的模型，在 2 分钟内回来有八成能认出原处，但间隔超过 10 分钟后只剩不到两成。",
             "importance": 100,
             "words": [
               {
-                "start": 17,
-                "end": 22,
+                "start": 18,
+                "end": 23,
                 "text": "2 分钟内",
                 "information": 50
               },
               {
-                "start": 25,
-                "end": 27,
+                "start": 26,
+                "end": 28,
                 "text": "八成",
                 "information": 75
               },
               {
-                "start": 36,
-                "end": 45,
+                "start": 37,
+                "end": 46,
                 "text": "超过 10 分钟后",
                 "information": 75
               },
               {
-                "start": 45,
-                "end": 51,
+                "start": 46,
+                "end": 52,
                 "text": "只剩不到两成",
                 "information": 100
               }
@@ -1763,7 +1763,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b34",
-        "text": "￼：在 1 小时的长程测试中，综合表现最强的 ￼ 模型，其重访成功率在 0.5–2 分钟间隔内达到 ￼（相当于回来 100 次有 82 次认得出），到 2–10 分钟间隔时降至 ￼，而超过 10 分钟后骤降至 ￼；在速度与记忆的权衡上，￼ 是唯一推理速度比实时更快的模型，但其空间记忆几乎为 0。",
+        "text": "￼：在 1 小时的长程测试中，综合表现最强的 ￼ 模型，其重访成功率在 0.5–2 分钟间隔内达到 ￼（相当于回来 100 次有 82 次认得出），到 2–10 分钟间隔时降至 ￼，而超过 10 分钟后骤降至 ￼；在速度与记忆的权衡上， ￼ 是唯一推理速度比实时更快的模型，但其空间记忆几乎为 0。",
         "ranges": [
           {
             "start": 1,
@@ -1783,11 +1783,11 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 106,
-            "end": 118
+            "end": 119
           },
           {
-            "start": 119,
-            "end": 148
+            "start": 120,
+            "end": 149
           }
         ],
         "sentences": [
@@ -1825,8 +1825,8 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 107,
-            "end": 148,
-            "text": "在速度与记忆的权衡上，￼ 是唯一推理速度比实时更快的模型，但其空间记忆几乎为 0。",
+            "end": 149,
+            "text": "在速度与记忆的权衡上， ￼ 是唯一推理速度比实时更快的模型，但其空间记忆几乎为 0。",
             "importance": 75,
             "words": [
               {
@@ -1836,20 +1836,20 @@ export const READING_EMPHASIS = {
                 "information": 50
               },
               {
-                "start": 121,
-                "end": 123,
+                "start": 122,
+                "end": 124,
                 "text": "唯一",
                 "information": 75
               },
               {
-                "start": 127,
-                "end": 132,
+                "start": 128,
+                "end": 133,
                 "text": "比实时更快",
                 "information": 75
               },
               {
-                "start": 138,
-                "end": 147,
+                "start": 139,
+                "end": 148,
                 "text": "空间记忆几乎为 0",
                 "information": 100
               }
@@ -2497,7 +2497,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b44",
-        "text": "在方法层面，团队提出了基线模型 ￼，由三个核心部分组成：",
+        "text": "在方法层面，团队提出了基线模型 ￼ ，由三个核心部分组成：",
         "ranges": [
           {
             "start": 0,
@@ -2505,14 +2505,14 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 17,
-            "end": 28
+            "end": 29
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 28,
-            "text": "在方法层面，团队提出了基线模型 ￼，由三个核心部分组成：",
+            "end": 29,
+            "text": "在方法层面，团队提出了基线模型 ￼ ，由三个核心部分组成：",
             "importance": 50,
             "words": [
               {
@@ -2522,8 +2522,8 @@ export const READING_EMPHASIS = {
                 "information": 50
               },
               {
-                "start": 19,
-                "end": 25,
+                "start": 20,
+                "end": 26,
                 "text": "三个核心部分",
                 "information": 50
               }
@@ -2533,45 +2533,45 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b45",
-        "text": "￼：利用语音识别模型 ￼ 获取语音转录文本与时间戳，并结合说话人编码器（speaker encoder）提取音频中的说话人嵌入特征（speaker embedding）。",
+        "text": "￼ ：利用语音识别模型 ￼ 获取语音转录文本与时间戳，并结合说话人编码器（speaker encoder）提取音频中的说话人嵌入特征（speaker embedding）。",
         "ranges": [
           {
             "start": 1,
-            "end": 11
+            "end": 12
           },
           {
-            "start": 12,
-            "end": 85
+            "start": 13,
+            "end": 86
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 85,
-            "text": "￼：利用语音识别模型 ￼ 获取语音转录文本与时间戳，并结合说话人编码器（speaker encoder）提取音频中的说话人嵌入特征（speaker embedding）。",
+            "end": 86,
+            "text": "￼ ：利用语音识别模型 ￼ 获取语音转录文本与时间戳，并结合说话人编码器（speaker encoder）提取音频中的说话人嵌入特征（speaker embedding）。",
             "importance": 75,
             "words": [
               {
-                "start": 15,
-                "end": 21,
+                "start": 16,
+                "end": 22,
                 "text": "语音转录文本",
                 "information": 50
               },
               {
-                "start": 22,
-                "end": 25,
+                "start": 23,
+                "end": 26,
                 "text": "时间戳",
                 "information": 50
               },
               {
-                "start": 29,
-                "end": 35,
+                "start": 30,
+                "end": 36,
                 "text": "说话人编码器",
                 "information": 50
               },
               {
-                "start": 58,
-                "end": 65,
+                "start": 59,
+                "end": 66,
                 "text": "说话人嵌入特征",
                 "information": 75
               }
@@ -2581,45 +2581,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b46",
-        "text": "￼：在每个短时间窗口内，结合说话人音频片段与转录文本，利用局部推理器定位当前窗口内正在说话的人物实例。",
-        "ranges": [
-          {
-            "start": 1,
-            "end": 51
-          }
-        ],
-        "sentences": [
-          {
-            "start": 0,
-            "end": 51,
-            "text": "￼：在每个短时间窗口内，结合说话人音频片段与转录文本，利用局部推理器定位当前窗口内正在说话的人物实例。",
-            "importance": 75,
-            "words": [
-              {
-                "start": 5,
-                "end": 10,
-                "text": "短时间窗口",
-                "information": 50
-              },
-              {
-                "start": 29,
-                "end": 34,
-                "text": "局部推理器",
-                "information": 75
-              },
-              {
-                "start": 41,
-                "end": 50,
-                "text": "正在说话的人物实例",
-                "information": 75
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "b47",
-        "text": "￼：跨不同时间窗口将局部轨迹进行身份关联，把同一说话人在不同时段的轨迹连接起来，形成完整的全局追踪轨迹。",
+        "text": "￼ ：在每个短时间窗口内，结合说话人音频片段与转录文本，利用局部推理器定位当前窗口内正在说话的人物实例。",
         "ranges": [
           {
             "start": 1,
@@ -2630,24 +2592,62 @@ export const READING_EMPHASIS = {
           {
             "start": 0,
             "end": 52,
-            "text": "￼：跨不同时间窗口将局部轨迹进行身份关联，把同一说话人在不同时段的轨迹连接起来，形成完整的全局追踪轨迹。",
+            "text": "￼ ：在每个短时间窗口内，结合说话人音频片段与转录文本，利用局部推理器定位当前窗口内正在说话的人物实例。",
             "importance": 75,
             "words": [
               {
-                "start": 2,
-                "end": 9,
+                "start": 6,
+                "end": 11,
+                "text": "短时间窗口",
+                "information": 50
+              },
+              {
+                "start": 30,
+                "end": 35,
+                "text": "局部推理器",
+                "information": 75
+              },
+              {
+                "start": 42,
+                "end": 51,
+                "text": "正在说话的人物实例",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b47",
+        "text": "￼ ：跨不同时间窗口将局部轨迹进行身份关联，把同一说话人在不同时段的轨迹连接起来，形成完整的全局追踪轨迹。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 53
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 53,
+            "text": "￼ ：跨不同时间窗口将局部轨迹进行身份关联，把同一说话人在不同时段的轨迹连接起来，形成完整的全局追踪轨迹。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 3,
+                "end": 10,
                 "text": "跨不同时间窗口",
                 "information": 50
               },
               {
-                "start": 16,
-                "end": 20,
+                "start": 17,
+                "end": 21,
                 "text": "身份关联",
                 "information": 75
               },
               {
-                "start": 45,
-                "end": 51,
+                "start": 46,
+                "end": 52,
                 "text": "全局追踪轨迹",
                 "information": 75
               }
@@ -2777,7 +2777,33 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b50",
-        "text": "￼：评估细粒度信息处理能力。",
+        "text": "￼ ：评估细粒度信息处理能力。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 15
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 15,
+            "text": "￼ ：评估细粒度信息处理能力。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 5,
+                "end": 12,
+                "text": "细粒度信息处理",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b51",
+        "text": "￼ ：评估场景基础解析能力。",
         "ranges": [
           {
             "start": 1,
@@ -2788,38 +2814,12 @@ export const READING_EMPHASIS = {
           {
             "start": 0,
             "end": 14,
-            "text": "￼：评估细粒度信息处理能力。",
+            "text": "￼ ：评估场景基础解析能力。",
             "importance": 50,
             "words": [
               {
-                "start": 4,
+                "start": 5,
                 "end": 11,
-                "text": "细粒度信息处理",
-                "information": 75
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "b51",
-        "text": "￼：评估场景基础解析能力。",
-        "ranges": [
-          {
-            "start": 1,
-            "end": 13
-          }
-        ],
-        "sentences": [
-          {
-            "start": 0,
-            "end": 13,
-            "text": "￼：评估场景基础解析能力。",
-            "importance": 50,
-            "words": [
-              {
-                "start": 4,
-                "end": 10,
                 "text": "场景基础解析",
                 "information": 75
               }
@@ -2829,29 +2829,29 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b52",
-        "text": "￼：评估上下文推理与抗幻觉能力。",
+        "text": "￼ ：评估上下文推理与抗幻觉能力。",
         "ranges": [
           {
             "start": 1,
-            "end": 16
+            "end": 17
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 16,
-            "text": "￼：评估上下文推理与抗幻觉能力。",
+            "end": 17,
+            "text": "￼ ：评估上下文推理与抗幻觉能力。",
             "importance": 50,
             "words": [
               {
-                "start": 4,
-                "end": 9,
+                "start": 5,
+                "end": 10,
                 "text": "上下文推理",
                 "information": 75
               },
               {
-                "start": 10,
-                "end": 13,
+                "start": 11,
+                "end": 14,
                 "text": "抗幻觉",
                 "information": 75
               }
@@ -2861,23 +2861,23 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b53",
-        "text": "￼：评估在非常见、低频场景下的迁移能力。",
+        "text": "￼ ：评估在非常见、低频场景下的迁移能力。",
         "ranges": [
           {
             "start": 1,
-            "end": 20
+            "end": 21
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 20,
-            "text": "￼：评估在非常见、低频场景下的迁移能力。",
+            "end": 21,
+            "text": "￼ ：评估在非常见、低频场景下的迁移能力。",
             "importance": 50,
             "words": [
               {
-                "start": 15,
-                "end": 19,
+                "start": 16,
+                "end": 20,
                 "text": "迁移能力",
                 "information": 75
               }
@@ -2887,101 +2887,101 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b54",
-        "text": "评测得出三项主要发现：第一，当前全模态大模型仍存在明显的￼，音频模态的处理能力远不如视觉模态；第二，存在显著的￼，细粒度定位任务（如分割与时空定位）的能力远远落后于一般的问答理解任务；第三，不同模型的认知层级分化清晰，感知与理解基础较强的模型能够同步带动高阶推理能力，并在四个认知层级上保持全面领先。",
+        "text": "评测得出三项主要发现：第一，当前全模态大模型仍存在明显的 ￼ ，音频模态的处理能力远不如视觉模态；第二，存在显著的 ￼ ，细粒度定位任务（如分割与时空定位）的能力远远落后于一般的问答理解任务；第三，不同模型的认知层级分化清晰，感知与理解基础较强的模型能够同步带动高阶推理能力，并在四个认知层级上保持全面领先。",
         "ranges": [
           {
             "start": 0,
-            "end": 28
+            "end": 29
           },
           {
-            "start": 29,
-            "end": 55
+            "start": 30,
+            "end": 58
           },
           {
-            "start": 56,
-            "end": 150
+            "start": 59,
+            "end": 154
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 47,
-            "text": "评测得出三项主要发现：第一，当前全模态大模型仍存在明显的￼，音频模态的处理能力远不如视觉模态；",
+            "end": 49,
+            "text": "评测得出三项主要发现：第一，当前全模态大模型仍存在明显的 ￼ ，音频模态的处理能力远不如视觉模态；",
             "importance": 100,
             "words": [
               {
-                "start": 30,
-                "end": 34,
+                "start": 32,
+                "end": 36,
                 "text": "音频模态",
                 "information": 75
               },
               {
-                "start": 39,
-                "end": 42,
+                "start": 41,
+                "end": 44,
                 "text": "远不如",
                 "information": 100
               },
               {
-                "start": 42,
-                "end": 46,
+                "start": 44,
+                "end": 48,
                 "text": "视觉模态",
                 "information": 75
               }
             ]
           },
           {
-            "start": 47,
-            "end": 92,
-            "text": "第二，存在显著的￼，细粒度定位任务（如分割与时空定位）的能力远远落后于一般的问答理解任务；",
+            "start": 49,
+            "end": 96,
+            "text": "第二，存在显著的 ￼ ，细粒度定位任务（如分割与时空定位）的能力远远落后于一般的问答理解任务；",
             "importance": 100,
             "words": [
               {
-                "start": 57,
-                "end": 64,
+                "start": 61,
+                "end": 68,
                 "text": "细粒度定位任务",
                 "information": 75
               },
               {
-                "start": 77,
-                "end": 82,
+                "start": 81,
+                "end": 86,
                 "text": "远远落后于",
                 "information": 100
               },
               {
-                "start": 85,
-                "end": 91,
+                "start": 89,
+                "end": 95,
                 "text": "问答理解任务",
                 "information": 50
               }
             ]
           },
           {
-            "start": 92,
-            "end": 150,
+            "start": 96,
+            "end": 154,
             "text": "第三，不同模型的认知层级分化清晰，感知与理解基础较强的模型能够同步带动高阶推理能力，并在四个认知层级上保持全面领先。",
             "importance": 75,
             "words": [
               {
-                "start": 100,
-                "end": 106,
+                "start": 104,
+                "end": 110,
                 "text": "认知层级分化",
                 "information": 50
               },
               {
-                "start": 109,
-                "end": 116,
+                "start": 113,
+                "end": 120,
                 "text": "感知与理解基础",
                 "information": 75
               },
               {
-                "start": 125,
-                "end": 127,
+                "start": 129,
+                "end": 131,
                 "text": "带动",
                 "information": 50
               },
               {
-                "start": 127,
-                "end": 133,
+                "start": 131,
+                "end": 137,
                 "text": "高阶推理能力",
                 "information": 75
               }
@@ -3357,73 +3357,73 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b60",
-        "text": "在探索改进方案时，一个直观的想法是利用￼（Reinforcement Learning, RL），例如采用 ￼（Group Relative Policy Optimization）算法配合 ￼（Optical Character Recognition，光学字符识别）模型作为打分器来提升文字准确率。然而实验发现，现有的普通 OCR 模型（如 Qwen2.5-VL 和 PaddleOCR）对字形笔画的细微错误并不敏感：",
+        "text": "在探索改进方案时，一个直观的想法是利用 ￼ （Reinforcement Learning, RL），例如采用 ￼ （Group Relative Policy Optimization）算法配合 ￼ （Optical Character Recognition，光学字符识别）模型作为打分器来提升文字准确率。然而实验发现，现有的普通 OCR 模型（如 Qwen2.5-VL 和 PaddleOCR）对字形笔画的细微错误并不敏感：",
         "ranges": [
           {
             "start": 0,
-            "end": 19
+            "end": 20
           },
           {
-            "start": 20,
-            "end": 54
+            "start": 21,
+            "end": 56
           },
           {
-            "start": 55,
-            "end": 96
+            "start": 57,
+            "end": 99
           },
           {
-            "start": 97,
-            "end": 211
+            "start": 100,
+            "end": 215
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 151,
-            "text": "在探索改进方案时，一个直观的想法是利用￼（Reinforcement Learning, RL），例如采用 ￼（Group Relative Policy Optimization）算法配合 ￼（Optical Character Recognition，光学字符识别）模型作为打分器来提升文字准确率。",
+            "end": 155,
+            "text": "在探索改进方案时，一个直观的想法是利用 ￼ （Reinforcement Learning, RL），例如采用 ￼ （Group Relative Policy Optimization）算法配合 ￼ （Optical Character Recognition，光学字符识别）模型作为打分器来提升文字准确率。",
             "importance": 50,
             "words": [
               {
-                "start": 45,
-                "end": 47,
+                "start": 47,
+                "end": 49,
                 "text": "RL",
                 "information": 50
               },
               {
-                "start": 139,
-                "end": 142,
+                "start": 143,
+                "end": 146,
                 "text": "打分器",
                 "information": 75
               },
               {
-                "start": 143,
-                "end": 150,
+                "start": 147,
+                "end": 154,
                 "text": "提升文字准确率",
                 "information": 50
               }
             ]
           },
           {
-            "start": 151,
-            "end": 211,
+            "start": 155,
+            "end": 215,
             "text": "然而实验发现，现有的普通 OCR 模型（如 Qwen2.5-VL 和 PaddleOCR）对字形笔画的细微错误并不敏感：",
             "importance": 100,
             "words": [
               {
-                "start": 161,
-                "end": 170,
+                "start": 165,
+                "end": 174,
                 "text": "普通 OCR 模型",
                 "information": 75
               },
               {
-                "start": 197,
-                "end": 206,
+                "start": 201,
+                "end": 210,
                 "text": "字形笔画的细微错误",
                 "information": 75
               },
               {
-                "start": 206,
-                "end": 210,
+                "start": 210,
+                "end": 214,
                 "text": "并不敏感",
                 "information": 100
               }
@@ -3535,7 +3535,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b63",
-        "text": "￼\n首先收集包含真实字符与合成字符的图片数据集，用固定字体（如宋体）将目标文字预先渲染到对应位置作为字形条件图（glyph condition），输入到文生图基座模型（如 ￼）中进行条件微调，先让模型学会将标准字形图转化为自然图像中的文字。但实验表明，仅经过 SFT 后，模型在渲染高笔画汉字（如“或”字等）时依然会出现少笔画或多笔画的缺陷。",
+        "text": "￼\n首先收集包含真实字符与合成字符的图片数据集，用固定字体（如宋体）将目标文字预先渲染到对应位置作为字形条件图（glyph condition），输入到文生图基座模型（如 ￼ ）中进行条件微调，先让模型学会将标准字形图转化为自然图像中的文字。但实验表明，仅经过 SFT 后，模型在渲染高笔画汉字（如“或”字等）时依然会出现少笔画或多笔画的缺陷。",
         "ranges": [
           {
             "start": 1,
@@ -3543,7 +3543,7 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 87,
-            "end": 171
+            "end": 172
           }
         ],
         "sentences": [
@@ -3556,8 +3556,8 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 2,
-            "end": 120,
-            "text": "首先收集包含真实字符与合成字符的图片数据集，用固定字体（如宋体）将目标文字预先渲染到对应位置作为字形条件图（glyph condition），输入到文生图基座模型（如 ￼）中进行条件微调，先让模型学会将标准字形图转化为自然图像中的文字。",
+            "end": 121,
+            "text": "首先收集包含真实字符与合成字符的图片数据集，用固定字体（如宋体）将目标文字预先渲染到对应位置作为字形条件图（glyph condition），输入到文生图基座模型（如 ￼ ）中进行条件微调，先让模型学会将标准字形图转化为自然图像中的文字。",
             "importance": 75,
             "words": [
               {
@@ -3579,46 +3579,46 @@ export const READING_EMPHASIS = {
                 "information": 75
               },
               {
-                "start": 91,
-                "end": 95,
+                "start": 92,
+                "end": 96,
                 "text": "条件微调",
                 "information": 75
               },
               {
-                "start": 108,
-                "end": 119,
+                "start": 109,
+                "end": 120,
                 "text": "转化为自然图像中的文字",
                 "information": 50
               }
             ]
           },
           {
-            "start": 120,
-            "end": 171,
+            "start": 121,
+            "end": 172,
             "text": "但实验表明，仅经过 SFT 后，模型在渲染高笔画汉字（如“或”字等）时依然会出现少笔画或多笔画的缺陷。",
             "importance": 75,
             "words": [
               {
-                "start": 126,
-                "end": 133,
+                "start": 127,
+                "end": 134,
                 "text": "仅经过 SFT",
                 "information": 75
               },
               {
-                "start": 141,
-                "end": 146,
+                "start": 142,
+                "end": 147,
                 "text": "高笔画汉字",
                 "information": 50
               },
               {
-                "start": 155,
-                "end": 160,
+                "start": 156,
+                "end": 161,
                 "text": "依然会出现",
                 "information": 75
               },
               {
-                "start": 160,
-                "end": 167,
+                "start": 161,
+                "end": 168,
                 "text": "少笔画或多笔画",
                 "information": 75
               }
@@ -3628,7 +3628,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b64",
-        "text": "￼\n为了让模型显式学会区分“写对的字”和“写错的字”，团队构建了一个约 2000 多张图片的小规模精细标注数据集，在同一字形条件下用边界框（bounding box）标出错误字形的区域（未标出的即为正确区域），并提出了 ￼ 方法。它相对于传统 ￼（Direct Preference Optimization，直接偏好优化）有两项核心改进：",
+        "text": "￼\n为了让模型显式学会区分“写对的字”和“写错的字”，团队构建了一个约 2000 多张图片的小规模精细标注数据集，在同一字形条件下用边界框（bounding box）标出错误字形的区域（未标出的即为正确区域），并提出了 ￼ 方法。它相对于传统 ￼ （Direct Preference Optimization，直接偏好优化）有两项核心改进：",
         "ranges": [
           {
             "start": 1,
@@ -3640,7 +3640,7 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 123,
-            "end": 170
+            "end": 171
           }
         ],
         "sentences": [
@@ -3685,8 +3685,8 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 115,
-            "end": 170,
-            "text": "它相对于传统 ￼（Direct Preference Optimization，直接偏好优化）有两项核心改进：",
+            "end": 171,
+            "text": "它相对于传统 ￼ （Direct Preference Optimization，直接偏好优化）有两项核心改进：",
             "importance": 50,
             "words": [
               {
@@ -3696,8 +3696,8 @@ export const READING_EMPHASIS = {
                 "information": 25
               },
               {
-                "start": 163,
-                "end": 169,
+                "start": 164,
+                "end": 170,
                 "text": "两项核心改进",
                 "information": 50
               }
@@ -3707,47 +3707,47 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b65",
-        "text": "￼：传统 DPO 对整张图像进行好坏排序，但在文本渲染中，一张图里可能部分字写对了、另一部分字写错了，全局评价会引入大量噪声，属于次优方案。",
+        "text": "￼ ：传统 DPO 对整张图像进行好坏排序，但在文本渲染中，一张图里可能部分字写对了、另一部分字写错了，全局评价会引入大量噪声，属于次优方案。",
         "ranges": [
           {
             "start": 1,
-            "end": 70
+            "end": 71
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 70,
-            "text": "￼：传统 DPO 对整张图像进行好坏排序，但在文本渲染中，一张图里可能部分字写对了、另一部分字写错了，全局评价会引入大量噪声，属于次优方案。",
+            "end": 71,
+            "text": "￼ ：传统 DPO 对整张图像进行好坏排序，但在文本渲染中，一张图里可能部分字写对了、另一部分字写错了，全局评价会引入大量噪声，属于次优方案。",
             "importance": 100,
             "words": [
               {
-                "start": 10,
-                "end": 14,
+                "start": 11,
+                "end": 15,
                 "text": "整张图像",
                 "information": 50
               },
               {
-                "start": 35,
-                "end": 41,
+                "start": 36,
+                "end": 42,
                 "text": "部分字写对了",
                 "information": 50
               },
               {
-                "start": 51,
-                "end": 55,
+                "start": 52,
+                "end": 56,
                 "text": "全局评价",
                 "information": 75
               },
               {
-                "start": 56,
-                "end": 62,
+                "start": 57,
+                "end": 63,
                 "text": "引入大量噪声",
                 "information": 75
               },
               {
-                "start": 65,
-                "end": 69,
+                "start": 66,
+                "end": 70,
                 "text": "次优方案",
                 "information": 50
               }
@@ -3757,18 +3757,14 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b66",
-        "text": "￼：传统 DPO 仅采样两张图做对比，若两张图都把同一个难字写错，模型就无法学到正确字形；因此团队对同一条件生成一组多张图片，并从组内随机挑选样本对 ￼ 构造两类偏好掩码（preference mask）：\n\n￼\n￼\n\n",
+        "text": "￼ ：传统 DPO 仅采样两张图做对比，若两张图都把同一个难字写错，模型就无法学到正确字形；因此团队对同一条件生成一组多张图片，并从组内随机挑选样本对 ￼ 构造两类偏好掩码（preference mask）：\n\n￼\n￼\n\n",
         "ranges": [
           {
             "start": 1,
-            "end": 75
+            "end": 76
           },
           {
-            "start": 76,
-            "end": 103
-          },
-          {
-            "start": 103,
+            "start": 77,
             "end": 104
           },
           {
@@ -3776,75 +3772,79 @@ export const READING_EMPHASIS = {
             "end": 105
           },
           {
-            "start": 106,
-            "end": 107
+            "start": 105,
+            "end": 106
           },
           {
-            "start": 108,
-            "end": 109
+            "start": 107,
+            "end": 108
           },
           {
             "start": 109,
             "end": 110
+          },
+          {
+            "start": 110,
+            "end": 111
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 45,
-            "text": "￼：传统 DPO 仅采样两张图做对比，若两张图都把同一个难字写错，模型就无法学到正确字形；",
+            "end": 46,
+            "text": "￼ ：传统 DPO 仅采样两张图做对比，若两张图都把同一个难字写错，模型就无法学到正确字形；",
             "importance": 75,
             "words": [
               {
-                "start": 9,
-                "end": 15,
+                "start": 10,
+                "end": 16,
                 "text": "仅采样两张图",
                 "information": 75
               },
               {
-                "start": 23,
-                "end": 32,
+                "start": 24,
+                "end": 33,
                 "text": "都把同一个难字写错",
                 "information": 50
               },
               {
-                "start": 36,
-                "end": 44,
+                "start": 37,
+                "end": 45,
                 "text": "无法学到正确字形",
                 "information": 75
               }
             ]
           },
           {
-            "start": 45,
-            "end": 105,
+            "start": 46,
+            "end": 106,
             "text": "因此团队对同一条件生成一组多张图片，并从组内随机挑选样本对 ￼ 构造两类偏好掩码（preference mask）：\n\n",
             "importance": 75,
             "words": [
               {
-                "start": 50,
-                "end": 62,
+                "start": 51,
+                "end": 63,
                 "text": "同一条件生成一组多张图片",
                 "information": 75
               },
               {
-                "start": 79,
-                "end": 85,
+                "start": 80,
+                "end": 86,
                 "text": "两类偏好掩码",
                 "information": 75
               }
             ]
           },
           {
-            "start": 105,
-            "end": 107,
+            "start": 106,
+            "end": 108,
             "text": "￼\n",
             "importance": 25,
             "words": []
           },
           {
-            "start": 107,
-            "end": 110,
+            "start": 108,
+            "end": 111,
             "text": "￼\n\n",
             "importance": 25,
             "words": []
@@ -3853,37 +3853,37 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b67",
-        "text": "￼：样本 ￼ 中某字形正确而样本 ￼ 中对应字形错误（例如跨图的“荒”“慢”等字对比）。",
+        "text": "￼ ：样本 ￼ 中某字形正确而样本 ￼ 中对应字形错误（例如跨图的“荒”“慢”等字对比）。",
         "ranges": [
           {
             "start": 1,
-            "end": 5
+            "end": 6
           },
           {
-            "start": 6,
-            "end": 17
+            "start": 7,
+            "end": 18
           },
           {
-            "start": 18,
-            "end": 44
+            "start": 19,
+            "end": 45
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 44,
-            "text": "￼：样本 ￼ 中某字形正确而样本 ￼ 中对应字形错误（例如跨图的“荒”“慢”等字对比）。",
+            "end": 45,
+            "text": "￼ ：样本 ￼ 中某字形正确而样本 ￼ 中对应字形错误（例如跨图的“荒”“慢”等字对比）。",
             "importance": 75,
             "words": [
               {
-                "start": 9,
-                "end": 13,
+                "start": 10,
+                "end": 14,
                 "text": "字形正确",
                 "information": 75
               },
               {
-                "start": 20,
-                "end": 26,
+                "start": 21,
+                "end": 27,
                 "text": "对应字形错误",
                 "information": 75
               }
@@ -3893,41 +3893,41 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b68",
-        "text": "￼：同一张图内正确字形区域与错误字形区域构成的对比，以进一步减少空间掩码的浪费。",
+        "text": "￼ ：同一张图内正确字形区域与错误字形区域构成的对比，以进一步减少空间掩码的浪费。",
         "ranges": [
           {
             "start": 1,
-            "end": 40
+            "end": 41
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 40,
-            "text": "￼：同一张图内正确字形区域与错误字形区域构成的对比，以进一步减少空间掩码的浪费。",
+            "end": 41,
+            "text": "￼ ：同一张图内正确字形区域与错误字形区域构成的对比，以进一步减少空间掩码的浪费。",
             "importance": 75,
             "words": [
               {
-                "start": 2,
-                "end": 7,
+                "start": 3,
+                "end": 8,
                 "text": "同一张图内",
                 "information": 75
               },
               {
-                "start": 7,
-                "end": 13,
+                "start": 8,
+                "end": 14,
                 "text": "正确字形区域",
                 "information": 50
               },
               {
-                "start": 14,
-                "end": 20,
+                "start": 15,
+                "end": 21,
                 "text": "错误字形区域",
                 "information": 50
               },
               {
-                "start": 30,
-                "end": 39,
+                "start": 31,
+                "end": 40,
                 "text": "减少空间掩码的浪费",
                 "information": 75
               }
@@ -3937,7 +3937,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b69",
-        "text": "在目标函数上，传统 DPO 在全图尺度最大化奖励（reward）并最小化与参考模型的 ￼（Kullback-Leibler Divergence）；而 Regional Group DPO 将奖励项与 KL 散度正则项均严格限制在偏好掩码区域 ￼ 内计算，从而实现对局部字形笔画的精准偏好对齐（并在论文附录中推导出最终的训练损失函数）。",
+        "text": "在目标函数上，传统 DPO 在全图尺度最大化奖励（reward）并最小化与参考模型的 ￼ （Kullback-Leibler Divergence）；而 Regional Group DPO 将奖励项与 KL 散度正则项均严格限制在偏好掩码区域 ￼ 内计算，从而实现对局部字形笔画的精准偏好对齐（并在论文附录中推导出最终的训练损失函数）。",
         "ranges": [
           {
             "start": 0,
@@ -3945,18 +3945,18 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 44,
-            "end": 122
+            "end": 123
           },
           {
-            "start": 123,
-            "end": 168
+            "start": 124,
+            "end": 169
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 74,
-            "text": "在目标函数上，传统 DPO 在全图尺度最大化奖励（reward）并最小化与参考模型的 ￼（Kullback-Leibler Divergence）；",
+            "end": 75,
+            "text": "在目标函数上，传统 DPO 在全图尺度最大化奖励（reward）并最小化与参考模型的 ￼ （Kullback-Leibler Divergence）；",
             "importance": 50,
             "words": [
               {
@@ -3980,26 +3980,26 @@ export const READING_EMPHASIS = {
             ]
           },
           {
-            "start": 74,
-            "end": 168,
+            "start": 75,
+            "end": 169,
             "text": "而 Regional Group DPO 将奖励项与 KL 散度正则项均严格限制在偏好掩码区域 ￼ 内计算，从而实现对局部字形笔画的精准偏好对齐（并在论文附录中推导出最终的训练损失函数）。",
             "importance": 100,
             "words": [
               {
-                "start": 76,
-                "end": 94,
+                "start": 77,
+                "end": 95,
                 "text": "Regional Group DPO",
                 "information": 75
               },
               {
-                "start": 110,
-                "end": 121,
+                "start": 111,
+                "end": 122,
                 "text": "严格限制在偏好掩码区域",
                 "information": 100
               },
               {
-                "start": 140,
-                "end": 146,
+                "start": 141,
+                "end": 147,
                 "text": "精准偏好对齐",
                 "information": 75
               }
@@ -4389,23 +4389,23 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b78",
-        "text": "￼：目标遮挡背景后的修复。",
+        "text": "￼ ：目标遮挡背景后的修复。",
         "ranges": [
           {
             "start": 1,
-            "end": 13
+            "end": 14
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 13,
-            "text": "￼：目标遮挡背景后的修复。",
+            "end": 14,
+            "text": "￼ ：目标遮挡背景后的修复。",
             "importance": 50,
             "words": [
               {
-                "start": 4,
-                "end": 8,
+                "start": 5,
+                "end": 9,
                 "text": "遮挡背景",
                 "information": 50
               }
@@ -4415,23 +4415,23 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b79",
-        "text": "￼：强光照下物体产生的投影移除。",
+        "text": "￼ ：强光照下物体产生的投影移除。",
         "ranges": [
           {
             "start": 1,
-            "end": 16
+            "end": 17
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 16,
-            "text": "￼：强光照下物体产生的投影移除。",
+            "end": 17,
+            "text": "￼ ：强光照下物体产生的投影移除。",
             "importance": 50,
             "words": [
               {
-                "start": 11,
-                "end": 15,
+                "start": 12,
+                "end": 16,
                 "text": "投影移除",
                 "information": 75
               }
@@ -4441,43 +4441,43 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b80",
-        "text": "￼：例如场景中存在一盏亮灯，虽然灯本身只占一小块区域，但它提升了整个空间的亮度；移除灯后，全局环境光也应随之变暗。",
+        "text": "￼ ：例如场景中存在一盏亮灯，虽然灯本身只占一小块区域，但它提升了整个空间的亮度；移除灯后，全局环境光也应随之变暗。",
         "ranges": [
           {
             "start": 1,
-            "end": 57
+            "end": 58
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 40,
-            "text": "￼：例如场景中存在一盏亮灯，虽然灯本身只占一小块区域，但它提升了整个空间的亮度；",
+            "end": 41,
+            "text": "￼ ：例如场景中存在一盏亮灯，虽然灯本身只占一小块区域，但它提升了整个空间的亮度；",
             "importance": 50,
             "words": [
               {
-                "start": 29,
-                "end": 39,
+                "start": 30,
+                "end": 40,
                 "text": "提升了整个空间的亮度",
                 "information": 50
               }
             ]
           },
           {
-            "start": 40,
-            "end": 57,
+            "start": 41,
+            "end": 58,
             "text": "移除灯后，全局环境光也应随之变暗。",
             "importance": 50,
             "words": [
               {
-                "start": 45,
-                "end": 50,
+                "start": 46,
+                "end": 51,
                 "text": "全局环境光",
                 "information": 75
               },
               {
-                "start": 52,
-                "end": 56,
+                "start": 53,
+                "end": 57,
                 "text": "随之变暗",
                 "information": 75
               }
@@ -4487,29 +4487,29 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b81",
-        "text": "￼：如水面上的鸭子移除后，水中的倒影也需同步消失。",
+        "text": "￼ ：如水面上的鸭子移除后，水中的倒影也需同步消失。",
         "ranges": [
           {
             "start": 1,
-            "end": 25
+            "end": 26
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 25,
-            "text": "￼：如水面上的鸭子移除后，水中的倒影也需同步消失。",
+            "end": 26,
+            "text": "￼ ：如水面上的鸭子移除后，水中的倒影也需同步消失。",
             "importance": 50,
             "words": [
               {
-                "start": 13,
-                "end": 18,
+                "start": 14,
+                "end": 19,
                 "text": "水中的倒影",
                 "information": 75
               },
               {
-                "start": 20,
-                "end": 24,
+                "start": 21,
+                "end": 25,
                 "text": "同步消失",
                 "information": 75
               }
@@ -4519,29 +4519,29 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b82",
-        "text": "￼：例如人在蹦床上跳跃，人被移除后，床面不应继续出现因踩踏产生的弹跳形变。",
+        "text": "￼ ：例如人在蹦床上跳跃，人被移除后，床面不应继续出现因踩踏产生的弹跳形变。",
         "ranges": [
           {
             "start": 1,
-            "end": 37
+            "end": 38
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 37,
-            "text": "￼：例如人在蹦床上跳跃，人被移除后，床面不应继续出现因踩踏产生的弹跳形变。",
+            "end": 38,
+            "text": "￼ ：例如人在蹦床上跳跃，人被移除后，床面不应继续出现因踩踏产生的弹跳形变。",
             "importance": 50,
             "words": [
               {
-                "start": 20,
-                "end": 26,
+                "start": 21,
+                "end": 27,
                 "text": "不应继续出现",
                 "information": 75
               },
               {
-                "start": 32,
-                "end": 36,
+                "start": 33,
+                "end": 37,
                 "text": "弹跳形变",
                 "information": 75
               }
@@ -4669,39 +4669,39 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b85",
-        "text": "￼：利用 ￼ 提取被移除目标的语义特征，通过交叉注意力（cross-attention）引导模型明确感知当前正在移除哪一个目标。",
+        "text": "￼ ：利用 ￼ 提取被移除目标的语义特征，通过交叉注意力（cross-attention）引导模型明确感知当前正在移除哪一个目标。",
         "ranges": [
           {
             "start": 1,
-            "end": 5
+            "end": 6
           },
           {
-            "start": 6,
-            "end": 64
+            "start": 7,
+            "end": 65
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 64,
-            "text": "￼：利用 ￼ 提取被移除目标的语义特征，通过交叉注意力（cross-attention）引导模型明确感知当前正在移除哪一个目标。",
+            "end": 65,
+            "text": "￼ ：利用 ￼ 提取被移除目标的语义特征，通过交叉注意力（cross-attention）引导模型明确感知当前正在移除哪一个目标。",
             "importance": 75,
             "words": [
               {
-                "start": 15,
-                "end": 19,
+                "start": 16,
+                "end": 20,
                 "text": "语义特征",
                 "information": 75
               },
               {
-                "start": 22,
-                "end": 27,
+                "start": 23,
+                "end": 28,
                 "text": "交叉注意力",
                 "information": 50
               },
               {
-                "start": 48,
-                "end": 52,
+                "start": 49,
+                "end": 53,
                 "text": "明确感知",
                 "information": 50
               }
@@ -4711,41 +4711,41 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b86",
-        "text": "￼：由于分割模型给出的 mask 仅覆盖物体本体，无法圈出倒影、反射或全局光线变化区域，该损失项专门促使模型主动发掘 mask 之外受物理效应影响的区域，实现整体视频的一致性修复。",
+        "text": "￼ ：由于分割模型给出的 mask 仅覆盖物体本体，无法圈出倒影、反射或全局光线变化区域，该损失项专门促使模型主动发掘 mask 之外受物理效应影响的区域，实现整体视频的一致性修复。",
         "ranges": [
           {
             "start": 1,
-            "end": 90
+            "end": 91
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 90,
-            "text": "￼：由于分割模型给出的 mask 仅覆盖物体本体，无法圈出倒影、反射或全局光线变化区域，该损失项专门促使模型主动发掘 mask 之外受物理效应影响的区域，实现整体视频的一致性修复。",
+            "end": 91,
+            "text": "￼ ：由于分割模型给出的 mask 仅覆盖物体本体，无法圈出倒影、反射或全局光线变化区域，该损失项专门促使模型主动发掘 mask 之外受物理效应影响的区域，实现整体视频的一致性修复。",
             "importance": 100,
             "words": [
               {
-                "start": 12,
-                "end": 24,
+                "start": 13,
+                "end": 25,
                 "text": "mask 仅覆盖物体本体",
                 "information": 50
               },
               {
-                "start": 54,
-                "end": 58,
+                "start": 55,
+                "end": 59,
                 "text": "主动发掘",
                 "information": 75
               },
               {
-                "start": 59,
-                "end": 76,
+                "start": 60,
+                "end": 77,
                 "text": "mask 之外受物理效应影响的区域",
                 "information": 100
               },
               {
-                "start": 84,
-                "end": 89,
+                "start": 85,
+                "end": 90,
                 "text": "一致性修复",
                 "information": 75
               }
@@ -4871,7 +4871,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b90",
-        "text": "这种泛化能力主要来自于 Blender 合成数据：在三维场景中放置两个运动角色 A 和 B，渲染一次完整双人序列，再隐藏 B 后渲染一次仅 A 运动的序列，即可得到完美对齐且背景一致的配对数据。汇报者进一步分享了数据合成的演进经验：早期使用 Blender 需要人工从头学习建模、寻找素材、拖入场景并设置动作，过程非常枯燥繁琐；而如今结合 ￼ 与 ￼（Model Context Protocol），只需向 Agent 下达自然语言指令即可自动检索素材、搭建场景并渲染，无需人工精通 Blender 操作。此外，相比于实拍时自然光线随时间变化带来的噪声与不一致性，Blender 和 ￼（Unreal Engine, UE）不仅可控性强、渲染质量高，且 Blender 非常适配在学校或实验室的 H100 等 GPU 集群上批量并行渲染（UE 则在渲染真实感上更胜一筹）。",
+        "text": "这种泛化能力主要来自于 Blender 合成数据：在三维场景中放置两个运动角色 A 和 B，渲染一次完整双人序列，再隐藏 B 后渲染一次仅 A 运动的序列，即可得到完美对齐且背景一致的配对数据。汇报者进一步分享了数据合成的演进经验：早期使用 Blender 需要人工从头学习建模、寻找素材、拖入场景并设置动作，过程非常枯燥繁琐；而如今结合 ￼ 与 ￼ （Model Context Protocol），只需向 Agent 下达自然语言指令即可自动检索素材、搭建场景并渲染，无需人工精通 Blender 操作。此外，相比于实拍时自然光线随时间变化带来的噪声与不一致性，Blender 和 ￼ （Unreal Engine, UE）不仅可控性强、渲染质量高，且 Blender 非常适配在学校或实验室的 H100 等 GPU 集群上批量并行渲染（UE 则在渲染真实感上更胜一筹）。",
         "ranges": [
           {
             "start": 0,
@@ -4883,11 +4883,11 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 175,
-            "end": 292
+            "end": 293
           },
           {
-            "start": 293,
-            "end": 386
+            "start": 294,
+            "end": 388
           }
         ],
         "sentences": [
@@ -4945,51 +4945,51 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 164,
-            "end": 253,
-            "text": "而如今结合 ￼ 与 ￼（Model Context Protocol），只需向 Agent 下达自然语言指令即可自动检索素材、搭建场景并渲染，无需人工精通 Blender 操作。",
+            "end": 254,
+            "text": "而如今结合 ￼ 与 ￼ （Model Context Protocol），只需向 Agent 下达自然语言指令即可自动检索素材、搭建场景并渲染，无需人工精通 Blender 操作。",
             "importance": 75,
             "words": [
               {
-                "start": 212,
-                "end": 218,
+                "start": 213,
+                "end": 219,
                 "text": "自然语言指令",
                 "information": 50
               },
               {
-                "start": 220,
-                "end": 234,
+                "start": 221,
+                "end": 235,
                 "text": "自动检索素材、搭建场景并渲染",
                 "information": 75
               },
               {
-                "start": 235,
-                "end": 241,
+                "start": 236,
+                "end": 242,
                 "text": "无需人工精通",
                 "information": 50
               }
             ]
           },
           {
-            "start": 253,
-            "end": 386,
-            "text": "此外，相比于实拍时自然光线随时间变化带来的噪声与不一致性，Blender 和 ￼（Unreal Engine, UE）不仅可控性强、渲染质量高，且 Blender 非常适配在学校或实验室的 H100 等 GPU 集群上批量并行渲染（UE 则在渲染真实感上更胜一筹）。",
+            "start": 254,
+            "end": 388,
+            "text": "此外，相比于实拍时自然光线随时间变化带来的噪声与不一致性，Blender 和 ￼ （Unreal Engine, UE）不仅可控性强、渲染质量高，且 Blender 非常适配在学校或实验室的 H100 等 GPU 集群上批量并行渲染（UE 则在渲染真实感上更胜一筹）。",
             "importance": 50,
             "words": [
               {
-                "start": 314,
-                "end": 318,
+                "start": 316,
+                "end": 320,
                 "text": "可控性强",
                 "information": 50
               },
               {
-                "start": 362,
-                "end": 368,
+                "start": 364,
+                "end": 370,
                 "text": "批量并行渲染",
                 "information": 50
               },
               {
-                "start": 374,
-                "end": 379,
+                "start": 376,
+                "end": 381,
                 "text": "渲染真实感",
                 "information": 50
               }
@@ -5055,41 +5055,41 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b92",
-        "text": "￼：第三视角与第一视角在画面构图、空间透视和可见物体上差异巨大（在第一视角中看不到自己的头，主要看到自己的手和正前方视野）。",
+        "text": "￼ ：第三视角与第一视角在画面构图、空间透视和可见物体上差异巨大（在第一视角中看不到自己的头，主要看到自己的手和正前方视野）。",
         "ranges": [
           {
             "start": 1,
-            "end": 62
+            "end": 63
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 62,
-            "text": "￼：第三视角与第一视角在画面构图、空间透视和可见物体上差异巨大（在第一视角中看不到自己的头，主要看到自己的手和正前方视野）。",
+            "end": 63,
+            "text": "￼ ：第三视角与第一视角在画面构图、空间透视和可见物体上差异巨大（在第一视角中看不到自己的头，主要看到自己的手和正前方视野）。",
             "importance": 75,
             "words": [
               {
-                "start": 12,
-                "end": 16,
+                "start": 13,
+                "end": 17,
                 "text": "画面构图",
                 "information": 50
               },
               {
-                "start": 17,
-                "end": 21,
+                "start": 18,
+                "end": 22,
                 "text": "空间透视",
                 "information": 50
               },
               {
-                "start": 22,
-                "end": 26,
+                "start": 23,
+                "end": 27,
                 "text": "可见物体",
                 "information": 50
               },
               {
-                "start": 27,
-                "end": 31,
+                "start": 28,
+                "end": 32,
                 "text": "差异巨大",
                 "information": 75
               }
@@ -5099,35 +5099,35 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b93",
-        "text": "￼：目前公开的最大第一视角数据集普遍采用广角鱼眼镜头采集，画面呈圆形球面畸变，对追求正常全屏视觉体验的生成任务并不友好。",
+        "text": "￼ ：目前公开的最大第一视角数据集普遍采用广角鱼眼镜头采集，画面呈圆形球面畸变，对追求正常全屏视觉体验的生成任务并不友好。",
         "ranges": [
           {
             "start": 1,
-            "end": 60
+            "end": 61
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 60,
-            "text": "￼：目前公开的最大第一视角数据集普遍采用广角鱼眼镜头采集，画面呈圆形球面畸变，对追求正常全屏视觉体验的生成任务并不友好。",
+            "end": 61,
+            "text": "￼ ：目前公开的最大第一视角数据集普遍采用广角鱼眼镜头采集，画面呈圆形球面畸变，对追求正常全屏视觉体验的生成任务并不友好。",
             "importance": 75,
             "words": [
               {
-                "start": 20,
-                "end": 26,
+                "start": 21,
+                "end": 27,
                 "text": "广角鱼眼镜头",
                 "information": 50
               },
               {
-                "start": 32,
-                "end": 38,
+                "start": 33,
+                "end": 39,
                 "text": "圆形球面畸变",
                 "information": 75
               },
               {
-                "start": 55,
-                "end": 59,
+                "start": 56,
+                "end": 60,
                 "text": "并不友好",
                 "information": 50
               }
@@ -5241,35 +5241,35 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b96",
-        "text": "￼：利用采集和爬取的第一视角数据对基座模型进行预训练，注入第一视角的构图与运动先验。",
+        "text": "￼ ：利用采集和爬取的第一视角数据对基座模型进行预训练，注入第一视角的构图与运动先验。",
         "ranges": [
           {
             "start": 1,
-            "end": 42
+            "end": 43
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 42,
-            "text": "￼：利用采集和爬取的第一视角数据对基座模型进行预训练，注入第一视角的构图与运动先验。",
+            "end": 43,
+            "text": "￼ ：利用采集和爬取的第一视角数据对基座模型进行预训练，注入第一视角的构图与运动先验。",
             "importance": 75,
             "words": [
               {
-                "start": 10,
-                "end": 16,
+                "start": 11,
+                "end": 17,
                 "text": "第一视角数据",
                 "information": 50
               },
               {
-                "start": 23,
-                "end": 26,
+                "start": 24,
+                "end": 27,
                 "text": "预训练",
                 "information": 75
               },
               {
-                "start": 27,
-                "end": 41,
+                "start": 28,
+                "end": 42,
                 "text": "注入第一视角的构图与运动先验",
                 "information": 75
               }
@@ -5279,57 +5279,57 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b97",
-        "text": "￼：引入 ￼ 视觉语言模型作为推理模块，通过强化学习设计 3 个奖励函数（reward）训练其根据第三视角画面与人体动作运动轨迹（motion line），显式推理出第一视角下应该看到什么状态，再将推理结果送入扩散模型生成视频（消融实验证明去掉该推理模块效果会大幅下降）。",
+        "text": "￼ ：引入 ￼ 视觉语言模型作为推理模块，通过强化学习设计 3 个奖励函数（reward）训练其根据第三视角画面与人体动作运动轨迹（motion line），显式推理出第一视角下应该看到什么状态，再将推理结果送入扩散模型生成视频（消融实验证明去掉该推理模块效果会大幅下降）。",
         "ranges": [
           {
             "start": 1,
-            "end": 5
+            "end": 6
           },
           {
-            "start": 6,
-            "end": 136
+            "start": 7,
+            "end": 137
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 136,
-            "text": "￼：引入 ￼ 视觉语言模型作为推理模块，通过强化学习设计 3 个奖励函数（reward）训练其根据第三视角画面与人体动作运动轨迹（motion line），显式推理出第一视角下应该看到什么状态，再将推理结果送入扩散模型生成视频（消融实验证明去掉该推理模块效果会大幅下降）。",
+            "end": 137,
+            "text": "￼ ：引入 ￼ 视觉语言模型作为推理模块，通过强化学习设计 3 个奖励函数（reward）训练其根据第三视角画面与人体动作运动轨迹（motion line），显式推理出第一视角下应该看到什么状态，再将推理结果送入扩散模型生成视频（消融实验证明去掉该推理模块效果会大幅下降）。",
             "importance": 100,
             "words": [
               {
-                "start": 15,
-                "end": 19,
+                "start": 16,
+                "end": 20,
                 "text": "推理模块",
                 "information": 75
               },
               {
-                "start": 22,
-                "end": 26,
+                "start": 23,
+                "end": 27,
                 "text": "强化学习",
                 "information": 50
               },
               {
-                "start": 29,
-                "end": 36,
+                "start": 30,
+                "end": 37,
                 "text": "3 个奖励函数",
                 "information": 50
               },
               {
-                "start": 56,
-                "end": 64,
+                "start": 57,
+                "end": 65,
                 "text": "人体动作运动轨迹",
                 "information": 75
               },
               {
-                "start": 78,
-                "end": 82,
+                "start": 79,
+                "end": 83,
                 "text": "显式推理",
                 "information": 75
               },
               {
-                "start": 103,
-                "end": 113,
+                "start": 104,
+                "end": 114,
                 "text": "送入扩散模型生成视频",
                 "information": 50
               }
@@ -5339,45 +5339,45 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b98",
-        "text": "￼：针对推理生成中可能出现的动作错位问题，在 ￼（Diffusion Transformer）训练过程中加入多阶段动作特征对齐模块以对齐真实动作特征（该模块仅在训练时使用，推理阶段不开启，不增加推理开销）。",
+        "text": "￼ ：针对推理生成中可能出现的动作错位问题，在 ￼ （Diffusion Transformer）训练过程中加入多阶段动作特征对齐模块以对齐真实动作特征（该模块仅在训练时使用，推理阶段不开启，不增加推理开销）。",
         "ranges": [
           {
             "start": 1,
-            "end": 23
+            "end": 24
           },
           {
-            "start": 24,
-            "end": 103
+            "start": 25,
+            "end": 105
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 103,
-            "text": "￼：针对推理生成中可能出现的动作错位问题，在 ￼（Diffusion Transformer）训练过程中加入多阶段动作特征对齐模块以对齐真实动作特征（该模块仅在训练时使用，推理阶段不开启，不增加推理开销）。",
+            "end": 105,
+            "text": "￼ ：针对推理生成中可能出现的动作错位问题，在 ￼ （Diffusion Transformer）训练过程中加入多阶段动作特征对齐模块以对齐真实动作特征（该模块仅在训练时使用，推理阶段不开启，不增加推理开销）。",
             "importance": 75,
             "words": [
               {
-                "start": 14,
-                "end": 18,
+                "start": 15,
+                "end": 19,
                 "text": "动作错位",
                 "information": 50
               },
               {
-                "start": 54,
-                "end": 65,
+                "start": 56,
+                "end": 67,
                 "text": "多阶段动作特征对齐模块",
                 "information": 75
               },
               {
-                "start": 78,
-                "end": 85,
+                "start": 80,
+                "end": 87,
                 "text": "仅在训练时使用",
                 "information": 75
               },
               {
-                "start": 94,
-                "end": 101,
+                "start": 96,
+                "end": 103,
                 "text": "不增加推理开销",
                 "information": 75
               }
@@ -5387,7 +5387,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b99",
-        "text": "第五位分享者是胡恒睿同学，他介绍了被 ICML 2026（ASR 记为 SML2026）录用的工作 ￼（Referring Video Active Exploration Segmentation，指称视频主动探索分割，与上海工程技术大学高贵伟老师合作完成）。",
+        "text": "第五位分享者是胡恒睿同学，他介绍了被 ICML 2026（ASR 记为 SML2026）录用的工作 ￼ （Referring Video Active Exploration Segmentation，指称视频主动探索分割，与上海工程技术大学高贵伟老师合作完成）。",
         "ranges": [
           {
             "start": 0,
@@ -5395,14 +5395,14 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 51,
-            "end": 131
+            "end": 132
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 131,
-            "text": "第五位分享者是胡恒睿同学，他介绍了被 ICML 2026（ASR 记为 SML2026）录用的工作 ￼（Referring Video Active Exploration Segmentation，指称视频主动探索分割，与上海工程技术大学高贵伟老师合作完成）。",
+            "end": 132,
+            "text": "第五位分享者是胡恒睿同学，他介绍了被 ICML 2026（ASR 记为 SML2026）录用的工作 ￼ （Referring Video Active Exploration Segmentation，指称视频主动探索分割，与上海工程技术大学高贵伟老师合作完成）。",
             "importance": 50,
             "words": [
               {
@@ -5412,14 +5412,14 @@ export const READING_EMPHASIS = {
                 "information": 25
               },
               {
-                "start": 52,
-                "end": 99,
+                "start": 53,
+                "end": 100,
                 "text": "Referring Video Active Exploration Segmentation",
                 "information": 75
               },
               {
-                "start": 100,
-                "end": 110,
+                "start": 101,
+                "end": 111,
                 "text": "指称视频主动探索分割",
                 "information": 75
               }
@@ -5429,129 +5429,129 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b100",
-        "text": "传统的￼（Referring Video Object Segmentation, RVOS，典型基准如 ￼、￼）输入是一段预先录好的完整视频和一句自然语言描述，要求在每帧中分割出目标掩码。这种范式存在一个很强的隐含前提——￼（默认目标物体一定在给定视频的镜头内出现过）。但在真实生活中（如找掉在地上的钥匙、去另一个房间拿杯子），如果目标从未进入过当前镜头，被动感知模型就无能为力。因此，RVS 旨在让智能体根据自然语言提示，在未知开放环境中主动进行交互与探索，找到目标后再完成像素级分割。",
+        "text": "传统的 ￼ （Referring Video Object Segmentation, RVOS，典型基准如 ￼ 、 ￼ ）输入是一段预先录好的完整视频和一句自然语言描述，要求在每帧中分割出目标掩码。这种范式存在一个很强的隐含前提—— ￼ （默认目标物体一定在给定视频的镜头内出现过）。但在真实生活中（如找掉在地上的钥匙、去另一个房间拿杯子），如果目标从未进入过当前镜头，被动感知模型就无能为力。因此，RVS 旨在让智能体根据自然语言提示，在未知开放环境中主动进行交互与探索，找到目标后再完成像素级分割。",
         "ranges": [
           {
             "start": 0,
-            "end": 3
+            "end": 4
           },
           {
-            "start": 4,
-            "end": 53
-          },
-          {
-            "start": 54,
+            "start": 5,
             "end": 55
           },
           {
             "start": 56,
-            "end": 112
+            "end": 59
           },
           {
-            "start": 113,
-            "end": 245
+            "start": 60,
+            "end": 118
+          },
+          {
+            "start": 119,
+            "end": 252
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 95,
-            "text": "传统的￼（Referring Video Object Segmentation, RVOS，典型基准如 ￼、￼）输入是一段预先录好的完整视频和一句自然语言描述，要求在每帧中分割出目标掩码。",
+            "end": 100,
+            "text": "传统的 ￼ （Referring Video Object Segmentation, RVOS，典型基准如 ￼ 、 ￼ ）输入是一段预先录好的完整视频和一句自然语言描述，要求在每帧中分割出目标掩码。",
             "importance": 50,
             "words": [
               {
-                "start": 62,
-                "end": 71,
+                "start": 67,
+                "end": 76,
                 "text": "预先录好的完整视频",
                 "information": 50
               },
               {
-                "start": 74,
-                "end": 80,
+                "start": 79,
+                "end": 85,
                 "text": "自然语言描述",
                 "information": 50
               },
               {
-                "start": 87,
-                "end": 94,
+                "start": 92,
+                "end": 99,
                 "text": "分割出目标掩码",
                 "information": 50
               }
             ]
           },
           {
-            "start": 95,
-            "end": 136,
-            "text": "这种范式存在一个很强的隐含前提——￼（默认目标物体一定在给定视频的镜头内出现过）。",
+            "start": 100,
+            "end": 143,
+            "text": "这种范式存在一个很强的隐含前提—— ￼ （默认目标物体一定在给定视频的镜头内出现过）。",
             "importance": 75,
             "words": [
               {
-                "start": 106,
-                "end": 110,
+                "start": 111,
+                "end": 115,
                 "text": "隐含前提",
                 "information": 75
               },
               {
-                "start": 120,
-                "end": 134,
+                "start": 127,
+                "end": 141,
                 "text": "一定在给定视频的镜头内出现过",
                 "information": 75
               }
             ]
           },
           {
-            "start": 136,
-            "end": 191,
+            "start": 143,
+            "end": 198,
             "text": "但在真实生活中（如找掉在地上的钥匙、去另一个房间拿杯子），如果目标从未进入过当前镜头，被动感知模型就无能为力。",
             "importance": 75,
             "words": [
               {
-                "start": 169,
-                "end": 178,
+                "start": 176,
+                "end": 185,
                 "text": "从未进入过当前镜头",
                 "information": 75
               },
               {
-                "start": 179,
-                "end": 185,
+                "start": 186,
+                "end": 192,
                 "text": "被动感知模型",
                 "information": 50
               },
               {
-                "start": 186,
-                "end": 190,
+                "start": 193,
+                "end": 197,
                 "text": "无能为力",
                 "information": 75
               }
             ]
           },
           {
-            "start": 191,
-            "end": 245,
+            "start": 198,
+            "end": 252,
             "text": "因此，RVS 旨在让智能体根据自然语言提示，在未知开放环境中主动进行交互与探索，找到目标后再完成像素级分割。",
             "importance": 100,
             "words": [
               {
-                "start": 194,
-                "end": 197,
+                "start": 201,
+                "end": 204,
                 "text": "RVS",
                 "information": 75
               },
               {
-                "start": 214,
-                "end": 220,
+                "start": 221,
+                "end": 227,
                 "text": "未知开放环境",
                 "information": 75
               },
               {
-                "start": 221,
-                "end": 230,
+                "start": 228,
+                "end": 237,
                 "text": "主动进行交互与探索",
                 "information": 100
               },
               {
-                "start": 239,
-                "end": 244,
+                "start": 246,
+                "end": 251,
                 "text": "像素级分割",
                 "information": 75
               }
@@ -5561,43 +5561,43 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b101",
-        "text": "与相邻的具身￼（Visual Object Navigation, VON / ￼, VLN）相比，RVS 克服了传统导航的两大局限：",
+        "text": "与相邻的具身 ￼ （Visual Object Navigation, VON / ￼ , VLN）相比，RVS 克服了传统导航的两大局限：",
         "ranges": [
           {
             "start": 0,
-            "end": 6
+            "end": 7
           },
           {
-            "start": 7,
-            "end": 40
+            "start": 8,
+            "end": 42
           },
           {
-            "start": 41,
-            "end": 67
+            "start": 43,
+            "end": 70
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 67,
-            "text": "与相邻的具身￼（Visual Object Navigation, VON / ￼, VLN）相比，RVS 克服了传统导航的两大局限：",
+            "end": 70,
+            "text": "与相邻的具身 ￼ （Visual Object Navigation, VON / ￼ , VLN）相比，RVS 克服了传统导航的两大局限：",
             "importance": 50,
             "words": [
               {
-                "start": 34,
-                "end": 37,
+                "start": 36,
+                "end": 39,
                 "text": "VON",
                 "information": 50
               },
               {
-                "start": 43,
-                "end": 46,
+                "start": 46,
+                "end": 49,
                 "text": "VLN",
                 "information": 50
               },
               {
-                "start": 54,
-                "end": 66,
+                "start": 57,
+                "end": 69,
                 "text": "克服了传统导航的两大局限",
                 "information": 75
               }
@@ -5607,61 +5607,61 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b102",
-        "text": "￼：传统 VLN/VON 通常仅支持前进、左转、右转等简单闭集导航指令，遇到关着的门、地上的杂物或需要打开抽屉查看时只能绕开；RVS 支持动手开柜子、移开障碍物、开灯、等红绿灯或等待行人让路等开放式交互动作。",
+        "text": "￼ ：传统 VLN/VON 通常仅支持前进、左转、右转等简单闭集导航指令，遇到关着的门、地上的杂物或需要打开抽屉查看时只能绕开；RVS 支持动手开柜子、移开障碍物、开灯、等红绿灯或等待行人让路等开放式交互动作。",
         "ranges": [
           {
             "start": 1,
-            "end": 104
+            "end": 105
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 63,
-            "text": "￼：传统 VLN/VON 通常仅支持前进、左转、右转等简单闭集导航指令，遇到关着的门、地上的杂物或需要打开抽屉查看时只能绕开；",
+            "end": 64,
+            "text": "￼ ：传统 VLN/VON 通常仅支持前进、左转、右转等简单闭集导航指令，遇到关着的门、地上的杂物或需要打开抽屉查看时只能绕开；",
             "importance": 75,
             "words": [
               {
-                "start": 15,
-                "end": 18,
+                "start": 16,
+                "end": 19,
                 "text": "仅支持",
                 "information": 75
               },
               {
-                "start": 29,
-                "end": 35,
+                "start": 30,
+                "end": 36,
                 "text": "闭集导航指令",
                 "information": 75
               },
               {
-                "start": 58,
-                "end": 62,
+                "start": 59,
+                "end": 63,
                 "text": "只能绕开",
                 "information": 50
               }
             ]
           },
           {
-            "start": 63,
-            "end": 104,
+            "start": 64,
+            "end": 105,
             "text": "RVS 支持动手开柜子、移开障碍物、开灯、等红绿灯或等待行人让路等开放式交互动作。",
             "importance": 75,
             "words": [
               {
-                "start": 69,
-                "end": 74,
+                "start": 70,
+                "end": 75,
                 "text": "动手开柜子",
                 "information": 50
               },
               {
-                "start": 75,
-                "end": 80,
+                "start": 76,
+                "end": 81,
                 "text": "移开障碍物",
                 "information": 50
               },
               {
-                "start": 96,
-                "end": 103,
+                "start": 97,
+                "end": 104,
                 "text": "开放式交互动作",
                 "information": 100
               }
@@ -5671,51 +5671,51 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b103",
-        "text": "￼：传统导航高度依赖 ￼ 等静态三维扫描场景，采集成本高、难泛化，且场景静止不动，缺乏真实世界的光照、遮挡与物体位置动态变化。",
+        "text": "￼ ：传统导航高度依赖 ￼ 等静态三维扫描场景，采集成本高、难泛化，且场景静止不动，缺乏真实世界的光照、遮挡与物体位置动态变化。",
         "ranges": [
           {
             "start": 1,
-            "end": 11
+            "end": 12
           },
           {
-            "start": 12,
-            "end": 63
+            "start": 13,
+            "end": 64
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 63,
-            "text": "￼：传统导航高度依赖 ￼ 等静态三维扫描场景，采集成本高、难泛化，且场景静止不动，缺乏真实世界的光照、遮挡与物体位置动态变化。",
+            "end": 64,
+            "text": "￼ ：传统导航高度依赖 ￼ 等静态三维扫描场景，采集成本高、难泛化，且场景静止不动，缺乏真实世界的光照、遮挡与物体位置动态变化。",
             "importance": 75,
             "words": [
               {
-                "start": 14,
-                "end": 22,
+                "start": 15,
+                "end": 23,
                 "text": "静态三维扫描场景",
                 "information": 75
               },
               {
-                "start": 23,
-                "end": 28,
+                "start": 24,
+                "end": 29,
                 "text": "采集成本高",
                 "information": 50
               },
               {
-                "start": 29,
-                "end": 32,
+                "start": 30,
+                "end": 33,
                 "text": "难泛化",
                 "information": 50
               },
               {
-                "start": 41,
-                "end": 43,
+                "start": 42,
+                "end": 44,
                 "text": "缺乏",
                 "information": 75
               },
               {
-                "start": 58,
-                "end": 62,
+                "start": 59,
+                "end": 63,
                 "text": "动态变化",
                 "information": 75
               }
@@ -5725,71 +5725,71 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b104",
-        "text": "￼：传统 VON 通常只认固定类别标签（如 ￼、￼），而 RVS 支持日常隐晦意图（如“我渴了”需自主推理出找水或可乐，若桌上同时有水和可乐则需全部标出；“去楼上把电视关掉”需拆解为找电视或遥控器；若当前环境确实不存在目标，则支持无目标判定）。",
+        "text": "￼ ：传统 VON 通常只认固定类别标签（如 ￼、￼），而 RVS 支持日常隐晦意图（如“我渴了”需自主推理出找水或可乐，若桌上同时有水和可乐则需全部标出；“去楼上把电视关掉”需拆解为找电视或遥控器；若当前环境确实不存在目标，则支持无目标判定）。",
         "ranges": [
           {
             "start": 1,
-            "end": 22
+            "end": 23
           },
           {
-            "start": 23,
-            "end": 24
+            "start": 24,
+            "end": 25
           },
           {
-            "start": 25,
-            "end": 122
+            "start": 26,
+            "end": 123
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 77,
-            "text": "￼：传统 VON 通常只认固定类别标签（如 ￼、￼），而 RVS 支持日常隐晦意图（如“我渴了”需自主推理出找水或可乐，若桌上同时有水和可乐则需全部标出；",
+            "end": 78,
+            "text": "￼ ：传统 VON 通常只认固定类别标签（如 ￼、￼），而 RVS 支持日常隐晦意图（如“我渴了”需自主推理出找水或可乐，若桌上同时有水和可乐则需全部标出；",
             "importance": 75,
             "words": [
               {
-                "start": 13,
-                "end": 19,
+                "start": 14,
+                "end": 20,
                 "text": "固定类别标签",
                 "information": 50
               },
               {
-                "start": 35,
-                "end": 41,
+                "start": 36,
+                "end": 42,
                 "text": "日常隐晦意图",
                 "information": 75
               },
               {
-                "start": 49,
-                "end": 53,
+                "start": 50,
+                "end": 54,
                 "text": "自主推理",
                 "information": 75
               }
             ]
           },
           {
-            "start": 77,
-            "end": 99,
+            "start": 78,
+            "end": 100,
             "text": "“去楼上把电视关掉”需拆解为找电视或遥控器；",
             "importance": 50,
             "words": [
               {
-                "start": 88,
-                "end": 90,
+                "start": 89,
+                "end": 91,
                 "text": "拆解",
                 "information": 50
               }
             ]
           },
           {
-            "start": 99,
-            "end": 122,
+            "start": 100,
+            "end": 123,
             "text": "若当前环境确实不存在目标，则支持无目标判定）。",
             "importance": 50,
             "words": [
               {
-                "start": 115,
-                "end": 120,
+                "start": 116,
+                "end": 121,
                 "text": "无目标判定",
                 "information": 75
               }
@@ -5799,7 +5799,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b105",
-        "text": "团队采集并构建了纯真实场景的第一视角 RVS 数据集，包含 ￼、￼、￼、￼、￼以及约 ￼ 的￼（Chain-of-Thought, CoT）人类推理过程标注。数据集涵盖桌面、单房间、多房间（占比 ￼，重点考验长程记忆）、室外和具身机器人 5 类场景及 16 大类日常物品。",
+        "text": "团队采集并构建了纯真实场景的第一视角 RVS 数据集，包含 ￼ 、 ￼ 、 ￼ 、 ￼ 、 ￼ 以及约 ￼ 的 ￼ （Chain-of-Thought, CoT）人类推理过程标注。数据集涵盖桌面、单房间、多房间（占比 ￼，重点考验长程记忆）、室外和具身机器人 5 类场景及 16 大类日常物品。",
         "ranges": [
           {
             "start": 0,
@@ -5807,42 +5807,42 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 31,
-            "end": 32
-          },
-          {
-            "start": 33,
             "end": 34
           },
           {
             "start": 35,
-            "end": 36
-          },
-          {
-            "start": 37,
             "end": 38
           },
           {
             "start": 39,
-            "end": 43
+            "end": 42
           },
           {
-            "start": 44,
+            "start": 43,
             "end": 46
           },
           {
             "start": 47,
-            "end": 98
+            "end": 52
           },
           {
-            "start": 99,
-            "end": 136
+            "start": 53,
+            "end": 56
+          },
+          {
+            "start": 57,
+            "end": 109
+          },
+          {
+            "start": 110,
+            "end": 147
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 79,
-            "text": "团队采集并构建了纯真实场景的第一视角 RVS 数据集，包含 ￼、￼、￼、￼、￼以及约 ￼ 的￼（Chain-of-Thought, CoT）人类推理过程标注。",
+            "end": 90,
+            "text": "团队采集并构建了纯真实场景的第一视角 RVS 数据集，包含 ￼ 、 ￼ 、 ￼ 、 ￼ 、 ￼ 以及约 ￼ 的 ￼ （Chain-of-Thought, CoT）人类推理过程标注。",
             "importance": 75,
             "words": [
               {
@@ -5858,34 +5858,34 @@ export const READING_EMPHASIS = {
                 "information": 50
               },
               {
-                "start": 70,
-                "end": 78,
+                "start": 81,
+                "end": 89,
                 "text": "人类推理过程标注",
                 "information": 75
               }
             ]
           },
           {
-            "start": 79,
-            "end": 136,
+            "start": 90,
+            "end": 147,
             "text": "数据集涵盖桌面、单房间、多房间（占比 ￼，重点考验长程记忆）、室外和具身机器人 5 类场景及 16 大类日常物品。",
             "importance": 50,
             "words": [
               {
-                "start": 104,
-                "end": 108,
+                "start": 115,
+                "end": 119,
                 "text": "长程记忆",
                 "information": 50
               },
               {
-                "start": 119,
-                "end": 124,
+                "start": 130,
+                "end": 135,
                 "text": "5 类场景",
                 "information": 50
               },
               {
-                "start": 126,
-                "end": 135,
+                "start": 137,
+                "end": 146,
                 "text": "16 大类日常物品",
                 "information": 50
               }
@@ -5895,47 +5895,47 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b106",
-        "text": "语言表达分为三类：￼（直接指代物体加属性描述，1978 条）、￼（隐晦意图，1458 条）和 ￼（复杂约束指令，1197 条）。",
+        "text": "语言表达分为三类： ￼ （直接指代物体加属性描述，1978 条）、 ￼ （隐晦意图，1458 条）和 ￼ （复杂约束指令，1197 条）。",
         "ranges": [
           {
             "start": 0,
-            "end": 9
+            "end": 10
           },
           {
-            "start": 10,
-            "end": 31
+            "start": 11,
+            "end": 34
           },
           {
-            "start": 32,
-            "end": 47
+            "start": 35,
+            "end": 51
           },
           {
-            "start": 48,
-            "end": 64
+            "start": 52,
+            "end": 69
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 64,
-            "text": "语言表达分为三类：￼（直接指代物体加属性描述，1978 条）、￼（隐晦意图，1458 条）和 ￼（复杂约束指令，1197 条）。",
+            "end": 69,
+            "text": "语言表达分为三类： ￼ （直接指代物体加属性描述，1978 条）、 ￼ （隐晦意图，1458 条）和 ￼ （复杂约束指令，1197 条）。",
             "importance": 50,
             "words": [
               {
-                "start": 11,
-                "end": 15,
+                "start": 13,
+                "end": 17,
                 "text": "直接指代",
                 "information": 50
               },
               {
-                "start": 33,
-                "end": 37,
+                "start": 37,
+                "end": 41,
                 "text": "隐晦意图",
                 "information": 50
               },
               {
-                "start": 49,
-                "end": 55,
+                "start": 54,
+                "end": 60,
                 "text": "复杂约束指令",
                 "information": 50
               }
@@ -6227,87 +6227,87 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b114",
-        "text": "￼：用紧凑状态持续快速扫描（quick scan）视频流，结合语义门控预测当前帧是否需要唤醒大模型。当上一步动作仍在执行（如正在右转）或画面无新线索时，不唤醒大模型；只有动作完成或出现新线索时才触发深度推理，并通过校准模块重置隐状态、对齐底层记忆与交叉注意力，读入新线索进行规划。",
+        "text": "￼ ：用紧凑状态持续快速扫描（quick scan）视频流，结合语义门控预测当前帧是否需要唤醒大模型。当上一步动作仍在执行（如正在右转）或画面无新线索时，不唤醒大模型；只有动作完成或出现新线索时才触发深度推理，并通过校准模块重置隐状态、对齐底层记忆与交叉注意力，读入新线索进行规划。",
         "ranges": [
           {
             "start": 1,
-            "end": 140
+            "end": 141
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 50,
-            "text": "￼：用紧凑状态持续快速扫描（quick scan）视频流，结合语义门控预测当前帧是否需要唤醒大模型。",
+            "end": 51,
+            "text": "￼ ：用紧凑状态持续快速扫描（quick scan）视频流，结合语义门控预测当前帧是否需要唤醒大模型。",
             "importance": 75,
             "words": [
               {
-                "start": 9,
-                "end": 13,
+                "start": 10,
+                "end": 14,
                 "text": "快速扫描",
                 "information": 50
               },
               {
-                "start": 31,
-                "end": 35,
+                "start": 32,
+                "end": 36,
                 "text": "语义门控",
                 "information": 75
               },
               {
-                "start": 40,
-                "end": 49,
+                "start": 41,
+                "end": 50,
                 "text": "是否需要唤醒大模型",
                 "information": 75
               }
             ]
           },
           {
-            "start": 50,
-            "end": 83,
+            "start": 51,
+            "end": 84,
             "text": "当上一步动作仍在执行（如正在右转）或画面无新线索时，不唤醒大模型；",
             "importance": 75,
             "words": [
               {
-                "start": 70,
-                "end": 74,
+                "start": 71,
+                "end": 75,
                 "text": "无新线索",
                 "information": 50
               },
               {
-                "start": 76,
-                "end": 82,
+                "start": 77,
+                "end": 83,
                 "text": "不唤醒大模型",
                 "information": 75
               }
             ]
           },
           {
-            "start": 83,
-            "end": 140,
+            "start": 84,
+            "end": 141,
             "text": "只有动作完成或出现新线索时才触发深度推理，并通过校准模块重置隐状态、对齐底层记忆与交叉注意力，读入新线索进行规划。",
             "importance": 75,
             "words": [
               {
-                "start": 97,
-                "end": 103,
+                "start": 98,
+                "end": 104,
                 "text": "触发深度推理",
                 "information": 75
               },
               {
-                "start": 107,
-                "end": 111,
+                "start": 108,
+                "end": 112,
                 "text": "校准模块",
                 "information": 50
               },
               {
-                "start": 111,
-                "end": 116,
+                "start": 112,
+                "end": 117,
                 "text": "重置隐状态",
                 "information": 50
               },
               {
-                "start": 117,
-                "end": 129,
+                "start": 118,
+                "end": 130,
                 "text": "对齐底层记忆与交叉注意力",
                 "information": 50
               }
@@ -6317,41 +6317,41 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b115",
-        "text": "￼：对近期帧保留高分辨率细节以支撑精细分割，对远期探索历史进行逐级合并压缩，在固定 token 预算内兼顾长程探索记忆。",
+        "text": "￼ ：对近期帧保留高分辨率细节以支撑精细分割，对远期探索历史进行逐级合并压缩，在固定 token 预算内兼顾长程探索记忆。",
         "ranges": [
           {
             "start": 1,
-            "end": 60
+            "end": 61
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 60,
-            "text": "￼：对近期帧保留高分辨率细节以支撑精细分割，对远期探索历史进行逐级合并压缩，在固定 token 预算内兼顾长程探索记忆。",
+            "end": 61,
+            "text": "￼ ：对近期帧保留高分辨率细节以支撑精细分割，对远期探索历史进行逐级合并压缩，在固定 token 预算内兼顾长程探索记忆。",
             "importance": 75,
             "words": [
               {
-                "start": 3,
-                "end": 14,
+                "start": 4,
+                "end": 15,
                 "text": "近期帧保留高分辨率细节",
                 "information": 75
               },
               {
-                "start": 23,
-                "end": 29,
+                "start": 24,
+                "end": 30,
                 "text": "远期探索历史",
                 "information": 50
               },
               {
-                "start": 31,
-                "end": 37,
+                "start": 32,
+                "end": 38,
                 "text": "逐级合并压缩",
                 "information": 75
               },
               {
-                "start": 39,
-                "end": 50,
+                "start": 40,
+                "end": 51,
                 "text": "固定 token 预算",
                 "information": 75
               }
@@ -6361,35 +6361,35 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b116",
-        "text": "￼：在同一多模态大模型底座内，通过不同任务 token 唤醒规划与分割两种角色，经两阶段多任务微调实现统一框架。",
+        "text": "￼ ：在同一多模态大模型底座内，通过不同任务 token 唤醒规划与分割两种角色，经两阶段多任务微调实现统一框架。",
         "ranges": [
           {
             "start": 1,
-            "end": 56
+            "end": 57
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 56,
-            "text": "￼：在同一多模态大模型底座内，通过不同任务 token 唤醒规划与分割两种角色，经两阶段多任务微调实现统一框架。",
+            "end": 57,
+            "text": "￼ ：在同一多模态大模型底座内，通过不同任务 token 唤醒规划与分割两种角色，经两阶段多任务微调实现统一框架。",
             "importance": 75,
             "words": [
               {
-                "start": 17,
-                "end": 27,
+                "start": 18,
+                "end": 28,
                 "text": "不同任务 token",
                 "information": 75
               },
               {
-                "start": 30,
-                "end": 39,
+                "start": 31,
+                "end": 40,
                 "text": "规划与分割两种角色",
                 "information": 75
               },
               {
-                "start": 51,
-                "end": 55,
+                "start": 52,
+                "end": 56,
                 "text": "统一框架",
                 "information": 50
               }
@@ -6399,7 +6399,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b117",
-        "text": "在评测结果上，该基线在分割方面的前景 ￼（Intersection over Union, IoU）和 ￼ 均位列第一（传统 RVOS 与 8B 离线大模型因长程探索和目标末期才出现产生大量误检，前景 IoU 低于 ￼）；在规划方面（采用综合衡量触发时机与指令正确性的 ACCA 指标），语义相似度达 ￼、准确率达 ￼，显著超越现有流式与通用模型；在推理效率上，借助状态控制器省去冗余调用，速度达到 ￼，比已有流式模型快 ￼，比逐帧调用大模型快约 10 倍。团队还在真实机械臂具身场景中验证了该框架，取得 ￼ 的任务成功率。",
+        "text": "在评测结果上，该基线在分割方面的前景 ￼ （Intersection over Union, IoU）和 ￼ 均位列第一（传统 RVOS 与 8B 离线大模型因长程探索和目标末期才出现产生大量误检，前景 IoU 低于 ￼）；在规划方面（采用综合衡量触发时机与指令正确性的 ACCA 指标），语义相似度达 ￼、准确率达 ￼，显著超越现有流式与通用模型；在推理效率上，借助状态控制器省去冗余调用，速度达到 ￼，比已有流式模型快 ￼，比逐帧调用大模型快约 10 倍。团队还在真实机械臂具身场景中验证了该框架，取得 ￼ 的任务成功率。",
         "ranges": [
           {
             "start": 0,
@@ -6407,119 +6407,119 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 20,
-            "end": 52
+            "end": 53
           },
           {
-            "start": 53,
-            "end": 108
+            "start": 54,
+            "end": 109
           },
           {
-            "start": 109,
-            "end": 151
+            "start": 110,
+            "end": 152
           },
           {
-            "start": 152,
-            "end": 158
+            "start": 153,
+            "end": 159
           },
           {
-            "start": 159,
-            "end": 200
+            "start": 160,
+            "end": 201
           },
           {
-            "start": 201,
-            "end": 211
+            "start": 202,
+            "end": 212
           },
           {
-            "start": 212,
-            "end": 253
+            "start": 213,
+            "end": 254
           },
           {
-            "start": 254,
-            "end": 262
+            "start": 255,
+            "end": 263
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 111,
-            "text": "在评测结果上，该基线在分割方面的前景 ￼（Intersection over Union, IoU）和 ￼ 均位列第一（传统 RVOS 与 8B 离线大模型因长程探索和目标末期才出现产生大量误检，前景 IoU 低于 ￼）；",
+            "end": 112,
+            "text": "在评测结果上，该基线在分割方面的前景 ￼ （Intersection over Union, IoU）和 ￼ 均位列第一（传统 RVOS 与 8B 离线大模型因长程探索和目标末期才出现产生大量误检，前景 IoU 低于 ￼）；",
             "importance": 75,
             "words": [
               {
-                "start": 55,
-                "end": 59,
+                "start": 56,
+                "end": 60,
                 "text": "位列第一",
                 "information": 75
               },
               {
-                "start": 95,
-                "end": 97,
+                "start": 96,
+                "end": 98,
                 "text": "误检",
                 "information": 50
               }
             ]
           },
           {
-            "start": 111,
-            "end": 174,
+            "start": 112,
+            "end": 175,
             "text": "在规划方面（采用综合衡量触发时机与指令正确性的 ACCA 指标），语义相似度达 ￼、准确率达 ￼，显著超越现有流式与通用模型；",
             "importance": 75,
             "words": [
               {
-                "start": 135,
-                "end": 142,
+                "start": 136,
+                "end": 143,
                 "text": "ACCA 指标",
                 "information": 50
               },
               {
-                "start": 160,
-                "end": 164,
+                "start": 161,
+                "end": 165,
                 "text": "显著超越",
                 "information": 75
               }
             ]
           },
           {
-            "start": 174,
-            "end": 229,
+            "start": 175,
+            "end": 230,
             "text": "在推理效率上，借助状态控制器省去冗余调用，速度达到 ￼，比已有流式模型快 ￼，比逐帧调用大模型快约 10 倍。",
             "importance": 75,
             "words": [
               {
-                "start": 183,
-                "end": 188,
+                "start": 184,
+                "end": 189,
                 "text": "状态控制器",
                 "information": 50
               },
               {
-                "start": 188,
-                "end": 194,
+                "start": 189,
+                "end": 195,
                 "text": "省去冗余调用",
                 "information": 75
               },
               {
-                "start": 221,
-                "end": 228,
+                "start": 222,
+                "end": 229,
                 "text": "快约 10 倍",
                 "information": 75
               }
             ]
           },
           {
-            "start": 229,
-            "end": 262,
+            "start": 230,
+            "end": 263,
             "text": "团队还在真实机械臂具身场景中验证了该框架，取得 ￼ 的任务成功率。",
             "importance": 50,
             "words": [
               {
-                "start": 233,
-                "end": 242,
+                "start": 234,
+                "end": 243,
                 "text": "真实机械臂具身场景",
                 "information": 50
               },
               {
-                "start": 256,
-                "end": 261,
+                "start": 257,
+                "end": 262,
                 "text": "任务成功率",
                 "information": 50
               }
@@ -6799,7 +6799,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b122",
-        "text": "第六位分享者是丁老师实验室研二学生李自野（目前在字节跳动实习），他介绍了同样被 ICML 2026（ASR 记为 SML26）录用的工作——遮挡感知的布局到图像生成模型 ￼。",
+        "text": "第六位分享者是丁老师实验室研二学生李自野（目前在字节跳动实习），他介绍了同样被 ICML 2026（ASR 记为 SML26）录用的工作——遮挡感知的布局到图像生成模型 ￼ 。",
         "ranges": [
           {
             "start": 0,
@@ -6807,14 +6807,14 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 86,
-            "end": 87
+            "end": 88
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 87,
-            "text": "第六位分享者是丁老师实验室研二学生李自野（目前在字节跳动实习），他介绍了同样被 ICML 2026（ASR 记为 SML26）录用的工作——遮挡感知的布局到图像生成模型 ￼。",
+            "end": 88,
+            "text": "第六位分享者是丁老师实验室研二学生李自野（目前在字节跳动实习），他介绍了同样被 ICML 2026（ASR 记为 SML26）录用的工作——遮挡感知的布局到图像生成模型 ￼ 。",
             "importance": 50,
             "words": [
               {
@@ -6835,22 +6835,22 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b123",
-        "text": "随着图像生成模型从 2022 年的 Stable Diffusion 1.4 发展到 2024 年的 Flux，再到近期的 Qwen-Image 2.1、Nano-Banana 3、GPT-Image 2.6 等，图像质量已大幅提升，社区进一步追求精确的空间对齐能力，由此催生了￼（Layout-to-Image）方向：",
+        "text": "随着图像生成模型从 2022 年的 Stable Diffusion 1.4 发展到 2024 年的 Flux，再到近期的 Qwen-Image 2.1、Nano-Banana 3、GPT-Image 2.6 等，图像质量已大幅提升，社区进一步追求精确的空间对齐能力，由此催生了 ￼ （Layout-to-Image）方向：",
         "ranges": [
           {
             "start": 0,
-            "end": 139
+            "end": 140
           },
           {
-            "start": 140,
-            "end": 160
+            "start": 141,
+            "end": 162
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 160,
-            "text": "随着图像生成模型从 2022 年的 Stable Diffusion 1.4 发展到 2024 年的 Flux，再到近期的 Qwen-Image 2.1、Nano-Banana 3、GPT-Image 2.6 等，图像质量已大幅提升，社区进一步追求精确的空间对齐能力，由此催生了￼（Layout-to-Image）方向：",
+            "end": 162,
+            "text": "随着图像生成模型从 2022 年的 Stable Diffusion 1.4 发展到 2024 年的 Flux，再到近期的 Qwen-Image 2.1、Nano-Banana 3、GPT-Image 2.6 等，图像质量已大幅提升，社区进一步追求精确的空间对齐能力，由此催生了 ￼ （Layout-to-Image）方向：",
             "importance": 50,
             "words": [
               {
@@ -6860,8 +6860,8 @@ export const READING_EMPHASIS = {
                 "information": 75
               },
               {
-                "start": 141,
-                "end": 156,
+                "start": 143,
+                "end": 158,
                 "text": "Layout-to-Image",
                 "information": 75
               }
@@ -6871,71 +6871,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b124",
-        "text": "￼：引入傅里叶特征嵌入，将边界框与提示词嵌入精确映射至图像空间。",
-        "ranges": [
-          {
-            "start": 1,
-            "end": 32
-          }
-        ],
-        "sentences": [
-          {
-            "start": 0,
-            "end": 32,
-            "text": "￼：引入傅里叶特征嵌入，将边界框与提示词嵌入精确映射至图像空间。",
-            "importance": 50,
-            "words": [
-              {
-                "start": 4,
-                "end": 11,
-                "text": "傅里叶特征嵌入",
-                "information": 50
-              },
-              {
-                "start": 22,
-                "end": 26,
-                "text": "精确映射",
-                "information": 50
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "b125",
-        "text": "￼（CVPR 2024）：采用局部注意力与 Softmax 加权实现实例解耦后再拼接。",
-        "ranges": [
-          {
-            "start": 1,
-            "end": 43
-          }
-        ],
-        "sentences": [
-          {
-            "start": 0,
-            "end": 43,
-            "text": "￼（CVPR 2024）：采用局部注意力与 Softmax 加权实现实例解耦后再拼接。",
-            "importance": 50,
-            "words": [
-              {
-                "start": 15,
-                "end": 20,
-                "text": "局部注意力",
-                "information": 50
-              },
-              {
-                "start": 34,
-                "end": 38,
-                "text": "实例解耦",
-                "information": 75
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "b126",
-        "text": "￼：在 DiT 架构上改进，应对更高分辨率与更复杂的精确空间解耦。",
+        "text": "￼ ：引入傅里叶特征嵌入，将边界框与提示词嵌入精确映射至图像空间。",
         "ranges": [
           {
             "start": 1,
@@ -6946,18 +6882,82 @@ export const READING_EMPHASIS = {
           {
             "start": 0,
             "end": 33,
-            "text": "￼：在 DiT 架构上改进，应对更高分辨率与更复杂的精确空间解耦。",
+            "text": "￼ ：引入傅里叶特征嵌入，将边界框与提示词嵌入精确映射至图像空间。",
             "importance": 50,
             "words": [
               {
-                "start": 4,
-                "end": 10,
+                "start": 5,
+                "end": 12,
+                "text": "傅里叶特征嵌入",
+                "information": 50
+              },
+              {
+                "start": 23,
+                "end": 27,
+                "text": "精确映射",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b125",
+        "text": "￼ （CVPR 2024）：采用局部注意力与 Softmax 加权实现实例解耦后再拼接。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 44
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 44,
+            "text": "￼ （CVPR 2024）：采用局部注意力与 Softmax 加权实现实例解耦后再拼接。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 16,
+                "end": 21,
+                "text": "局部注意力",
+                "information": 50
+              },
+              {
+                "start": 35,
+                "end": 39,
+                "text": "实例解耦",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b126",
+        "text": "￼ ：在 DiT 架构上改进，应对更高分辨率与更复杂的精确空间解耦。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 34
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 34,
+            "text": "￼ ：在 DiT 架构上改进，应对更高分辨率与更复杂的精确空间解耦。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 5,
+                "end": 11,
                 "text": "DiT 架构",
                 "information": 50
               },
               {
-                "start": 26,
-                "end": 32,
+                "start": 27,
+                "end": 33,
                 "text": "精确空间解耦",
                 "information": 50
               }
@@ -7043,7 +7043,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b129",
-        "text": "此前已有工作（如 LayerRender / LaRender）尝试用免训练（training-free）方法通过直接修改交叉注意力层或在隐空间做启发式操作来模拟遮挡，但存在明显缺陷：一是对全局注意力的干预损害了全局语义细节；二是免训练方法高度依赖逐样例调参（cherry-pick），在多实例复杂遮挡场景下鲁棒性极差。为此，团队提出通过显式监督训练的 ￼。",
+        "text": "此前已有工作（如 LayerRender / LaRender）尝试用免训练（training-free）方法通过直接修改交叉注意力层或在隐空间做启发式操作来模拟遮挡，但存在明显缺陷：一是对全局注意力的干预损害了全局语义细节；二是免训练方法高度依赖逐样例调参（cherry-pick），在多实例复杂遮挡场景下鲁棒性极差。为此，团队提出通过显式监督训练的 ￼ 。",
         "ranges": [
           {
             "start": 0,
@@ -7051,7 +7051,7 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 178,
-            "end": 179
+            "end": 180
           }
         ],
         "sentences": [
@@ -7097,8 +7097,8 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 160,
-            "end": 179,
-            "text": "为此，团队提出通过显式监督训练的 ￼。",
+            "end": 180,
+            "text": "为此，团队提出通过显式监督训练的 ￼ 。",
             "importance": 75,
             "words": [
               {
@@ -7113,7 +7113,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b130",
-        "text": "由于此前缺乏大规模、开放词汇（open-vocabulary）、高分辨率且包含遮挡顺序与完整几何掩码的数据集，团队基于 Meta 的 ￼（共 1100 万张高清图像）抽取了 100 万张图像、500 多万个实例作为子集，构建了 ￼ 遮挡感知数据集，包含三步自动标注：",
+        "text": "由于此前缺乏大规模、开放词汇（open-vocabulary）、高分辨率且包含遮挡顺序与完整几何掩码的数据集，团队基于 Meta 的 ￼ （共 1100 万张高清图像）抽取了 100 万张图像、500 多万个实例作为子集，构建了 ￼ 遮挡感知数据集，包含三步自动标注：",
         "ranges": [
           {
             "start": 0,
@@ -7121,18 +7121,18 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 68,
-            "end": 114
+            "end": 115
           },
           {
-            "start": 115,
-            "end": 133
+            "start": 116,
+            "end": 134
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 133,
-            "text": "由于此前缺乏大规模、开放词汇（open-vocabulary）、高分辨率且包含遮挡顺序与完整几何掩码的数据集，团队基于 Meta 的 ￼（共 1100 万张高清图像）抽取了 100 万张图像、500 多万个实例作为子集，构建了 ￼ 遮挡感知数据集，包含三步自动标注：",
+            "end": 134,
+            "text": "由于此前缺乏大规模、开放词汇（open-vocabulary）、高分辨率且包含遮挡顺序与完整几何掩码的数据集，团队基于 Meta 的 ￼ （共 1100 万张高清图像）抽取了 100 万张图像、500 多万个实例作为子集，构建了 ￼ 遮挡感知数据集，包含三步自动标注：",
             "importance": 75,
             "words": [
               {
@@ -7154,20 +7154,20 @@ export const READING_EMPHASIS = {
                 "information": 75
               },
               {
-                "start": 87,
-                "end": 95,
+                "start": 88,
+                "end": 96,
                 "text": "100 万张图像",
                 "information": 50
               },
               {
-                "start": 96,
-                "end": 105,
+                "start": 97,
+                "end": 106,
                 "text": "500 多万个实例",
                 "information": 50
               },
               {
-                "start": 116,
-                "end": 123,
+                "start": 117,
+                "end": 124,
                 "text": "遮挡感知数据集",
                 "information": 75
               }
@@ -7243,33 +7243,33 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b133",
-        "text": "提取￼（amodal mask）：例如被遮挡的房子只露出一小块，其可见 bbox 很小，但用户在做布局生成时习惯输入完整的物体几何框，因此引入 amodal mask 来提供完整的被遮挡几何先验。",
+        "text": "提取 ￼ （amodal mask）：例如被遮挡的房子只露出一小块，其可见 bbox 很小，但用户在做布局生成时习惯输入完整的物体几何框，因此引入 amodal mask 来提供完整的被遮挡几何先验。",
         "ranges": [
           {
             "start": 0,
-            "end": 2
+            "end": 3
           },
           {
-            "start": 3,
-            "end": 98
+            "start": 4,
+            "end": 100
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 98,
-            "text": "提取￼（amodal mask）：例如被遮挡的房子只露出一小块，其可见 bbox 很小，但用户在做布局生成时习惯输入完整的物体几何框，因此引入 amodal mask 来提供完整的被遮挡几何先验。",
+            "end": 100,
+            "text": "提取 ￼ （amodal mask）：例如被遮挡的房子只露出一小块，其可见 bbox 很小，但用户在做布局生成时习惯输入完整的物体几何框，因此引入 amodal mask 来提供完整的被遮挡几何先验。",
             "importance": 75,
             "words": [
               {
-                "start": 4,
-                "end": 15,
+                "start": 6,
+                "end": 17,
                 "text": "amodal mask",
                 "information": 75
               },
               {
-                "start": 87,
-                "end": 97,
+                "start": 89,
+                "end": 99,
                 "text": "完整的被遮挡几何先验",
                 "information": 75
               }
@@ -7279,7 +7279,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b134",
-        "text": "汇报者特别分享了工业界科研体会：无论是在大语言模型（LLM）还是 ￼（AI-Generated Content）领域，大厂基座模型组的核心工作往往都是从做数据开始的，数据工程虽然繁琐（“是个脏活”），但却是模型能力提升最坚实的基础。",
+        "text": "汇报者特别分享了工业界科研体会：无论是在大语言模型（LLM）还是 ￼ （AI-Generated Content）领域，大厂基座模型组的核心工作往往都是从做数据开始的，数据工程虽然繁琐（“是个脏活”），但却是模型能力提升最坚实的基础。",
         "ranges": [
           {
             "start": 0,
@@ -7287,31 +7287,31 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 34,
-            "end": 116
+            "end": 117
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 116,
-            "text": "汇报者特别分享了工业界科研体会：无论是在大语言模型（LLM）还是 ￼（AI-Generated Content）领域，大厂基座模型组的核心工作往往都是从做数据开始的，数据工程虽然繁琐（“是个脏活”），但却是模型能力提升最坚实的基础。",
+            "end": 117,
+            "text": "汇报者特别分享了工业界科研体会：无论是在大语言模型（LLM）还是 ￼ （AI-Generated Content）领域，大厂基座模型组的核心工作往往都是从做数据开始的，数据工程虽然繁琐（“是个脏活”），但却是模型能力提升最坚实的基础。",
             "importance": 50,
             "words": [
               {
-                "start": 75,
-                "end": 81,
+                "start": 76,
+                "end": 82,
                 "text": "从做数据开始",
                 "information": 50
               },
               {
-                "start": 83,
-                "end": 87,
+                "start": 84,
+                "end": 88,
                 "text": "数据工程",
                 "information": 75
               },
               {
-                "start": 109,
-                "end": 115,
+                "start": 110,
+                "end": 116,
                 "text": "最坚实的基础",
                 "information": 50
               }
@@ -7359,29 +7359,29 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b136",
-        "text": "￼：利用区域注意力（regional attention）将每个实例的框特征与对应的实例 caption 严格对齐。",
+        "text": "￼ ：利用区域注意力（regional attention）将每个实例的框特征与对应的实例 caption 严格对齐。",
         "ranges": [
           {
             "start": 1,
-            "end": 58
+            "end": 59
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 58,
-            "text": "￼：利用区域注意力（regional attention）将每个实例的框特征与对应的实例 caption 严格对齐。",
+            "end": 59,
+            "text": "￼ ：利用区域注意力（regional attention）将每个实例的框特征与对应的实例 caption 严格对齐。",
             "importance": 75,
             "words": [
               {
-                "start": 4,
-                "end": 9,
+                "start": 5,
+                "end": 10,
                 "text": "区域注意力",
                 "information": 75
               },
               {
-                "start": 53,
-                "end": 57,
+                "start": 54,
+                "end": 58,
                 "text": "严格对齐",
                 "information": 75
               }
@@ -7391,101 +7391,101 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b137",
-        "text": "￼：借鉴 ￼（Neural Radiance Fields，神经辐射场）的体渲染公式，通过预测每个像素/实例的密度（引入可学习的密度参数 ￼）并计算透射率进行路径积分，从而以￼的方式实现 Z 轴遮挡组合。团队对标准 NeRF 做了两项关键任务适配：第一，将透视相机的点源发散射线改为￼的平行光射线（无单一焦点）；第二，将连续三维空间查询简化为基于预定义遮挡集合关系的 ￼（例如针对蓝色物体，直接查询其前方紫色框与黄色框组成的遮挡集合）。",
+        "text": "￼ ：借鉴 ￼ （Neural Radiance Fields，神经辐射场）的体渲染公式，通过预测每个像素/实例的密度（引入可学习的密度参数 ￼）并计算透射率进行路径积分，从而以 ￼ 的方式实现 Z 轴遮挡组合。团队对标准 NeRF 做了两项关键任务适配：第一，将透视相机的点源发散射线改为 ￼ 的平行光射线（无单一焦点）；第二，将连续三维空间查询简化为基于预定义遮挡集合关系的 ￼ （例如针对蓝色物体，直接查询其前方紫色框与黄色框组成的遮挡集合）。",
         "ranges": [
           {
             "start": 1,
-            "end": 5
+            "end": 6
           },
           {
-            "start": 6,
-            "end": 69
+            "start": 7,
+            "end": 71
           },
           {
-            "start": 70,
-            "end": 87
+            "start": 72,
+            "end": 90
           },
           {
-            "start": 88,
-            "end": 141
+            "start": 91,
+            "end": 146
           },
           {
-            "start": 142,
-            "end": 184
+            "start": 147,
+            "end": 190
           },
           {
-            "start": 185,
-            "end": 218
+            "start": 191,
+            "end": 225
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 102,
-            "text": "￼：借鉴 ￼（Neural Radiance Fields，神经辐射场）的体渲染公式，通过预测每个像素/实例的密度（引入可学习的密度参数 ￼）并计算透射率进行路径积分，从而以￼的方式实现 Z 轴遮挡组合。",
+            "end": 106,
+            "text": "￼ ：借鉴 ￼ （Neural Radiance Fields，神经辐射场）的体渲染公式，通过预测每个像素/实例的密度（引入可学习的密度参数 ￼）并计算透射率进行路径积分，从而以 ￼ 的方式实现 Z 轴遮挡组合。",
             "importance": 100,
             "words": [
               {
-                "start": 37,
-                "end": 42,
+                "start": 39,
+                "end": 44,
                 "text": "体渲染公式",
                 "information": 75
               },
               {
-                "start": 60,
-                "end": 68,
+                "start": 62,
+                "end": 70,
                 "text": "可学习的密度参数",
                 "information": 75
               },
               {
-                "start": 72,
-                "end": 77,
+                "start": 74,
+                "end": 79,
                 "text": "计算透射率",
                 "information": 50
               },
               {
-                "start": 94,
-                "end": 101,
+                "start": 98,
+                "end": 105,
                 "text": "Z 轴遮挡组合",
                 "information": 75
               }
             ]
           },
           {
-            "start": 102,
-            "end": 156,
-            "text": "团队对标准 NeRF 做了两项关键任务适配：第一，将透视相机的点源发散射线改为￼的平行光射线（无单一焦点）；",
+            "start": 106,
+            "end": 162,
+            "text": "团队对标准 NeRF 做了两项关键任务适配：第一，将透视相机的点源发散射线改为 ￼ 的平行光射线（无单一焦点）；",
             "importance": 75,
             "words": [
               {
-                "start": 115,
-                "end": 123,
+                "start": 119,
+                "end": 127,
                 "text": "两项关键任务适配",
                 "information": 50
               },
               {
-                "start": 143,
-                "end": 148,
+                "start": 149,
+                "end": 154,
                 "text": "平行光射线",
                 "information": 75
               }
             ]
           },
           {
-            "start": 156,
-            "end": 218,
-            "text": "第二，将连续三维空间查询简化为基于预定义遮挡集合关系的 ￼（例如针对蓝色物体，直接查询其前方紫色框与黄色框组成的遮挡集合）。",
+            "start": 162,
+            "end": 225,
+            "text": "第二，将连续三维空间查询简化为基于预定义遮挡集合关系的 ￼ （例如针对蓝色物体，直接查询其前方紫色框与黄色框组成的遮挡集合）。",
             "importance": 75,
             "words": [
               {
-                "start": 168,
-                "end": 171,
+                "start": 174,
+                "end": 177,
                 "text": "简化为",
                 "information": 50
               },
               {
-                "start": 173,
-                "end": 182,
+                "start": 179,
+                "end": 188,
                 "text": "预定义遮挡集合关系",
                 "information": 75
               }
@@ -7495,45 +7495,45 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b138",
-        "text": "￼：在标准 ￼（流匹配）损失基础上，额外加入显式预测实例 amodal mask 几何形状的监督分支，使生成物体的轮廓更加贴合完整几何外形。",
+        "text": "￼ ：在标准 ￼ （流匹配）损失基础上，额外加入显式预测实例 amodal mask 几何形状的监督分支，使生成物体的轮廓更加贴合完整几何外形。",
         "ranges": [
           {
             "start": 1,
-            "end": 6
+            "end": 7
           },
           {
-            "start": 7,
-            "end": 70
+            "start": 8,
+            "end": 72
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 70,
-            "text": "￼：在标准 ￼（流匹配）损失基础上，额外加入显式预测实例 amodal mask 几何形状的监督分支，使生成物体的轮廓更加贴合完整几何外形。",
+            "end": 72,
+            "text": "￼ ：在标准 ￼ （流匹配）损失基础上，额外加入显式预测实例 amodal mask 几何形状的监督分支，使生成物体的轮廓更加贴合完整几何外形。",
             "importance": 75,
             "words": [
               {
-                "start": 22,
-                "end": 26,
+                "start": 24,
+                "end": 28,
                 "text": "显式预测",
                 "information": 50
               },
               {
-                "start": 29,
-                "end": 40,
+                "start": 31,
+                "end": 42,
                 "text": "amodal mask",
                 "information": 75
               },
               {
-                "start": 46,
-                "end": 50,
+                "start": 48,
+                "end": 52,
                 "text": "监督分支",
                 "information": 50
               },
               {
-                "start": 61,
-                "end": 69,
+                "start": 63,
+                "end": 71,
                 "text": "贴合完整几何外形",
                 "information": 75
               }
@@ -7581,15 +7581,15 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b140",
-        "text": "不过模型也存在一定局限性：在固定相同随机种子、相同全局 prompt 和相同实例 caption 的条件下，仅切换两个实例的遮挡顺序时，生成结果中物体的材质或背景细节可能会发生轻微偏移。这是因为在 Flow Matching 的常微分方程（￼）采样过程中，改变遮挡顺序本质上改变了输入条件，导致 ODE 积分轨迹走上了不同的路径；在实际使用中，输入更详细的全局和局部 prompt 可以有效缓解这种场景变化。",
+        "text": "不过模型也存在一定局限性：在固定相同随机种子、相同全局 prompt 和相同实例 caption 的条件下，仅切换两个实例的遮挡顺序时，生成结果中物体的材质或背景细节可能会发生轻微偏移。这是因为在 Flow Matching 的常微分方程（ ￼ ）采样过程中，改变遮挡顺序本质上改变了输入条件，导致 ODE 积分轨迹走上了不同的路径；在实际使用中，输入更详细的全局和局部 prompt 可以有效缓解这种场景变化。",
         "ranges": [
           {
             "start": 0,
-            "end": 120
+            "end": 121
           },
           {
-            "start": 121,
-            "end": 204
+            "start": 122,
+            "end": 206
           }
         ],
         "sentences": [
@@ -7627,45 +7627,45 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 93,
-            "end": 165,
-            "text": "这是因为在 Flow Matching 的常微分方程（￼）采样过程中，改变遮挡顺序本质上改变了输入条件，导致 ODE 积分轨迹走上了不同的路径；",
+            "end": 167,
+            "text": "这是因为在 Flow Matching 的常微分方程（ ￼ ）采样过程中，改变遮挡顺序本质上改变了输入条件，导致 ODE 积分轨迹走上了不同的路径；",
             "importance": 75,
             "words": [
               {
-                "start": 137,
-                "end": 144,
+                "start": 139,
+                "end": 146,
                 "text": "改变了输入条件",
                 "information": 75
               },
               {
-                "start": 148,
-                "end": 156,
+                "start": 150,
+                "end": 158,
                 "text": "ODE 积分轨迹",
                 "information": 75
               },
               {
-                "start": 159,
-                "end": 164,
+                "start": 161,
+                "end": 166,
                 "text": "不同的路径",
                 "information": 75
               }
             ]
           },
           {
-            "start": 165,
-            "end": 204,
+            "start": 167,
+            "end": 206,
             "text": "在实际使用中，输入更详细的全局和局部 prompt 可以有效缓解这种场景变化。",
             "importance": 50,
             "words": [
               {
-                "start": 174,
-                "end": 190,
+                "start": 176,
+                "end": 192,
                 "text": "更详细的全局和局部 prompt",
                 "information": 75
               },
               {
-                "start": 193,
-                "end": 197,
+                "start": 195,
+                "end": 199,
                 "text": "有效缓解",
                 "information": 50
               }
@@ -7991,91 +7991,91 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b146",
-        "text": "￼：SAM 2 / SAM 3 在训练时是以“单个目标”为单位设计的，其核心记忆库（memory bank，约保存最近 7 帧）中存储的是针对单个目标的密集空间特征（dense feature）。假设特征图分辨率为 ￼，每个像素特征为 256 维，那么单帧单目标的密集特征形状（shape）就是 ￼。如果画面中有 3 个目标，模型就必须分别保存并计算 3 份 ￼ 的特征，计算量与显存开销随目标数 ￼ 成线性倍增，当帧数增加时极易爆显存。",
+        "text": "￼ ：SAM 2 / SAM 3 在训练时是以“单个目标”为单位设计的，其核心记忆库（memory bank，约保存最近 7 帧）中存储的是针对单个目标的密集空间特征（dense feature）。假设特征图分辨率为 ￼，每个像素特征为 256 维，那么单帧单目标的密集特征形状（shape）就是 ￼。如果画面中有 3 个目标，模型就必须分别保存并计算 3 份 ￼ 的特征，计算量与显存开销随目标数 ￼ 成线性倍增，当帧数增加时极易爆显存。",
         "ranges": [
           {
             "start": 1,
-            "end": 108
+            "end": 109
           },
           {
-            "start": 109,
-            "end": 148
+            "start": 110,
+            "end": 149
           },
           {
-            "start": 149,
-            "end": 180
+            "start": 150,
+            "end": 181
           },
           {
-            "start": 181,
-            "end": 199
+            "start": 182,
+            "end": 200
           },
           {
-            "start": 200,
-            "end": 219
+            "start": 201,
+            "end": 220
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 98,
-            "text": "￼：SAM 2 / SAM 3 在训练时是以“单个目标”为单位设计的，其核心记忆库（memory bank，约保存最近 7 帧）中存储的是针对单个目标的密集空间特征（dense feature）。",
+            "end": 99,
+            "text": "￼ ：SAM 2 / SAM 3 在训练时是以“单个目标”为单位设计的，其核心记忆库（memory bank，约保存最近 7 帧）中存储的是针对单个目标的密集空间特征（dense feature）。",
             "importance": 75,
             "words": [
               {
-                "start": 23,
-                "end": 27,
+                "start": 24,
+                "end": 28,
                 "text": "单个目标",
                 "information": 75
               },
               {
-                "start": 38,
-                "end": 41,
+                "start": 39,
+                "end": 42,
                 "text": "记忆库",
                 "information": 50
               },
               {
-                "start": 76,
-                "end": 82,
+                "start": 77,
+                "end": 83,
                 "text": "密集空间特征",
                 "information": 75
               }
             ]
           },
           {
-            "start": 98,
-            "end": 150,
+            "start": 99,
+            "end": 151,
             "text": "假设特征图分辨率为 ￼，每个像素特征为 256 维，那么单帧单目标的密集特征形状（shape）就是 ￼。",
             "importance": 50,
             "words": [
               {
-                "start": 126,
-                "end": 131,
+                "start": 127,
+                "end": 132,
                 "text": "单帧单目标",
                 "information": 50
               }
             ]
           },
           {
-            "start": 150,
-            "end": 219,
+            "start": 151,
+            "end": 220,
             "text": "如果画面中有 3 个目标，模型就必须分别保存并计算 3 份 ￼ 的特征，计算量与显存开销随目标数 ￼ 成线性倍增，当帧数增加时极易爆显存。",
             "importance": 75,
             "words": [
               {
-                "start": 194,
-                "end": 198,
+                "start": 195,
+                "end": 199,
                 "text": "随目标数",
                 "information": 50
               },
               {
-                "start": 201,
-                "end": 206,
+                "start": 202,
+                "end": 207,
                 "text": "成线性倍增",
                 "information": 100
               },
               {
-                "start": 213,
-                "end": 218,
+                "start": 214,
+                "end": 219,
                 "text": "极易爆显存",
                 "information": 75
               }
@@ -8085,7 +8085,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b147",
-        "text": "为了打破显存与速度随目标数线性恶化的瓶颈，团队提出了 ￼（Multi-Target，多目标追踪），核心思想是将“全局前景感知”与“个体身份区分”解耦为两个分支：",
+        "text": "为了打破显存与速度随目标数线性恶化的瓶颈，团队提出了 ￼ （Multi-Target，多目标追踪），核心思想是将“全局前景感知”与“个体身份区分”解耦为两个分支：",
         "ranges": [
           {
             "start": 0,
@@ -8093,31 +8093,31 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 28,
-            "end": 80
+            "end": 81
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 80,
-            "text": "为了打破显存与速度随目标数线性恶化的瓶颈，团队提出了 ￼（Multi-Target，多目标追踪），核心思想是将“全局前景感知”与“个体身份区分”解耦为两个分支：",
+            "end": 81,
+            "text": "为了打破显存与速度随目标数线性恶化的瓶颈，团队提出了 ￼ （Multi-Target，多目标追踪），核心思想是将“全局前景感知”与“个体身份区分”解耦为两个分支：",
             "importance": 100,
             "words": [
               {
-                "start": 56,
-                "end": 62,
+                "start": 57,
+                "end": 63,
                 "text": "全局前景感知",
                 "information": 75
               },
               {
-                "start": 65,
-                "end": 71,
+                "start": 66,
+                "end": 72,
                 "text": "个体身份区分",
                 "information": 75
               },
               {
-                "start": 72,
-                "end": 79,
+                "start": 73,
+                "end": 80,
                 "text": "解耦为两个分支",
                 "information": 100
               }
@@ -8127,49 +8127,49 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b148",
-        "text": "￼：复用 SAM 2 原有的密集特征结构 ￼，将画面中的所有待追踪目标（如两只狗和一个人）合并为一个整体的前景掩码进行统一追踪，只区分“前景”与“背景”，不区分具体个体，因此无论有多少个目标，全局特征始终只需 1 份 ￼ 个 256 维 token。",
+        "text": "￼ ：复用 SAM 2 原有的密集特征结构 ￼，将画面中的所有待追踪目标（如两只狗和一个人）合并为一个整体的前景掩码进行统一追踪，只区分“前景”与“背景”，不区分具体个体，因此无论有多少个目标，全局特征始终只需 1 份 ￼ 个 256 维 token。",
         "ranges": [
           {
             "start": 1,
-            "end": 21
+            "end": 22
           },
           {
-            "start": 22,
-            "end": 109
+            "start": 23,
+            "end": 110
           },
           {
-            "start": 110,
-            "end": 125
+            "start": 111,
+            "end": 126
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 125,
-            "text": "￼：复用 SAM 2 原有的密集特征结构 ￼，将画面中的所有待追踪目标（如两只狗和一个人）合并为一个整体的前景掩码进行统一追踪，只区分“前景”与“背景”，不区分具体个体，因此无论有多少个目标，全局特征始终只需 1 份 ￼ 个 256 维 token。",
+            "end": 126,
+            "text": "￼ ：复用 SAM 2 原有的密集特征结构 ￼，将画面中的所有待追踪目标（如两只狗和一个人）合并为一个整体的前景掩码进行统一追踪，只区分“前景”与“背景”，不区分具体个体，因此无论有多少个目标，全局特征始终只需 1 份 ￼ 个 256 维 token。",
             "importance": 75,
             "words": [
               {
-                "start": 50,
-                "end": 57,
+                "start": 51,
+                "end": 58,
                 "text": "整体的前景掩码",
                 "information": 75
               },
               {
-                "start": 64,
-                "end": 76,
+                "start": 65,
+                "end": 77,
                 "text": "只区分“前景”与“背景”",
                 "information": 75
               },
               {
-                "start": 77,
-                "end": 84,
+                "start": 78,
+                "end": 85,
                 "text": "不区分具体个体",
                 "information": 75
               },
               {
-                "start": 100,
-                "end": 108,
+                "start": 101,
+                "end": 109,
                 "text": "始终只需 1 份",
                 "information": 100
               }
@@ -8179,73 +8179,73 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b149",
-        "text": "￼：为每个独立目标仅分配极其轻量级的目标查询特征（target queries），每个目标在后续帧中只需 ￼ 即 1 个 256 维 token 来编码其个体身份，并与全局密集特征进行轻量交互。对于 4 个目标（A、B、C、D），总 token 数从 ￼ 锐减至 ￼，计算与显存开销几乎不随目标数增长。",
+        "text": "￼ ：为每个独立目标仅分配极其轻量级的目标查询特征（target queries），每个目标在后续帧中只需 ￼ 即 1 个 256 维 token 来编码其个体身份，并与全局密集特征进行轻量交互。对于 4 个目标（A、B、C、D），总 token 数从 ￼ 锐减至 ￼，计算与显存开销几乎不随目标数增长。",
         "ranges": [
           {
             "start": 1,
-            "end": 53
+            "end": 54
           },
           {
-            "start": 54,
-            "end": 126
+            "start": 55,
+            "end": 127
           },
           {
-            "start": 127,
-            "end": 132
+            "start": 128,
+            "end": 133
           },
           {
-            "start": 133,
-            "end": 151
+            "start": 134,
+            "end": 152
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 97,
-            "text": "￼：为每个独立目标仅分配极其轻量级的目标查询特征（target queries），每个目标在后续帧中只需 ￼ 即 1 个 256 维 token 来编码其个体身份，并与全局密集特征进行轻量交互。",
+            "end": 98,
+            "text": "￼ ：为每个独立目标仅分配极其轻量级的目标查询特征（target queries），每个目标在后续帧中只需 ￼ 即 1 个 256 维 token 来编码其个体身份，并与全局密集特征进行轻量交互。",
             "importance": 75,
             "words": [
               {
-                "start": 18,
-                "end": 24,
+                "start": 19,
+                "end": 25,
                 "text": "目标查询特征",
                 "information": 75
               },
               {
-                "start": 57,
-                "end": 72,
+                "start": 58,
+                "end": 73,
                 "text": "1 个 256 维 token",
                 "information": 75
               },
               {
-                "start": 74,
-                "end": 81,
+                "start": 75,
+                "end": 82,
                 "text": "编码其个体身份",
                 "information": 75
               },
               {
-                "start": 92,
-                "end": 96,
+                "start": 93,
+                "end": 97,
                 "text": "轻量交互",
                 "information": 50
               }
             ]
           },
           {
-            "start": 97,
-            "end": 151,
+            "start": 98,
+            "end": 152,
             "text": "对于 4 个目标（A、B、C、D），总 token 数从 ￼ 锐减至 ￼，计算与显存开销几乎不随目标数增长。",
             "importance": 75,
             "words": [
               {
-                "start": 128,
-                "end": 130,
+                "start": 129,
+                "end": 131,
                 "text": "锐减",
                 "information": 75
               },
               {
-                "start": 141,
-                "end": 150,
+                "start": 142,
+                "end": 151,
                 "text": "几乎不随目标数增长",
                 "information": 100
               }
@@ -8255,22 +8255,22 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b150",
-        "text": "为了防止不同目标的个体 query 在交互时发生混淆（cross-target confusion），团队在自注意力（self-attention）和交叉注意力（cross-attention）中设计了精细的￼：",
+        "text": "为了防止不同目标的个体 query 在交互时发生混淆（cross-target confusion），团队在自注意力（self-attention）和交叉注意力（cross-attention）中设计了精细的 ￼ ：",
         "ranges": [
           {
             "start": 0,
-            "end": 104
+            "end": 105
           },
           {
-            "start": 105,
-            "end": 106
+            "start": 106,
+            "end": 108
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 106,
-            "text": "为了防止不同目标的个体 query 在交互时发生混淆（cross-target confusion），团队在自注意力（self-attention）和交叉注意力（cross-attention）中设计了精细的￼：",
+            "end": 108,
+            "text": "为了防止不同目标的个体 query 在交互时发生混淆（cross-target confusion），团队在自注意力（self-attention）和交叉注意力（cross-attention）中设计了精细的 ￼ ：",
             "importance": 75,
             "words": [
               {
@@ -8335,75 +8335,75 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b152",
-        "text": "￼：全局 token 可以看见所有全局 token 和所有个体 token（A、B、C、D）；而每个个体 token 只能看见自己所属目标的 token（A 只看 A，B 只看 B，彼此完全隔离不可见）。从第二帧开始，每个目标锁定为 1 个逐步更新的 token，并在跨帧交叉注意力中保持同样的隔离规则。",
+        "text": "￼ ：全局 token 可以看见所有全局 token 和所有个体 token（A、B、C、D）；而每个个体 token 只能看见自己所属目标的 token（A 只看 A，B 只看 B，彼此完全隔离不可见）。从第二帧开始，每个目标锁定为 1 个逐步更新的 token，并在跨帧交叉注意力中保持同样的隔离规则。",
         "ranges": [
           {
             "start": 1,
-            "end": 152
+            "end": 153
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 47,
-            "text": "￼：全局 token 可以看见所有全局 token 和所有个体 token（A、B、C、D）；",
+            "end": 48,
+            "text": "￼ ：全局 token 可以看见所有全局 token 和所有个体 token（A、B、C、D）；",
             "importance": 75,
             "words": [
               {
-                "start": 2,
-                "end": 10,
+                "start": 3,
+                "end": 11,
                 "text": "全局 token",
                 "information": 50
               },
               {
-                "start": 11,
-                "end": 17,
+                "start": 12,
+                "end": 18,
                 "text": "可以看见所有",
                 "information": 75
               }
             ]
           },
           {
-            "start": 47,
-            "end": 102,
+            "start": 48,
+            "end": 103,
             "text": "而每个个体 token 只能看见自己所属目标的 token（A 只看 A，B 只看 B，彼此完全隔离不可见）。",
             "importance": 100,
             "words": [
               {
-                "start": 50,
-                "end": 58,
+                "start": 51,
+                "end": 59,
                 "text": "个体 token",
                 "information": 50
               },
               {
-                "start": 59,
-                "end": 69,
+                "start": 60,
+                "end": 70,
                 "text": "只能看见自己所属目标",
                 "information": 100
               },
               {
-                "start": 91,
-                "end": 100,
+                "start": 92,
+                "end": 101,
                 "text": "彼此完全隔离不可见",
                 "information": 75
               }
             ]
           },
           {
-            "start": 102,
-            "end": 152,
+            "start": 103,
+            "end": 153,
             "text": "从第二帧开始，每个目标锁定为 1 个逐步更新的 token，并在跨帧交叉注意力中保持同样的隔离规则。",
             "importance": 75,
             "words": [
               {
-                "start": 120,
-                "end": 131,
+                "start": 121,
+                "end": 132,
                 "text": "逐步更新的 token",
                 "information": 50
               },
               {
-                "start": 142,
-                "end": 151,
+                "start": 143,
+                "end": 152,
                 "text": "保持同样的隔离规则",
                 "information": 75
               }
@@ -8413,7 +8413,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b153",
-        "text": "团队在 ￼、￼、￼（Long-term Video Object Segmentation）等四个基准上进行了评测。结果表明，SAM-MT 的分割精度与 SAM 2 基本持平，但在推理速度与显存控制上优势巨大：在目标数从 1 增至 20 的过程中，SAM-MT 的 FPS 仅出现非常平缓的微弱下降（仅因多出极少量的轻量 query），追踪 10 个目标的速度与追踪 1 个目标几乎相当，且显存增长极为平稳（在多目标高负载下显著低于 SAM 2，如在对应测试设置下保持在 4GB 以下）。在 20 个目标的极端测试中稳定性略有下降，主要受限于现有训练数据集中缺乏 20 个目标同框的样本，10 个目标以内则非常稳定。此外，汇报者还顺带推荐了本组第一位分享同学做的未展开工作 ￼，其多目标追踪性能比 SAM-MT 更强。",
+        "text": "团队在 ￼ 、 ￼ 、 ￼ （Long-term Video Object Segmentation）等四个基准上进行了评测。结果表明，SAM-MT 的分割精度与 SAM 2 基本持平，但在推理速度与显存控制上优势巨大：在目标数从 1 增至 20 的过程中，SAM-MT 的 FPS 仅出现非常平缓的微弱下降（仅因多出极少量的轻量 query），追踪 10 个目标的速度与追踪 1 个目标几乎相当，且显存增长极为平稳（在多目标高负载下显著低于 SAM 2，如在对应测试设置下保持在 4GB 以下）。在 20 个目标的极端测试中稳定性略有下降，主要受限于现有训练数据集中缺乏 20 个目标同框的样本，10 个目标以内则非常稳定。此外，汇报者还顺带推荐了本组第一位分享同学做的未展开工作 ￼ ，其多目标追踪性能比 SAM-MT 更强。",
         "ranges": [
           {
             "start": 0,
@@ -8421,103 +8421,103 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 5,
-            "end": 6
-          },
-          {
-            "start": 7,
             "end": 8
           },
           {
             "start": 9,
-            "end": 337
+            "end": 12
           },
           {
-            "start": 338,
-            "end": 359
+            "start": 13,
+            "end": 342
+          },
+          {
+            "start": 343,
+            "end": 365
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 58,
-            "text": "团队在 ￼、￼、￼（Long-term Video Object Segmentation）等四个基准上进行了评测。",
+            "end": 63,
+            "text": "团队在 ￼ 、 ￼ 、 ￼ （Long-term Video Object Segmentation）等四个基准上进行了评测。",
             "importance": 50,
             "words": [
               {
-                "start": 47,
-                "end": 51,
+                "start": 52,
+                "end": 56,
                 "text": "四个基准",
                 "information": 50
               }
             ]
           },
           {
-            "start": 58,
-            "end": 244,
+            "start": 63,
+            "end": 249,
             "text": "结果表明，SAM-MT 的分割精度与 SAM 2 基本持平，但在推理速度与显存控制上优势巨大：在目标数从 1 增至 20 的过程中，SAM-MT 的 FPS 仅出现非常平缓的微弱下降（仅因多出极少量的轻量 query），追踪 10 个目标的速度与追踪 1 个目标几乎相当，且显存增长极为平稳（在多目标高负载下显著低于 SAM 2，如在对应测试设置下保持在 4GB 以下）。",
             "importance": 100,
             "words": [
               {
-                "start": 71,
-                "end": 87,
+                "start": 76,
+                "end": 92,
                 "text": "分割精度与 SAM 2 基本持平",
                 "information": 75
               },
               {
-                "start": 90,
-                "end": 104,
+                "start": 95,
+                "end": 109,
                 "text": "推理速度与显存控制上优势巨大",
                 "information": 75
               },
               {
-                "start": 168,
-                "end": 193,
+                "start": 173,
+                "end": 198,
                 "text": "追踪 10 个目标的速度与追踪 1 个目标几乎相当",
                 "information": 75
               },
               {
-                "start": 195,
-                "end": 203,
+                "start": 200,
+                "end": 208,
                 "text": "显存增长极为平稳",
                 "information": 75
               }
             ]
           },
           {
-            "start": 244,
-            "end": 308,
+            "start": 249,
+            "end": 313,
             "text": "在 20 个目标的极端测试中稳定性略有下降，主要受限于现有训练数据集中缺乏 20 个目标同框的样本，10 个目标以内则非常稳定。",
             "importance": 50,
             "words": [
               {
-                "start": 258,
-                "end": 265,
+                "start": 263,
+                "end": 270,
                 "text": "稳定性略有下降",
                 "information": 50
               },
               {
-                "start": 279,
-                "end": 293,
+                "start": 284,
+                "end": 298,
                 "text": "缺乏 20 个目标同框的样本",
                 "information": 50
               },
               {
-                "start": 294,
-                "end": 307,
+                "start": 299,
+                "end": 312,
                 "text": "10 个目标以内则非常稳定",
                 "information": 75
               }
             ]
           },
           {
-            "start": 308,
-            "end": 359,
-            "text": "此外，汇报者还顺带推荐了本组第一位分享同学做的未展开工作 ￼，其多目标追踪性能比 SAM-MT 更强。",
+            "start": 313,
+            "end": 365,
+            "text": "此外，汇报者还顺带推荐了本组第一位分享同学做的未展开工作 ￼ ，其多目标追踪性能比 SAM-MT 更强。",
             "importance": 25,
             "words": [
               {
-                "start": 340,
-                "end": 347,
+                "start": 346,
+                "end": 353,
                 "text": "多目标追踪性能",
                 "information": 25
               }
@@ -8527,39 +8527,39 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b154",
-        "text": "第二篇论文探讨基于 SAM 2 的￼（Video Matting）任务，主要解决传统分割在精细结构与透明介质上的失效问题。",
+        "text": "第二篇论文探讨基于 SAM 2 的 ￼ （Video Matting）任务，主要解决传统分割在精细结构与透明介质上的失效问题。",
         "ranges": [
           {
             "start": 0,
-            "end": 17
+            "end": 18
           },
           {
-            "start": 18,
-            "end": 61
+            "start": 19,
+            "end": 63
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 61,
-            "text": "第二篇论文探讨基于 SAM 2 的￼（Video Matting）任务，主要解决传统分割在精细结构与透明介质上的失效问题。",
+            "end": 63,
+            "text": "第二篇论文探讨基于 SAM 2 的 ￼ （Video Matting）任务，主要解决传统分割在精细结构与透明介质上的失效问题。",
             "importance": 75,
             "words": [
               {
-                "start": 45,
-                "end": 49,
+                "start": 47,
+                "end": 51,
                 "text": "精细结构",
                 "information": 75
               },
               {
-                "start": 50,
-                "end": 54,
+                "start": 52,
+                "end": 56,
                 "text": "透明介质",
                 "information": 75
               },
               {
-                "start": 56,
-                "end": 60,
+                "start": 58,
+                "end": 62,
                 "text": "失效问题",
                 "information": 75
               }
@@ -8719,29 +8719,29 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b157",
-        "text": "￼：如玻璃杯本身具有半透明属性，光线部分透射背景、部分反射环境，像素颜色是前景与背景的混合。",
+        "text": "￼ ：如玻璃杯本身具有半透明属性，光线部分透射背景、部分反射环境，像素颜色是前景与背景的混合。",
         "ranges": [
           {
             "start": 1,
-            "end": 46
+            "end": 47
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 46,
-            "text": "￼：如玻璃杯本身具有半透明属性，光线部分透射背景、部分反射环境，像素颜色是前景与背景的混合。",
+            "end": 47,
+            "text": "￼ ：如玻璃杯本身具有半透明属性，光线部分透射背景、部分反射环境，像素颜色是前景与背景的混合。",
             "importance": 75,
             "words": [
               {
-                "start": 10,
-                "end": 15,
+                "start": 11,
+                "end": 16,
                 "text": "半透明属性",
                 "information": 75
               },
               {
-                "start": 37,
-                "end": 45,
+                "start": 38,
+                "end": 46,
                 "text": "前景与背景的混合",
                 "information": 75
               }
@@ -8751,65 +8751,65 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b158",
-        "text": "￼：一根发丝极其纤细，远小于单个像素格子的宽度；当发丝斜穿某个像素时，发丝本身占像素内一部分面积（前景为 ￼），像素内其余面积仍是背景（背景为 ￼），最终传感器成像必须对该像素内的区域取平均，得到一个介于 ￼ 到 ￼ 之间的连续透明度值。",
+        "text": "￼ ：一根发丝极其纤细，远小于单个像素格子的宽度；当发丝斜穿某个像素时，发丝本身占像素内一部分面积（前景为 ￼），像素内其余面积仍是背景（背景为 ￼），最终传感器成像必须对该像素内的区域取平均，得到一个介于 ￼ 到 ￼ 之间的连续透明度值。",
         "ranges": [
           {
             "start": 1,
-            "end": 53
+            "end": 54
           },
           {
-            "start": 54,
-            "end": 72
+            "start": 55,
+            "end": 73
           },
           {
-            "start": 73,
-            "end": 103
+            "start": 74,
+            "end": 104
           },
           {
-            "start": 104,
-            "end": 107
+            "start": 105,
+            "end": 108
           },
           {
-            "start": 108,
-            "end": 119
+            "start": 109,
+            "end": 120
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 24,
-            "text": "￼：一根发丝极其纤细，远小于单个像素格子的宽度；",
+            "end": 25,
+            "text": "￼ ：一根发丝极其纤细，远小于单个像素格子的宽度；",
             "importance": 50,
             "words": [
               {
-                "start": 11,
-                "end": 23,
+                "start": 12,
+                "end": 24,
                 "text": "远小于单个像素格子的宽度",
                 "information": 75
               }
             ]
           },
           {
-            "start": 24,
-            "end": 119,
+            "start": 25,
+            "end": 120,
             "text": "当发丝斜穿某个像素时，发丝本身占像素内一部分面积（前景为 ￼），像素内其余面积仍是背景（背景为 ￼），最终传感器成像必须对该像素内的区域取平均，得到一个介于 ￼ 到 ￼ 之间的连续透明度值。",
             "importance": 75,
             "words": [
               {
-                "start": 39,
-                "end": 48,
+                "start": 40,
+                "end": 49,
                 "text": "占像素内一部分面积",
                 "information": 50
               },
               {
-                "start": 92,
-                "end": 95,
+                "start": 93,
+                "end": 96,
                 "text": "取平均",
                 "information": 75
               },
               {
-                "start": 112,
-                "end": 118,
+                "start": 113,
+                "end": 119,
                 "text": "连续透明度值",
                 "information": 75
               }
@@ -8877,33 +8877,33 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b161",
-        "text": "￼：作业共给出三周完成时间，截止日期为 ￼（截至本次课 12 月 10 日还剩两周时间）。",
+        "text": "￼ ：作业共给出三周完成时间，截止日期为 ￼ （截至本次课 12 月 10 日还剩两周时间）。",
         "ranges": [
           {
             "start": 1,
-            "end": 20
+            "end": 21
           },
           {
-            "start": 21,
-            "end": 45
+            "start": 22,
+            "end": 47
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 45,
-            "text": "￼：作业共给出三周完成时间，截止日期为 ￼（截至本次课 12 月 10 日还剩两周时间）。",
+            "end": 47,
+            "text": "￼ ：作业共给出三周完成时间，截止日期为 ￼ （截至本次课 12 月 10 日还剩两周时间）。",
             "importance": 50,
             "words": [
               {
-                "start": 7,
-                "end": 13,
+                "start": 8,
+                "end": 14,
                 "text": "三周完成时间",
                 "information": 50
               },
               {
-                "start": 14,
-                "end": 18,
+                "start": 15,
+                "end": 19,
                 "text": "截止日期",
                 "information": 50
               }
@@ -8913,49 +8913,49 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b162",
-        "text": "￼：分数越高越好，整体划分为三档左右进行评分；同时助教提醒，在 MOSEv2 项目上如果直接跑原生 SAM 2 或 SAM 3 基线是无法达到 40 分以上的，必须结合自身理解对模型做出有效改进。",
+        "text": "￼ ：分数越高越好，整体划分为三档左右进行评分；同时助教提醒，在 MOSEv2 项目上如果直接跑原生 SAM 2 或 SAM 3 基线是无法达到 40 分以上的，必须结合自身理解对模型做出有效改进。",
         "ranges": [
           {
             "start": 1,
-            "end": 98
+            "end": 99
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 23,
-            "text": "￼：分数越高越好，整体划分为三档左右进行评分；",
+            "end": 24,
+            "text": "￼ ：分数越高越好，整体划分为三档左右进行评分；",
             "importance": 25,
             "words": [
               {
-                "start": 14,
-                "end": 18,
+                "start": 15,
+                "end": 19,
                 "text": "三档左右",
                 "information": 25
               }
             ]
           },
           {
-            "start": 23,
-            "end": 98,
+            "start": 24,
+            "end": 99,
             "text": "同时助教提醒，在 MOSEv2 项目上如果直接跑原生 SAM 2 或 SAM 3 基线是无法达到 40 分以上的，必须结合自身理解对模型做出有效改进。",
             "importance": 75,
             "words": [
               {
-                "start": 47,
-                "end": 66,
+                "start": 48,
+                "end": 67,
                 "text": "原生 SAM 2 或 SAM 3 基线",
                 "information": 50
               },
               {
-                "start": 67,
-                "end": 78,
+                "start": 68,
+                "end": 79,
                 "text": "无法达到 40 分以上",
                 "information": 75
               },
               {
-                "start": 93,
-                "end": 97,
+                "start": 94,
+                "end": 98,
                 "text": "有效改进",
                 "information": 75
               }
@@ -8965,41 +8965,41 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b163",
-        "text": "￼：平台用户名必须严格按照 ￼ 格式填写以便统计；若未按该格式命名（或仅修改了 display name 不确定是否生效），请务必在微信上直接将自己的用户名与实际学号发送给助教，避免漏统计。",
+        "text": "￼ ：平台用户名必须严格按照 ￼ 格式填写以便统计；若未按该格式命名（或仅修改了 display name 不确定是否生效），请务必在微信上直接将自己的用户名与实际学号发送给助教，避免漏统计。",
         "ranges": [
           {
             "start": 1,
-            "end": 14
+            "end": 15
           },
           {
-            "start": 15,
-            "end": 95
+            "start": 16,
+            "end": 96
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 25,
-            "text": "￼：平台用户名必须严格按照 ￼ 格式填写以便统计；",
+            "end": 26,
+            "text": "￼ ：平台用户名必须严格按照 ￼ 格式填写以便统计；",
             "importance": 50,
             "words": [
               {
-                "start": 2,
-                "end": 7,
+                "start": 3,
+                "end": 8,
                 "text": "平台用户名",
                 "information": 50
               }
             ]
           },
           {
-            "start": 25,
-            "end": 95,
+            "start": 26,
+            "end": 96,
             "text": "若未按该格式命名（或仅修改了 display name 不确定是否生效），请务必在微信上直接将自己的用户名与实际学号发送给助教，避免漏统计。",
             "importance": 50,
             "words": [
               {
-                "start": 89,
-                "end": 94,
+                "start": 90,
+                "end": 95,
                 "text": "避免漏统计",
                 "information": 50
               }
@@ -9009,15 +9009,15 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b164",
-        "text": "下节课将正式开始课程最终项目的汇报与答辩。关于最终项目报告撰写及汇报答辩的具体要求，如有疑问可联系助教￼咨询（前五个项目的疑问亦可向当天到场助教咨询）。此外，由于学期末大家学业辛苦，丁老师在课间为大家准备了牛奶和巧克力补充能量。",
+        "text": "下节课将正式开始课程最终项目的汇报与答辩。关于最终项目报告撰写及汇报答辩的具体要求，如有疑问可联系助教 ￼ 咨询（前五个项目的疑问亦可向当天到场助教咨询）。此外，由于学期末大家学业辛苦，丁老师在课间为大家准备了牛奶和巧克力补充能量。",
         "ranges": [
           {
             "start": 0,
-            "end": 51
+            "end": 52
           },
           {
-            "start": 52,
-            "end": 114
+            "start": 53,
+            "end": 116
           }
         ],
         "sentences": [
@@ -9037,8 +9037,8 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 21,
-            "end": 76,
-            "text": "关于最终项目报告撰写及汇报答辩的具体要求，如有疑问可联系助教￼咨询（前五个项目的疑问亦可向当天到场助教咨询）。",
+            "end": 78,
+            "text": "关于最终项目报告撰写及汇报答辩的具体要求，如有疑问可联系助教 ￼ 咨询（前五个项目的疑问亦可向当天到场助教咨询）。",
             "importance": 25,
             "words": [
               {
@@ -9050,8 +9050,8 @@ export const READING_EMPHASIS = {
             ]
           },
           {
-            "start": 76,
-            "end": 114,
+            "start": 78,
+            "end": 116,
             "text": "此外，由于学期末大家学业辛苦，丁老师在课间为大家准备了牛奶和巧克力补充能量。",
             "importance": 0,
             "words": []
@@ -9237,7 +9237,7 @@ export const READING_EMPHASIS = {
     "schemaVersion": 2,
     "method": "luna-sentence-word-v1",
     "offsetEncoding": "utf16",
-    "snapshotHash": "77368ab4c6aa2f66ca1772930108a35914b55b7969fb28104462a100555972b5",
+    "snapshotHash": "2dd0100b516ba11bc3812f8422e14c3739b8f3873f8e229aed75beeb0f734a42",
     "blocks": [
       {
         "id": "b1",
@@ -9306,93 +9306,93 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b2",
-        "text": "在操作系统与计算机系统中，￼（Input/Output, I/O）设备与￼（Central Processing Unit, CPU）之间、或者上下游设备之间，往往存在处理速度不匹配的问题。如果让快设备直接与慢设备耦合打交道，快设备就不得不等待慢设备，从而被慢设备严重拖累，导致系统整体效率下降。为了解决这个问题，操作系统在两者之间引入￼（Buffer），将原本直接耦合的双方解耦：一方只管向缓冲区写入数据，另一方只管从缓冲区读取数据，双方不再直接相互等待。",
+        "text": "在操作系统与计算机系统中， ￼ （Input/Output, I/O）设备与 ￼ （Central Processing Unit, CPU）之间、或者上下游设备之间，往往存在处理速度不匹配的问题。如果让快设备直接与慢设备耦合打交道，快设备就不得不等待慢设备，从而被慢设备严重拖累，导致系统整体效率下降。为了解决这个问题，操作系统在两者之间引入 ￼ （Buffer），将原本直接耦合的双方解耦：一方只管向缓冲区写入数据，另一方只管从缓冲区读取数据，双方不再直接相互等待。",
         "ranges": [
           {
             "start": 0,
-            "end": 13
+            "end": 14
           },
           {
-            "start": 14,
-            "end": 36
+            "start": 15,
+            "end": 39
           },
           {
-            "start": 37,
-            "end": 168
+            "start": 40,
+            "end": 173
           },
           {
-            "start": 169,
-            "end": 229
+            "start": 174,
+            "end": 235
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 95,
-            "text": "在操作系统与计算机系统中，￼（Input/Output, I/O）设备与￼（Central Processing Unit, CPU）之间、或者上下游设备之间，往往存在处理速度不匹配的问题。",
+            "end": 99,
+            "text": "在操作系统与计算机系统中， ￼ （Input/Output, I/O）设备与 ￼ （Central Processing Unit, CPU）之间、或者上下游设备之间，往往存在处理速度不匹配的问题。",
             "importance": 75,
             "words": [
               {
-                "start": 84,
-                "end": 91,
+                "start": 88,
+                "end": 95,
                 "text": "处理速度不匹配",
                 "information": 100
               }
             ]
           },
           {
-            "start": 95,
-            "end": 148,
+            "start": 99,
+            "end": 152,
             "text": "如果让快设备直接与慢设备耦合打交道，快设备就不得不等待慢设备，从而被慢设备严重拖累，导致系统整体效率下降。",
             "importance": 50,
             "words": [
               {
-                "start": 98,
-                "end": 101,
+                "start": 102,
+                "end": 105,
                 "text": "快设备",
                 "information": 50
               },
               {
-                "start": 104,
-                "end": 107,
+                "start": 108,
+                "end": 111,
                 "text": "慢设备",
                 "information": 50
               },
               {
-                "start": 139,
-                "end": 147,
+                "start": 143,
+                "end": 151,
                 "text": "系统整体效率下降",
                 "information": 75
               }
             ]
           },
           {
-            "start": 148,
-            "end": 229,
-            "text": "为了解决这个问题，操作系统在两者之间引入￼（Buffer），将原本直接耦合的双方解耦：一方只管向缓冲区写入数据，另一方只管从缓冲区读取数据，双方不再直接相互等待。",
+            "start": 152,
+            "end": 235,
+            "text": "为了解决这个问题，操作系统在两者之间引入 ￼ （Buffer），将原本直接耦合的双方解耦：一方只管向缓冲区写入数据，另一方只管从缓冲区读取数据，双方不再直接相互等待。",
             "importance": 100,
             "words": [
               {
-                "start": 188,
-                "end": 190,
+                "start": 194,
+                "end": 196,
                 "text": "解耦",
                 "information": 100
               },
               {
-                "start": 199,
-                "end": 203,
+                "start": 205,
+                "end": 209,
                 "text": "写入数据",
                 "information": 50
               },
               {
-                "start": 213,
-                "end": 217,
+                "start": 219,
+                "end": 223,
                 "text": "读取数据",
                 "information": 50
               },
               {
-                "start": 220,
-                "end": 228,
+                "start": 226,
+                "end": 234,
                 "text": "不再直接相互等待",
                 "information": 75
               }
@@ -9558,22 +9558,22 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b5",
-        "text": "除了缓解速度不匹配，缓冲区还有另一项重要作用：￼，保证下游输出的连续性与稳定性。当上游输入速率不稳定（时快时慢、存在突发流量）而下游希望以相对恒定的速率消费数据时，缓冲区可以暂存一部分数据，把突发的流量转化为平滑、恒定的输出流。",
+        "text": "除了缓解速度不匹配，缓冲区还有另一项重要作用： ￼ ，保证下游输出的连续性与稳定性。当上游输入速率不稳定（时快时慢、存在突发流量）而下游希望以相对恒定的速率消费数据时，缓冲区可以暂存一部分数据，把突发的流量转化为平滑、恒定的输出流。",
         "ranges": [
           {
             "start": 0,
-            "end": 23
+            "end": 24
           },
           {
-            "start": 24,
-            "end": 114
+            "start": 25,
+            "end": 116
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 40,
-            "text": "除了缓解速度不匹配，缓冲区还有另一项重要作用：￼，保证下游输出的连续性与稳定性。",
+            "end": 42,
+            "text": "除了缓解速度不匹配，缓冲区还有另一项重要作用： ￼ ，保证下游输出的连续性与稳定性。",
             "importance": 100,
             "words": [
               {
@@ -9583,40 +9583,40 @@ export const READING_EMPHASIS = {
                 "information": 75
               },
               {
-                "start": 32,
-                "end": 39,
+                "start": 34,
+                "end": 41,
                 "text": "连续性与稳定性",
                 "information": 75
               }
             ]
           },
           {
-            "start": 40,
-            "end": 114,
+            "start": 42,
+            "end": 116,
             "text": "当上游输入速率不稳定（时快时慢、存在突发流量）而下游希望以相对恒定的速率消费数据时，缓冲区可以暂存一部分数据，把突发的流量转化为平滑、恒定的输出流。",
             "importance": 75,
             "words": [
               {
-                "start": 43,
-                "end": 50,
+                "start": 45,
+                "end": 52,
                 "text": "输入速率不稳定",
                 "information": 75
               },
               {
-                "start": 71,
-                "end": 76,
+                "start": 73,
+                "end": 78,
                 "text": "恒定的速率",
                 "information": 50
               },
               {
-                "start": 87,
-                "end": 89,
+                "start": 89,
+                "end": 91,
                 "text": "暂存",
                 "information": 50
               },
               {
-                "start": 104,
-                "end": 113,
+                "start": 106,
+                "end": 115,
                 "text": "平滑、恒定的输出流",
                 "information": 75
               }
@@ -9734,135 +9734,135 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b8",
-        "text": "在￼（Single Buffering）模式下，设备 A 与设备 B（例如外设与 CPU）之间只有一块缓冲区。其工作流程是：外设先把数据写入缓冲区，写满之后通知 CPU（或用户进程）从缓冲区将数据读走；只有等 CPU 把这批数据完全读走、处理完毕后，外设才能写入下一批数据。由此可见，在单缓冲中，读和写操作是严格￼的——同一时刻缓冲区只能被外设或 CPU 中的一方使用，写的时候不能读，读的时候也不能写。因此，单缓冲虽然解放了 CPU（CPU 不必在 I/O 写入期间一直干等），但读写之间依然存在一定的耦合性。",
+        "text": "在 ￼ （Single Buffering）模式下，设备 A 与设备 B（例如外设与 CPU）之间只有一块缓冲区。其工作流程是：外设先把数据写入缓冲区，写满之后通知 CPU（或用户进程）从缓冲区将数据读走；只有等 CPU 把这批数据完全读走、处理完毕后，外设才能写入下一批数据。由此可见，在单缓冲中，读和写操作是严格 ￼ 的——同一时刻缓冲区只能被外设或 CPU 中的一方使用，写的时候不能读，读的时候也不能写。因此，单缓冲虽然解放了 CPU（CPU 不必在 I/O 写入期间一直干等），但读写之间依然存在一定的耦合性。",
         "ranges": [
           {
             "start": 0,
-            "end": 1
+            "end": 2
           },
           {
-            "start": 2,
-            "end": 156
+            "start": 3,
+            "end": 159
           },
           {
-            "start": 157,
-            "end": 256
+            "start": 160,
+            "end": 260
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 55,
-            "text": "在￼（Single Buffering）模式下，设备 A 与设备 B（例如外设与 CPU）之间只有一块缓冲区。",
+            "end": 57,
+            "text": "在 ￼ （Single Buffering）模式下，设备 A 与设备 B（例如外设与 CPU）之间只有一块缓冲区。",
             "importance": 75,
             "words": [
               {
-                "start": 3,
-                "end": 19,
+                "start": 5,
+                "end": 21,
                 "text": "Single Buffering",
                 "information": 75
               },
               {
-                "start": 47,
-                "end": 54,
+                "start": 49,
+                "end": 56,
                 "text": "只有一块缓冲区",
                 "information": 100
               }
             ]
           },
           {
-            "start": 55,
-            "end": 101,
+            "start": 57,
+            "end": 103,
             "text": "其工作流程是：外设先把数据写入缓冲区，写满之后通知 CPU（或用户进程）从缓冲区将数据读走；",
             "importance": 50,
             "words": [
               {
-                "start": 68,
-                "end": 73,
+                "start": 70,
+                "end": 75,
                 "text": "写入缓冲区",
                 "information": 50
               },
               {
-                "start": 78,
-                "end": 84,
+                "start": 80,
+                "end": 86,
                 "text": "通知 CPU",
                 "information": 50
               },
               {
-                "start": 98,
-                "end": 100,
+                "start": 100,
+                "end": 102,
                 "text": "读走",
                 "information": 50
               }
             ]
           },
           {
-            "start": 101,
-            "end": 137,
+            "start": 103,
+            "end": 139,
             "text": "只有等 CPU 把这批数据完全读走、处理完毕后，外设才能写入下一批数据。",
             "importance": 75,
             "words": [
               {
-                "start": 114,
-                "end": 118,
+                "start": 116,
+                "end": 120,
                 "text": "完全读走",
                 "information": 75
               },
               {
-                "start": 127,
-                "end": 136,
+                "start": 129,
+                "end": 138,
                 "text": "才能写入下一批数据",
                 "information": 75
               }
             ]
           },
           {
-            "start": 137,
-            "end": 202,
-            "text": "由此可见，在单缓冲中，读和写操作是严格￼的——同一时刻缓冲区只能被外设或 CPU 中的一方使用，写的时候不能读，读的时候也不能写。",
+            "start": 139,
+            "end": 206,
+            "text": "由此可见，在单缓冲中，读和写操作是严格 ￼ 的——同一时刻缓冲区只能被外设或 CPU 中的一方使用，写的时候不能读，读的时候也不能写。",
             "importance": 100,
             "words": [
               {
-                "start": 148,
-                "end": 153,
+                "start": 150,
+                "end": 155,
                 "text": "读和写操作",
                 "information": 75
               },
               {
-                "start": 154,
-                "end": 156,
+                "start": 156,
+                "end": 158,
                 "text": "严格",
                 "information": 75
               },
               {
-                "start": 185,
-                "end": 192,
+                "start": 189,
+                "end": 196,
                 "text": "写的时候不能读",
                 "information": 100
               },
               {
-                "start": 193,
-                "end": 201,
+                "start": 197,
+                "end": 205,
                 "text": "读的时候也不能写",
                 "information": 100
               }
             ]
           },
           {
-            "start": 202,
-            "end": 256,
+            "start": 206,
+            "end": 260,
             "text": "因此，单缓冲虽然解放了 CPU（CPU 不必在 I/O 写入期间一直干等），但读写之间依然存在一定的耦合性。",
             "importance": 75,
             "words": [
               {
-                "start": 210,
-                "end": 217,
+                "start": 214,
+                "end": 221,
                 "text": "解放了 CPU",
                 "information": 75
               },
               {
-                "start": 241,
-                "end": 255,
+                "start": 245,
+                "end": 259,
                 "text": "读写之间依然存在一定的耦合性",
                 "information": 75
               }
@@ -9872,26 +9872,26 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b9",
-        "text": "为了解决单缓冲中“读和写不能并行”的问题，系统引入了￼（Double Buffering）机制。在 A 与 B 之间设置两块缓冲区（缓冲区 1 和缓冲区 2），采用￼（Buffer Swapping）的方式轮流使用：当外设 A 向缓冲区 1 写入数据时，CPU（或 B）可以同时从已经写满的缓冲区 2 中读取数据；当一方完成操作后，双方交换所使用的缓冲区，外设转而写入缓冲区 2，CPU 转而读取缓冲区 1。这样一边填充、一边消费，实现了外设写与 CPU 读的并行，显著减少等待时间，提高了系统吞吐率。当然，双缓冲的代价是需要占用两倍的缓冲区内存空间。",
+        "text": "为了解决单缓冲中“读和写不能并行”的问题，系统引入了 ￼ （Double Buffering）机制。在 A 与 B 之间设置两块缓冲区（缓冲区 1 和缓冲区 2），采用 ￼ （Buffer Swapping）的方式轮流使用：当外设 A 向缓冲区 1 写入数据时，CPU（或 B）可以同时从已经写满的缓冲区 2 中读取数据；当一方完成操作后，双方交换所使用的缓冲区，外设转而写入缓冲区 2，CPU 转而读取缓冲区 1。这样一边填充、一边消费，实现了外设写与 CPU 读的并行，显著减少等待时间，提高了系统吞吐率。当然，双缓冲的代价是需要占用两倍的缓冲区内存空间。",
         "ranges": [
           {
             "start": 0,
-            "end": 26
+            "end": 27
           },
           {
-            "start": 27,
-            "end": 82
+            "start": 28,
+            "end": 85
           },
           {
-            "start": 83,
-            "end": 276
+            "start": 86,
+            "end": 280
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 48,
-            "text": "为了解决单缓冲中“读和写不能并行”的问题，系统引入了￼（Double Buffering）机制。",
+            "end": 50,
+            "text": "为了解决单缓冲中“读和写不能并行”的问题，系统引入了 ￼ （Double Buffering）机制。",
             "importance": 75,
             "words": [
               {
@@ -9901,118 +9901,118 @@ export const READING_EMPHASIS = {
                 "information": 75
               },
               {
-                "start": 28,
-                "end": 44,
+                "start": 30,
+                "end": 46,
                 "text": "Double Buffering",
                 "information": 75
               }
             ]
           },
           {
-            "start": 48,
-            "end": 157,
-            "text": "在 A 与 B 之间设置两块缓冲区（缓冲区 1 和缓冲区 2），采用￼（Buffer Swapping）的方式轮流使用：当外设 A 向缓冲区 1 写入数据时，CPU（或 B）可以同时从已经写满的缓冲区 2 中读取数据；",
+            "start": 50,
+            "end": 161,
+            "text": "在 A 与 B 之间设置两块缓冲区（缓冲区 1 和缓冲区 2），采用 ￼ （Buffer Swapping）的方式轮流使用：当外设 A 向缓冲区 1 写入数据时，CPU（或 B）可以同时从已经写满的缓冲区 2 中读取数据；",
             "importance": 75,
             "words": [
               {
-                "start": 60,
-                "end": 65,
+                "start": 62,
+                "end": 67,
                 "text": "两块缓冲区",
                 "information": 75
               },
               {
-                "start": 84,
-                "end": 99,
+                "start": 88,
+                "end": 103,
                 "text": "Buffer Swapping",
                 "information": 75
               },
               {
-                "start": 103,
-                "end": 107,
+                "start": 107,
+                "end": 111,
                 "text": "轮流使用",
                 "information": 50
               },
               {
-                "start": 121,
-                "end": 125,
+                "start": 125,
+                "end": 129,
                 "text": "写入数据",
                 "information": 50
               },
               {
-                "start": 137,
-                "end": 139,
+                "start": 141,
+                "end": 143,
                 "text": "同时",
                 "information": 100
               },
               {
-                "start": 152,
-                "end": 156,
+                "start": 156,
+                "end": 160,
                 "text": "读取数据",
                 "information": 50
               }
             ]
           },
           {
-            "start": 157,
-            "end": 204,
+            "start": 161,
+            "end": 208,
             "text": "当一方完成操作后，双方交换所使用的缓冲区，外设转而写入缓冲区 2，CPU 转而读取缓冲区 1。",
             "importance": 50,
             "words": [
               {
-                "start": 168,
-                "end": 177,
+                "start": 172,
+                "end": 181,
                 "text": "交换所使用的缓冲区",
                 "information": 75
               }
             ]
           },
           {
-            "start": 204,
-            "end": 251,
+            "start": 208,
+            "end": 255,
             "text": "这样一边填充、一边消费，实现了外设写与 CPU 读的并行，显著减少等待时间，提高了系统吞吐率。",
             "importance": 100,
             "words": [
               {
-                "start": 206,
-                "end": 215,
+                "start": 210,
+                "end": 219,
                 "text": "一边填充、一边消费",
                 "information": 75
               },
               {
-                "start": 219,
-                "end": 232,
+                "start": 223,
+                "end": 236,
                 "text": "外设写与 CPU 读的并行",
                 "information": 100
               },
               {
-                "start": 242,
-                "end": 244,
+                "start": 246,
+                "end": 248,
                 "text": "提高",
                 "information": 50
               },
               {
-                "start": 245,
-                "end": 250,
+                "start": 249,
+                "end": 254,
                 "text": "系统吞吐率",
                 "information": 75
               }
             ]
           },
           {
-            "start": 251,
-            "end": 276,
+            "start": 255,
+            "end": 280,
             "text": "当然，双缓冲的代价是需要占用两倍的缓冲区内存空间。",
             "importance": 75,
             "words": [
               {
-                "start": 258,
-                "end": 260,
+                "start": 262,
+                "end": 264,
                 "text": "代价",
                 "information": 75
               },
               {
-                "start": 265,
-                "end": 275,
+                "start": 269,
+                "end": 279,
                 "text": "两倍的缓冲区内存空间",
                 "information": 100
               }
@@ -10110,129 +10110,129 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b11",
-        "text": "在单缓冲和双缓冲的基础上，还可以推广到￼（Multiple Buffering），即设置三个、四个甚至更多缓冲区，通常组织成一个环形缓冲区（Circular Buffer / Ring Buffer）。当写速度和读速度各自波动（有时写快、有时读快）时，多缓冲允许写方写完一块后立即移动指针写入下一块，读方按顺序读取，从而进一步解耦读写双方、提高吞吐率。但多缓冲的缺点是管理开销更复杂，系统必须精确维护每个缓冲区是空还是满以及读写指针的位置。因此，在简单场景下，单缓冲和双缓冲是最常用、最基础的两种模式。",
+        "text": "在单缓冲和双缓冲的基础上，还可以推广到 ￼ （Multiple Buffering），即设置三个、四个甚至更多缓冲区，通常组织成一个环形缓冲区（Circular Buffer / Ring Buffer）。当写速度和读速度各自波动（有时写快、有时读快）时，多缓冲允许写方写完一块后立即移动指针写入下一块，读方按顺序读取，从而进一步解耦读写双方、提高吞吐率。但多缓冲的缺点是管理开销更复杂，系统必须精确维护每个缓冲区是空还是满以及读写指针的位置。因此，在简单场景下，单缓冲和双缓冲是最常用、最基础的两种模式。",
         "ranges": [
           {
             "start": 0,
-            "end": 19
+            "end": 20
           },
           {
-            "start": 20,
-            "end": 251
+            "start": 21,
+            "end": 253
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 101,
-            "text": "在单缓冲和双缓冲的基础上，还可以推广到￼（Multiple Buffering），即设置三个、四个甚至更多缓冲区，通常组织成一个环形缓冲区（Circular Buffer / Ring Buffer）。",
+            "end": 103,
+            "text": "在单缓冲和双缓冲的基础上，还可以推广到 ￼ （Multiple Buffering），即设置三个、四个甚至更多缓冲区，通常组织成一个环形缓冲区（Circular Buffer / Ring Buffer）。",
             "importance": 75,
             "words": [
               {
-                "start": 21,
-                "end": 39,
+                "start": 23,
+                "end": 41,
                 "text": "Multiple Buffering",
                 "information": 75
               },
               {
-                "start": 44,
-                "end": 56,
+                "start": 46,
+                "end": 58,
                 "text": "三个、四个甚至更多缓冲区",
                 "information": 50
               },
               {
-                "start": 64,
-                "end": 69,
+                "start": 66,
+                "end": 71,
                 "text": "环形缓冲区",
                 "information": 75
               }
             ]
           },
           {
-            "start": 101,
-            "end": 176,
+            "start": 103,
+            "end": 178,
             "text": "当写速度和读速度各自波动（有时写快、有时读快）时，多缓冲允许写方写完一块后立即移动指针写入下一块，读方按顺序读取，从而进一步解耦读写双方、提高吞吐率。",
             "importance": 75,
             "words": [
               {
-                "start": 102,
-                "end": 113,
+                "start": 104,
+                "end": 115,
                 "text": "写速度和读速度各自波动",
                 "information": 75
               },
               {
-                "start": 140,
-                "end": 144,
+                "start": 142,
+                "end": 146,
                 "text": "移动指针",
                 "information": 50
               },
               {
-                "start": 152,
-                "end": 157,
+                "start": 154,
+                "end": 159,
                 "text": "按顺序读取",
                 "information": 50
               },
               {
-                "start": 160,
-                "end": 165,
+                "start": 162,
+                "end": 167,
                 "text": "进一步解耦",
                 "information": 75
               }
             ]
           },
           {
-            "start": 176,
-            "end": 220,
+            "start": 178,
+            "end": 222,
             "text": "但多缓冲的缺点是管理开销更复杂，系统必须精确维护每个缓冲区是空还是满以及读写指针的位置。",
             "importance": 75,
             "words": [
               {
-                "start": 181,
-                "end": 183,
+                "start": 183,
+                "end": 185,
                 "text": "缺点",
                 "information": 75
               },
               {
-                "start": 184,
-                "end": 191,
+                "start": 186,
+                "end": 193,
                 "text": "管理开销更复杂",
                 "information": 75
               },
               {
-                "start": 206,
-                "end": 210,
+                "start": 208,
+                "end": 212,
                 "text": "空还是满",
                 "information": 50
               },
               {
-                "start": 212,
-                "end": 219,
+                "start": 214,
+                "end": 221,
                 "text": "读写指针的位置",
                 "information": 50
               }
             ]
           },
           {
-            "start": 220,
-            "end": 251,
+            "start": 222,
+            "end": 253,
             "text": "因此，在简单场景下，单缓冲和双缓冲是最常用、最基础的两种模式。",
             "importance": 25,
             "words": [
               {
-                "start": 230,
-                "end": 233,
+                "start": 232,
+                "end": 235,
                 "text": "单缓冲",
                 "information": 50
               },
               {
-                "start": 234,
-                "end": 237,
+                "start": 236,
+                "end": 239,
                 "text": "双缓冲",
                 "information": 50
               },
               {
-                "start": 242,
-                "end": 250,
+                "start": 244,
+                "end": 252,
                 "text": "最基础的两种模式",
                 "information": 50
               }
@@ -10274,29 +10274,29 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b13",
-        "text": "￼：从 I/O 设备（如磁盘）将数据读入操作系统内核缓冲区的时间；",
+        "text": "￼ ：从 I/O 设备（如磁盘）将数据读入操作系统内核缓冲区的时间；",
         "ranges": [
           {
             "start": 1,
-            "end": 33
+            "end": 34
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 33,
-            "text": "￼：从 I/O 设备（如磁盘）将数据读入操作系统内核缓冲区的时间；",
+            "end": 34,
+            "text": "￼ ：从 I/O 设备（如磁盘）将数据读入操作系统内核缓冲区的时间；",
             "importance": 75,
             "words": [
               {
-                "start": 4,
-                "end": 10,
+                "start": 5,
+                "end": 11,
                 "text": "I/O 设备",
                 "information": 50
               },
               {
-                "start": 18,
-                "end": 29,
+                "start": 19,
+                "end": 30,
                 "text": "读入操作系统内核缓冲区",
                 "information": 75
               }
@@ -10306,35 +10306,35 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b14",
-        "text": "￼：操作系统将缓冲区中的数据搬运（复制）到用户进程内存空间的时间；",
+        "text": "￼ ：操作系统将缓冲区中的数据搬运（复制）到用户进程内存空间的时间；",
         "ranges": [
           {
             "start": 1,
-            "end": 33
+            "end": 34
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 33,
-            "text": "￼：操作系统将缓冲区中的数据搬运（复制）到用户进程内存空间的时间；",
+            "end": 34,
+            "text": "￼ ：操作系统将缓冲区中的数据搬运（复制）到用户进程内存空间的时间；",
             "importance": 75,
             "words": [
               {
-                "start": 7,
-                "end": 10,
+                "start": 8,
+                "end": 11,
                 "text": "缓冲区",
                 "information": 50
               },
               {
-                "start": 14,
-                "end": 16,
+                "start": 15,
+                "end": 17,
                 "text": "搬运",
                 "information": 75
               },
               {
-                "start": 21,
-                "end": 29,
+                "start": 22,
+                "end": 30,
                 "text": "用户进程内存空间",
                 "information": 75
               }
@@ -10344,29 +10344,29 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b15",
-        "text": "￼：用户进程对内存中的数据进行计算处理的时间（例如读取一个矩阵后对其执行矩阵运算）。",
+        "text": "￼ ：用户进程对内存中的数据进行计算处理的时间（例如读取一个矩阵后对其执行矩阵运算）。",
         "ranges": [
           {
             "start": 1,
-            "end": 42
+            "end": 43
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 42,
-            "text": "￼：用户进程对内存中的数据进行计算处理的时间（例如读取一个矩阵后对其执行矩阵运算）。",
+            "end": 43,
+            "text": "￼ ：用户进程对内存中的数据进行计算处理的时间（例如读取一个矩阵后对其执行矩阵运算）。",
             "importance": 75,
             "words": [
               {
-                "start": 2,
-                "end": 6,
+                "start": 3,
+                "end": 7,
                 "text": "用户进程",
                 "information": 50
               },
               {
-                "start": 15,
-                "end": 19,
+                "start": 16,
+                "end": 20,
                 "text": "计算处理",
                 "information": 75
               }
@@ -10448,7 +10448,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b18",
-        "text": "第一步，分析相邻数据块的可并行阶段。对于单缓冲，由于只有一块缓冲区，在前一块数据处于 ￼ 阶段（外设写缓冲）和 ￼ 阶段（从缓冲向用户区搬运）时，缓冲区均被占用，下一个数据块的 ￼ 阶段无法开始；只有当前一块进入 ￼ 阶段（数据已进入用户空间、缓冲区已经空出）时，下一块的 ￼ 阶段才可以同时进行。因此，单缓冲中￼，￼ 阶段无法与任何阶段并行。",
+        "text": "第一步，分析相邻数据块的可并行阶段。对于单缓冲，由于只有一块缓冲区，在前一块数据处于 ￼ 阶段（外设写缓冲）和 ￼ 阶段（从缓冲向用户区搬运）时，缓冲区均被占用，下一个数据块的 ￼ 阶段无法开始；只有当前一块进入 ￼ 阶段（数据已进入用户空间、缓冲区已经空出）时，下一块的 ￼ 阶段才可以同时进行。因此，单缓冲中 ￼ ，￼ 阶段无法与任何阶段并行。",
         "ranges": [
           {
             "start": 0,
@@ -10472,15 +10472,15 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 138,
-            "end": 156
+            "end": 157
           },
           {
-            "start": 157,
-            "end": 158
+            "start": 158,
+            "end": 160
           },
           {
-            "start": 159,
-            "end": 172
+            "start": 161,
+            "end": 174
           }
         ],
         "sentences": [
@@ -10546,13 +10546,13 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 149,
-            "end": 172,
-            "text": "因此，单缓冲中￼，￼ 阶段无法与任何阶段并行。",
+            "end": 174,
+            "text": "因此，单缓冲中 ￼ ，￼ 阶段无法与任何阶段并行。",
             "importance": 100,
             "words": [
               {
-                "start": 162,
-                "end": 171,
+                "start": 164,
+                "end": 173,
                 "text": "无法与任何阶段并行",
                 "information": 100
               }
@@ -10970,7 +10970,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b25",
-        "text": "第一步，分析相邻数据块的可并行阶段。由于双缓冲拥有两块缓冲区，外设向一块缓冲区写入（￼）的同时，另一块缓冲区完全可以向用户区搬运（￼）并交由用户进程处理（￼）。因此，在双缓冲中，￼，并行度比单缓冲多出了 ￼ 阶段。",
+        "text": "第一步，分析相邻数据块的可并行阶段。由于双缓冲拥有两块缓冲区，外设向一块缓冲区写入（￼）的同时，另一块缓冲区完全可以向用户区搬运（￼）并交由用户进程处理（￼）。因此，在双缓冲中， ￼ ，并行度比单缓冲多出了 ￼ 阶段。",
         "ranges": [
           {
             "start": 0,
@@ -10986,15 +10986,15 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 78,
-            "end": 89
+            "end": 90
           },
           {
-            "start": 90,
-            "end": 102
+            "start": 91,
+            "end": 104
           },
           {
-            "start": 103,
-            "end": 107
+            "start": 105,
+            "end": 109
           }
         ],
         "sentences": [
@@ -11046,8 +11046,8 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 80,
-            "end": 107,
-            "text": "因此，在双缓冲中，￼，并行度比单缓冲多出了 ￼ 阶段。",
+            "end": 109,
+            "text": "因此，在双缓冲中， ￼ ，并行度比单缓冲多出了 ￼ 阶段。",
             "importance": 100,
             "words": [
               {
@@ -11057,14 +11057,14 @@ export const READING_EMPHASIS = {
                 "information": 75
               },
               {
-                "start": 91,
-                "end": 94,
+                "start": 93,
+                "end": 96,
                 "text": "并行度",
                 "information": 75
               },
               {
-                "start": 98,
-                "end": 101,
+                "start": 100,
+                "end": 103,
                 "text": "多出了",
                 "information": 75
               }
@@ -11352,18 +11352,14 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b30",
-        "text": "￼：不管是单缓冲还是双缓冲，也无论各阶段时间谁大谁小，都不需要死记硬背多种分支公式，只需记住一个核心原则并结合画图理解：￼。做题时先把 ￼、￼、￼、￼ 四个参数标出来，画一下流水线重叠关系，就能现场推导出正确结果。",
+        "text": "￼：不管是单缓冲还是双缓冲，也无论各阶段时间谁大谁小，都不需要死记硬背多种分支公式，只需记住一个核心原则并结合画图理解： ￼ 。做题时先把 ￼、￼、￼、￼ 四个参数标出来，画一下流水线重叠关系，就能现场推导出正确结果。",
         "ranges": [
           {
             "start": 1,
-            "end": 60
+            "end": 61
           },
           {
-            "start": 61,
-            "end": 68
-          },
-          {
-            "start": 69,
+            "start": 62,
             "end": 70
           },
           {
@@ -11376,14 +11372,18 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 75,
-            "end": 107
+            "end": 76
+          },
+          {
+            "start": 77,
+            "end": 109
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 62,
-            "text": "￼：不管是单缓冲还是双缓冲，也无论各阶段时间谁大谁小，都不需要死记硬背多种分支公式，只需记住一个核心原则并结合画图理解：￼。",
+            "end": 64,
+            "text": "￼：不管是单缓冲还是双缓冲，也无论各阶段时间谁大谁小，都不需要死记硬背多种分支公式，只需记住一个核心原则并结合画图理解： ￼ 。",
             "importance": 100,
             "words": [
               {
@@ -11407,20 +11407,20 @@ export const READING_EMPHASIS = {
             ]
           },
           {
-            "start": 62,
-            "end": 107,
+            "start": 64,
+            "end": 109,
             "text": "做题时先把 ￼、￼、￼、￼ 四个参数标出来，画一下流水线重叠关系，就能现场推导出正确结果。",
             "importance": 50,
             "words": [
               {
-                "start": 76,
-                "end": 80,
+                "start": 78,
+                "end": 82,
                 "text": "四个参数",
                 "information": 50
               },
               {
-                "start": 87,
-                "end": 94,
+                "start": 89,
+                "end": 96,
                 "text": "流水线重叠关系",
                 "information": 75
               }
@@ -11607,69 +11607,69 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b35",
-        "text": "￼：可并行阶段为 ￼ 与 ￼，由于 ￼，每块有效时间为 ￼，尾部不可重叠的短时间为 ￼。总时间为：",
+        "text": "￼ ：可并行阶段为 ￼ 与 ￼，由于 ￼，每块有效时间为 ￼，尾部不可重叠的短时间为 ￼。总时间为：",
         "ranges": [
           {
             "start": 1,
-            "end": 9
+            "end": 10
           },
           {
-            "start": 10,
-            "end": 13
+            "start": 11,
+            "end": 14
           },
           {
-            "start": 14,
-            "end": 18
+            "start": 15,
+            "end": 19
           },
           {
-            "start": 19,
-            "end": 28
+            "start": 20,
+            "end": 29
           },
           {
-            "start": 29,
-            "end": 42
+            "start": 30,
+            "end": 43
           },
           {
-            "start": 43,
-            "end": 49
+            "start": 44,
+            "end": 50
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 44,
-            "text": "￼：可并行阶段为 ￼ 与 ￼，由于 ￼，每块有效时间为 ￼，尾部不可重叠的短时间为 ￼。",
+            "end": 45,
+            "text": "￼ ：可并行阶段为 ￼ 与 ￼，由于 ￼，每块有效时间为 ￼，尾部不可重叠的短时间为 ￼。",
             "importance": 75,
             "words": [
               {
-                "start": 2,
-                "end": 7,
+                "start": 3,
+                "end": 8,
                 "text": "可并行阶段",
                 "information": 75
               },
               {
-                "start": 20,
-                "end": 26,
+                "start": 21,
+                "end": 27,
                 "text": "每块有效时间",
                 "information": 50
               },
               {
-                "start": 30,
-                "end": 36,
+                "start": 31,
+                "end": 37,
                 "text": "尾部不可重叠",
                 "information": 75
               }
             ]
           },
           {
-            "start": 44,
-            "end": 49,
+            "start": 45,
+            "end": 50,
             "text": "总时间为：",
             "importance": 25,
             "words": [
               {
-                "start": 44,
-                "end": 47,
+                "start": 45,
+                "end": 48,
                 "text": "总时间",
                 "information": 25
               }
@@ -11679,69 +11679,69 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b36",
-        "text": "￼：可并行阶段为 ￼ 与 ￼，由于 ￼，每块有效时间为 ￼，尾部不可重叠的短时间为 ￼。总时间为：",
+        "text": "￼ ：可并行阶段为 ￼ 与 ￼，由于 ￼，每块有效时间为 ￼，尾部不可重叠的短时间为 ￼。总时间为：",
         "ranges": [
           {
             "start": 1,
-            "end": 9
+            "end": 10
           },
           {
-            "start": 10,
-            "end": 13
+            "start": 11,
+            "end": 14
           },
           {
-            "start": 14,
-            "end": 18
+            "start": 15,
+            "end": 19
           },
           {
-            "start": 19,
-            "end": 28
+            "start": 20,
+            "end": 29
           },
           {
-            "start": 29,
-            "end": 42
+            "start": 30,
+            "end": 43
           },
           {
-            "start": 43,
-            "end": 49
+            "start": 44,
+            "end": 50
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 44,
-            "text": "￼：可并行阶段为 ￼ 与 ￼，由于 ￼，每块有效时间为 ￼，尾部不可重叠的短时间为 ￼。",
+            "end": 45,
+            "text": "￼ ：可并行阶段为 ￼ 与 ￼，由于 ￼，每块有效时间为 ￼，尾部不可重叠的短时间为 ￼。",
             "importance": 75,
             "words": [
               {
-                "start": 2,
-                "end": 7,
+                "start": 3,
+                "end": 8,
                 "text": "可并行阶段",
                 "information": 75
               },
               {
-                "start": 20,
-                "end": 26,
+                "start": 21,
+                "end": 27,
                 "text": "每块有效时间",
                 "information": 50
               },
               {
-                "start": 30,
-                "end": 36,
+                "start": 31,
+                "end": 37,
                 "text": "尾部不可重叠",
                 "information": 75
               }
             ]
           },
           {
-            "start": 44,
-            "end": 49,
+            "start": 45,
+            "end": 50,
             "text": "总时间为：",
             "importance": 25,
             "words": [
               {
-                "start": 44,
-                "end": 47,
+                "start": 45,
+                "end": 48,
                 "text": "总时间",
                 "information": 25
               }
@@ -11995,55 +11995,55 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b41",
-        "text": "￼：￼ 与 ￼ 并行，￼，每块有效时间为 ￼，加上尾部单独的 ￼，总时间为：",
+        "text": "￼ ：￼ 与 ￼ 并行，￼，每块有效时间为 ￼，加上尾部单独的 ￼，总时间为：",
         "ranges": [
           {
             "start": 1,
-            "end": 2
+            "end": 3
           },
           {
-            "start": 3,
-            "end": 6
+            "start": 4,
+            "end": 7
           },
           {
-            "start": 7,
-            "end": 11
+            "start": 8,
+            "end": 12
           },
           {
-            "start": 12,
-            "end": 21
+            "start": 13,
+            "end": 22
           },
           {
-            "start": 22,
-            "end": 31
+            "start": 23,
+            "end": 32
           },
           {
-            "start": 32,
-            "end": 38
+            "start": 33,
+            "end": 39
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 38,
-            "text": "￼：￼ 与 ￼ 并行，￼，每块有效时间为 ￼，加上尾部单独的 ￼，总时间为：",
+            "end": 39,
+            "text": "￼ ：￼ 与 ￼ 并行，￼，每块有效时间为 ￼，加上尾部单独的 ￼，总时间为：",
             "importance": 75,
             "words": [
               {
-                "start": 8,
-                "end": 10,
+                "start": 9,
+                "end": 11,
                 "text": "并行",
                 "information": 75
               },
               {
-                "start": 15,
-                "end": 19,
+                "start": 16,
+                "end": 20,
                 "text": "有效时间",
                 "information": 50
               },
               {
-                "start": 25,
-                "end": 29,
+                "start": 26,
+                "end": 30,
                 "text": "尾部单独",
                 "information": 75
               }
@@ -12053,55 +12053,55 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b42",
-        "text": "￼：￼ 与 ￼ 并行，￼，每块有效时间为 ￼，加上尾部不可重叠的 ￼，总时间为：",
+        "text": "￼ ：￼ 与 ￼ 并行，￼，每块有效时间为 ￼，加上尾部不可重叠的 ￼，总时间为：",
         "ranges": [
           {
             "start": 1,
-            "end": 2
+            "end": 3
           },
           {
-            "start": 3,
-            "end": 6
+            "start": 4,
+            "end": 7
           },
           {
-            "start": 7,
-            "end": 11
+            "start": 8,
+            "end": 12
           },
           {
-            "start": 12,
-            "end": 21
+            "start": 13,
+            "end": 22
           },
           {
-            "start": 22,
-            "end": 33
+            "start": 23,
+            "end": 34
           },
           {
-            "start": 34,
-            "end": 40
+            "start": 35,
+            "end": 41
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 40,
-            "text": "￼：￼ 与 ￼ 并行，￼，每块有效时间为 ￼，加上尾部不可重叠的 ￼，总时间为：",
+            "end": 41,
+            "text": "￼ ：￼ 与 ￼ 并行，￼，每块有效时间为 ￼，加上尾部不可重叠的 ￼，总时间为：",
             "importance": 75,
             "words": [
               {
-                "start": 8,
-                "end": 10,
+                "start": 9,
+                "end": 11,
                 "text": "并行",
                 "information": 75
               },
               {
-                "start": 15,
-                "end": 19,
+                "start": 16,
+                "end": 20,
                 "text": "有效时间",
                 "information": 50
               },
               {
-                "start": 25,
-                "end": 31,
+                "start": 26,
+                "end": 32,
                 "text": "尾部不可重叠",
                 "information": 75
               }
@@ -12169,23 +12169,23 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b44",
-        "text": "内存管理是操作系统虚拟化模块的核心重点。在内存分配（以及此前讲过的磁盘空间分配）中，都会遇到￼（Internal Fragmentation）和￼（External Fragmentation）这两个关键概念。两者的区分是以￼（Process）为视角来界定的：",
+        "text": "内存管理是操作系统虚拟化模块的核心重点。在内存分配（以及此前讲过的磁盘空间分配）中，都会遇到 ￼ （Internal Fragmentation）和 ￼ （External Fragmentation）这两个关键概念。两者的区分是以 ￼ （Process）为视角来界定的：",
         "ranges": [
           {
             "start": 0,
-            "end": 46
+            "end": 47
           },
           {
-            "start": 47,
-            "end": 72
+            "start": 48,
+            "end": 75
           },
           {
-            "start": 73,
-            "end": 112
+            "start": 76,
+            "end": 117
           },
           {
-            "start": 113,
-            "end": 130
+            "start": 118,
+            "end": 136
           }
         ],
         "sentences": [
@@ -12211,39 +12211,39 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 20,
-            "end": 105,
-            "text": "在内存分配（以及此前讲过的磁盘空间分配）中，都会遇到￼（Internal Fragmentation）和￼（External Fragmentation）这两个关键概念。",
+            "end": 109,
+            "text": "在内存分配（以及此前讲过的磁盘空间分配）中，都会遇到 ￼ （Internal Fragmentation）和 ￼ （External Fragmentation）这两个关键概念。",
             "importance": 75,
             "words": [
               {
-                "start": 48,
-                "end": 70,
+                "start": 50,
+                "end": 72,
                 "text": "Internal Fragmentation",
                 "information": 75
               },
               {
-                "start": 74,
-                "end": 96,
+                "start": 78,
+                "end": 100,
                 "text": "External Fragmentation",
                 "information": 75
               }
             ]
           },
           {
-            "start": 105,
-            "end": 130,
-            "text": "两者的区分是以￼（Process）为视角来界定的：",
+            "start": 109,
+            "end": 136,
+            "text": "两者的区分是以 ￼ （Process）为视角来界定的：",
             "importance": 100,
             "words": [
               {
-                "start": 114,
-                "end": 121,
+                "start": 120,
+                "end": 127,
                 "text": "Process",
                 "information": 75
               },
               {
-                "start": 123,
-                "end": 125,
+                "start": 129,
+                "end": 131,
                 "text": "视角",
                 "information": 75
               }
@@ -12253,57 +12253,57 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b45",
-        "text": "￼：￼是指已经分配给某个进程的内存空间大于该进程实际申请的空间，导致空间在进程“内部”已经分配出去，但进程用不上而造成的浪费。",
+        "text": "￼ ： ￼ 是指已经分配给某个进程的内存空间大于该进程实际申请的空间，导致空间在进程“内部”已经分配出去，但进程用不上而造成的浪费。",
         "ranges": [
           {
             "start": 1,
-            "end": 2
+            "end": 4
           },
           {
-            "start": 3,
-            "end": 63
+            "start": 5,
+            "end": 66
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 63,
-            "text": "￼：￼是指已经分配给某个进程的内存空间大于该进程实际申请的空间，导致空间在进程“内部”已经分配出去，但进程用不上而造成的浪费。",
+            "end": 66,
+            "text": "￼ ： ￼ 是指已经分配给某个进程的内存空间大于该进程实际申请的空间，导致空间在进程“内部”已经分配出去，但进程用不上而造成的浪费。",
             "importance": 100,
             "words": [
               {
-                "start": 5,
-                "end": 14,
+                "start": 8,
+                "end": 17,
                 "text": "已经分配给某个进程",
                 "information": 75
               },
               {
-                "start": 19,
-                "end": 21,
+                "start": 22,
+                "end": 24,
                 "text": "大于",
                 "information": 75
               },
               {
-                "start": 24,
-                "end": 31,
+                "start": 27,
+                "end": 34,
                 "text": "实际申请的空间",
                 "information": 75
               },
               {
-                "start": 37,
-                "end": 43,
+                "start": 40,
+                "end": 46,
                 "text": "进程“内部”",
                 "information": 75
               },
               {
-                "start": 53,
-                "end": 56,
+                "start": 56,
+                "end": 59,
                 "text": "用不上",
                 "information": 75
               },
               {
-                "start": 60,
-                "end": 62,
+                "start": 63,
+                "end": 65,
                 "text": "浪费",
                 "information": 50
               }
@@ -12313,57 +12313,57 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b46",
-        "text": "￼：￼是指系统总体的可用空闲内存空间足够满足新进程的需求，但由于这些空闲空间分散在进程“外部”的资源池中、互不连续，导致无法分配给需要连续空间的新进程。",
+        "text": "￼ ： ￼ 是指系统总体的可用空闲内存空间足够满足新进程的需求，但由于这些空闲空间分散在进程“外部”的资源池中、互不连续，导致无法分配给需要连续空间的新进程。",
         "ranges": [
           {
             "start": 1,
-            "end": 2
+            "end": 4
           },
           {
-            "start": 3,
-            "end": 76
+            "start": 5,
+            "end": 79
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 76,
-            "text": "￼：￼是指系统总体的可用空闲内存空间足够满足新进程的需求，但由于这些空闲空间分散在进程“外部”的资源池中、互不连续，导致无法分配给需要连续空间的新进程。",
+            "end": 79,
+            "text": "￼ ： ￼ 是指系统总体的可用空闲内存空间足够满足新进程的需求，但由于这些空闲空间分散在进程“外部”的资源池中、互不连续，导致无法分配给需要连续空间的新进程。",
             "importance": 100,
             "words": [
               {
-                "start": 7,
-                "end": 20,
+                "start": 10,
+                "end": 23,
                 "text": "总体的可用空闲内存空间足够",
                 "information": 75
               },
               {
-                "start": 38,
-                "end": 40,
+                "start": 41,
+                "end": 43,
                 "text": "分散",
                 "information": 75
               },
               {
-                "start": 41,
-                "end": 47,
+                "start": 44,
+                "end": 50,
                 "text": "进程“外部”",
                 "information": 75
               },
               {
-                "start": 53,
-                "end": 57,
+                "start": 56,
+                "end": 60,
                 "text": "互不连续",
                 "information": 100
               },
               {
-                "start": 60,
-                "end": 64,
+                "start": 63,
+                "end": 67,
                 "text": "无法分配",
                 "information": 75
               },
               {
-                "start": 67,
-                "end": 71,
+                "start": 70,
+                "end": 74,
                 "text": "连续空间",
                 "information": 75
               }
@@ -12501,79 +12501,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b49",
-        "text": "￼：假设系统预先将内存均匀切分为 4 个固定分区（Partition 1 至 Partition 4）。当进程 A 恰好与分区 1 一样大时，没有浪费；而进程 B 和进程 C 所需空间分别小于分区 2 和分区 3，分配后两个分区中多出来的部分进程用不上，就形成了内部碎片。",
-        "ranges": [
-          {
-            "start": 1,
-            "end": 136
-          }
-        ],
-        "sentences": [
-          {
-            "start": 0,
-            "end": 52,
-            "text": "￼：假设系统预先将内存均匀切分为 4 个固定分区（Partition 1 至 Partition 4）。",
-            "importance": 50,
-            "words": [
-              {
-                "start": 6,
-                "end": 8,
-                "text": "预先",
-                "information": 75
-              },
-              {
-                "start": 20,
-                "end": 24,
-                "text": "固定分区",
-                "information": 75
-              }
-            ]
-          },
-          {
-            "start": 52,
-            "end": 76,
-            "text": "当进程 A 恰好与分区 1 一样大时，没有浪费；",
-            "importance": 25,
-            "words": [
-              {
-                "start": 71,
-                "end": 75,
-                "text": "没有浪费",
-                "information": 50
-              }
-            ]
-          },
-          {
-            "start": 76,
-            "end": 136,
-            "text": "而进程 B 和进程 C 所需空间分别小于分区 2 和分区 3，分配后两个分区中多出来的部分进程用不上，就形成了内部碎片。",
-            "importance": 75,
-            "words": [
-              {
-                "start": 94,
-                "end": 96,
-                "text": "小于",
-                "information": 50
-              },
-              {
-                "start": 115,
-                "end": 126,
-                "text": "多出来的部分进程用不上",
-                "information": 75
-              },
-              {
-                "start": 131,
-                "end": 135,
-                "text": "内部碎片",
-                "information": 75
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "b50",
-        "text": "￼：操作系统从一个大的空闲内存池中按进程实际需求切分连续空间。随着进程动态地创建和销毁，已销毁进程释放出的内存区间零散分布在不同位置；当一个需求较大的新进程到来时，尽管所有空闲碎片的容量之和足够，但因为它们在物理上不连续，依然无法分配给新进程，除非将这些分散空间合并到一起。",
+        "text": "￼ ：假设系统预先将内存均匀切分为 4 个固定分区（Partition 1 至 Partition 4）。当进程 A 恰好与分区 1 一样大时，没有浪费；而进程 B 和进程 C 所需空间分别小于分区 2 和分区 3，分配后两个分区中多出来的部分进程用不上，就形成了内部碎片。",
         "ranges": [
           {
             "start": 1,
@@ -12583,71 +12511,143 @@ export const READING_EMPHASIS = {
         "sentences": [
           {
             "start": 0,
-            "end": 31,
-            "text": "￼：操作系统从一个大的空闲内存池中按进程实际需求切分连续空间。",
+            "end": 53,
+            "text": "￼ ：假设系统预先将内存均匀切分为 4 个固定分区（Partition 1 至 Partition 4）。",
             "importance": 50,
             "words": [
               {
-                "start": 17,
-                "end": 24,
+                "start": 7,
+                "end": 9,
+                "text": "预先",
+                "information": 75
+              },
+              {
+                "start": 21,
+                "end": 25,
+                "text": "固定分区",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 53,
+            "end": 77,
+            "text": "当进程 A 恰好与分区 1 一样大时，没有浪费；",
+            "importance": 25,
+            "words": [
+              {
+                "start": 72,
+                "end": 76,
+                "text": "没有浪费",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 77,
+            "end": 137,
+            "text": "而进程 B 和进程 C 所需空间分别小于分区 2 和分区 3，分配后两个分区中多出来的部分进程用不上，就形成了内部碎片。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 95,
+                "end": 97,
+                "text": "小于",
+                "information": 50
+              },
+              {
+                "start": 116,
+                "end": 127,
+                "text": "多出来的部分进程用不上",
+                "information": 75
+              },
+              {
+                "start": 132,
+                "end": 136,
+                "text": "内部碎片",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b50",
+        "text": "￼ ：操作系统从一个大的空闲内存池中按进程实际需求切分连续空间。随着进程动态地创建和销毁，已销毁进程释放出的内存区间零散分布在不同位置；当一个需求较大的新进程到来时，尽管所有空闲碎片的容量之和足够，但因为它们在物理上不连续，依然无法分配给新进程，除非将这些分散空间合并到一起。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 138
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 32,
+            "text": "￼ ：操作系统从一个大的空闲内存池中按进程实际需求切分连续空间。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 18,
+                "end": 25,
                 "text": "按进程实际需求",
                 "information": 75
               },
               {
-                "start": 24,
-                "end": 30,
+                "start": 25,
+                "end": 31,
                 "text": "切分连续空间",
                 "information": 50
               }
             ]
           },
           {
-            "start": 31,
-            "end": 67,
+            "start": 32,
+            "end": 68,
             "text": "随着进程动态地创建和销毁，已销毁进程释放出的内存区间零散分布在不同位置；",
             "importance": 50,
             "words": [
               {
-                "start": 38,
-                "end": 43,
+                "start": 39,
+                "end": 44,
                 "text": "创建和销毁",
                 "information": 50
               },
               {
-                "start": 57,
-                "end": 61,
+                "start": 58,
+                "end": 62,
                 "text": "零散分布",
                 "information": 50
               }
             ]
           },
           {
-            "start": 67,
-            "end": 137,
+            "start": 68,
+            "end": 138,
             "text": "当一个需求较大的新进程到来时，尽管所有空闲碎片的容量之和足够，但因为它们在物理上不连续，依然无法分配给新进程，除非将这些分散空间合并到一起。",
             "importance": 75,
             "words": [
               {
-                "start": 91,
-                "end": 97,
+                "start": 92,
+                "end": 98,
                 "text": "容量之和足够",
                 "information": 75
               },
               {
-                "start": 104,
-                "end": 110,
+                "start": 105,
+                "end": 111,
                 "text": "物理上不连续",
                 "information": 100
               },
               {
-                "start": 113,
-                "end": 117,
+                "start": 114,
+                "end": 118,
                 "text": "无法分配",
                 "information": 75
               },
               {
-                "start": 131,
-                "end": 133,
+                "start": 132,
+                "end": 134,
                 "text": "合并",
                 "information": 50
               }
@@ -12657,22 +12657,22 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b51",
-        "text": "￼：区分内部碎片与外部碎片有一个非常直观的规律——￼。因为预先切分时系统并不知道未来进程到底需要多大，切出来的块很难与需求严丝合缝；而按需切分虽然能贴合当前进程大小，但在动态创建与回收后必然留下不连续的空洞。",
+        "text": "￼：区分内部碎片与外部碎片有一个非常直观的规律—— ￼ 。因为预先切分时系统并不知道未来进程到底需要多大，切出来的块很难与需求严丝合缝；而按需切分虽然能贴合当前进程大小，但在动态创建与回收后必然留下不连续的空洞。",
         "ranges": [
           {
             "start": 1,
-            "end": 25
+            "end": 26
           },
           {
-            "start": 26,
-            "end": 104
+            "start": 27,
+            "end": 106
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 27,
-            "text": "￼：区分内部碎片与外部碎片有一个非常直观的规律——￼。",
+            "end": 29,
+            "text": "￼：区分内部碎片与外部碎片有一个非常直观的规律—— ￼ 。",
             "importance": 100,
             "words": [
               {
@@ -12684,46 +12684,46 @@ export const READING_EMPHASIS = {
             ]
           },
           {
-            "start": 27,
-            "end": 66,
+            "start": 29,
+            "end": 68,
             "text": "因为预先切分时系统并不知道未来进程到底需要多大，切出来的块很难与需求严丝合缝；",
             "importance": 75,
             "words": [
               {
-                "start": 29,
-                "end": 33,
+                "start": 31,
+                "end": 35,
                 "text": "预先切分",
                 "information": 75
               },
               {
-                "start": 36,
-                "end": 50,
+                "start": 38,
+                "end": 52,
                 "text": "并不知道未来进程到底需要多大",
                 "information": 75
               }
             ]
           },
           {
-            "start": 66,
-            "end": 104,
+            "start": 68,
+            "end": 106,
             "text": "而按需切分虽然能贴合当前进程大小，但在动态创建与回收后必然留下不连续的空洞。",
             "importance": 75,
             "words": [
               {
-                "start": 67,
-                "end": 71,
+                "start": 69,
+                "end": 73,
                 "text": "按需切分",
                 "information": 75
               },
               {
-                "start": 85,
-                "end": 92,
+                "start": 87,
+                "end": 94,
                 "text": "动态创建与回收",
                 "information": 50
               },
               {
-                "start": 97,
-                "end": 103,
+                "start": 99,
+                "end": 105,
                 "text": "不连续的空洞",
                 "information": 75
               }
@@ -12969,22 +12969,22 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b59",
-        "text": "将块切得更细（如更小的页面）、采用最佳匹配或￼（Buddy System，按 2 的幂次切分以更贴合需求）",
+        "text": "将块切得更细（如更小的页面）、采用最佳匹配或 ￼ （Buddy System，按 2 的幂次切分以更贴合需求）",
         "ranges": [
           {
             "start": 0,
-            "end": 22
+            "end": 23
           },
           {
-            "start": 23,
-            "end": 53
+            "start": 24,
+            "end": 55
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 53,
-            "text": "将块切得更细（如更小的页面）、采用最佳匹配或￼（Buddy System，按 2 的幂次切分以更贴合需求）",
+            "end": 55,
+            "text": "将块切得更细（如更小的页面）、采用最佳匹配或 ￼ （Buddy System，按 2 的幂次切分以更贴合需求）",
             "importance": 75,
             "words": [
               {
@@ -13000,14 +13000,14 @@ export const READING_EMPHASIS = {
                 "information": 50
               },
               {
-                "start": 24,
-                "end": 36,
+                "start": 26,
+                "end": 38,
                 "text": "Buddy System",
                 "information": 75
               },
               {
-                "start": 37,
-                "end": 46,
+                "start": 39,
+                "end": 48,
                 "text": "按 2 的幂次切分",
                 "information": 75
               }
@@ -13017,45 +13017,45 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b60",
-        "text": "￼（Compaction，定期搬运进程空间使空闲区连续，但开销大）、￼（Paging）",
+        "text": "￼ （Compaction，定期搬运进程空间使空闲区连续，但开销大）、 ￼ （Paging）",
         "ranges": [
           {
             "start": 1,
-            "end": 34
+            "end": 36
           },
           {
-            "start": 35,
-            "end": 43
+            "start": 37,
+            "end": 46
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 43,
-            "text": "￼（Compaction，定期搬运进程空间使空闲区连续，但开销大）、￼（Paging）",
+            "end": 46,
+            "text": "￼ （Compaction，定期搬运进程空间使空闲区连续，但开销大）、 ￼ （Paging）",
             "importance": 75,
             "words": [
               {
-                "start": 2,
-                "end": 12,
+                "start": 3,
+                "end": 13,
                 "text": "Compaction",
                 "information": 75
               },
               {
-                "start": 21,
-                "end": 27,
+                "start": 22,
+                "end": 28,
                 "text": "使空闲区连续",
                 "information": 75
               },
               {
-                "start": 29,
-                "end": 32,
+                "start": 30,
+                "end": 33,
                 "text": "开销大",
                 "information": 50
               },
               {
-                "start": 36,
-                "end": 42,
+                "start": 39,
+                "end": 45,
                 "text": "Paging",
                 "information": 75
               }
@@ -13207,37 +13207,37 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b63",
-        "text": "现代操作系统内存管理主要围绕￼（Paging）和￼（Segmentation）两种机制展开。",
+        "text": "现代操作系统内存管理主要围绕 ￼ （Paging）和 ￼ （Segmentation）两种机制展开。",
         "ranges": [
           {
             "start": 0,
-            "end": 14
+            "end": 15
           },
           {
-            "start": 15,
-            "end": 24
+            "start": 16,
+            "end": 27
           },
           {
-            "start": 25,
-            "end": 46
+            "start": 28,
+            "end": 50
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 46,
-            "text": "现代操作系统内存管理主要围绕￼（Paging）和￼（Segmentation）两种机制展开。",
+            "end": 50,
+            "text": "现代操作系统内存管理主要围绕 ￼ （Paging）和 ￼ （Segmentation）两种机制展开。",
             "importance": 50,
             "words": [
               {
-                "start": 16,
-                "end": 22,
+                "start": 18,
+                "end": 24,
                 "text": "Paging",
                 "information": 75
               },
               {
-                "start": 26,
-                "end": 38,
+                "start": 30,
+                "end": 42,
                 "text": "Segmentation",
                 "information": 75
               }
@@ -13247,131 +13247,131 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b64",
-        "text": "￼将进程的逻辑地址空间划分为大小相等的￼（Page），同时将物理内存划分为同样大小的￼（Page Frame）。通过￼（Page Table）建立映射，将进程逻辑上连续的页映射到物理上可以不连续的页框中。地址转换时，系统将给定的逻辑地址拆分为￼和￼两部分，用页号查询页表得到对应的物理页框号，再与页内偏移量组装，即得到最终的物理地址。",
+        "text": "￼ 将进程的逻辑地址空间划分为大小相等的 ￼ （Page），同时将物理内存划分为同样大小的 ￼ （Page Frame）。通过 ￼ （Page Table）建立映射，将进程逻辑上连续的页映射到物理上可以不连续的页框中。地址转换时，系统将给定的逻辑地址拆分为 ￼ 和 ￼ 两部分，用页号查询页表得到对应的物理页框号，再与页内偏移量组装，即得到最终的物理地址。",
         "ranges": [
           {
             "start": 1,
-            "end": 19
+            "end": 21
           },
           {
-            "start": 20,
-            "end": 42
+            "start": 22,
+            "end": 46
           },
           {
-            "start": 43,
-            "end": 58
+            "start": 47,
+            "end": 64
           },
           {
-            "start": 59,
-            "end": 121
+            "start": 65,
+            "end": 129
           },
           {
-            "start": 122,
-            "end": 123
+            "start": 130,
+            "end": 133
           },
           {
-            "start": 124,
-            "end": 167
+            "start": 134,
+            "end": 178
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 56,
-            "text": "￼将进程的逻辑地址空间划分为大小相等的￼（Page），同时将物理内存划分为同样大小的￼（Page Frame）。",
+            "end": 61,
+            "text": "￼ 将进程的逻辑地址空间划分为大小相等的 ￼ （Page），同时将物理内存划分为同样大小的 ￼ （Page Frame）。",
             "importance": 75,
             "words": [
               {
-                "start": 5,
-                "end": 11,
+                "start": 6,
+                "end": 12,
                 "text": "逻辑地址空间",
                 "information": 75
               },
               {
-                "start": 14,
-                "end": 18,
+                "start": 15,
+                "end": 19,
                 "text": "大小相等",
                 "information": 75
               },
               {
-                "start": 21,
-                "end": 25,
+                "start": 24,
+                "end": 28,
                 "text": "Page",
                 "information": 75
               },
               {
-                "start": 30,
-                "end": 34,
+                "start": 33,
+                "end": 37,
                 "text": "物理内存",
                 "information": 50
               },
               {
-                "start": 44,
-                "end": 54,
+                "start": 49,
+                "end": 59,
                 "text": "Page Frame",
                 "information": 75
               }
             ]
           },
           {
-            "start": 56,
-            "end": 102,
-            "text": "通过￼（Page Table）建立映射，将进程逻辑上连续的页映射到物理上可以不连续的页框中。",
+            "start": 61,
+            "end": 109,
+            "text": "通过 ￼ （Page Table）建立映射，将进程逻辑上连续的页映射到物理上可以不连续的页框中。",
             "importance": 75,
             "words": [
               {
-                "start": 60,
-                "end": 70,
+                "start": 67,
+                "end": 77,
                 "text": "Page Table",
                 "information": 75
               },
               {
-                "start": 79,
-                "end": 84,
+                "start": 86,
+                "end": 91,
                 "text": "逻辑上连续",
                 "information": 75
               },
               {
-                "start": 89,
-                "end": 97,
+                "start": 96,
+                "end": 104,
                 "text": "物理上可以不连续",
                 "information": 100
               }
             ]
           },
           {
-            "start": 102,
-            "end": 167,
-            "text": "地址转换时，系统将给定的逻辑地址拆分为￼和￼两部分，用页号查询页表得到对应的物理页框号，再与页内偏移量组装，即得到最终的物理地址。",
+            "start": 109,
+            "end": 178,
+            "text": "地址转换时，系统将给定的逻辑地址拆分为 ￼ 和 ￼ 两部分，用页号查询页表得到对应的物理页框号，再与页内偏移量组装，即得到最终的物理地址。",
             "importance": 75,
             "words": [
               {
-                "start": 102,
-                "end": 106,
+                "start": 109,
+                "end": 113,
                 "text": "地址转换",
                 "information": 75
               },
               {
-                "start": 131,
-                "end": 135,
+                "start": 142,
+                "end": 146,
                 "text": "查询页表",
                 "information": 50
               },
               {
-                "start": 140,
-                "end": 145,
+                "start": 151,
+                "end": 156,
                 "text": "物理页框号",
                 "information": 75
               },
               {
-                "start": 148,
-                "end": 153,
+                "start": 159,
+                "end": 164,
                 "text": "页内偏移量",
                 "information": 75
               },
               {
-                "start": 162,
-                "end": 166,
+                "start": 173,
+                "end": 177,
                 "text": "物理地址",
                 "information": 75
               }
@@ -13407,29 +13407,29 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b66",
-        "text": "￼：解耦了逻辑地址空间与物理内存的连续性要求；",
+        "text": "￼ ：解耦了逻辑地址空间与物理内存的连续性要求；",
         "ranges": [
           {
             "start": 1,
-            "end": 23
+            "end": 24
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 23,
-            "text": "￼：解耦了逻辑地址空间与物理内存的连续性要求；",
+            "end": 24,
+            "text": "￼ ：解耦了逻辑地址空间与物理内存的连续性要求；",
             "importance": 75,
             "words": [
               {
-                "start": 2,
-                "end": 4,
+                "start": 3,
+                "end": 5,
                 "text": "解耦",
                 "information": 75
               },
               {
-                "start": 17,
-                "end": 22,
+                "start": 18,
+                "end": 23,
                 "text": "连续性要求",
                 "information": 75
               }
@@ -13439,41 +13439,41 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b67",
-        "text": "￼：由于所有页和页框大小相等、地位平等，内存分配算法简单，且在相等大小的页与页框之间进行换入换出（Swapping）非常方便；",
+        "text": "￼ ：由于所有页和页框大小相等、地位平等，内存分配算法简单，且在相等大小的页与页框之间进行换入换出（Swapping）非常方便；",
         "ranges": [
           {
             "start": 1,
-            "end": 63
+            "end": 64
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 63,
-            "text": "￼：由于所有页和页框大小相等、地位平等，内存分配算法简单，且在相等大小的页与页框之间进行换入换出（Swapping）非常方便；",
+            "end": 64,
+            "text": "￼ ：由于所有页和页框大小相等、地位平等，内存分配算法简单，且在相等大小的页与页框之间进行换入换出（Swapping）非常方便；",
             "importance": 75,
             "words": [
               {
-                "start": 10,
-                "end": 14,
+                "start": 11,
+                "end": 15,
                 "text": "大小相等",
                 "information": 50
               },
               {
-                "start": 22,
-                "end": 28,
+                "start": 23,
+                "end": 29,
                 "text": "分配算法简单",
                 "information": 75
               },
               {
-                "start": 49,
-                "end": 57,
+                "start": 50,
+                "end": 58,
                 "text": "Swapping",
                 "information": 75
               },
               {
-                "start": 58,
-                "end": 62,
+                "start": 59,
+                "end": 63,
                 "text": "非常方便",
                 "information": 50
               }
@@ -13483,35 +13483,35 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b68",
-        "text": "￼：任何空闲页框都可以分配给任意进程使用，不存在外部碎片（但仍存在页内未用完的内部碎片）。",
+        "text": "￼ ：任何空闲页框都可以分配给任意进程使用，不存在外部碎片（但仍存在页内未用完的内部碎片）。",
         "ranges": [
           {
             "start": 1,
-            "end": 45
+            "end": 46
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 45,
-            "text": "￼：任何空闲页框都可以分配给任意进程使用，不存在外部碎片（但仍存在页内未用完的内部碎片）。",
+            "end": 46,
+            "text": "￼ ：任何空闲页框都可以分配给任意进程使用，不存在外部碎片（但仍存在页内未用完的内部碎片）。",
             "importance": 100,
             "words": [
               {
-                "start": 21,
-                "end": 28,
+                "start": 22,
+                "end": 29,
                 "text": "不存在外部碎片",
                 "information": 100
               },
               {
-                "start": 30,
-                "end": 33,
+                "start": 31,
+                "end": 34,
                 "text": "仍存在",
                 "information": 75
               },
               {
-                "start": 39,
-                "end": 43,
+                "start": 40,
+                "end": 44,
                 "text": "内部碎片",
                 "information": 75
               }
@@ -13521,71 +13521,71 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b69",
-        "text": "￼则是按照程序的逻辑语义进行可变大小的切分，例如将程序划分为代码段、数据段等不同的段，通过￼（Segment Table）记录各段的基址与界限。段式管理的主要优势在于：",
+        "text": "￼ 则是按照程序的逻辑语义进行可变大小的切分，例如将程序划分为代码段、数据段等不同的段，通过 ￼ （Segment Table）记录各段的基址与界限。段式管理的主要优势在于：",
         "ranges": [
           {
             "start": 1,
-            "end": 45
+            "end": 47
           },
           {
-            "start": 46,
-            "end": 84
+            "start": 48,
+            "end": 87
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 72,
-            "text": "￼则是按照程序的逻辑语义进行可变大小的切分，例如将程序划分为代码段、数据段等不同的段，通过￼（Segment Table）记录各段的基址与界限。",
+            "end": 75,
+            "text": "￼ 则是按照程序的逻辑语义进行可变大小的切分，例如将程序划分为代码段、数据段等不同的段，通过 ￼ （Segment Table）记录各段的基址与界限。",
             "importance": 75,
             "words": [
               {
-                "start": 8,
-                "end": 12,
+                "start": 9,
+                "end": 13,
                 "text": "逻辑语义",
                 "information": 75
               },
               {
-                "start": 14,
-                "end": 18,
+                "start": 15,
+                "end": 19,
                 "text": "可变大小",
                 "information": 75
               },
               {
-                "start": 30,
-                "end": 33,
+                "start": 31,
+                "end": 34,
                 "text": "代码段",
                 "information": 50
               },
               {
-                "start": 34,
-                "end": 37,
+                "start": 35,
+                "end": 38,
                 "text": "数据段",
                 "information": 50
               },
               {
-                "start": 47,
-                "end": 60,
+                "start": 50,
+                "end": 63,
                 "text": "Segment Table",
                 "information": 75
               },
               {
-                "start": 66,
-                "end": 71,
+                "start": 69,
+                "end": 74,
                 "text": "基址与界限",
                 "information": 75
               }
             ]
           },
           {
-            "start": 72,
-            "end": 84,
+            "start": 75,
+            "end": 87,
             "text": "段式管理的主要优势在于：",
             "importance": 25,
             "words": [
               {
-                "start": 77,
-                "end": 81,
+                "start": 80,
+                "end": 84,
                 "text": "主要优势",
                 "information": 25
               }
@@ -13595,29 +13595,29 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b70",
-        "text": "￼：相比页式管理动辄上百万个页表项，一个进程的段数很少，段表体积小得多；",
+        "text": "￼ ：相比页式管理动辄上百万个页表项，一个进程的段数很少，段表体积小得多；",
         "ranges": [
           {
             "start": 1,
-            "end": 36
+            "end": 37
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 36,
-            "text": "￼：相比页式管理动辄上百万个页表项，一个进程的段数很少，段表体积小得多；",
+            "end": 37,
+            "text": "￼ ：相比页式管理动辄上百万个页表项，一个进程的段数很少，段表体积小得多；",
             "importance": 75,
             "words": [
               {
-                "start": 23,
-                "end": 27,
+                "start": 24,
+                "end": 28,
                 "text": "段数很少",
                 "information": 75
               },
               {
-                "start": 28,
-                "end": 35,
+                "start": 29,
+                "end": 36,
                 "text": "段表体积小得多",
                 "information": 75
               }
@@ -13627,35 +13627,35 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b71",
-        "text": "￼：段与程序的逻辑抽象天然契合，因此非常容易实现段内的保护与多进程共享；",
+        "text": "￼ ：段与程序的逻辑抽象天然契合，因此非常容易实现段内的保护与多进程共享；",
         "ranges": [
           {
             "start": 1,
-            "end": 36
+            "end": 37
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 36,
-            "text": "￼：段与程序的逻辑抽象天然契合，因此非常容易实现段内的保护与多进程共享；",
+            "end": 37,
+            "text": "￼ ：段与程序的逻辑抽象天然契合，因此非常容易实现段内的保护与多进程共享；",
             "importance": 75,
             "words": [
               {
-                "start": 7,
-                "end": 11,
+                "start": 8,
+                "end": 12,
                 "text": "逻辑抽象",
                 "information": 50
               },
               {
-                "start": 24,
-                "end": 29,
+                "start": 25,
+                "end": 30,
                 "text": "段内的保护",
                 "information": 75
               },
               {
-                "start": 30,
-                "end": 35,
+                "start": 31,
+                "end": 36,
                 "text": "多进程共享",
                 "information": 75
               }
@@ -13665,35 +13665,35 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b72",
-        "text": "￼：由于各段是按需分配实际大小的，不存在内部碎片（但存在外部碎片）。",
+        "text": "￼ ：由于各段是按需分配实际大小的，不存在内部碎片（但存在外部碎片）。",
         "ranges": [
           {
             "start": 1,
-            "end": 34
+            "end": 35
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 34,
-            "text": "￼：由于各段是按需分配实际大小的，不存在内部碎片（但存在外部碎片）。",
+            "end": 35,
+            "text": "￼ ：由于各段是按需分配实际大小的，不存在内部碎片（但存在外部碎片）。",
             "importance": 100,
             "words": [
               {
-                "start": 7,
-                "end": 11,
+                "start": 8,
+                "end": 12,
                 "text": "按需分配",
                 "information": 75
               },
               {
-                "start": 17,
-                "end": 24,
+                "start": 18,
+                "end": 25,
                 "text": "不存在内部碎片",
                 "information": 100
               },
               {
-                "start": 26,
-                "end": 32,
+                "start": 27,
+                "end": 33,
                 "text": "存在外部碎片",
                 "information": 75
               }
@@ -13839,7 +13839,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b76",
-        "text": "￼：假设系统采用 32 位虚拟地址空间，页面大小（Page Size）为 ￼，每个￼（Page Table Entry, PTE）占 ￼（包含页框号等信息）。求每个进程的页表大小。",
+        "text": "￼：假设系统采用 32 位虚拟地址空间，页面大小（Page Size）为 ￼，每个 ￼ （Page Table Entry, PTE）占 ￼（包含页框号等信息）。求每个进程的页表大小。",
         "ranges": [
           {
             "start": 1,
@@ -13847,22 +13847,22 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 38,
-            "end": 41
+            "end": 42
           },
           {
-            "start": 42,
-            "end": 67
+            "start": 43,
+            "end": 69
           },
           {
-            "start": 68,
-            "end": 90
+            "start": 70,
+            "end": 92
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 79,
-            "text": "￼：假设系统采用 32 位虚拟地址空间，页面大小（Page Size）为 ￼，每个￼（Page Table Entry, PTE）占 ￼（包含页框号等信息）。",
+            "end": 81,
+            "text": "￼：假设系统采用 32 位虚拟地址空间，页面大小（Page Size）为 ￼，每个 ￼ （Page Table Entry, PTE）占 ￼（包含页框号等信息）。",
             "importance": 50,
             "words": [
               {
@@ -13878,22 +13878,22 @@ export const READING_EMPHASIS = {
                 "information": 50
               },
               {
-                "start": 43,
-                "end": 64,
+                "start": 45,
+                "end": 66,
                 "text": "Page Table Entry, PTE",
                 "information": 50
               }
             ]
           },
           {
-            "start": 79,
-            "end": 90,
+            "start": 81,
+            "end": 92,
             "text": "求每个进程的页表大小。",
             "importance": 25,
             "words": [
               {
-                "start": 85,
-                "end": 89,
+                "start": 87,
+                "end": 91,
                 "text": "页表大小",
                 "information": 50
               }
@@ -14132,30 +14132,30 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b83",
-        "text": "为了同时兼顾段式管理的逻辑抽象与页式管理无外部碎片的优点，系统设计了￼（Segmented Paging）方案：先将进程按逻辑划分成若干￼，再在每个段的内部按固定大小划分为若干￼，最后将这些页放入物理内存的页框中。每个进程维护一张段表，而每个段拥有自己独立的一张页表。",
+        "text": "为了同时兼顾段式管理的逻辑抽象与页式管理无外部碎片的优点，系统设计了 ￼ （Segmented Paging）方案：先将进程按逻辑划分成若干 ￼ ，再在每个段的内部按固定大小划分为若干 ￼ ，最后将这些页放入物理内存的页框中。每个进程维护一张段表，而每个段拥有自己独立的一张页表。",
         "ranges": [
           {
             "start": 0,
-            "end": 34
+            "end": 35
           },
           {
-            "start": 35,
-            "end": 68
+            "start": 36,
+            "end": 71
           },
           {
-            "start": 69,
-            "end": 88
+            "start": 72,
+            "end": 93
           },
           {
-            "start": 89,
-            "end": 134
+            "start": 94,
+            "end": 140
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 107,
-            "text": "为了同时兼顾段式管理的逻辑抽象与页式管理无外部碎片的优点，系统设计了￼（Segmented Paging）方案：先将进程按逻辑划分成若干￼，再在每个段的内部按固定大小划分为若干￼，最后将这些页放入物理内存的页框中。",
+            "end": 113,
+            "text": "为了同时兼顾段式管理的逻辑抽象与页式管理无外部碎片的优点，系统设计了 ￼ （Segmented Paging）方案：先将进程按逻辑划分成若干 ￼ ，再在每个段的内部按固定大小划分为若干 ￼ ，最后将这些页放入物理内存的页框中。",
             "importance": 100,
             "words": [
               {
@@ -14171,40 +14171,40 @@ export const READING_EMPHASIS = {
                 "information": 75
               },
               {
-                "start": 36,
-                "end": 52,
+                "start": 38,
+                "end": 54,
                 "text": "Segmented Paging",
                 "information": 75
               },
               {
-                "start": 79,
-                "end": 83,
+                "start": 83,
+                "end": 87,
                 "text": "固定大小",
                 "information": 50
               },
               {
-                "start": 98,
-                "end": 105,
+                "start": 104,
+                "end": 111,
                 "text": "物理内存的页框",
                 "information": 50
               }
             ]
           },
           {
-            "start": 107,
-            "end": 134,
+            "start": 113,
+            "end": 140,
             "text": "每个进程维护一张段表，而每个段拥有自己独立的一张页表。",
             "importance": 75,
             "words": [
               {
-                "start": 107,
-                "end": 117,
+                "start": 113,
+                "end": 123,
                 "text": "每个进程维护一张段表",
                 "information": 75
               },
               {
-                "start": 119,
-                "end": 133,
+                "start": 125,
+                "end": 139,
                 "text": "每个段拥有自己独立的一张页表",
                 "information": 100
               }
@@ -14214,22 +14214,22 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b84",
-        "text": "在段页式管理中，逻辑地址格式由三部分组成：￼。地址翻译过程需要多级查表：首先根据段号查询进程的段表，定位到该段对应的页表；接着根据页号查询该段的页表，获得对应的物理页框号；最后将页框号与页内偏移量组装成物理地址，去访问物理内存。",
+        "text": "在段页式管理中，逻辑地址格式由三部分组成： ￼ 。地址翻译过程需要多级查表：首先根据段号查询进程的段表，定位到该段对应的页表；接着根据页号查询该段的页表，获得对应的物理页框号；最后将页框号与页内偏移量组装成物理地址，去访问物理内存。",
         "ranges": [
           {
             "start": 0,
-            "end": 21
+            "end": 22
           },
           {
-            "start": 22,
-            "end": 114
+            "start": 23,
+            "end": 116
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 23,
-            "text": "在段页式管理中，逻辑地址格式由三部分组成：￼。",
+            "end": 25,
+            "text": "在段页式管理中，逻辑地址格式由三部分组成： ￼ 。",
             "importance": 75,
             "words": [
               {
@@ -14247,66 +14247,66 @@ export const READING_EMPHASIS = {
             ]
           },
           {
-            "start": 23,
-            "end": 61,
+            "start": 25,
+            "end": 63,
             "text": "地址翻译过程需要多级查表：首先根据段号查询进程的段表，定位到该段对应的页表；",
             "importance": 75,
             "words": [
               {
-                "start": 31,
-                "end": 35,
+                "start": 33,
+                "end": 37,
                 "text": "多级查表",
                 "information": 75
               },
               {
-                "start": 42,
-                "end": 49,
+                "start": 44,
+                "end": 51,
                 "text": "查询进程的段表",
                 "information": 50
               },
               {
-                "start": 50,
-                "end": 60,
+                "start": 52,
+                "end": 62,
                 "text": "定位到该段对应的页表",
                 "information": 75
               }
             ]
           },
           {
-            "start": 61,
-            "end": 86,
+            "start": 63,
+            "end": 88,
             "text": "接着根据页号查询该段的页表，获得对应的物理页框号；",
             "importance": 50,
             "words": [
               {
-                "start": 67,
-                "end": 74,
+                "start": 69,
+                "end": 76,
                 "text": "查询该段的页表",
                 "information": 50
               },
               {
-                "start": 80,
-                "end": 85,
+                "start": 82,
+                "end": 87,
                 "text": "物理页框号",
                 "information": 75
               }
             ]
           },
           {
-            "start": 86,
-            "end": 114,
+            "start": 88,
+            "end": 116,
             "text": "最后将页框号与页内偏移量组装成物理地址，去访问物理内存。",
             "importance": 50,
             "words": [
               {
-                "start": 93,
-                "end": 98,
+                "start": 95,
+                "end": 100,
                 "text": "页内偏移量",
                 "information": 75
               },
               {
-                "start": 98,
-                "end": 105,
+                "start": 100,
+                "end": 107,
                 "text": "组装成物理地址",
                 "information": 50
               }
@@ -14316,22 +14316,22 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b85",
-        "text": "段页式管理的主要优点是兼具段与页的长处，并且显著￼——因为每个段的页表大小受限于该段的实际大小，不再需要为整个巨大的虚拟地址空间分配空洞表项。但其缺点也很明显：既有段式的缺点也有页式的缺点（仍存在页面内部碎片），且地址翻译需要多次查表，增加了访存延迟。",
+        "text": "段页式管理的主要优点是兼具段与页的长处，并且显著 ￼ ——因为每个段的页表大小受限于该段的实际大小，不再需要为整个巨大的虚拟地址空间分配空洞表项。但其缺点也很明显：既有段式的缺点也有页式的缺点（仍存在页面内部碎片），且地址翻译需要多次查表，增加了访存延迟。",
         "ranges": [
           {
             "start": 0,
-            "end": 24
+            "end": 25
           },
           {
-            "start": 25,
-            "end": 126
+            "start": 26,
+            "end": 128
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 71,
-            "text": "段页式管理的主要优点是兼具段与页的长处，并且显著￼——因为每个段的页表大小受限于该段的实际大小，不再需要为整个巨大的虚拟地址空间分配空洞表项。",
+            "end": 73,
+            "text": "段页式管理的主要优点是兼具段与页的长处，并且显著 ￼ ——因为每个段的页表大小受限于该段的实际大小，不再需要为整个巨大的虚拟地址空间分配空洞表项。",
             "importance": 100,
             "words": [
               {
@@ -14341,52 +14341,52 @@ export const READING_EMPHASIS = {
                 "information": 75
               },
               {
-                "start": 37,
-                "end": 47,
+                "start": 39,
+                "end": 49,
                 "text": "受限于该段的实际大小",
                 "information": 75
               },
               {
-                "start": 48,
-                "end": 52,
+                "start": 50,
+                "end": 54,
                 "text": "不再需要",
                 "information": 75
               },
               {
-                "start": 64,
-                "end": 70,
+                "start": 66,
+                "end": 72,
                 "text": "分配空洞表项",
                 "information": 75
               }
             ]
           },
           {
-            "start": 71,
-            "end": 126,
+            "start": 73,
+            "end": 128,
             "text": "但其缺点也很明显：既有段式的缺点也有页式的缺点（仍存在页面内部碎片），且地址翻译需要多次查表，增加了访存延迟。",
             "importance": 75,
             "words": [
               {
-                "start": 73,
-                "end": 75,
+                "start": 75,
+                "end": 77,
                 "text": "缺点",
                 "information": 75
               },
               {
-                "start": 98,
-                "end": 104,
+                "start": 100,
+                "end": 106,
                 "text": "页面内部碎片",
                 "information": 75
               },
               {
-                "start": 113,
-                "end": 117,
+                "start": 115,
+                "end": 119,
                 "text": "多次查表",
                 "information": 100
               },
               {
-                "start": 118,
-                "end": 125,
+                "start": 120,
+                "end": 127,
                 "text": "增加了访存延迟",
                 "information": 75
               }
@@ -14396,26 +14396,26 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b86",
-        "text": "￼：关于“段页式管理是否存在外部碎片”这一细节，教材《操作系统导论》（OSTEP）曾指出：虽然进程自身的页面都以等大页框管理而没有外部碎片，但￼。不过，在常规做题与考试中，我们通常忽略控制结构（页表）本身的这一影响，￼；但大家需要理解教材这样说的底层原因。",
+        "text": "￼：关于“段页式管理是否存在外部碎片”这一细节，教材《操作系统导论》（OSTEP）曾指出：虽然进程自身的页面都以等大页框管理而没有外部碎片，但 ￼ 。不过，在常规做题与考试中，我们通常忽略控制结构（页表）本身的这一影响， ￼ ；但大家需要理解教材这样说的底层原因。",
         "ranges": [
           {
             "start": 1,
-            "end": 71
+            "end": 72
           },
           {
-            "start": 72,
-            "end": 108
+            "start": 73,
+            "end": 111
           },
           {
-            "start": 109,
-            "end": 128
+            "start": 112,
+            "end": 132
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 73,
-            "text": "￼：关于“段页式管理是否存在外部碎片”这一细节，教材《操作系统导论》（OSTEP）曾指出：虽然进程自身的页面都以等大页框管理而没有外部碎片，但￼。",
+            "end": 75,
+            "text": "￼：关于“段页式管理是否存在外部碎片”这一细节，教材《操作系统导论》（OSTEP）曾指出：虽然进程自身的页面都以等大页框管理而没有外部碎片，但 ￼ 。",
             "importance": 50,
             "words": [
               {
@@ -14433,28 +14433,28 @@ export const READING_EMPHASIS = {
             ]
           },
           {
-            "start": 73,
-            "end": 110,
-            "text": "不过，在常规做题与考试中，我们通常忽略控制结构（页表）本身的这一影响，￼；",
+            "start": 75,
+            "end": 114,
+            "text": "不过，在常规做题与考试中，我们通常忽略控制结构（页表）本身的这一影响， ￼ ；",
             "importance": 100,
             "words": [
               {
-                "start": 90,
-                "end": 96,
+                "start": 92,
+                "end": 98,
                 "text": "忽略控制结构",
                 "information": 50
               }
             ]
           },
           {
-            "start": 110,
-            "end": 128,
+            "start": 114,
+            "end": 132,
             "text": "但大家需要理解教材这样说的底层原因。",
             "importance": 25,
             "words": [
               {
-                "start": 123,
-                "end": 127,
+                "start": 127,
+                "end": 131,
                 "text": "底层原因",
                 "information": 50
               }
@@ -15505,125 +15505,125 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b120",
-        "text": "￼：纯￼（User-Level Thread, ULT）由应用程序的线程库函数创建和管理，操作系统内核并不知道这些线程的存在，内核只能看到进程 ￼。因此系统实际上存在两个独立的调度器：操作系统内核调度器负责调度进程 ￼（看到进程 ￼ 的 Running / Ready / Blocked 三大状态）；进程内的线程库调度器负责调度 ￼ 和 ￼（看到线程在进程内部的状态）。两个调度器看到的状态彼此独立、没有直接关联。",
+        "text": "￼ ：纯 ￼ （User-Level Thread, ULT）由应用程序的线程库函数创建和管理，操作系统内核并不知道这些线程的存在，内核只能看到进程 ￼。因此系统实际上存在两个独立的调度器：操作系统内核调度器负责调度进程 ￼（看到进程 ￼ 的 Running / Ready / Blocked 三大状态）；进程内的线程库调度器负责调度 ￼ 和 ￼（看到线程在进程内部的状态）。两个调度器看到的状态彼此独立、没有直接关联。",
         "ranges": [
           {
             "start": 1,
-            "end": 3
+            "end": 5
           },
           {
-            "start": 4,
-            "end": 72
+            "start": 6,
+            "end": 75
           },
           {
-            "start": 73,
-            "end": 108
+            "start": 76,
+            "end": 111
           },
           {
-            "start": 109,
-            "end": 115
+            "start": 112,
+            "end": 118
           },
           {
-            "start": 116,
-            "end": 166
+            "start": 119,
+            "end": 169
           },
           {
-            "start": 167,
-            "end": 170
+            "start": 170,
+            "end": 173
           },
           {
-            "start": 171,
-            "end": 208
+            "start": 174,
+            "end": 211
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 74,
-            "text": "￼：纯￼（User-Level Thread, ULT）由应用程序的线程库函数创建和管理，操作系统内核并不知道这些线程的存在，内核只能看到进程 ￼。",
+            "end": 77,
+            "text": "￼ ：纯 ￼ （User-Level Thread, ULT）由应用程序的线程库函数创建和管理，操作系统内核并不知道这些线程的存在，内核只能看到进程 ￼。",
             "importance": 100,
             "words": [
               {
-                "start": 5,
-                "end": 27,
+                "start": 8,
+                "end": 30,
                 "text": "User-Level Thread, ULT",
                 "information": 75
               },
               {
-                "start": 34,
-                "end": 39,
+                "start": 37,
+                "end": 42,
                 "text": "线程库函数",
                 "information": 50
               },
               {
-                "start": 45,
-                "end": 55,
+                "start": 48,
+                "end": 58,
                 "text": "操作系统内核并不知道",
                 "information": 100
               },
               {
-                "start": 65,
-                "end": 71,
+                "start": 68,
+                "end": 74,
                 "text": "只能看到进程",
                 "information": 75
               }
             ]
           },
           {
-            "start": 74,
-            "end": 151,
+            "start": 77,
+            "end": 154,
             "text": "因此系统实际上存在两个独立的调度器：操作系统内核调度器负责调度进程 ￼（看到进程 ￼ 的 Running / Ready / Blocked 三大状态）；",
             "importance": 100,
             "words": [
               {
-                "start": 83,
-                "end": 91,
+                "start": 86,
+                "end": 94,
                 "text": "两个独立的调度器",
                 "information": 100
               },
               {
-                "start": 96,
-                "end": 101,
+                "start": 99,
+                "end": 104,
                 "text": "内核调度器",
                 "information": 75
               },
               {
-                "start": 145,
-                "end": 149,
+                "start": 148,
+                "end": 152,
                 "text": "三大状态",
                 "information": 50
               }
             ]
           },
           {
-            "start": 151,
-            "end": 186,
+            "start": 154,
+            "end": 189,
             "text": "进程内的线程库调度器负责调度 ￼ 和 ￼（看到线程在进程内部的状态）。",
             "importance": 75,
             "words": [
               {
-                "start": 155,
-                "end": 161,
+                "start": 158,
+                "end": 164,
                 "text": "线程库调度器",
                 "information": 75
               },
               {
-                "start": 177,
-                "end": 184,
+                "start": 180,
+                "end": 187,
                 "text": "进程内部的状态",
                 "information": 75
               }
             ]
           },
           {
-            "start": 186,
-            "end": 208,
+            "start": 189,
+            "end": 211,
             "text": "两个调度器看到的状态彼此独立、没有直接关联。",
             "importance": 100,
             "words": [
               {
-                "start": 196,
-                "end": 207,
+                "start": 199,
+                "end": 210,
                 "text": "彼此独立、没有直接关联",
                 "information": 100
               }
@@ -15633,14 +15633,10 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b121",
-        "text": "￼：\n\n￼\n￼\n￼\n￼\n\n",
+        "text": "￼ ：\n\n￼\n￼\n￼\n￼\n\n",
         "ranges": [
           {
             "start": 1,
-            "end": 2
-          },
-          {
-            "start": 2,
             "end": 3
           },
           {
@@ -15648,58 +15644,62 @@ export const READING_EMPHASIS = {
             "end": 4
           },
           {
-            "start": 5,
-            "end": 6
+            "start": 4,
+            "end": 5
           },
           {
-            "start": 7,
-            "end": 8
+            "start": 6,
+            "end": 7
           },
           {
-            "start": 9,
-            "end": 10
+            "start": 8,
+            "end": 9
           },
           {
-            "start": 11,
-            "end": 12
+            "start": 10,
+            "end": 11
           },
           {
             "start": 12,
             "end": 13
+          },
+          {
+            "start": 13,
+            "end": 14
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 4,
-            "text": "￼：\n\n",
+            "end": 5,
+            "text": "￼ ：\n\n",
             "importance": 0,
             "words": []
           },
           {
-            "start": 4,
-            "end": 6,
+            "start": 5,
+            "end": 7,
             "text": "￼\n",
             "importance": 0,
             "words": []
           },
           {
-            "start": 6,
-            "end": 8,
+            "start": 7,
+            "end": 9,
             "text": "￼\n",
             "importance": 0,
             "words": []
           },
           {
-            "start": 8,
-            "end": 10,
+            "start": 9,
+            "end": 11,
             "text": "￼\n",
             "importance": 0,
             "words": []
           },
           {
-            "start": 10,
-            "end": 13,
+            "start": 11,
+            "end": 14,
             "text": "￼\n\n",
             "importance": 0,
             "words": []
@@ -15708,43 +15708,43 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b122",
-        "text": "￼：同一进程内的两个纯用户级线程由单核进程内的线程库调度，同一时刻只能有一个线程处于 Running 状态，不可能 ￼ 和 ￼ 同时处于运行态。",
+        "text": "￼ ：同一进程内的两个纯用户级线程由单核进程内的线程库调度，同一时刻只能有一个线程处于 Running 状态，不可能 ￼ 和 ￼ 同时处于运行态。",
         "ranges": [
           {
             "start": 1,
-            "end": 58
+            "end": 59
           },
           {
-            "start": 59,
-            "end": 62
+            "start": 60,
+            "end": 63
           },
           {
-            "start": 63,
-            "end": 72
+            "start": 64,
+            "end": 73
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 72,
-            "text": "￼：同一进程内的两个纯用户级线程由单核进程内的线程库调度，同一时刻只能有一个线程处于 Running 状态，不可能 ￼ 和 ￼ 同时处于运行态。",
+            "end": 73,
+            "text": "￼ ：同一进程内的两个纯用户级线程由单核进程内的线程库调度，同一时刻只能有一个线程处于 Running 状态，不可能 ￼ 和 ￼ 同时处于运行态。",
             "importance": 75,
             "words": [
               {
-                "start": 29,
-                "end": 53,
+                "start": 30,
+                "end": 54,
                 "text": "同一时刻只能有一个线程处于 Running 状态",
                 "information": 100
               },
               {
-                "start": 54,
-                "end": 57,
+                "start": 55,
+                "end": 58,
                 "text": "不可能",
                 "information": 75
               },
               {
-                "start": 64,
-                "end": 71,
+                "start": 65,
+                "end": 72,
                 "text": "同时处于运行态",
                 "information": 75
               }
@@ -15754,85 +15754,85 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b123",
-        "text": "￼：假设进程内部的线程 ￼ 正处于 Running 状态（占据进程内主导权），它发起了一个阻塞式 I/O 操作，导致整个进程 ￼ 被操作系统内核置为 Blocked 状态（但线程库调度器尚未切换线程，￼ 在进程内部仍标记为 Running）；随后 I/O 完成，操作系统将进程 ￼ 从 Blocked 转为 Ready 状态等待 CPU 调度，此时进程 ￼ 处于 Ready 状态，而 ￼ 在进程内部依然处于 Running 状态。",
+        "text": "￼ ：假设进程内部的线程 ￼ 正处于 Running 状态（占据进程内主导权），它发起了一个阻塞式 I/O 操作，导致整个进程 ￼ 被操作系统内核置为 Blocked 状态（但线程库调度器尚未切换线程，￼ 在进程内部仍标记为 Running）；随后 I/O 完成，操作系统将进程 ￼ 从 Blocked 转为 Ready 状态等待 CPU 调度，此时进程 ￼ 处于 Ready 状态，而 ￼ 在进程内部依然处于 Running 状态。",
         "ranges": [
           {
             "start": 1,
-            "end": 12
+            "end": 13
           },
           {
-            "start": 13,
-            "end": 63
+            "start": 14,
+            "end": 64
           },
           {
-            "start": 64,
-            "end": 100
+            "start": 65,
+            "end": 101
           },
           {
-            "start": 101,
-            "end": 139
+            "start": 102,
+            "end": 140
           },
           {
-            "start": 140,
-            "end": 177
+            "start": 141,
+            "end": 178
           },
           {
-            "start": 178,
-            "end": 193
+            "start": 179,
+            "end": 194
           },
           {
-            "start": 194,
-            "end": 216
+            "start": 195,
+            "end": 217
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 121,
-            "text": "￼：假设进程内部的线程 ￼ 正处于 Running 状态（占据进程内主导权），它发起了一个阻塞式 I/O 操作，导致整个进程 ￼ 被操作系统内核置为 Blocked 状态（但线程库调度器尚未切换线程，￼ 在进程内部仍标记为 Running）；",
+            "end": 122,
+            "text": "￼ ：假设进程内部的线程 ￼ 正处于 Running 状态（占据进程内主导权），它发起了一个阻塞式 I/O 操作，导致整个进程 ￼ 被操作系统内核置为 Blocked 状态（但线程库调度器尚未切换线程，￼ 在进程内部仍标记为 Running）；",
             "importance": 75,
             "words": [
               {
-                "start": 45,
-                "end": 55,
+                "start": 46,
+                "end": 56,
                 "text": "阻塞式 I/O 操作",
                 "information": 75
               },
               {
-                "start": 70,
-                "end": 85,
+                "start": 71,
+                "end": 86,
                 "text": "内核置为 Blocked 状态",
                 "information": 75
               },
               {
-                "start": 93,
-                "end": 99,
+                "start": 94,
+                "end": 100,
                 "text": "尚未切换线程",
                 "information": 75
               },
               {
-                "start": 107,
-                "end": 119,
+                "start": 108,
+                "end": 120,
                 "text": "仍标记为 Running",
                 "information": 100
               }
             ]
           },
           {
-            "start": 121,
-            "end": 216,
+            "start": 122,
+            "end": 217,
             "text": "随后 I/O 完成，操作系统将进程 ￼ 从 Blocked 转为 Ready 状态等待 CPU 调度，此时进程 ￼ 处于 Ready 状态，而 ￼ 在进程内部依然处于 Running 状态。",
             "importance": 75,
             "words": [
               {
-                "start": 151,
-                "end": 162,
+                "start": 152,
+                "end": 163,
                 "text": "转为 Ready 状态",
                 "information": 75
               },
               {
-                "start": 200,
-                "end": 215,
+                "start": 201,
+                "end": 216,
                 "text": "依然处于 Running 状态",
                 "information": 100
               }
@@ -15842,41 +15842,41 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b124",
-        "text": "￼：同理，当进程 ￼ 处于 Blocked 状态时，进程内的线程 ￼ 或 ￼ 在线程库视角下仍然可以是 Running 状态。",
+        "text": "￼ ：同理，当进程 ￼ 处于 Blocked 状态时，进程内的线程 ￼ 或 ￼ 在线程库视角下仍然可以是 Running 状态。",
         "ranges": [
           {
             "start": 1,
-            "end": 9
+            "end": 10
           },
           {
-            "start": 10,
-            "end": 33
+            "start": 11,
+            "end": 34
           },
           {
-            "start": 34,
-            "end": 37
+            "start": 35,
+            "end": 38
           },
           {
-            "start": 38,
-            "end": 63
+            "start": 39,
+            "end": 64
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 63,
-            "text": "￼：同理，当进程 ￼ 处于 Blocked 状态时，进程内的线程 ￼ 或 ￼ 在线程库视角下仍然可以是 Running 状态。",
+            "end": 64,
+            "text": "￼ ：同理，当进程 ￼ 处于 Blocked 状态时，进程内的线程 ￼ 或 ￼ 在线程库视角下仍然可以是 Running 状态。",
             "importance": 50,
             "words": [
               {
-                "start": 14,
-                "end": 24,
+                "start": 15,
+                "end": 25,
                 "text": "Blocked 状态",
                 "information": 50
               },
               {
-                "start": 46,
-                "end": 62,
+                "start": 47,
+                "end": 63,
                 "text": "仍然可以是 Running 状态",
                 "information": 75
               }
@@ -15886,57 +15886,57 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b125",
-        "text": "￼：若 ￼ 因等待 ￼ 发送的进程内通信消息而阻塞，此时 ￼ 仍在正常运行，进程 ￼ 整体依然处于 Running 状态，并不需要阻塞。",
+        "text": "￼ ：若 ￼ 因等待 ￼ 发送的进程内通信消息而阻塞，此时 ￼ 仍在正常运行，进程 ￼ 整体依然处于 Running 状态，并不需要阻塞。",
         "ranges": [
           {
             "start": 1,
-            "end": 4
+            "end": 5
           },
           {
-            "start": 5,
-            "end": 10
+            "start": 6,
+            "end": 11
           },
           {
-            "start": 11,
-            "end": 29
+            "start": 12,
+            "end": 30
           },
           {
-            "start": 30,
-            "end": 41
+            "start": 31,
+            "end": 42
           },
           {
-            "start": 42,
-            "end": 68
+            "start": 43,
+            "end": 69
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 68,
-            "text": "￼：若 ￼ 因等待 ￼ 发送的进程内通信消息而阻塞，此时 ￼ 仍在正常运行，进程 ￼ 整体依然处于 Running 状态，并不需要阻塞。",
+            "end": 69,
+            "text": "￼ ：若 ￼ 因等待 ￼ 发送的进程内通信消息而阻塞，此时 ￼ 仍在正常运行，进程 ￼ 整体依然处于 Running 状态，并不需要阻塞。",
             "importance": 75,
             "words": [
               {
-                "start": 15,
-                "end": 22,
+                "start": 16,
+                "end": 23,
                 "text": "进程内通信消息",
                 "information": 50
               },
               {
-                "start": 31,
-                "end": 37,
+                "start": 32,
+                "end": 38,
                 "text": "仍在正常运行",
                 "information": 50
               },
               {
-                "start": 45,
-                "end": 60,
+                "start": 46,
+                "end": 61,
                 "text": "依然处于 Running 状态",
                 "information": 75
               },
               {
-                "start": 61,
-                "end": 67,
+                "start": 62,
+                "end": 68,
                 "text": "并不需要阻塞",
                 "information": 100
               }
@@ -15946,7 +15946,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b126",
-        "text": "￼：正确答案为 ￼。本题极具迷惑性，关键在于区分“内核级调度器看到的进程状态”与“用户线程库调度器看到的线程状态”互不耦合；同时需注意区分阻塞状态（Blocked state）与阻塞动作（blocking action）——若题干改为“当某个用户级线程执行一个阻塞式系统调用（blocking system call）时，该进程内所有线程都会被阻塞（即无法获得 CPU 继续推进）”，则该表述是正确的。",
+        "text": "￼：正确答案为 ￼ 。本题极具迷惑性，关键在于区分“内核级调度器看到的进程状态”与“用户线程库调度器看到的线程状态”互不耦合；同时需注意区分阻塞状态（Blocked state）与阻塞动作（blocking action）——若题干改为“当某个用户级线程执行一个阻塞式系统调用（blocking system call）时，该进程内所有线程都会被阻塞（即无法获得 CPU 继续推进）”，则该表述是正确的。",
         "ranges": [
           {
             "start": 1,
@@ -15954,14 +15954,14 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 9,
-            "end": 201
+            "end": 202
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 10,
-            "text": "￼：正确答案为 ￼。",
+            "end": 11,
+            "text": "￼：正确答案为 ￼ 。",
             "importance": 50,
             "words": [
               {
@@ -15973,58 +15973,58 @@ export const READING_EMPHASIS = {
             ]
           },
           {
-            "start": 10,
-            "end": 62,
+            "start": 11,
+            "end": 63,
             "text": "本题极具迷惑性，关键在于区分“内核级调度器看到的进程状态”与“用户线程库调度器看到的线程状态”互不耦合；",
             "importance": 100,
             "words": [
               {
-                "start": 25,
-                "end": 38,
+                "start": 26,
+                "end": 39,
                 "text": "内核级调度器看到的进程状态",
                 "information": 75
               },
               {
-                "start": 41,
-                "end": 56,
+                "start": 42,
+                "end": 57,
                 "text": "用户线程库调度器看到的线程状态",
                 "information": 75
               },
               {
-                "start": 57,
-                "end": 61,
+                "start": 58,
+                "end": 62,
                 "text": "互不耦合",
                 "information": 100
               }
             ]
           },
           {
-            "start": 62,
-            "end": 201,
+            "start": 63,
+            "end": 202,
             "text": "同时需注意区分阻塞状态（Blocked state）与阻塞动作（blocking action）——若题干改为“当某个用户级线程执行一个阻塞式系统调用（blocking system call）时，该进程内所有线程都会被阻塞（即无法获得 CPU 继续推进）”，则该表述是正确的。",
             "importance": 75,
             "words": [
               {
-                "start": 69,
-                "end": 73,
+                "start": 70,
+                "end": 74,
                 "text": "阻塞状态",
                 "information": 75
               },
               {
-                "start": 89,
-                "end": 93,
+                "start": 90,
+                "end": 94,
                 "text": "阻塞动作",
                 "information": 75
               },
               {
-                "start": 130,
-                "end": 137,
+                "start": 131,
+                "end": 138,
                 "text": "阻塞式系统调用",
                 "information": 75
               },
               {
-                "start": 165,
-                "end": 174,
+                "start": 166,
+                "end": 175,
                 "text": "所有线程都会被阻塞",
                 "information": 100
               }
@@ -16228,45 +16228,45 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b134",
-        "text": "￼（Static Priority-based）：低优先级进程可能长期被高优先级进程压制，存在￼（Starvation）问题。",
+        "text": "￼ （Static Priority-based）：低优先级进程可能长期被高优先级进程压制，存在 ￼ （Starvation）问题。",
         "ranges": [
           {
             "start": 1,
-            "end": 47
+            "end": 49
           },
           {
-            "start": 48,
-            "end": 63
+            "start": 50,
+            "end": 66
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 63,
-            "text": "￼（Static Priority-based）：低优先级进程可能长期被高优先级进程压制，存在￼（Starvation）问题。",
+            "end": 66,
+            "text": "￼ （Static Priority-based）：低优先级进程可能长期被高优先级进程压制，存在 ￼ （Starvation）问题。",
             "importance": 75,
             "words": [
               {
-                "start": 2,
-                "end": 23,
+                "start": 3,
+                "end": 24,
                 "text": "Static Priority-based",
                 "information": 75
               },
               {
-                "start": 33,
-                "end": 35,
+                "start": 34,
+                "end": 36,
                 "text": "长期",
                 "information": 50
               },
               {
-                "start": 42,
-                "end": 44,
+                "start": 43,
+                "end": 45,
                 "text": "压制",
                 "information": 50
               },
               {
-                "start": 49,
-                "end": 59,
+                "start": 52,
+                "end": 62,
                 "text": "Starvation",
                 "information": 75
               }
@@ -16276,41 +16276,41 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b135",
-        "text": "￼（Highest Response Ratio Next, HRRN）：属于非抢占式调度（当前进程运行完才选下一个），同时将等待时间计入优先级（响应比），进程等待时间越长优先级越高，因此不会产生饥饿。",
+        "text": "￼ （Highest Response Ratio Next, HRRN）：属于非抢占式调度（当前进程运行完才选下一个），同时将等待时间计入优先级（响应比），进程等待时间越长优先级越高，因此不会产生饥饿。",
         "ranges": [
           {
             "start": 1,
-            "end": 101
+            "end": 102
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 101,
-            "text": "￼（Highest Response Ratio Next, HRRN）：属于非抢占式调度（当前进程运行完才选下一个），同时将等待时间计入优先级（响应比），进程等待时间越长优先级越高，因此不会产生饥饿。",
+            "end": 102,
+            "text": "￼ （Highest Response Ratio Next, HRRN）：属于非抢占式调度（当前进程运行完才选下一个），同时将等待时间计入优先级（响应比），进程等待时间越长优先级越高，因此不会产生饥饿。",
             "importance": 100,
             "words": [
               {
-                "start": 2,
-                "end": 35,
+                "start": 3,
+                "end": 36,
                 "text": "Highest Response Ratio Next, HRRN",
                 "information": 75
               },
               {
-                "start": 39,
-                "end": 45,
+                "start": 40,
+                "end": 46,
                 "text": "非抢占式调度",
                 "information": 100
               },
               {
-                "start": 63,
-                "end": 72,
+                "start": 64,
+                "end": 73,
                 "text": "等待时间计入优先级",
                 "information": 100
               },
               {
-                "start": 94,
-                "end": 100,
+                "start": 95,
+                "end": 101,
                 "text": "不会产生饥饿",
                 "information": 100
               }
@@ -16320,45 +16320,45 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b136",
-        "text": "￼（Round Robin, RR）：虽然不会产生饥饿，但它会在时间片用完时强行中断当前进程，属于￼调度。",
+        "text": "￼ （Round Robin, RR）：虽然不会产生饥饿，但它会在时间片用完时强行中断当前进程，属于 ￼ 调度。",
         "ranges": [
           {
             "start": 1,
-            "end": 49
+            "end": 51
           },
           {
-            "start": 50,
-            "end": 53
+            "start": 52,
+            "end": 56
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 53,
-            "text": "￼（Round Robin, RR）：虽然不会产生饥饿，但它会在时间片用完时强行中断当前进程，属于￼调度。",
+            "end": 56,
+            "text": "￼ （Round Robin, RR）：虽然不会产生饥饿，但它会在时间片用完时强行中断当前进程，属于 ￼ 调度。",
             "importance": 75,
             "words": [
               {
-                "start": 2,
-                "end": 17,
+                "start": 3,
+                "end": 18,
                 "text": "Round Robin, RR",
                 "information": 75
               },
               {
-                "start": 21,
-                "end": 27,
+                "start": 22,
+                "end": 28,
                 "text": "不会产生饥饿",
                 "information": 75
               },
               {
-                "start": 32,
-                "end": 37,
+                "start": 33,
+                "end": 38,
                 "text": "时间片用完",
                 "information": 50
               },
               {
-                "start": 38,
-                "end": 42,
+                "start": 39,
+                "end": 43,
                 "text": "强行中断",
                 "information": 75
               }
@@ -16368,41 +16368,41 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b137",
-        "text": "￼（Shortest Job First, SJF）：虽然是非抢占式的，但若不断有更短的作业到来，长作业就会一直得不到执行，存在饥饿问题。",
+        "text": "￼ （Shortest Job First, SJF）：虽然是非抢占式的，但若不断有更短的作业到来，长作业就会一直得不到执行，存在饥饿问题。",
         "ranges": [
           {
             "start": 1,
-            "end": 69
+            "end": 70
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 69,
-            "text": "￼（Shortest Job First, SJF）：虽然是非抢占式的，但若不断有更短的作业到来，长作业就会一直得不到执行，存在饥饿问题。",
+            "end": 70,
+            "text": "￼ （Shortest Job First, SJF）：虽然是非抢占式的，但若不断有更短的作业到来，长作业就会一直得不到执行，存在饥饿问题。",
             "importance": 75,
             "words": [
               {
-                "start": 2,
-                "end": 25,
+                "start": 3,
+                "end": 26,
                 "text": "Shortest Job First, SJF",
                 "information": 75
               },
               {
-                "start": 30,
-                "end": 34,
+                "start": 31,
+                "end": 35,
                 "text": "非抢占式",
                 "information": 75
               },
               {
-                "start": 49,
-                "end": 52,
+                "start": 50,
+                "end": 53,
                 "text": "长作业",
                 "information": 50
               },
               {
-                "start": 62,
-                "end": 68,
+                "start": 63,
+                "end": 69,
                 "text": "存在饥饿问题",
                 "information": 75
               }
@@ -16412,65 +16412,65 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b138",
-        "text": "此外，老师拓展讨论了￼（Multi-Level Feedback Queue, MLFQ）是否满足“非抢占且无饥饿”：在 MLFQ 中，新进程进入最高优先级队列，时间片用完后逐级降入低优先级队列，高优先级队列优先执行，因此低优先级队列可能发生饥饿；但如果设计了定期将低优先级进程重新提升（优先级老化/提升）的机制，则可以避免饥饿（同时注意 MLFQ 本身涉及时间片与优先级抢占）。",
+        "text": "此外，老师拓展讨论了 ￼ （Multi-Level Feedback Queue, MLFQ）是否满足“非抢占且无饥饿”：在 MLFQ 中，新进程进入最高优先级队列，时间片用完后逐级降入低优先级队列，高优先级队列优先执行，因此低优先级队列可能发生饥饿；但如果设计了定期将低优先级进程重新提升（优先级老化/提升）的机制，则可以避免饥饿（同时注意 MLFQ 本身涉及时间片与优先级抢占）。",
         "ranges": [
           {
             "start": 0,
-            "end": 10
+            "end": 11
           },
           {
-            "start": 11,
-            "end": 190
+            "start": 12,
+            "end": 192
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 124,
-            "text": "此外，老师拓展讨论了￼（Multi-Level Feedback Queue, MLFQ）是否满足“非抢占且无饥饿”：在 MLFQ 中，新进程进入最高优先级队列，时间片用完后逐级降入低优先级队列，高优先级队列优先执行，因此低优先级队列可能发生饥饿；",
+            "end": 126,
+            "text": "此外，老师拓展讨论了 ￼ （Multi-Level Feedback Queue, MLFQ）是否满足“非抢占且无饥饿”：在 MLFQ 中，新进程进入最高优先级队列，时间片用完后逐级降入低优先级队列，高优先级队列优先执行，因此低优先级队列可能发生饥饿；",
             "importance": 75,
             "words": [
               {
-                "start": 12,
-                "end": 44,
+                "start": 14,
+                "end": 46,
                 "text": "Multi-Level Feedback Queue, MLFQ",
                 "information": 75
               },
               {
-                "start": 87,
-                "end": 97,
+                "start": 89,
+                "end": 99,
                 "text": "逐级降入低优先级队列",
                 "information": 50
               },
               {
-                "start": 111,
-                "end": 123,
+                "start": 113,
+                "end": 125,
                 "text": "低优先级队列可能发生饥饿",
                 "information": 75
               }
             ]
           },
           {
-            "start": 124,
-            "end": 190,
+            "start": 126,
+            "end": 192,
             "text": "但如果设计了定期将低优先级进程重新提升（优先级老化/提升）的机制，则可以避免饥饿（同时注意 MLFQ 本身涉及时间片与优先级抢占）。",
             "importance": 75,
             "words": [
               {
-                "start": 144,
-                "end": 152,
+                "start": 146,
+                "end": 154,
                 "text": "优先级老化/提升",
                 "information": 75
               },
               {
-                "start": 160,
-                "end": 164,
+                "start": 162,
+                "end": 166,
                 "text": "避免饥饿",
                 "information": 75
               },
               {
-                "start": 179,
-                "end": 188,
+                "start": 181,
+                "end": 190,
                 "text": "时间片与优先级抢占",
                 "information": 50
               }
@@ -16480,7 +16480,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b139",
-        "text": "￼：正确答案为 ￼。课程中虽未专门展开 HRRN，但掌握其“将等待时间计入优先级、非抢占”的核心逻辑即可快速判定；解题核心是准确把握各类调度算法在“是否抢占”和“是否饥饿”两个维度上的特征。",
+        "text": "￼：正确答案为 ￼ 。课程中虽未专门展开 HRRN，但掌握其“将等待时间计入优先级、非抢占”的核心逻辑即可快速判定；解题核心是准确把握各类调度算法在“是否抢占”和“是否饥饿”两个维度上的特征。",
         "ranges": [
           {
             "start": 1,
@@ -16488,14 +16488,14 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 9,
-            "end": 95
+            "end": 96
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 10,
-            "text": "￼：正确答案为 ￼。",
+            "end": 11,
+            "text": "￼：正确答案为 ￼ 。",
             "importance": 50,
             "words": [
               {
@@ -16507,40 +16507,40 @@ export const READING_EMPHASIS = {
             ]
           },
           {
-            "start": 10,
-            "end": 57,
+            "start": 11,
+            "end": 58,
             "text": "课程中虽未专门展开 HRRN，但掌握其“将等待时间计入优先级、非抢占”的核心逻辑即可快速判定；",
             "importance": 50,
             "words": [
               {
-                "start": 30,
-                "end": 40,
+                "start": 31,
+                "end": 41,
                 "text": "将等待时间计入优先级",
                 "information": 75
               },
               {
-                "start": 41,
-                "end": 44,
+                "start": 42,
+                "end": 45,
                 "text": "非抢占",
                 "information": 75
               }
             ]
           },
           {
-            "start": 57,
-            "end": 95,
+            "start": 58,
+            "end": 96,
             "text": "解题核心是准确把握各类调度算法在“是否抢占”和“是否饥饿”两个维度上的特征。",
             "importance": 75,
             "words": [
               {
-                "start": 74,
-                "end": 78,
+                "start": 75,
+                "end": 79,
                 "text": "是否抢占",
                 "information": 75
               },
               {
-                "start": 81,
-                "end": 85,
+                "start": 82,
+                "end": 86,
                 "text": "是否饥饿",
                 "information": 75
               }
@@ -16739,67 +16739,67 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b147",
-        "text": "￼：当外部 I/O 设备完成数据准备并发出中断时，会唤醒此前因等待该 I/O 而阻塞的进程使其进入就绪队列（Ready Queue）；根据调度策略，这可能触发调度器将当前正在运行的进程换下、放回就绪队列，转而调度刚就绪的进程（或高优先级进程）运行。",
+        "text": "￼ ：当外部 I/O 设备完成数据准备并发出中断时，会唤醒此前因等待该 I/O 而阻塞的进程使其进入就绪队列（Ready Queue）；根据调度策略，这可能触发调度器将当前正在运行的进程换下、放回就绪队列，转而调度刚就绪的进程（或高优先级进程）运行。",
         "ranges": [
           {
             "start": 1,
-            "end": 124
+            "end": 125
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 67,
-            "text": "￼：当外部 I/O 设备完成数据准备并发出中断时，会唤醒此前因等待该 I/O 而阻塞的进程使其进入就绪队列（Ready Queue）；",
+            "end": 68,
+            "text": "￼ ：当外部 I/O 设备完成数据准备并发出中断时，会唤醒此前因等待该 I/O 而阻塞的进程使其进入就绪队列（Ready Queue）；",
             "importance": 75,
             "words": [
               {
-                "start": 3,
-                "end": 12,
+                "start": 4,
+                "end": 13,
                 "text": "外部 I/O 设备",
                 "information": 50
               },
               {
-                "start": 19,
-                "end": 23,
+                "start": 20,
+                "end": 24,
                 "text": "发出中断",
                 "information": 75
               },
               {
-                "start": 26,
-                "end": 28,
+                "start": 27,
+                "end": 29,
                 "text": "唤醒",
                 "information": 75
               },
               {
-                "start": 47,
-                "end": 53,
+                "start": 48,
+                "end": 54,
                 "text": "进入就绪队列",
                 "information": 75
               }
             ]
           },
           {
-            "start": 67,
-            "end": 124,
+            "start": 68,
+            "end": 125,
             "text": "根据调度策略，这可能触发调度器将当前正在运行的进程换下、放回就绪队列，转而调度刚就绪的进程（或高优先级进程）运行。",
             "importance": 100,
             "words": [
               {
-                "start": 79,
-                "end": 82,
+                "start": 80,
+                "end": 83,
                 "text": "调度器",
                 "information": 50
               },
               {
-                "start": 83,
-                "end": 94,
+                "start": 84,
+                "end": 95,
                 "text": "当前正在运行的进程换下",
                 "information": 75
               },
               {
-                "start": 95,
-                "end": 101,
+                "start": 96,
+                "end": 102,
                 "text": "放回就绪队列",
                 "information": 100
               }
@@ -16809,59 +16809,59 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b148",
-        "text": "￼：在信号量上执行 ￼（若资源不足）、调用 ￼ 等待消息、以及访问不在主存中的页面（发生缺页中断需要从磁盘调页）均会导致当前进程因等待条件满足而进入￼（Blocked），而非回到就绪队列。",
+        "text": "￼ ：在信号量上执行 ￼（若资源不足）、调用 ￼ 等待消息、以及访问不在主存中的页面（发生缺页中断需要从磁盘调页）均会导致当前进程因等待条件满足而进入 ￼ （Blocked），而非回到就绪队列。",
         "ranges": [
           {
             "start": 1,
-            "end": 10
+            "end": 11
           },
           {
-            "start": 11,
-            "end": 22
+            "start": 12,
+            "end": 23
           },
           {
-            "start": 23,
-            "end": 74
+            "start": 24,
+            "end": 76
           },
           {
-            "start": 75,
-            "end": 94
+            "start": 77,
+            "end": 97
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 94,
-            "text": "￼：在信号量上执行 ￼（若资源不足）、调用 ￼ 等待消息、以及访问不在主存中的页面（发生缺页中断需要从磁盘调页）均会导致当前进程因等待条件满足而进入￼（Blocked），而非回到就绪队列。",
+            "end": 97,
+            "text": "￼ ：在信号量上执行 ￼（若资源不足）、调用 ￼ 等待消息、以及访问不在主存中的页面（发生缺页中断需要从磁盘调页）均会导致当前进程因等待条件满足而进入 ￼ （Blocked），而非回到就绪队列。",
             "importance": 75,
             "words": [
               {
-                "start": 3,
-                "end": 6,
+                "start": 4,
+                "end": 7,
                 "text": "信号量",
                 "information": 50
               },
               {
-                "start": 24,
-                "end": 28,
+                "start": 25,
+                "end": 29,
                 "text": "等待消息",
                 "information": 50
               },
               {
-                "start": 44,
-                "end": 48,
+                "start": 45,
+                "end": 49,
                 "text": "缺页中断",
                 "information": 75
               },
               {
-                "start": 72,
-                "end": 74,
+                "start": 73,
+                "end": 75,
                 "text": "进入",
                 "information": 50
               },
               {
-                "start": 85,
-                "end": 93,
+                "start": 88,
+                "end": 96,
                 "text": "而非回到就绪队列",
                 "information": 100
               }
@@ -16871,7 +16871,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b149",
-        "text": "￼：正确答案为 ￼。使用排除法也可迅速锁定答案。",
+        "text": "￼：正确答案为 ￼ 。使用排除法也可迅速锁定答案。",
         "ranges": [
           {
             "start": 1,
@@ -16879,14 +16879,14 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 9,
-            "end": 24
+            "end": 25
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 10,
-            "text": "￼：正确答案为 ￼。",
+            "end": 11,
+            "text": "￼：正确答案为 ￼ 。",
             "importance": 50,
             "words": [
               {
@@ -16898,14 +16898,14 @@ export const READING_EMPHASIS = {
             ]
           },
           {
-            "start": 10,
-            "end": 24,
+            "start": 11,
+            "end": 25,
             "text": "使用排除法也可迅速锁定答案。",
             "importance": 25,
             "words": [
               {
-                "start": 12,
-                "end": 15,
+                "start": 13,
+                "end": 16,
                 "text": "排除法",
                 "information": 25
               }
@@ -17234,7 +17234,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b156",
-        "text": "￼：正确答案为 ￼（i, iv）。",
+        "text": "￼：正确答案为 ￼ （i, iv）。",
         "ranges": [
           {
             "start": 1,
@@ -17242,14 +17242,14 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 9,
-            "end": 17
+            "end": 18
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 17,
-            "text": "￼：正确答案为 ￼（i, iv）。",
+            "end": 18,
+            "text": "￼：正确答案为 ￼ （i, iv）。",
             "importance": 50,
             "words": [
               {
@@ -17380,34 +17380,34 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b159",
-        "text": "￼：进程发起 I/O 请求自上而下的标准处理链条为：用户级命令首先通过￼（System Call）进入操作系统内核，由内核调用对应的￼（Device Driver），驱动程序再向硬件层面的￼（Device Controller）下发指令，最终由设备控制器驱动物理￼（Device）完成操作。",
+        "text": "￼：进程发起 I/O 请求自上而下的标准处理链条为：用户级命令首先通过 ￼ （System Call）进入操作系统内核，由内核调用对应的 ￼ （Device Driver），驱动程序再向硬件层面的 ￼ （Device Controller）下发指令，最终由设备控制器驱动物理 ￼ （Device）完成操作。",
         "ranges": [
           {
             "start": 1,
-            "end": 35
+            "end": 36
           },
           {
-            "start": 36,
-            "end": 66
+            "start": 37,
+            "end": 69
           },
           {
-            "start": 67,
-            "end": 94
+            "start": 70,
+            "end": 99
           },
           {
-            "start": 95,
-            "end": 131
+            "start": 100,
+            "end": 138
           },
           {
-            "start": 132,
-            "end": 145
+            "start": 139,
+            "end": 153
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 145,
-            "text": "￼：进程发起 I/O 请求自上而下的标准处理链条为：用户级命令首先通过￼（System Call）进入操作系统内核，由内核调用对应的￼（Device Driver），驱动程序再向硬件层面的￼（Device Controller）下发指令，最终由设备控制器驱动物理￼（Device）完成操作。",
+            "end": 153,
+            "text": "￼：进程发起 I/O 请求自上而下的标准处理链条为：用户级命令首先通过 ￼ （System Call）进入操作系统内核，由内核调用对应的 ￼ （Device Driver），驱动程序再向硬件层面的 ￼ （Device Controller）下发指令，最终由设备控制器驱动物理 ￼ （Device）完成操作。",
             "importance": 100,
             "words": [
               {
@@ -17417,26 +17417,26 @@ export const READING_EMPHASIS = {
                 "information": 50
               },
               {
-                "start": 37,
-                "end": 48,
+                "start": 39,
+                "end": 50,
                 "text": "System Call",
                 "information": 75
               },
               {
-                "start": 68,
-                "end": 81,
+                "start": 72,
+                "end": 85,
                 "text": "Device Driver",
                 "information": 75
               },
               {
-                "start": 96,
-                "end": 113,
+                "start": 102,
+                "end": 119,
                 "text": "Device Controller",
                 "information": 75
               },
               {
-                "start": 133,
-                "end": 139,
+                "start": 141,
+                "end": 147,
                 "text": "Device",
                 "information": 50
               }
@@ -17446,7 +17446,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b160",
-        "text": "￼：正确答案为 ￼。只要熟悉操作系统分层 I/O 软件栈的调用路径即可直接选出。",
+        "text": "￼：正确答案为 ￼ 。只要熟悉操作系统分层 I/O 软件栈的调用路径即可直接选出。",
         "ranges": [
           {
             "start": 1,
@@ -17454,14 +17454,14 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 9,
-            "end": 40
+            "end": 41
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 10,
-            "text": "￼：正确答案为 ￼。",
+            "end": 11,
+            "text": "￼：正确答案为 ￼ 。",
             "importance": 50,
             "words": [
               {
@@ -17473,14 +17473,14 @@ export const READING_EMPHASIS = {
             ]
           },
           {
-            "start": 10,
-            "end": 40,
+            "start": 11,
+            "end": 41,
             "text": "只要熟悉操作系统分层 I/O 软件栈的调用路径即可直接选出。",
             "importance": 50,
             "words": [
               {
-                "start": 18,
-                "end": 28,
+                "start": 19,
+                "end": 29,
                 "text": "分层 I/O 软件栈",
                 "information": 75
               }
@@ -17652,7 +17652,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b163",
-        "text": "￼：￼（Deadlock）发生的必要条件之一是形成循环等待。为了保证系统绝对不发生死锁，只需确保在最坏情况下（每个进程都先占有了部分资源、差最后一个资源才能运行结束），系统仍然有富余资源让至少一个进程拿满所需的 2 台磁带机；只要有一个进程能拿满 2 台并运行结束，它就会释放所有占用的磁带机，从而让其余进程依次完成。",
+        "text": "￼：￼ （Deadlock）发生的必要条件之一是形成循环等待。为了保证系统绝对不发生死锁，只需确保在最坏情况下（每个进程都先占有了部分资源、差最后一个资源才能运行结束），系统仍然有富余资源让至少一个进程拿满所需的 2 台磁带机；只要有一个进程能拿满 2 台并运行结束，它就会释放所有占用的磁带机，从而让其余进程依次完成。",
         "ranges": [
           {
             "start": 1,
@@ -17660,71 +17660,71 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 3,
-            "end": 159
+            "end": 160
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 30,
-            "text": "￼：￼（Deadlock）发生的必要条件之一是形成循环等待。",
+            "end": 31,
+            "text": "￼：￼ （Deadlock）发生的必要条件之一是形成循环等待。",
             "importance": 75,
             "words": [
               {
-                "start": 4,
-                "end": 12,
+                "start": 5,
+                "end": 13,
                 "text": "Deadlock",
                 "information": 75
               },
               {
-                "start": 25,
-                "end": 29,
+                "start": 26,
+                "end": 30,
                 "text": "循环等待",
                 "information": 75
               }
             ]
           },
           {
-            "start": 30,
-            "end": 113,
+            "start": 31,
+            "end": 114,
             "text": "为了保证系统绝对不发生死锁，只需确保在最坏情况下（每个进程都先占有了部分资源、差最后一个资源才能运行结束），系统仍然有富余资源让至少一个进程拿满所需的 2 台磁带机；",
             "importance": 100,
             "words": [
               {
-                "start": 49,
-                "end": 54,
+                "start": 50,
+                "end": 55,
                 "text": "最坏情况下",
                 "information": 75
               },
               {
-                "start": 88,
-                "end": 93,
+                "start": 89,
+                "end": 94,
                 "text": "有富余资源",
                 "information": 75
               },
               {
-                "start": 94,
-                "end": 102,
+                "start": 95,
+                "end": 103,
                 "text": "至少一个进程拿满",
                 "information": 100
               }
             ]
           },
           {
-            "start": 113,
-            "end": 159,
+            "start": 114,
+            "end": 160,
             "text": "只要有一个进程能拿满 2 台并运行结束，它就会释放所有占用的磁带机，从而让其余进程依次完成。",
             "importance": 75,
             "words": [
               {
-                "start": 136,
-                "end": 146,
+                "start": 137,
+                "end": 147,
                 "text": "释放所有占用的磁带机",
                 "information": 75
               },
               {
-                "start": 154,
-                "end": 158,
+                "start": 155,
+                "end": 159,
                 "text": "依次完成",
                 "information": 50
               }
@@ -17816,7 +17816,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b166",
-        "text": "￼：正确答案为 ￼（￼）。",
+        "text": "￼：正确答案为 ￼ （￼）。",
         "ranges": [
           {
             "start": 1,
@@ -17824,18 +17824,18 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 9,
-            "end": 10
+            "end": 11
           },
           {
-            "start": 11,
-            "end": 13
+            "start": 12,
+            "end": 14
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 13,
-            "text": "￼：正确答案为 ￼（￼）。",
+            "end": 14,
+            "text": "￼：正确答案为 ￼ （￼）。",
             "importance": 50,
             "words": [
               {
@@ -17998,15 +17998,15 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b169",
-        "text": "￼：结合第二章的碎片规律，固定分区（无论等长还是不等长）与纯页式管理均为“预先切分”方案，只产生内部碎片，无外部碎片；而￼（Pure Segmentation，这里的 Pure 强调纯分段而非段页式混合）是按需分配可变大小的连续空间，因此受外部碎片困扰。",
+        "text": "￼：结合第二章的碎片规律，固定分区（无论等长还是不等长）与纯页式管理均为“预先切分”方案，只产生内部碎片，无外部碎片；而 ￼ （Pure Segmentation，这里的 Pure 强调纯分段而非段页式混合）是按需分配可变大小的连续空间，因此受外部碎片困扰。",
         "ranges": [
           {
             "start": 1,
-            "end": 60
+            "end": 61
           },
           {
-            "start": 61,
-            "end": 127
+            "start": 62,
+            "end": 129
           }
         ],
         "sentences": [
@@ -18050,25 +18050,25 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 59,
-            "end": 127,
-            "text": "而￼（Pure Segmentation，这里的 Pure 强调纯分段而非段页式混合）是按需分配可变大小的连续空间，因此受外部碎片困扰。",
+            "end": 129,
+            "text": "而 ￼ （Pure Segmentation，这里的 Pure 强调纯分段而非段页式混合）是按需分配可变大小的连续空间，因此受外部碎片困扰。",
             "importance": 100,
             "words": [
               {
-                "start": 62,
-                "end": 79,
+                "start": 64,
+                "end": 81,
                 "text": "Pure Segmentation",
                 "information": 75
               },
               {
-                "start": 103,
-                "end": 116,
+                "start": 105,
+                "end": 118,
                 "text": "按需分配可变大小的连续空间",
                 "information": 75
               },
               {
-                "start": 119,
-                "end": 126,
+                "start": 121,
+                "end": 128,
                 "text": "受外部碎片困扰",
                 "information": 75
               }
@@ -18078,7 +18078,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b170",
-        "text": "￼：正确答案为 ￼。",
+        "text": "￼：正确答案为 ￼ 。",
         "ranges": [
           {
             "start": 1,
@@ -18086,14 +18086,14 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 9,
-            "end": 10
+            "end": 11
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 10,
-            "text": "￼：正确答案为 ￼。",
+            "end": 11,
+            "text": "￼：正确答案为 ￼ 。",
             "importance": 50,
             "words": [
               {
@@ -18254,7 +18254,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b173",
-        "text": "￼：￼（Inverted Page Table, IPT）是为了解决传统页表体积过大问题而设计的全局页表结构。其核心特征是：￼（与虚拟地址空间大小 ￼ 无关）。因此表项总数为：",
+        "text": "￼：￼ （Inverted Page Table, IPT）是为了解决传统页表体积过大问题而设计的全局页表结构。其核心特征是： ￼ （与虚拟地址空间大小 ￼ 无关）。因此表项总数为：",
         "ranges": [
           {
             "start": 1,
@@ -18262,73 +18262,73 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 3,
-            "end": 62
+            "end": 64
           },
           {
-            "start": 63,
-            "end": 74
+            "start": 65,
+            "end": 77
           },
           {
-            "start": 75,
-            "end": 88
+            "start": 78,
+            "end": 91
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 55,
-            "text": "￼：￼（Inverted Page Table, IPT）是为了解决传统页表体积过大问题而设计的全局页表结构。",
+            "end": 56,
+            "text": "￼：￼ （Inverted Page Table, IPT）是为了解决传统页表体积过大问题而设计的全局页表结构。",
             "importance": 75,
             "words": [
               {
-                "start": 4,
-                "end": 28,
+                "start": 5,
+                "end": 29,
                 "text": "Inverted Page Table, IPT",
                 "information": 75
               },
               {
-                "start": 32,
-                "end": 42,
+                "start": 33,
+                "end": 43,
                 "text": "解决传统页表体积过大",
                 "information": 75
               },
               {
-                "start": 48,
-                "end": 54,
+                "start": 49,
+                "end": 55,
                 "text": "全局页表结构",
                 "information": 75
               }
             ]
           },
           {
-            "start": 55,
-            "end": 80,
-            "text": "其核心特征是：￼（与虚拟地址空间大小 ￼ 无关）。",
+            "start": 56,
+            "end": 83,
+            "text": "其核心特征是： ￼ （与虚拟地址空间大小 ￼ 无关）。",
             "importance": 100,
             "words": [
               {
-                "start": 56,
-                "end": 60,
+                "start": 57,
+                "end": 61,
                 "text": "核心特征",
                 "information": 75
               },
               {
-                "start": 76,
-                "end": 78,
+                "start": 79,
+                "end": 81,
                 "text": "无关",
                 "information": 75
               }
             ]
           },
           {
-            "start": 80,
-            "end": 88,
+            "start": 83,
+            "end": 91,
             "text": "因此表项总数为：",
             "importance": 25,
             "words": [
               {
-                "start": 82,
-                "end": 86,
+                "start": 85,
+                "end": 89,
                 "text": "表项总数",
                 "information": 25
               }
@@ -18338,7 +18338,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b174",
-        "text": "￼：正确答案为 ￼（32K）。",
+        "text": "￼：正确答案为 ￼ （32K）。",
         "ranges": [
           {
             "start": 1,
@@ -18346,14 +18346,14 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 9,
-            "end": 15
+            "end": 16
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 15,
-            "text": "￼：正确答案为 ￼（32K）。",
+            "end": 16,
+            "text": "￼：正确答案为 ￼ （32K）。",
             "importance": 50,
             "words": [
               {
@@ -18522,26 +18522,26 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b177",
-        "text": "￼：对于传统机械硬盘，磁盘调度算法（如￼（Shortest Seek Time First, SSTF）、SCAN、C-SCAN 等）的核心优化目标都是减少磁头在磁道之间移动的距离，因为￼在磁盘 I/O 延迟中占比最大、影响最为显著。",
+        "text": "￼：对于传统机械硬盘，磁盘调度算法（如 ￼ （Shortest Seek Time First, SSTF）、SCAN、C-SCAN 等）的核心优化目标都是减少磁头在磁道之间移动的距离，因为 ￼ 在磁盘 I/O 延迟中占比最大、影响最为显著。",
         "ranges": [
           {
             "start": 1,
-            "end": 19
+            "end": 20
           },
           {
-            "start": 20,
-            "end": 93
+            "start": 21,
+            "end": 96
           },
           {
-            "start": 94,
-            "end": 117
+            "start": 97,
+            "end": 121
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 117,
-            "text": "￼：对于传统机械硬盘，磁盘调度算法（如￼（Shortest Seek Time First, SSTF）、SCAN、C-SCAN 等）的核心优化目标都是减少磁头在磁道之间移动的距离，因为￼在磁盘 I/O 延迟中占比最大、影响最为显著。",
+            "end": 121,
+            "text": "￼：对于传统机械硬盘，磁盘调度算法（如 ￼ （Shortest Seek Time First, SSTF）、SCAN、C-SCAN 等）的核心优化目标都是减少磁头在磁道之间移动的距离，因为 ￼ 在磁盘 I/O 延迟中占比最大、影响最为显著。",
             "importance": 100,
             "words": [
               {
@@ -18551,20 +18551,20 @@ export const READING_EMPHASIS = {
                 "information": 50
               },
               {
-                "start": 21,
-                "end": 51,
+                "start": 23,
+                "end": 53,
                 "text": "Shortest Seek Time First, SSTF",
                 "information": 50
               },
               {
-                "start": 76,
-                "end": 90,
+                "start": 78,
+                "end": 92,
                 "text": "减少磁头在磁道之间移动的距离",
                 "information": 75
               },
               {
-                "start": 105,
-                "end": 109,
+                "start": 109,
+                "end": 113,
                 "text": "占比最大",
                 "information": 75
               }
@@ -18574,7 +18574,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b178",
-        "text": "￼：正确答案为 ￼。",
+        "text": "￼：正确答案为 ￼ 。",
         "ranges": [
           {
             "start": 1,
@@ -18582,14 +18582,14 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 9,
-            "end": 10
+            "end": 11
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 10,
-            "text": "￼：正确答案为 ￼。",
+            "end": 11,
+            "text": "￼：正确答案为 ￼ 。",
             "importance": 50,
             "words": [
               {
@@ -18772,7 +18772,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b185",
-        "text": "￼：￼（Thrashing）是指系统内存严重不足，导致页面在物理内存和磁盘交换区之间频繁换入换出——刚被换出的页面马上又被访问、不得不重新换入，系统大量时间耗费在磁盘 I/O 上。",
+        "text": "￼：￼ （Thrashing）是指系统内存严重不足，导致页面在物理内存和磁盘交换区之间频繁换入换出——刚被换出的页面马上又被访问、不得不重新换入，系统大量时间耗费在磁盘 I/O 上。",
         "ranges": [
           {
             "start": 1,
@@ -18780,37 +18780,37 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 3,
-            "end": 90
+            "end": 91
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 90,
-            "text": "￼：￼（Thrashing）是指系统内存严重不足，导致页面在物理内存和磁盘交换区之间频繁换入换出——刚被换出的页面马上又被访问、不得不重新换入，系统大量时间耗费在磁盘 I/O 上。",
+            "end": 91,
+            "text": "￼：￼ （Thrashing）是指系统内存严重不足，导致页面在物理内存和磁盘交换区之间频繁换入换出——刚被换出的页面马上又被访问、不得不重新换入，系统大量时间耗费在磁盘 I/O 上。",
             "importance": 100,
             "words": [
               {
-                "start": 4,
-                "end": 13,
+                "start": 5,
+                "end": 14,
                 "text": "Thrashing",
                 "information": 75
               },
               {
-                "start": 16,
-                "end": 24,
+                "start": 17,
+                "end": 25,
                 "text": "系统内存严重不足",
                 "information": 100
               },
               {
-                "start": 42,
-                "end": 48,
+                "start": 43,
+                "end": 49,
                 "text": "频繁换入换出",
                 "information": 75
               },
               {
-                "start": 78,
-                "end": 89,
+                "start": 79,
+                "end": 90,
                 "text": "耗费在磁盘 I/O 上",
                 "information": 75
               }
@@ -18820,41 +18820,41 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b186",
-        "text": "￼：终止部分进程可以释放它们占用的物理内存帧，将更多内存分给剩余进程，使其工作集能够驻留内存，从而有效消除抖动。",
+        "text": "￼ ：终止部分进程可以释放它们占用的物理内存帧，将更多内存分给剩余进程，使其工作集能够驻留内存，从而有效消除抖动。",
         "ranges": [
           {
             "start": 1,
-            "end": 56
+            "end": 57
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 56,
-            "text": "￼：终止部分进程可以释放它们占用的物理内存帧，将更多内存分给剩余进程，使其工作集能够驻留内存，从而有效消除抖动。",
+            "end": 57,
+            "text": "￼ ：终止部分进程可以释放它们占用的物理内存帧，将更多内存分给剩余进程，使其工作集能够驻留内存，从而有效消除抖动。",
             "importance": 100,
             "words": [
               {
-                "start": 2,
-                "end": 8,
+                "start": 3,
+                "end": 9,
                 "text": "终止部分进程",
                 "information": 75
               },
               {
-                "start": 10,
-                "end": 22,
+                "start": 11,
+                "end": 23,
                 "text": "释放它们占用的物理内存帧",
                 "information": 75
               },
               {
-                "start": 37,
-                "end": 46,
+                "start": 38,
+                "end": 47,
                 "text": "工作集能够驻留内存",
                 "information": 75
               },
               {
-                "start": 51,
-                "end": 55,
+                "start": 52,
+                "end": 56,
                 "text": "消除抖动",
                 "information": 75
               }
@@ -18864,7 +18864,83 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b187",
-        "text": "￼：增大磁盘交换空间无法增加物理内存容量，频繁换入换出的 I/O 开销依然存在，对缓解抖动毫无帮助。",
+        "text": "￼ ：增大磁盘交换空间无法增加物理内存容量，频繁换入换出的 I/O 开销依然存在，对缓解抖动毫无帮助。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 51
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 51,
+            "text": "￼ ：增大磁盘交换空间无法增加物理内存容量，频繁换入换出的 I/O 开销依然存在，对缓解抖动毫无帮助。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 3,
+                "end": 11,
+                "text": "增大磁盘交换空间",
+                "information": 50
+              },
+              {
+                "start": 11,
+                "end": 21,
+                "text": "无法增加物理内存容量",
+                "information": 100
+              },
+              {
+                "start": 46,
+                "end": 50,
+                "text": "毫无帮助",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b188",
+        "text": "￼ ：提高用户进程优先级并不增加物理内存资源，无法解决内存紧缺的根源。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 35
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 35,
+            "text": "￼ ：提高用户进程优先级并不增加物理内存资源，无法解决内存紧缺的根源。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 3,
+                "end": 12,
+                "text": "提高用户进程优先级",
+                "information": 50
+              },
+              {
+                "start": 13,
+                "end": 22,
+                "text": "不增加物理内存资源",
+                "information": 100
+              },
+              {
+                "start": 23,
+                "end": 27,
+                "text": "无法解决",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b189",
+        "text": "￼ ：抖动的性能瓶颈在内存与磁盘之间的 I/O，而非 CPU 计算速度，更换高速 CPU 无法改善。",
         "ranges": [
           {
             "start": 1,
@@ -18875,100 +18951,24 @@ export const READING_EMPHASIS = {
           {
             "start": 0,
             "end": 50,
-            "text": "￼：增大磁盘交换空间无法增加物理内存容量，频繁换入换出的 I/O 开销依然存在，对缓解抖动毫无帮助。",
+            "text": "￼ ：抖动的性能瓶颈在内存与磁盘之间的 I/O，而非 CPU 计算速度，更换高速 CPU 无法改善。",
             "importance": 75,
             "words": [
               {
-                "start": 2,
-                "end": 10,
-                "text": "增大磁盘交换空间",
-                "information": 50
-              },
-              {
-                "start": 10,
-                "end": 20,
-                "text": "无法增加物理内存容量",
-                "information": 100
-              },
-              {
-                "start": 45,
-                "end": 49,
-                "text": "毫无帮助",
-                "information": 75
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "b188",
-        "text": "￼：提高用户进程优先级并不增加物理内存资源，无法解决内存紧缺的根源。",
-        "ranges": [
-          {
-            "start": 1,
-            "end": 34
-          }
-        ],
-        "sentences": [
-          {
-            "start": 0,
-            "end": 34,
-            "text": "￼：提高用户进程优先级并不增加物理内存资源，无法解决内存紧缺的根源。",
-            "importance": 75,
-            "words": [
-              {
-                "start": 2,
-                "end": 11,
-                "text": "提高用户进程优先级",
-                "information": 50
-              },
-              {
-                "start": 12,
-                "end": 21,
-                "text": "不增加物理内存资源",
-                "information": 100
-              },
-              {
-                "start": 22,
-                "end": 26,
-                "text": "无法解决",
-                "information": 75
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "b189",
-        "text": "￼：抖动的性能瓶颈在内存与磁盘之间的 I/O，而非 CPU 计算速度，更换高速 CPU 无法改善。",
-        "ranges": [
-          {
-            "start": 1,
-            "end": 49
-          }
-        ],
-        "sentences": [
-          {
-            "start": 0,
-            "end": 49,
-            "text": "￼：抖动的性能瓶颈在内存与磁盘之间的 I/O，而非 CPU 计算速度，更换高速 CPU 无法改善。",
-            "importance": 75,
-            "words": [
-              {
-                "start": 5,
-                "end": 22,
+                "start": 6,
+                "end": 23,
                 "text": "性能瓶颈在内存与磁盘之间的 I/O",
                 "information": 100
               },
               {
-                "start": 23,
-                "end": 34,
+                "start": 24,
+                "end": 35,
                 "text": "而非 CPU 计算速度",
                 "information": 75
               },
               {
-                "start": 44,
-                "end": 48,
+                "start": 45,
+                "end": 49,
                 "text": "无法改善",
                 "information": 75
               }
@@ -19188,7 +19188,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b196",
-        "text": "￼：正确答案为 ￼。",
+        "text": "￼：正确答案为 ￼ 。",
         "ranges": [
           {
             "start": 1,
@@ -19196,14 +19196,14 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 9,
-            "end": 10
+            "end": 11
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 10,
-            "text": "￼：正确答案为 ￼。",
+            "end": 11,
+            "text": "￼：正确答案为 ￼ 。",
             "importance": 50,
             "words": [
               {
@@ -19461,69 +19461,69 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b201",
-        "text": "￼：￼ 与 ￼ 并行，￼，每块有效时间为 ￼，尾部不可重叠的短时间为 ￼。总时间为：",
+        "text": "￼ ：￼ 与 ￼ 并行，￼，每块有效时间为 ￼，尾部不可重叠的短时间为 ￼。总时间为：",
         "ranges": [
           {
             "start": 1,
-            "end": 2
+            "end": 3
           },
           {
-            "start": 3,
-            "end": 6
+            "start": 4,
+            "end": 7
           },
           {
-            "start": 7,
-            "end": 11
+            "start": 8,
+            "end": 12
           },
           {
-            "start": 12,
-            "end": 21
+            "start": 13,
+            "end": 22
           },
           {
-            "start": 22,
-            "end": 35
+            "start": 23,
+            "end": 36
           },
           {
-            "start": 36,
-            "end": 42
+            "start": 37,
+            "end": 43
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 37,
-            "text": "￼：￼ 与 ￼ 并行，￼，每块有效时间为 ￼，尾部不可重叠的短时间为 ￼。",
+            "end": 38,
+            "text": "￼ ：￼ 与 ￼ 并行，￼，每块有效时间为 ￼，尾部不可重叠的短时间为 ￼。",
             "importance": 75,
             "words": [
               {
-                "start": 8,
-                "end": 10,
+                "start": 9,
+                "end": 11,
                 "text": "并行",
                 "information": 75
               },
               {
-                "start": 15,
-                "end": 19,
+                "start": 16,
+                "end": 20,
                 "text": "有效时间",
                 "information": 50
               },
               {
-                "start": 23,
-                "end": 29,
+                "start": 24,
+                "end": 30,
                 "text": "尾部不可重叠",
                 "information": 75
               }
             ]
           },
           {
-            "start": 37,
-            "end": 42,
+            "start": 38,
+            "end": 43,
             "text": "总时间为：",
             "importance": 25,
             "words": [
               {
-                "start": 37,
-                "end": 40,
+                "start": 38,
+                "end": 41,
                 "text": "总时间",
                 "information": 25
               }
@@ -19533,65 +19533,65 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b202",
-        "text": "￼：若改用双缓冲，则 ￼ 与 ￼ 并行。此处 ￼，￼，两者相等，任取其一作为每块有效时间及尾部时间，总时间为：",
+        "text": "￼ ：若改用双缓冲，则 ￼ 与 ￼ 并行。此处 ￼，￼，两者相等，任取其一作为每块有效时间及尾部时间，总时间为：",
         "ranges": [
           {
             "start": 1,
-            "end": 11
+            "end": 12
           },
           {
-            "start": 12,
-            "end": 15
+            "start": 13,
+            "end": 16
           },
           {
-            "start": 16,
-            "end": 23
+            "start": 17,
+            "end": 24
           },
           {
-            "start": 24,
-            "end": 25
+            "start": 25,
+            "end": 26
           },
           {
-            "start": 26,
-            "end": 55
+            "start": 27,
+            "end": 56
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 20,
-            "text": "￼：若改用双缓冲，则 ￼ 与 ￼ 并行。",
+            "end": 21,
+            "text": "￼ ：若改用双缓冲，则 ￼ 与 ￼ 并行。",
             "importance": 75,
             "words": [
               {
-                "start": 5,
-                "end": 8,
+                "start": 6,
+                "end": 9,
                 "text": "双缓冲",
                 "information": 75
               },
               {
-                "start": 17,
-                "end": 19,
+                "start": 18,
+                "end": 20,
                 "text": "并行",
                 "information": 75
               }
             ]
           },
           {
-            "start": 20,
-            "end": 55,
+            "start": 21,
+            "end": 56,
             "text": "此处 ￼，￼，两者相等，任取其一作为每块有效时间及尾部时间，总时间为：",
             "importance": 75,
             "words": [
               {
-                "start": 27,
-                "end": 31,
+                "start": 28,
+                "end": 32,
                 "text": "两者相等",
                 "information": 75
               },
               {
-                "start": 32,
-                "end": 36,
+                "start": 33,
+                "end": 37,
                 "text": "任取其一",
                 "information": 50
               }
@@ -19601,7 +19601,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b203",
-        "text": "￼：原题单缓冲选 ￼（￼）；若改为双缓冲，结果恰好对应选项 A 的数值（￼）。",
+        "text": "￼：原题单缓冲选 ￼ （￼）；若改为双缓冲，结果恰好对应选项 A 的数值（￼）。",
         "ranges": [
           {
             "start": 1,
@@ -19609,22 +19609,22 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 10,
-            "end": 11
+            "end": 12
           },
           {
-            "start": 12,
-            "end": 36
+            "start": 13,
+            "end": 37
           },
           {
-            "start": 37,
-            "end": 39
+            "start": 38,
+            "end": 40
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 14,
-            "text": "￼：原题单缓冲选 ￼（￼）；",
+            "end": 15,
+            "text": "￼：原题单缓冲选 ￼ （￼）；",
             "importance": 50,
             "words": [
               {
@@ -19636,14 +19636,14 @@ export const READING_EMPHASIS = {
             ]
           },
           {
-            "start": 14,
-            "end": 39,
+            "start": 15,
+            "end": 40,
             "text": "若改为双缓冲，结果恰好对应选项 A 的数值（￼）。",
             "importance": 50,
             "words": [
               {
-                "start": 17,
-                "end": 20,
+                "start": 18,
+                "end": 21,
                 "text": "双缓冲",
                 "information": 50
               }
@@ -19833,87 +19833,87 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b210",
-        "text": "￼：先明确两者的本质区别：￼（Symbolic Link / Soft Link）又称为软链接，本质上是一个独立的新文件（拥有自己独立的￼（Index Node, inode）），内容存放指向源文件路径的字符串，类似于快捷方式；￼（Hard Link）则是同一个文件拥有两个不同的文件名（目录项），与源文件共享同一个 inode，并不单独复制数据或新建 inode。据此逐项分析：",
+        "text": "￼：先明确两者的本质区别： ￼ （Symbolic Link / Soft Link）又称为软链接，本质上是一个独立的新文件（拥有自己独立的 ￼ （Index Node, inode）），内容存放指向源文件路径的字符串，类似于快捷方式； ￼ （Hard Link）则是同一个文件拥有两个不同的文件名（目录项），与源文件共享同一个 inode，并不单独复制数据或新建 inode。据此逐项分析：",
         "ranges": [
           {
             "start": 1,
-            "end": 13
+            "end": 14
           },
           {
-            "start": 14,
-            "end": 68
+            "start": 15,
+            "end": 71
           },
           {
-            "start": 69,
-            "end": 114
+            "start": 72,
+            "end": 119
           },
           {
-            "start": 115,
-            "end": 190
+            "start": 120,
+            "end": 196
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 114,
-            "text": "￼：先明确两者的本质区别：￼（Symbolic Link / Soft Link）又称为软链接，本质上是一个独立的新文件（拥有自己独立的￼（Index Node, inode）），内容存放指向源文件路径的字符串，类似于快捷方式；",
+            "end": 119,
+            "text": "￼：先明确两者的本质区别： ￼ （Symbolic Link / Soft Link）又称为软链接，本质上是一个独立的新文件（拥有自己独立的 ￼ （Index Node, inode）），内容存放指向源文件路径的字符串，类似于快捷方式； ",
             "importance": 100,
             "words": [
               {
-                "start": 15,
-                "end": 40,
+                "start": 17,
+                "end": 42,
                 "text": "Symbolic Link / Soft Link",
                 "information": 75
               },
               {
-                "start": 54,
-                "end": 60,
+                "start": 56,
+                "end": 62,
                 "text": "独立的新文件",
                 "information": 75
               },
               {
-                "start": 70,
-                "end": 87,
+                "start": 74,
+                "end": 91,
                 "text": "Index Node, inode",
                 "information": 75
               },
               {
-                "start": 99,
-                "end": 105,
+                "start": 103,
+                "end": 109,
                 "text": "路径的字符串",
                 "information": 50
               }
             ]
           },
           {
-            "start": 114,
-            "end": 183,
-            "text": "￼（Hard Link）则是同一个文件拥有两个不同的文件名（目录项），与源文件共享同一个 inode，并不单独复制数据或新建 inode。",
+            "start": 119,
+            "end": 189,
+            "text": "￼ （Hard Link）则是同一个文件拥有两个不同的文件名（目录项），与源文件共享同一个 inode，并不单独复制数据或新建 inode。",
             "importance": 100,
             "words": [
               {
-                "start": 116,
-                "end": 125,
+                "start": 122,
+                "end": 131,
                 "text": "Hard Link",
                 "information": 75
               },
               {
-                "start": 153,
-                "end": 164,
+                "start": 159,
+                "end": 170,
                 "text": "共享同一个 inode",
                 "information": 100
               },
               {
-                "start": 165,
-                "end": 182,
+                "start": 171,
+                "end": 188,
                 "text": "并不单独复制数据或新建 inode",
                 "information": 75
               }
             ]
           },
           {
-            "start": 183,
-            "end": 190,
+            "start": 189,
+            "end": 196,
             "text": "据此逐项分析：",
             "importance": 0,
             "words": []
@@ -19922,29 +19922,29 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b211",
-        "text": "￼：符号链接需要沿路径二次解析才能找到目标文件，速度不会比直接共享 inode 的硬链接更快。",
+        "text": "￼ ：符号链接需要沿路径二次解析才能找到目标文件，速度不会比直接共享 inode 的硬链接更快。",
         "ranges": [
           {
             "start": 1,
-            "end": 47
+            "end": 48
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 47,
-            "text": "￼：符号链接需要沿路径二次解析才能找到目标文件，速度不会比直接共享 inode 的硬链接更快。",
+            "end": 48,
+            "text": "￼ ：符号链接需要沿路径二次解析才能找到目标文件，速度不会比直接共享 inode 的硬链接更快。",
             "importance": 75,
             "words": [
               {
-                "start": 8,
-                "end": 15,
+                "start": 9,
+                "end": 16,
                 "text": "沿路径二次解析",
                 "information": 75
               },
               {
-                "start": 26,
-                "end": 46,
+                "start": 27,
+                "end": 47,
                 "text": "不会比直接共享 inode 的硬链接更快",
                 "information": 100
               }
@@ -19954,55 +19954,55 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b212",
-        "text": "￼：硬链接共享原文件的 inode，几乎不额外占用存储空间；符号链接是一个独立文件，需要新建 inode 并存储路径字符串，占用空间更多。",
+        "text": "￼ ：硬链接共享原文件的 inode，几乎不额外占用存储空间；符号链接是一个独立文件，需要新建 inode 并存储路径字符串，占用空间更多。",
         "ranges": [
           {
             "start": 1,
-            "end": 69
+            "end": 70
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 30,
-            "text": "￼：硬链接共享原文件的 inode，几乎不额外占用存储空间；",
+            "end": 31,
+            "text": "￼ ：硬链接共享原文件的 inode，几乎不额外占用存储空间；",
             "importance": 75,
             "words": [
               {
-                "start": 5,
-                "end": 17,
+                "start": 6,
+                "end": 18,
                 "text": "共享原文件的 inode",
                 "information": 75
               },
               {
-                "start": 18,
-                "end": 29,
+                "start": 19,
+                "end": 30,
                 "text": "几乎不额外占用存储空间",
                 "information": 75
               }
             ]
           },
           {
-            "start": 30,
-            "end": 69,
+            "start": 31,
+            "end": 70,
             "text": "符号链接是一个独立文件，需要新建 inode 并存储路径字符串，占用空间更多。",
             "importance": 75,
             "words": [
               {
-                "start": 37,
-                "end": 41,
+                "start": 38,
+                "end": 42,
                 "text": "独立文件",
                 "information": 50
               },
               {
-                "start": 44,
-                "end": 61,
+                "start": 45,
+                "end": 62,
                 "text": "新建 inode 并存储路径字符串",
                 "information": 75
               },
               {
-                "start": 62,
-                "end": 68,
+                "start": 63,
+                "end": 69,
                 "text": "占用空间更多",
                 "information": 75
               }
@@ -20012,53 +20012,53 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b213",
-        "text": "￼：硬链接的限制在于￼创建；只要远程机器与本地处于同一套文件系统下，硬链接是可以建立的（反之，若跨文件系统则不行）。",
+        "text": "￼ ：硬链接的限制在于 ￼ 创建；只要远程机器与本地处于同一套文件系统下，硬链接是可以建立的（反之，若跨文件系统则不行）。",
         "ranges": [
           {
             "start": 1,
-            "end": 10
+            "end": 12
           },
           {
-            "start": 11,
-            "end": 58
+            "start": 13,
+            "end": 61
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 14,
-            "text": "￼：硬链接的限制在于￼创建；",
+            "end": 17,
+            "text": "￼ ：硬链接的限制在于 ￼ 创建；",
             "importance": 100,
             "words": [
               {
-                "start": 6,
-                "end": 8,
+                "start": 7,
+                "end": 9,
                 "text": "限制",
                 "information": 75
               }
             ]
           },
           {
-            "start": 14,
-            "end": 58,
+            "start": 17,
+            "end": 61,
             "text": "只要远程机器与本地处于同一套文件系统下，硬链接是可以建立的（反之，若跨文件系统则不行）。",
             "importance": 75,
             "words": [
               {
-                "start": 23,
-                "end": 33,
+                "start": 26,
+                "end": 36,
                 "text": "处于同一套文件系统下",
                 "information": 100
               },
               {
-                "start": 37,
-                "end": 43,
+                "start": 40,
+                "end": 46,
                 "text": "是可以建立的",
                 "information": 75
               },
               {
-                "start": 47,
-                "end": 56,
+                "start": 50,
+                "end": 59,
                 "text": "若跨文件系统则不行",
                 "information": 75
               }
@@ -20068,41 +20068,41 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b214",
-        "text": "￼：删除符号链接本身只是删掉这个独立的快捷方式文件，对原文件没有任何影响（而如果删除的是原文件，符号链接文件本身虽仍在，但访问时会提示找不到目标而失效）。",
+        "text": "￼ ：删除符号链接本身只是删掉这个独立的快捷方式文件，对原文件没有任何影响（而如果删除的是原文件，符号链接文件本身虽仍在，但访问时会提示找不到目标而失效）。",
         "ranges": [
           {
             "start": 1,
-            "end": 77
+            "end": 78
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 77,
-            "text": "￼：删除符号链接本身只是删掉这个独立的快捷方式文件，对原文件没有任何影响（而如果删除的是原文件，符号链接文件本身虽仍在，但访问时会提示找不到目标而失效）。",
+            "end": 78,
+            "text": "￼ ：删除符号链接本身只是删掉这个独立的快捷方式文件，对原文件没有任何影响（而如果删除的是原文件，符号链接文件本身虽仍在，但访问时会提示找不到目标而失效）。",
             "importance": 100,
             "words": [
               {
-                "start": 2,
-                "end": 10,
+                "start": 3,
+                "end": 11,
                 "text": "删除符号链接本身",
                 "information": 75
               },
               {
-                "start": 26,
-                "end": 36,
+                "start": 27,
+                "end": 37,
                 "text": "对原文件没有任何影响",
                 "information": 100
               },
               {
-                "start": 40,
-                "end": 47,
+                "start": 41,
+                "end": 48,
                 "text": "删除的是原文件",
                 "information": 50
               },
               {
-                "start": 67,
-                "end": 75,
+                "start": 68,
+                "end": 76,
                 "text": "找不到目标而失效",
                 "information": 75
               }
@@ -20112,7 +20112,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b215",
-        "text": "￼：正确答案为 ￼。",
+        "text": "￼：正确答案为 ￼ 。",
         "ranges": [
           {
             "start": 1,
@@ -20120,14 +20120,14 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 9,
-            "end": 10
+            "end": 11
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 10,
-            "text": "￼：正确答案为 ￼。",
+            "end": 11,
+            "text": "￼：正确答案为 ￼ 。",
             "importance": 50,
             "words": [
               {
@@ -20188,29 +20188,29 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b217",
-        "text": "￼：专题复习与真题精讲，重点补充平时授课未展开但期末考试及其他操作系统考试（如考研）常考的知识点（缓冲区、内存管理与碎片、往年真题等）；",
+        "text": "￼ ：专题复习与真题精讲，重点补充平时授课未展开但期末考试及其他操作系统考试（如考研）常考的知识点（缓冲区、内存管理与碎片、往年真题等）；",
         "ranges": [
           {
             "start": 1,
-            "end": 68
+            "end": 69
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 68,
-            "text": "￼：专题复习与真题精讲，重点补充平时授课未展开但期末考试及其他操作系统考试（如考研）常考的知识点（缓冲区、内存管理与碎片、往年真题等）；",
+            "end": 69,
+            "text": "￼ ：专题复习与真题精讲，重点补充平时授课未展开但期末考试及其他操作系统考试（如考研）常考的知识点（缓冲区、内存管理与碎片、往年真题等）；",
             "importance": 25,
             "words": [
               {
-                "start": 2,
-                "end": 11,
+                "start": 3,
+                "end": 12,
                 "text": "专题复习与真题精讲",
                 "information": 50
               },
               {
-                "start": 42,
-                "end": 48,
+                "start": 43,
+                "end": 49,
                 "text": "常考的知识点",
                 "information": 50
               }
@@ -20220,23 +20220,23 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b218",
-        "text": "￼：安排参加竞赛的同学进行参赛作品汇报（上午已在课程群通知）；",
+        "text": "￼ ：安排参加竞赛的同学进行参赛作品汇报（上午已在课程群通知）；",
         "ranges": [
           {
             "start": 1,
-            "end": 31
+            "end": 32
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 31,
-            "text": "￼：安排参加竞赛的同学进行参赛作品汇报（上午已在课程群通知）；",
+            "end": 32,
+            "text": "￼ ：安排参加竞赛的同学进行参赛作品汇报（上午已在课程群通知）；",
             "importance": 25,
             "words": [
               {
-                "start": 13,
-                "end": 19,
+                "start": 14,
+                "end": 20,
                 "text": "参赛作品汇报",
                 "information": 50
               }
@@ -20246,23 +20246,23 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b219",
-        "text": "￼：进行全面综合复习。",
+        "text": "￼ ：进行全面综合复习。",
         "ranges": [
           {
             "start": 1,
-            "end": 11
+            "end": 12
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 11,
-            "text": "￼：进行全面综合复习。",
+            "end": 12,
+            "text": "￼ ：进行全面综合复习。",
             "importance": 25,
             "words": [
               {
-                "start": 4,
-                "end": 10,
+                "start": 5,
+                "end": 11,
                 "text": "全面综合复习",
                 "information": 50
               }
@@ -20298,61 +20298,61 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b221",
-        "text": "￼：共三种题型——￼（全部为单选题，选最恰当的一个答案，切勿多选；通常约 10–12 道，每题 3 分，12 题共 36 分）、￼（约 8–9 道，答题时把关键要点答出来即可，不要求逐字长篇大论）、￼（约 2–3 道，通常考查现象原理解释、同步互斥机制设计、银行家算法安全状态判定与安全序列寻找等）。",
+        "text": "￼ ：共三种题型—— ￼ （全部为单选题，选最恰当的一个答案，切勿多选；通常约 10–12 道，每题 3 分，12 题共 36 分）、 ￼ （约 8–9 道，答题时把关键要点答出来即可，不要求逐字长篇大论）、 ￼ （约 2–3 道，通常考查现象原理解释、同步互斥机制设计、银行家算法安全状态判定与安全序列寻找等）。",
         "ranges": [
           {
             "start": 1,
-            "end": 9
+            "end": 11
           },
           {
-            "start": 10,
-            "end": 64
+            "start": 12,
+            "end": 68
           },
           {
-            "start": 65,
-            "end": 99
+            "start": 69,
+            "end": 105
           },
           {
-            "start": 100,
-            "end": 150
+            "start": 106,
+            "end": 157
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 33,
-            "text": "￼：共三种题型——￼（全部为单选题，选最恰当的一个答案，切勿多选；",
+            "end": 36,
+            "text": "￼ ：共三种题型—— ￼ （全部为单选题，选最恰当的一个答案，切勿多选；",
             "importance": 50,
             "words": [
               {
-                "start": 3,
-                "end": 7,
+                "start": 4,
+                "end": 8,
                 "text": "三种题型",
                 "information": 50
               },
               {
-                "start": 28,
-                "end": 32,
+                "start": 31,
+                "end": 35,
                 "text": "切勿多选",
                 "information": 75
               }
             ]
           },
           {
-            "start": 33,
-            "end": 150,
-            "text": "通常约 10–12 道，每题 3 分，12 题共 36 分）、￼（约 8–9 道，答题时把关键要点答出来即可，不要求逐字长篇大论）、￼（约 2–3 道，通常考查现象原理解释、同步互斥机制设计、银行家算法安全状态判定与安全序列寻找等）。",
+            "start": 36,
+            "end": 157,
+            "text": "通常约 10–12 道，每题 3 分，12 题共 36 分）、 ￼ （约 8–9 道，答题时把关键要点答出来即可，不要求逐字长篇大论）、 ￼ （约 2–3 道，通常考查现象原理解释、同步互斥机制设计、银行家算法安全状态判定与安全序列寻找等）。",
             "importance": 50,
             "words": [
               {
-                "start": 77,
-                "end": 87,
+                "start": 82,
+                "end": 92,
                 "text": "把关键要点答出来即可",
                 "information": 50
               },
               {
-                "start": 129,
-                "end": 134,
+                "start": 136,
+                "end": 141,
                 "text": "银行家算法",
                 "information": 50
               }
@@ -20362,29 +20362,29 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b222",
-        "text": "￼：2017 年试卷的简答题与分析题课堂时间有限未再逐一讲解，课程平台/网站上已提供参考答案与解析，请同学们课后自行查看复习。",
+        "text": "￼ ：2017 年试卷的简答题与分析题课堂时间有限未再逐一讲解，课程平台/网站上已提供参考答案与解析，请同学们课后自行查看复习。",
         "ranges": [
           {
             "start": 1,
-            "end": 63
+            "end": 64
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 63,
-            "text": "￼：2017 年试卷的简答题与分析题课堂时间有限未再逐一讲解，课程平台/网站上已提供参考答案与解析，请同学们课后自行查看复习。",
+            "end": 64,
+            "text": "￼ ：2017 年试卷的简答题与分析题课堂时间有限未再逐一讲解，课程平台/网站上已提供参考答案与解析，请同学们课后自行查看复习。",
             "importance": 25,
             "words": [
               {
-                "start": 11,
-                "end": 18,
+                "start": 12,
+                "end": 19,
                 "text": "简答题与分析题",
                 "information": 50
               },
               {
-                "start": 39,
-                "end": 49,
+                "start": 40,
+                "end": 50,
                 "text": "已提供参考答案与解析",
                 "information": 50
               }
@@ -20394,24 +20394,24 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b223",
-        "text": "￼：课堂练习互动期间曾随机点名陈彦宇同学，未到；随后由软工专业同学自愿上台完成例题分享。",
+        "text": "￼ ：课堂练习互动期间曾随机点名陈彦宇同学，未到；随后由软工专业同学自愿上台完成例题分享。",
         "ranges": [
           {
             "start": 1,
-            "end": 44
+            "end": 45
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 24,
-            "text": "￼：课堂练习互动期间曾随机点名陈彦宇同学，未到；",
+            "end": 25,
+            "text": "￼ ：课堂练习互动期间曾随机点名陈彦宇同学，未到；",
             "importance": 0,
             "words": []
           },
           {
-            "start": 24,
-            "end": 44,
+            "start": 25,
+            "end": 45,
             "text": "随后由软工专业同学自愿上台完成例题分享。",
             "importance": 0,
             "words": []
@@ -20424,7 +20424,7 @@ export const READING_EMPHASIS = {
     "schemaVersion": 2,
     "method": "luna-sentence-word-v1",
     "offsetEncoding": "utf16",
-    "snapshotHash": "1e1788ffd3638329fc60499d65b1ce7c9b9c021403f6351a908c2a6173184eef",
+    "snapshotHash": "756d2c7e6911b5f00962999e323a9afaf7d45908ab4bd68ad11e15e0830cab75",
     "blocks": [
       {
         "id": "b1",
@@ -20670,26 +20670,26 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b4",
-        "text": "为了在计算理论上对随机算法（Randomized Algorithm）进行形式化建模，我们引入￼（Probabilistic Turing Machine, PTM）。若限制其运行时间为多项式时间，则称为￼（Probabilistic Polynomial-Time Turing Machine, PPTM），即多项式时间的随机算法。",
+        "text": "为了在计算理论上对随机算法（Randomized Algorithm）进行形式化建模，我们引入 ￼ （Probabilistic Turing Machine, PTM）。若限制其运行时间为多项式时间，则称为 ￼ （Probabilistic Polynomial-Time Turing Machine, PPTM），即多项式时间的随机算法。",
         "ranges": [
           {
             "start": 0,
-            "end": 47
+            "end": 48
           },
           {
-            "start": 48,
-            "end": 102
+            "start": 49,
+            "end": 105
           },
           {
-            "start": 103,
-            "end": 168
+            "start": 106,
+            "end": 172
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 84,
-            "text": "为了在计算理论上对随机算法（Randomized Algorithm）进行形式化建模，我们引入￼（Probabilistic Turing Machine, PTM）。",
+            "end": 86,
+            "text": "为了在计算理论上对随机算法（Randomized Algorithm）进行形式化建模，我们引入 ￼ （Probabilistic Turing Machine, PTM）。",
             "importance": 75,
             "words": [
               {
@@ -20711,58 +20711,58 @@ export const READING_EMPHASIS = {
                 "information": 50
               },
               {
-                "start": 49,
-                "end": 77,
+                "start": 51,
+                "end": 79,
                 "text": "Probabilistic Turing Machine",
                 "information": 75
               },
               {
-                "start": 79,
-                "end": 82,
+                "start": 81,
+                "end": 84,
                 "text": "PTM",
                 "information": 75
               }
             ]
           },
           {
-            "start": 84,
-            "end": 168,
-            "text": "若限制其运行时间为多项式时间，则称为￼（Probabilistic Polynomial-Time Turing Machine, PPTM），即多项式时间的随机算法。",
+            "start": 86,
+            "end": 172,
+            "text": "若限制其运行时间为多项式时间，则称为 ￼ （Probabilistic Polynomial-Time Turing Machine, PPTM），即多项式时间的随机算法。",
             "importance": 75,
             "words": [
               {
-                "start": 85,
-                "end": 87,
+                "start": 87,
+                "end": 89,
                 "text": "限制",
                 "information": 75
               },
               {
-                "start": 88,
-                "end": 92,
+                "start": 90,
+                "end": 94,
                 "text": "运行时间",
                 "information": 50
               },
               {
-                "start": 93,
-                "end": 98,
+                "start": 95,
+                "end": 100,
                 "text": "多项式时间",
                 "information": 100
               },
               {
-                "start": 104,
-                "end": 148,
+                "start": 108,
+                "end": 152,
                 "text": "Probabilistic Polynomial-Time Turing Machine",
                 "information": 75
               },
               {
-                "start": 150,
-                "end": 154,
+                "start": 154,
+                "end": 158,
                 "text": "PPTM",
                 "information": 75
               },
               {
-                "start": 163,
-                "end": 167,
+                "start": 167,
+                "end": 171,
                 "text": "随机算法",
                 "information": 50
               }
@@ -20772,26 +20772,26 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b5",
-        "text": "￼：概率图灵机（PTM）是在确定性图灵机（Deterministic Turing Machine, DTM）的基础上增加一条只读的￼（random tape）而得到的计算模型。随机带上预先写有独立且均匀随机的比特串 ￼，读写头在随机带上只能单向向右移动、依次读取随机比特，不能回退或改写。",
+        "text": "￼：概率图灵机（PTM）是在确定性图灵机（Deterministic Turing Machine, DTM）的基础上增加一条只读的 ￼ （random tape）而得到的计算模型。随机带上预先写有独立且均匀随机的比特串 ￼，读写头在随机带上只能单向向右移动、依次读取随机比特，不能回退或改写。",
         "ranges": [
           {
             "start": 1,
-            "end": 66
+            "end": 67
           },
           {
-            "start": 67,
-            "end": 109
+            "start": 68,
+            "end": 111
           },
           {
-            "start": 110,
-            "end": 145
+            "start": 112,
+            "end": 147
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 89,
-            "text": "￼：概率图灵机（PTM）是在确定性图灵机（Deterministic Turing Machine, DTM）的基础上增加一条只读的￼（random tape）而得到的计算模型。",
+            "end": 91,
+            "text": "￼：概率图灵机（PTM）是在确定性图灵机（Deterministic Turing Machine, DTM）的基础上增加一条只读的 ￼ （random tape）而得到的计算模型。",
             "importance": 100,
             "words": [
               {
@@ -20813,70 +20813,70 @@ export const READING_EMPHASIS = {
                 "information": 100
               },
               {
-                "start": 68,
-                "end": 79,
+                "start": 70,
+                "end": 81,
                 "text": "random tape",
                 "information": 75
               },
               {
-                "start": 84,
-                "end": 88,
+                "start": 86,
+                "end": 90,
                 "text": "计算模型",
                 "information": 50
               }
             ]
           },
           {
-            "start": 89,
-            "end": 145,
+            "start": 91,
+            "end": 147,
             "text": "随机带上预先写有独立且均匀随机的比特串 ￼，读写头在随机带上只能单向向右移动、依次读取随机比特，不能回退或改写。",
             "importance": 100,
             "words": [
               {
-                "start": 89,
-                "end": 92,
+                "start": 91,
+                "end": 94,
                 "text": "随机带",
                 "information": 75
               },
               {
-                "start": 97,
-                "end": 99,
+                "start": 99,
+                "end": 101,
                 "text": "独立",
                 "information": 100
               },
               {
-                "start": 100,
-                "end": 104,
+                "start": 102,
+                "end": 106,
                 "text": "均匀随机",
                 "information": 100
               },
               {
-                "start": 105,
-                "end": 108,
+                "start": 107,
+                "end": 110,
                 "text": "比特串",
                 "information": 50
               },
               {
-                "start": 111,
-                "end": 114,
+                "start": 113,
+                "end": 116,
                 "text": "读写头",
                 "information": 50
               },
               {
-                "start": 119,
-                "end": 127,
+                "start": 121,
+                "end": 129,
                 "text": "只能单向向右移动",
                 "information": 100
               },
               {
-                "start": 128,
-                "end": 132,
+                "start": 130,
+                "end": 134,
                 "text": "依次读取",
                 "information": 50
               },
               {
-                "start": 137,
-                "end": 144,
+                "start": 139,
+                "end": 146,
                 "text": "不能回退或改写",
                 "information": 100
               }
@@ -20886,7 +20886,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b6",
-        "text": "老师解释，要求随机带“只读且指针只能右移”是为了防止图灵机把随机带当作额外的工作带（内存）来读写复用；在这种约束下，带有只读单向随机带的图灵机与“每一步可以抛一次均匀硬币、独立等概率得到 ￼ 或 ￼ 的图灵机”在计算能力上是完全等价的。对于固定的输入 ￼ 和随机带内容 ￼，机器的计算过程 ￼ 是完全确定的；但由于 ￼ 是随机选取的，计算结果并不确定，因此我们关注机器在所有随机串 ￼ 上的￼（acceptance probability）￼ 与拒绝概率。",
+        "text": "老师解释，要求随机带“只读且指针只能右移”是为了防止图灵机把随机带当作额外的工作带（内存）来读写复用；在这种约束下，带有只读单向随机带的图灵机与“每一步可以抛一次均匀硬币、独立等概率得到 ￼ 或 ￼ 的图灵机”在计算能力上是完全等价的。对于固定的输入 ￼ 和随机带内容 ￼，机器的计算过程 ￼ 是完全确定的；但由于 ￼ 是随机选取的，计算结果并不确定，因此我们关注机器在所有随机串 ￼ 上的 ￼ （acceptance probability）￼ 与拒绝概率。",
         "ranges": [
           {
             "start": 0,
@@ -20918,15 +20918,15 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 192,
-            "end": 195
+            "end": 196
           },
           {
-            "start": 196,
-            "end": 220
+            "start": 197,
+            "end": 222
           },
           {
-            "start": 221,
-            "end": 228
+            "start": 223,
+            "end": 230
           }
         ],
         "sentences": [
@@ -21040,8 +21040,8 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 154,
-            "end": 228,
-            "text": "但由于 ￼ 是随机选取的，计算结果并不确定，因此我们关注机器在所有随机串 ￼ 上的￼（acceptance probability）￼ 与拒绝概率。",
+            "end": 230,
+            "text": "但由于 ￼ 是随机选取的，计算结果并不确定，因此我们关注机器在所有随机串 ￼ 上的 ￼ （acceptance probability）￼ 与拒绝概率。",
             "importance": 75,
             "words": [
               {
@@ -21069,14 +21069,14 @@ export const READING_EMPHASIS = {
                 "information": 50
               },
               {
-                "start": 197,
-                "end": 219,
+                "start": 199,
+                "end": 221,
                 "text": "acceptance probability",
                 "information": 75
               },
               {
-                "start": 223,
-                "end": 227,
+                "start": 225,
+                "end": 229,
                 "text": "拒绝概率",
                 "information": 50
               }
@@ -21086,7 +21086,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b7",
-        "text": "基于概率图灵机，我们定义随机计算中最核心的多项式时间复杂度类 ￼（Bounded-error Probabilistic Polynomial Time，有界错误概率多项式时间），其中 B 代表有界错误（bounded error），类似于量子计算中的复杂度类 ￼（Bounded-error Quantum Polynomial Time）。",
+        "text": "基于概率图灵机，我们定义随机计算中最核心的多项式时间复杂度类 ￼ （Bounded-error Probabilistic Polynomial Time，有界错误概率多项式时间），其中 B 代表有界错误（bounded error），类似于量子计算中的复杂度类 ￼ （Bounded-error Quantum Polynomial Time）。",
         "ranges": [
           {
             "start": 0,
@@ -21094,18 +21094,18 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 32,
-            "end": 131
+            "end": 132
           },
           {
-            "start": 132,
-            "end": 172
+            "start": 133,
+            "end": 174
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 172,
-            "text": "基于概率图灵机，我们定义随机计算中最核心的多项式时间复杂度类 ￼（Bounded-error Probabilistic Polynomial Time，有界错误概率多项式时间），其中 B 代表有界错误（bounded error），类似于量子计算中的复杂度类 ￼（Bounded-error Quantum Polynomial Time）。",
+            "end": 174,
+            "text": "基于概率图灵机，我们定义随机计算中最核心的多项式时间复杂度类 ￼ （Bounded-error Probabilistic Polynomial Time，有界错误概率多项式时间），其中 B 代表有界错误（bounded error），类似于量子计算中的复杂度类 ￼ （Bounded-error Quantum Polynomial Time）。",
             "importance": 75,
             "words": [
               {
@@ -21121,38 +21121,38 @@ export const READING_EMPHASIS = {
                 "information": 75
               },
               {
-                "start": 33,
-                "end": 76,
+                "start": 34,
+                "end": 77,
                 "text": "Bounded-error Probabilistic Polynomial Time",
                 "information": 75
               },
               {
-                "start": 77,
-                "end": 88,
+                "start": 78,
+                "end": 89,
                 "text": "有界错误概率多项式时间",
                 "information": 75
               },
               {
-                "start": 97,
-                "end": 101,
+                "start": 98,
+                "end": 102,
                 "text": "有界错误",
                 "information": 75
               },
               {
-                "start": 102,
-                "end": 115,
+                "start": 103,
+                "end": 116,
                 "text": "bounded error",
                 "information": 50
               },
               {
-                "start": 120,
-                "end": 124,
+                "start": 121,
+                "end": 125,
                 "text": "量子计算",
                 "information": 25
               },
               {
-                "start": 133,
-                "end": 170,
+                "start": 135,
+                "end": 172,
                 "text": "Bounded-error Quantum Polynomial Time",
                 "information": 50
               }
@@ -21390,7 +21390,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b13",
-        "text": "老师指出，定义中选用 ￼ 和 ￼ 只是约定俗成的选取（“2 下面就是 3，2 肯定不行，那就选 3”），实际上可以替换为任意严格大于 ￼ 的常数（如 ￼ 或 ￼）与任意严格小于 ￼ 的常数。其原因在于随机算法中一个极为重要的思想——￼（Error Amplification，又称概率放大）。",
+        "text": "老师指出，定义中选用 ￼ 和 ￼ 只是约定俗成的选取（“2 下面就是 3，2 肯定不行，那就选 3”），实际上可以替换为任意严格大于 ￼ 的常数（如 ￼ 或 ￼）与任意严格小于 ￼ 的常数。其原因在于随机算法中一个极为重要的思想—— ￼ （Error Amplification，又称概率放大）。",
         "ranges": [
           {
             "start": 0,
@@ -21418,11 +21418,11 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 90,
-            "end": 116
+            "end": 117
           },
           {
-            "start": 117,
-            "end": 146
+            "start": 118,
+            "end": 148
           }
         ],
         "sentences": [
@@ -21466,8 +21466,8 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 95,
-            "end": 146,
-            "text": "其原因在于随机算法中一个极为重要的思想——￼（Error Amplification，又称概率放大）。",
+            "end": 148,
+            "text": "其原因在于随机算法中一个极为重要的思想—— ￼ （Error Amplification，又称概率放大）。",
             "importance": 75,
             "words": [
               {
@@ -21477,14 +21477,14 @@ export const READING_EMPHASIS = {
                 "information": 50
               },
               {
-                "start": 118,
-                "end": 137,
+                "start": 120,
+                "end": 139,
                 "text": "Error Amplification",
                 "information": 75
               },
               {
-                "start": 140,
-                "end": 144,
+                "start": 142,
+                "end": 146,
                 "text": "概率放大",
                 "information": 75
               }
@@ -21494,7 +21494,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b14",
-        "text": "错误放大的基本做法是：将原算法独立运行 ￼ 次（例如 ￼ 次或 ￼ 次），统计每次运行输出的“接受”或“拒绝”结果，最后返回出现次数最多的那个答案（￼，Majority Vote）。通过这种独立重复并取多数表决的方式，我们可以把出错概率压低到任意小的常数，同时总运行时间依然保持为多项式时间。",
+        "text": "错误放大的基本做法是：将原算法独立运行 ￼ 次（例如 ￼ 次或 ￼ 次），统计每次运行输出的“接受”或“拒绝”结果，最后返回出现次数最多的那个答案（ ￼ ，Majority Vote）。通过这种独立重复并取多数表决的方式，我们可以把出错概率压低到任意小的常数，同时总运行时间依然保持为多项式时间。",
         "ranges": [
           {
             "start": 0,
@@ -21510,18 +21510,18 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 33,
-            "end": 74
+            "end": 75
           },
           {
-            "start": 75,
-            "end": 146
+            "start": 76,
+            "end": 148
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 91,
-            "text": "错误放大的基本做法是：将原算法独立运行 ￼ 次（例如 ￼ 次或 ￼ 次），统计每次运行输出的“接受”或“拒绝”结果，最后返回出现次数最多的那个答案（￼，Majority Vote）。",
+            "end": 93,
+            "text": "错误放大的基本做法是：将原算法独立运行 ￼ 次（例如 ￼ 次或 ￼ 次），统计每次运行输出的“接受”或“拒绝”结果，最后返回出现次数最多的那个答案（ ￼ ，Majority Vote）。",
             "importance": 75,
             "words": [
               {
@@ -21537,52 +21537,52 @@ export const READING_EMPHASIS = {
                 "information": 100
               },
               {
-                "start": 76,
-                "end": 89,
+                "start": 78,
+                "end": 91,
                 "text": "Majority Vote",
                 "information": 75
               }
             ]
           },
           {
-            "start": 91,
-            "end": 146,
+            "start": 93,
+            "end": 148,
             "text": "通过这种独立重复并取多数表决的方式，我们可以把出错概率压低到任意小的常数，同时总运行时间依然保持为多项式时间。",
             "importance": 75,
             "words": [
               {
-                "start": 95,
-                "end": 99,
+                "start": 97,
+                "end": 101,
                 "text": "独立重复",
                 "information": 75
               },
               {
-                "start": 101,
-                "end": 105,
+                "start": 103,
+                "end": 107,
                 "text": "多数表决",
                 "information": 75
               },
               {
-                "start": 114,
-                "end": 118,
+                "start": 116,
+                "end": 120,
                 "text": "出错概率",
                 "information": 75
               },
               {
-                "start": 121,
-                "end": 127,
+                "start": 123,
+                "end": 129,
                 "text": "任意小的常数",
                 "information": 100
               },
               {
-                "start": 130,
-                "end": 135,
+                "start": 132,
+                "end": 137,
                 "text": "总运行时间",
                 "information": 50
               },
               {
-                "start": 140,
-                "end": 145,
+                "start": 142,
+                "end": 147,
                 "text": "多项式时间",
                 "information": 100
               }
@@ -21792,7 +21792,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b17",
-        "text": "当独立重复实验的次数很多（例如 ￼ 次或 ￼ 次）时，我们需要精确估计“多数表决出错”的概率上界，这就要用到概率论中的集中不等式（Concentration Inequalities）。课堂上提到了几个代表性工具：￼（Markov's Inequality）、￼（Chebyshev's Inequality）、￼（Chernoff Bound）、￼（Hoeffding's Inequality）以及 ￼（Lovász Local Lemma, LLL）。这些不等式刻画了同一类现象：当 ￼ 个随机变量相互独立（或弱相关，有时类似界也成立）时，多次实验的均值会高度集中在它的期望附近。",
+        "text": "当独立重复实验的次数很多（例如 ￼ 次或 ￼ 次）时，我们需要精确估计“多数表决出错”的概率上界，这就要用到概率论中的集中不等式（Concentration Inequalities）。课堂上提到了几个代表性工具： ￼ （Markov's Inequality）、 ￼ （Chebyshev's Inequality）、 ￼ （Chernoff Bound）、 ￼ （Hoeffding's Inequality）以及 ￼ （Lovász Local Lemma, LLL）。这些不等式刻画了同一类现象：当 ￼ 个随机变量相互独立（或弱相关，有时类似界也成立）时，多次实验的均值会高度集中在它的期望附近。",
         "ranges": [
           {
             "start": 0,
@@ -21804,31 +21804,31 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 22,
-            "end": 107
+            "end": 108
           },
           {
-            "start": 108,
-            "end": 130
+            "start": 109,
+            "end": 133
           },
           {
-            "start": 131,
-            "end": 156
+            "start": 134,
+            "end": 161
           },
           {
-            "start": 157,
-            "end": 174
+            "start": 162,
+            "end": 181
           },
           {
-            "start": 175,
-            "end": 202
+            "start": 182,
+            "end": 210
           },
           {
-            "start": 203,
-            "end": 245
+            "start": 211,
+            "end": 254
           },
           {
-            "start": 246,
-            "end": 293
+            "start": 255,
+            "end": 302
           }
         ],
         "sentences": [
@@ -21872,87 +21872,87 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 93,
-            "end": 229,
-            "text": "课堂上提到了几个代表性工具：￼（Markov's Inequality）、￼（Chebyshev's Inequality）、￼（Chernoff Bound）、￼（Hoeffding's Inequality）以及 ￼（Lovász Local Lemma, LLL）。",
+            "end": 238,
+            "text": "课堂上提到了几个代表性工具： ￼ （Markov's Inequality）、 ￼ （Chebyshev's Inequality）、 ￼ （Chernoff Bound）、 ￼ （Hoeffding's Inequality）以及 ￼ （Lovász Local Lemma, LLL）。",
             "importance": 50,
             "words": [
               {
-                "start": 109,
-                "end": 128,
+                "start": 111,
+                "end": 130,
                 "text": "Markov's Inequality",
                 "information": 75
               },
               {
-                "start": 132,
-                "end": 154,
+                "start": 136,
+                "end": 158,
                 "text": "Chebyshev's Inequality",
                 "information": 75
               },
               {
-                "start": 158,
-                "end": 172,
+                "start": 164,
+                "end": 178,
                 "text": "Chernoff Bound",
                 "information": 75
               },
               {
-                "start": 176,
-                "end": 198,
+                "start": 184,
+                "end": 206,
                 "text": "Hoeffding's Inequality",
                 "information": 75
               },
               {
-                "start": 204,
-                "end": 222,
+                "start": 213,
+                "end": 231,
                 "text": "Lovász Local Lemma",
                 "information": 75
               },
               {
-                "start": 224,
-                "end": 227,
+                "start": 233,
+                "end": 236,
                 "text": "LLL",
                 "information": 50
               }
             ]
           },
           {
-            "start": 229,
-            "end": 293,
+            "start": 238,
+            "end": 302,
             "text": "这些不等式刻画了同一类现象：当 ￼ 个随机变量相互独立（或弱相关，有时类似界也成立）时，多次实验的均值会高度集中在它的期望附近。",
             "importance": 75,
             "words": [
               {
-                "start": 248,
-                "end": 252,
+                "start": 257,
+                "end": 261,
                 "text": "随机变量",
                 "information": 75
               },
               {
-                "start": 252,
-                "end": 256,
+                "start": 261,
+                "end": 265,
                 "text": "相互独立",
                 "information": 100
               },
               {
-                "start": 258,
-                "end": 261,
+                "start": 267,
+                "end": 270,
                 "text": "弱相关",
                 "information": 50
               },
               {
-                "start": 278,
-                "end": 280,
+                "start": 287,
+                "end": 289,
                 "text": "均值",
                 "information": 75
               },
               {
-                "start": 281,
-                "end": 285,
+                "start": 290,
+                "end": 294,
                 "text": "高度集中",
                 "information": 75
               },
               {
-                "start": 288,
-                "end": 290,
+                "start": 297,
+                "end": 299,
                 "text": "期望",
                 "information": 75
               }
@@ -21962,7 +21962,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b18",
-        "text": "￼：￼。设 ￼ 是一个非负随机变量，则对任意 ￼，有",
+        "text": "￼：￼ 。设 ￼ 是一个非负随机变量，则对任意 ￼，有",
         "ranges": [
           {
             "start": 1,
@@ -21970,40 +21970,40 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 3,
-            "end": 6
+            "end": 7
           },
           {
-            "start": 7,
-            "end": 23
+            "start": 8,
+            "end": 24
           },
           {
-            "start": 24,
-            "end": 26
+            "start": 25,
+            "end": 27
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 4,
-            "text": "￼：￼。",
+            "end": 5,
+            "text": "￼：￼ 。",
             "importance": 75,
             "words": []
           },
           {
-            "start": 4,
-            "end": 26,
+            "start": 5,
+            "end": 27,
             "text": "设 ￼ 是一个非负随机变量，则对任意 ￼，有",
             "importance": 100,
             "words": [
               {
-                "start": 11,
-                "end": 17,
+                "start": 12,
+                "end": 18,
                 "text": "非负随机变量",
                 "information": 100
               },
               {
-                "start": 20,
-                "end": 22,
+                "start": 21,
+                "end": 23,
                 "text": "任意",
                 "information": 100
               }
@@ -22175,7 +22175,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b21",
-        "text": "老师对 Markov 不等式的性质作了点评：该不等式只有在 ￼ 时才有意义（若 ￼，右端 ￼，概率本就 ￼，界失去意义）。例如期望为 ￼ 时，￼ 的概率至多为 ￼。然而 Markov 不等式给出的估计非常粗糙：对于取值在 ￼ 之间的 ￼ 个随机变量之和，由于 ￼ 最大也只有 ￼ 量级，Markov 不等式只能给出 ￼ 量级的￼（inverse-linear）衰减估计；Chebyshev 不等式利用二阶矩（方差）能得到更好的估计；而 Chernoff 界则利用高阶矩（指数矩），能给出￼的估计，在许多参数下都是相当紧（tight）的。",
+        "text": "老师对 Markov 不等式的性质作了点评：该不等式只有在 ￼ 时才有意义（若 ￼，右端 ￼，概率本就 ￼，界失去意义）。例如期望为 ￼ 时，￼ 的概率至多为 ￼。然而 Markov 不等式给出的估计非常粗糙：对于取值在 ￼ 之间的 ￼ 个随机变量之和，由于 ￼ 最大也只有 ￼ 量级，Markov 不等式只能给出 ￼ 量级的 ￼ （inverse-linear）衰减估计；Chebyshev 不等式利用二阶矩（方差）能得到更好的估计；而 Chernoff 界则利用高阶矩（指数矩），能给出 ￼ 的估计，在许多参数下都是相当紧（tight）的。",
         "ranges": [
           {
             "start": 0,
@@ -22227,15 +22227,15 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 159,
-            "end": 163
+            "end": 164
           },
           {
-            "start": 164,
-            "end": 243
+            "start": 165,
+            "end": 246
           },
           {
-            "start": 244,
-            "end": 268
+            "start": 247,
+            "end": 272
           }
         ],
         "sentences": [
@@ -22281,8 +22281,8 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 82,
-            "end": 185,
-            "text": "然而 Markov 不等式给出的估计非常粗糙：对于取值在 ￼ 之间的 ￼ 个随机变量之和，由于 ￼ 最大也只有 ￼ 量级，Markov 不等式只能给出 ￼ 量级的￼（inverse-linear）衰减估计；",
+            "end": 187,
+            "text": "然而 Markov 不等式给出的估计非常粗糙：对于取值在 ￼ 之间的 ￼ 个随机变量之和，由于 ￼ 最大也只有 ￼ 量级，Markov 不等式只能给出 ￼ 量级的 ￼ （inverse-linear）衰减估计；",
             "importance": 75,
             "words": [
               {
@@ -22304,84 +22304,84 @@ export const READING_EMPHASIS = {
                 "information": 50
               },
               {
-                "start": 165,
-                "end": 179,
+                "start": 167,
+                "end": 181,
                 "text": "inverse-linear",
                 "information": 75
               },
               {
-                "start": 180,
-                "end": 184,
+                "start": 182,
+                "end": 186,
                 "text": "衰减估计",
                 "information": 50
               }
             ]
           },
           {
-            "start": 185,
-            "end": 216,
+            "start": 187,
+            "end": 218,
             "text": "Chebyshev 不等式利用二阶矩（方差）能得到更好的估计；",
             "importance": 50,
             "words": [
               {
-                "start": 185,
-                "end": 198,
+                "start": 187,
+                "end": 200,
                 "text": "Chebyshev 不等式",
                 "information": 75
               },
               {
-                "start": 200,
-                "end": 203,
+                "start": 202,
+                "end": 205,
                 "text": "二阶矩",
                 "information": 75
               },
               {
-                "start": 204,
-                "end": 206,
+                "start": 206,
+                "end": 208,
                 "text": "方差",
                 "information": 75
               },
               {
-                "start": 210,
-                "end": 215,
+                "start": 212,
+                "end": 217,
                 "text": "更好的估计",
                 "information": 50
               }
             ]
           },
           {
-            "start": 216,
-            "end": 268,
-            "text": "而 Chernoff 界则利用高阶矩（指数矩），能给出￼的估计，在许多参数下都是相当紧（tight）的。",
+            "start": 218,
+            "end": 272,
+            "text": "而 Chernoff 界则利用高阶矩（指数矩），能给出 ￼ 的估计，在许多参数下都是相当紧（tight）的。",
             "importance": 75,
             "words": [
               {
-                "start": 218,
-                "end": 228,
+                "start": 220,
+                "end": 230,
                 "text": "Chernoff 界",
                 "information": 75
               },
               {
-                "start": 231,
-                "end": 234,
+                "start": 233,
+                "end": 236,
                 "text": "高阶矩",
                 "information": 75
               },
               {
-                "start": 235,
-                "end": 238,
+                "start": 237,
+                "end": 240,
                 "text": "指数矩",
                 "information": 75
               },
               {
-                "start": 256,
-                "end": 259,
+                "start": 260,
+                "end": 263,
                 "text": "相当紧",
                 "information": 75
               },
               {
-                "start": 260,
-                "end": 265,
+                "start": 264,
+                "end": 269,
                 "text": "tight",
                 "information": 50
               }
@@ -22459,7 +22459,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b23",
-        "text": "￼：￼。设 ￼ 是取值在 ￼ 中的相互独立的随机变量，令 ￼，期望 ￼。",
+        "text": "￼：￼ 。设 ￼ 是取值在 ￼ 中的相互独立的随机变量，令 ￼，期望 ￼。",
         "ranges": [
           {
             "start": 1,
@@ -22467,60 +22467,60 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 3,
-            "end": 6
+            "end": 7
           },
           {
-            "start": 7,
-            "end": 13
+            "start": 8,
+            "end": 14
           },
           {
-            "start": 14,
-            "end": 29
+            "start": 15,
+            "end": 30
           },
           {
-            "start": 30,
-            "end": 34
+            "start": 31,
+            "end": 35
           },
           {
-            "start": 35,
-            "end": 36
+            "start": 36,
+            "end": 37
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 4,
-            "text": "￼：￼。",
+            "end": 5,
+            "text": "￼：￼ 。",
             "importance": 75,
             "words": []
           },
           {
-            "start": 4,
-            "end": 36,
+            "start": 5,
+            "end": 37,
             "text": "设 ￼ 是取值在 ￼ 中的相互独立的随机变量，令 ￼，期望 ￼。",
             "importance": 100,
             "words": [
               {
-                "start": 9,
-                "end": 12,
+                "start": 10,
+                "end": 13,
                 "text": "取值在",
                 "information": 50
               },
               {
-                "start": 17,
-                "end": 21,
+                "start": 18,
+                "end": 22,
                 "text": "相互独立",
                 "information": 100
               },
               {
-                "start": 22,
-                "end": 26,
+                "start": 23,
+                "end": 27,
                 "text": "随机变量",
                 "information": 75
               },
               {
-                "start": 31,
-                "end": 33,
+                "start": 32,
+                "end": 34,
                 "text": "期望",
                 "information": 75
               }
@@ -22530,33 +22530,33 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b24",
-        "text": "￼（Upper Tail）：对任意 ￼，",
+        "text": "￼ （Upper Tail）：对任意 ￼，",
         "ranges": [
           {
             "start": 1,
-            "end": 18
+            "end": 19
           },
           {
-            "start": 19,
-            "end": 20
+            "start": 20,
+            "end": 21
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 20,
-            "text": "￼（Upper Tail）：对任意 ￼，",
+            "end": 21,
+            "text": "￼ （Upper Tail）：对任意 ￼，",
             "importance": 100,
             "words": [
               {
-                "start": 2,
-                "end": 12,
+                "start": 3,
+                "end": 13,
                 "text": "Upper Tail",
                 "information": 75
               },
               {
-                "start": 15,
-                "end": 17,
+                "start": 16,
+                "end": 18,
                 "text": "任意",
                 "information": 100
               }
@@ -22566,33 +22566,33 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b25",
-        "text": "￼（Lower Tail）：对任意 ￼，",
+        "text": "￼ （Lower Tail）：对任意 ￼，",
         "ranges": [
           {
             "start": 1,
-            "end": 18
+            "end": 19
           },
           {
-            "start": 19,
-            "end": 20
+            "start": 20,
+            "end": 21
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 20,
-            "text": "￼（Lower Tail）：对任意 ￼，",
+            "end": 21,
+            "text": "￼ （Lower Tail）：对任意 ￼，",
             "importance": 100,
             "words": [
               {
-                "start": 2,
-                "end": 12,
+                "start": 3,
+                "end": 13,
                 "text": "Lower Tail",
                 "information": 75
               },
               {
-                "start": 15,
-                "end": 17,
+                "start": 16,
+                "end": 18,
                 "text": "任意",
                 "information": 100
               }
@@ -22634,7 +22634,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b27",
-        "text": "￼：￼。在相同条件下，对任意 ￼，有",
+        "text": "￼：￼ 。在相同条件下，对任意 ￼，有",
         "ranges": [
           {
             "start": 1,
@@ -22642,36 +22642,36 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 3,
-            "end": 15
+            "end": 16
           },
           {
-            "start": 16,
-            "end": 18
+            "start": 17,
+            "end": 19
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 4,
-            "text": "￼：￼。",
+            "end": 5,
+            "text": "￼：￼ 。",
             "importance": 75,
             "words": []
           },
           {
-            "start": 4,
-            "end": 18,
+            "start": 5,
+            "end": 19,
             "text": "在相同条件下，对任意 ￼，有",
             "importance": 100,
             "words": [
               {
-                "start": 5,
-                "end": 9,
+                "start": 6,
+                "end": 10,
                 "text": "相同条件",
                 "information": 75
               },
               {
-                "start": 12,
-                "end": 14,
+                "start": 13,
+                "end": 15,
                 "text": "任意",
                 "information": 100
               }
@@ -22681,7 +22681,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b28",
-        "text": "老师专门分享了记忆技巧：在算法分析中，￼ 通常随 ￼ 增大而很大（例如抛 ￼ 次公平硬币，￼ 期望为 ￼，则 ￼）。因此指数部分可以记为 ￼，表示关于 ￼ 指数级快速衰减；至于分母上的常数，￼。",
+        "text": "老师专门分享了记忆技巧：在算法分析中，￼ 通常随 ￼ 增大而很大（例如抛 ￼ 次公平硬币，￼ 期望为 ￼，则 ￼）。因此指数部分可以记为 ￼，表示关于 ￼ 指数级快速衰减；至于分母上的常数， ￼ 。",
         "ranges": [
           {
             "start": 0,
@@ -22717,11 +22717,11 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 77,
-            "end": 95
+            "end": 96
           },
           {
-            "start": 96,
-            "end": 97
+            "start": 97,
+            "end": 99
           }
         ],
         "sentences": [
@@ -22773,8 +22773,8 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 86,
-            "end": 97,
-            "text": "至于分母上的常数，￼。",
+            "end": 99,
+            "text": "至于分母上的常数， ￼ 。",
             "importance": 50,
             "words": []
           }
@@ -23014,115 +23014,115 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b32",
-        "text": "￼：Markov 不等式只能给出线性衰减，为了得到指数衰减，对任意待定参数 ￼，将随机变量 ￼ 放到指数上，构造新的非负随机变量 ￼。由于 ￼（￼）单调递增，事件 ￼ 等价于 ￼。对其应用 Markov 不等式，得：",
+        "text": "￼ ：Markov 不等式只能给出线性衰减，为了得到指数衰减，对任意待定参数 ￼，将随机变量 ￼ 放到指数上，构造新的非负随机变量 ￼。由于 ￼（￼）单调递增，事件 ￼ 等价于 ￼。对其应用 Markov 不等式，得：",
         "ranges": [
           {
             "start": 1,
-            "end": 38
+            "end": 39
           },
           {
-            "start": 39,
-            "end": 46
+            "start": 40,
+            "end": 47
           },
           {
-            "start": 47,
-            "end": 65
+            "start": 48,
+            "end": 66
           },
           {
-            "start": 66,
-            "end": 70
+            "start": 67,
+            "end": 71
           },
           {
-            "start": 71,
-            "end": 72
+            "start": 72,
+            "end": 73
           },
           {
-            "start": 73,
-            "end": 82
+            "start": 74,
+            "end": 83
           },
           {
-            "start": 83,
-            "end": 88
+            "start": 84,
+            "end": 89
           },
           {
-            "start": 89,
-            "end": 108
+            "start": 90,
+            "end": 109
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 67,
-            "text": "￼：Markov 不等式只能给出线性衰减，为了得到指数衰减，对任意待定参数 ￼，将随机变量 ￼ 放到指数上，构造新的非负随机变量 ￼。",
+            "end": 68,
+            "text": "￼ ：Markov 不等式只能给出线性衰减，为了得到指数衰减，对任意待定参数 ￼，将随机变量 ￼ 放到指数上，构造新的非负随机变量 ￼。",
             "importance": 75,
             "words": [
               {
-                "start": 2,
-                "end": 12,
+                "start": 3,
+                "end": 13,
                 "text": "Markov 不等式",
                 "information": 75
               },
               {
-                "start": 16,
-                "end": 20,
+                "start": 17,
+                "end": 21,
                 "text": "线性衰减",
                 "information": 50
               },
               {
-                "start": 25,
-                "end": 29,
+                "start": 26,
+                "end": 30,
                 "text": "指数衰减",
                 "information": 75
               },
               {
-                "start": 33,
-                "end": 37,
+                "start": 34,
+                "end": 38,
                 "text": "待定参数",
                 "information": 50
               },
               {
-                "start": 48,
-                "end": 53,
+                "start": 49,
+                "end": 54,
                 "text": "放到指数上",
                 "information": 75
               },
               {
-                "start": 58,
-                "end": 64,
+                "start": 59,
+                "end": 65,
                 "text": "非负随机变量",
                 "information": 75
               }
             ]
           },
           {
-            "start": 67,
-            "end": 90,
+            "start": 68,
+            "end": 91,
             "text": "由于 ￼（￼）单调递增，事件 ￼ 等价于 ￼。",
             "importance": 50,
             "words": [
               {
-                "start": 74,
-                "end": 78,
+                "start": 75,
+                "end": 79,
                 "text": "单调递增",
                 "information": 75
               },
               {
-                "start": 84,
-                "end": 87,
+                "start": 85,
+                "end": 88,
                 "text": "等价于",
                 "information": 75
               }
             ]
           },
           {
-            "start": 90,
-            "end": 108,
+            "start": 91,
+            "end": 109,
             "text": "对其应用 Markov 不等式，得：",
             "importance": 50,
             "words": [
               {
-                "start": 95,
-                "end": 105,
+                "start": 96,
+                "end": 106,
                 "text": "Markov 不等式",
                 "information": 75
               }
@@ -23132,37 +23132,37 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b33",
-        "text": "￼：由于 ￼ 且 ￼ 相互独立，乘积的期望等于期望的乘积：",
+        "text": "￼ ：由于 ￼ 且 ￼ 相互独立，乘积的期望等于期望的乘积：",
         "ranges": [
           {
             "start": 1,
-            "end": 5
+            "end": 6
           },
           {
-            "start": 6,
-            "end": 9
+            "start": 7,
+            "end": 10
           },
           {
-            "start": 10,
-            "end": 29
+            "start": 11,
+            "end": 30
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 29,
-            "text": "￼：由于 ￼ 且 ￼ 相互独立，乘积的期望等于期望的乘积：",
+            "end": 30,
+            "text": "￼ ：由于 ￼ 且 ￼ 相互独立，乘积的期望等于期望的乘积：",
             "importance": 75,
             "words": [
               {
-                "start": 11,
-                "end": 15,
+                "start": 12,
+                "end": 16,
                 "text": "相互独立",
                 "information": 100
               },
               {
-                "start": 16,
-                "end": 28,
+                "start": 17,
+                "end": 29,
                 "text": "乘积的期望等于期望的乘积",
                 "information": 100
               }
@@ -23172,55 +23172,55 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b34",
-        "text": "￼：函数 ￼ 是凸函数，因此对任意 ￼，曲线 ￼ 位于连接端点 ￼ 与 ￼ 的弦线下方，即",
+        "text": "￼ ：函数 ￼ 是凸函数，因此对任意 ￼，曲线 ￼ 位于连接端点 ￼ 与 ￼ 的弦线下方，即",
         "ranges": [
           {
             "start": 1,
-            "end": 5
+            "end": 6
           },
           {
-            "start": 6,
-            "end": 18
+            "start": 7,
+            "end": 19
           },
           {
-            "start": 19,
-            "end": 23
+            "start": 20,
+            "end": 24
           },
           {
-            "start": 24,
-            "end": 32
+            "start": 25,
+            "end": 33
           },
           {
-            "start": 33,
-            "end": 36
+            "start": 34,
+            "end": 37
           },
           {
-            "start": 37,
-            "end": 45
+            "start": 38,
+            "end": 46
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 45,
-            "text": "￼：函数 ￼ 是凸函数，因此对任意 ￼，曲线 ￼ 位于连接端点 ￼ 与 ￼ 的弦线下方，即",
+            "end": 46,
+            "text": "￼ ：函数 ￼ 是凸函数，因此对任意 ￼，曲线 ￼ 位于连接端点 ￼ 与 ￼ 的弦线下方，即",
             "importance": 50,
             "words": [
               {
-                "start": 8,
-                "end": 11,
+                "start": 9,
+                "end": 12,
                 "text": "凸函数",
                 "information": 100
               },
               {
-                "start": 15,
-                "end": 17,
+                "start": 16,
+                "end": 18,
                 "text": "任意",
                 "information": 75
               },
               {
-                "start": 39,
-                "end": 43,
+                "start": 40,
+                "end": 44,
                 "text": "弦线下方",
                 "information": 75
               }
@@ -23350,23 +23350,23 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b37",
-        "text": "￼：代入第 1 步的不等式，得",
+        "text": "￼ ：代入第 1 步的不等式，得",
         "ranges": [
           {
             "start": 1,
-            "end": 15
+            "end": 16
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 15,
-            "text": "￼：代入第 1 步的不等式，得",
+            "end": 16,
+            "text": "￼ ：代入第 1 步的不等式，得",
             "importance": 25,
             "words": [
               {
-                "start": 10,
-                "end": 13,
+                "start": 11,
+                "end": 14,
                 "text": "不等式",
                 "information": 50
               }
@@ -24251,7 +24251,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b51",
-        "text": "借助 Chernoff 界，我们可以证明 BPP 的一个等价刻画：随机算法不仅不需要 ￼ 这样大的成功概率，甚至不需要比 ￼ 大一个常数——只要比“瞎猜”（￼）好出一个￼（inverse-polynomial）即可。",
+        "text": "借助 Chernoff 界，我们可以证明 BPP 的一个等价刻画：随机算法不仅不需要 ￼ 这样大的成功概率，甚至不需要比 ￼ 大一个常数——只要比“瞎猜”（￼）好出一个 ￼ （inverse-polynomial）即可。",
         "ranges": [
           {
             "start": 0,
@@ -24267,18 +24267,18 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 79,
-            "end": 84
+            "end": 85
           },
           {
-            "start": 85,
-            "end": 108
+            "start": 86,
+            "end": 110
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 108,
-            "text": "借助 Chernoff 界，我们可以证明 BPP 的一个等价刻画：随机算法不仅不需要 ￼ 这样大的成功概率，甚至不需要比 ￼ 大一个常数——只要比“瞎猜”（￼）好出一个￼（inverse-polynomial）即可。",
+            "end": 110,
+            "text": "借助 Chernoff 界，我们可以证明 BPP 的一个等价刻画：随机算法不仅不需要 ￼ 这样大的成功概率，甚至不需要比 ￼ 大一个常数——只要比“瞎猜”（￼）好出一个 ￼ （inverse-polynomial）即可。",
             "importance": 75,
             "words": [
               {
@@ -24312,8 +24312,8 @@ export const READING_EMPHASIS = {
                 "information": 50
               },
               {
-                "start": 86,
-                "end": 104,
+                "start": 88,
+                "end": 106,
                 "text": "inverse-polynomial",
                 "information": 100
               }
@@ -24751,7 +24751,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b57",
-        "text": "除了双边都允许出错的 ￼，计算理论还考虑只允许￼（one-sided error）的复杂度类 ￼（Randomized Polynomial Time）和 ￼。",
+        "text": "除了双边都允许出错的 ￼，计算理论还考虑只允许 ￼ （one-sided error）的复杂度类 ￼ （Randomized Polynomial Time）和 ￼ 。",
         "ranges": [
           {
             "start": 0,
@@ -24759,26 +24759,26 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 12,
-            "end": 23
+            "end": 24
           },
           {
-            "start": 24,
-            "end": 47
+            "start": 25,
+            "end": 49
           },
           {
-            "start": 48,
-            "end": 78
+            "start": 50,
+            "end": 81
           },
           {
-            "start": 79,
-            "end": 80
+            "start": 82,
+            "end": 84
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 80,
-            "text": "除了双边都允许出错的 ￼，计算理论还考虑只允许￼（one-sided error）的复杂度类 ￼（Randomized Polynomial Time）和 ￼。",
+            "end": 84,
+            "text": "除了双边都允许出错的 ￼，计算理论还考虑只允许 ￼ （one-sided error）的复杂度类 ￼ （Randomized Polynomial Time）和 ￼ 。",
             "importance": 75,
             "words": [
               {
@@ -24794,20 +24794,20 @@ export const READING_EMPHASIS = {
                 "information": 50
               },
               {
-                "start": 25,
-                "end": 40,
+                "start": 27,
+                "end": 42,
                 "text": "one-sided error",
                 "information": 100
               },
               {
-                "start": 42,
-                "end": 46,
+                "start": 44,
+                "end": 48,
                 "text": "复杂度类",
                 "information": 50
               },
               {
-                "start": 49,
-                "end": 75,
+                "start": 52,
+                "end": 78,
                 "text": "Randomized Polynomial Time",
                 "information": 75
               }
@@ -24931,7 +24931,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b61",
-        "text": "相应地，￼ 是 ￼ 的补类：若 ￼ 则必接受（概率为 ￼），若 ￼ 则拒绝概率至少为 ￼（即接受概率至多为 ￼）。换言之，￼ 允许￼（false negative），而 ￼ 允许￼（false positive）。",
+        "text": "相应地，￼ 是 ￼ 的补类：若 ￼ 则必接受（概率为 ￼），若 ￼ 则拒绝概率至少为 ￼（即接受概率至多为 ￼）。换言之，￼ 允许 ￼ （false negative），而 ￼ 允许 ￼ （false positive）。",
         "ranges": [
           {
             "start": 0,
@@ -24967,19 +24967,19 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 62,
-            "end": 65
+            "end": 66
           },
           {
-            "start": 66,
-            "end": 85
+            "start": 67,
+            "end": 87
           },
           {
-            "start": 86,
-            "end": 89
+            "start": 88,
+            "end": 92
           },
           {
-            "start": 90,
-            "end": 107
+            "start": 93,
+            "end": 111
           }
         ],
         "sentences": [
@@ -25017,19 +25017,19 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 57,
-            "end": 107,
-            "text": "换言之，￼ 允许￼（false negative），而 ￼ 允许￼（false positive）。",
+            "end": 111,
+            "text": "换言之，￼ 允许 ￼ （false negative），而 ￼ 允许 ￼ （false positive）。",
             "importance": 75,
             "words": [
               {
-                "start": 67,
-                "end": 81,
+                "start": 69,
+                "end": 83,
                 "text": "false negative",
                 "information": 75
               },
               {
-                "start": 91,
-                "end": 105,
+                "start": 95,
+                "end": 109,
                 "text": "false positive",
                 "information": 75
               }
@@ -25039,7 +25039,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b62",
-        "text": "￼：￼。当输入为合数时，算法一旦找到合数证据（witness）就拒绝（若把“判定是否为素数”作为语言，素数一定接受，合数也有一定概率被误接受，因此判定素数属于 ￼，而判定合数属于 ￼）。",
+        "text": "￼：￼ 。当输入为合数时，算法一旦找到合数证据（witness）就拒绝（若把“判定是否为素数”作为语言，素数一定接受，合数也有一定概率被误接受，因此判定素数属于 ￼，而判定合数属于 ￼）。",
         "ranges": [
           {
             "start": 1,
@@ -25047,70 +25047,70 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 3,
-            "end": 80
+            "end": 81
           },
           {
-            "start": 81,
-            "end": 90
+            "start": 82,
+            "end": 91
           },
           {
-            "start": 91,
-            "end": 93
+            "start": 92,
+            "end": 94
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 4,
-            "text": "￼：￼。",
+            "end": 5,
+            "text": "￼：￼ 。",
             "importance": 50,
             "words": []
           },
           {
-            "start": 4,
-            "end": 93,
+            "start": 5,
+            "end": 94,
             "text": "当输入为合数时，算法一旦找到合数证据（witness）就拒绝（若把“判定是否为素数”作为语言，素数一定接受，合数也有一定概率被误接受，因此判定素数属于 ￼，而判定合数属于 ￼）。",
             "importance": 50,
             "words": [
               {
-                "start": 8,
-                "end": 10,
+                "start": 9,
+                "end": 11,
                 "text": "合数",
                 "information": 50
               },
               {
-                "start": 23,
-                "end": 30,
+                "start": 24,
+                "end": 31,
                 "text": "witness",
                 "information": 75
               },
               {
-                "start": 32,
-                "end": 34,
+                "start": 33,
+                "end": 35,
                 "text": "拒绝",
                 "information": 50
               },
               {
-                "start": 51,
-                "end": 57,
+                "start": 52,
+                "end": 58,
                 "text": "素数一定接受",
                 "information": 75
               },
               {
-                "start": 67,
-                "end": 70,
+                "start": 68,
+                "end": 71,
                 "text": "误接受",
                 "information": 75
               },
               {
-                "start": 73,
-                "end": 77,
+                "start": 74,
+                "end": 78,
                 "text": "判定素数",
                 "information": 75
               },
               {
-                "start": 83,
-                "end": 87,
+                "start": 84,
+                "end": 88,
                 "text": "判定合数",
                 "information": 75
               }
@@ -25324,7 +25324,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b68",
-        "text": "对于实际使用而言，通过重复运行和 Chernoff 界放大，这些错误概率都可以被压到足够小。老师随后介绍了计算复杂性领域在 2026 年取得的一项重大前沿进展：OpenAI 证明了 ￼，即任何对数空间随机算法都可以被完全￼（derandomize）。",
+        "text": "对于实际使用而言，通过重复运行和 Chernoff 界放大，这些错误概率都可以被压到足够小。老师随后介绍了计算复杂性领域在 2026 年取得的一项重大前沿进展：OpenAI 证明了 ￼，即任何对数空间随机算法都可以被完全 ￼ （derandomize）。",
         "ranges": [
           {
             "start": 0,
@@ -25332,11 +25332,11 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 92,
-            "end": 110
+            "end": 111
           },
           {
-            "start": 111,
-            "end": 125
+            "start": 112,
+            "end": 127
           }
         ],
         "sentences": [
@@ -25368,8 +25368,8 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 46,
-            "end": 125,
-            "text": "老师随后介绍了计算复杂性领域在 2026 年取得的一项重大前沿进展：OpenAI 证明了 ￼，即任何对数空间随机算法都可以被完全￼（derandomize）。",
+            "end": 127,
+            "text": "老师随后介绍了计算复杂性领域在 2026 年取得的一项重大前沿进展：OpenAI 证明了 ￼，即任何对数空间随机算法都可以被完全 ￼ （derandomize）。",
             "importance": 100,
             "words": [
               {
@@ -25397,8 +25397,8 @@ export const READING_EMPHASIS = {
                 "information": 75
               },
               {
-                "start": 112,
-                "end": 123,
+                "start": 114,
+                "end": 125,
                 "text": "derandomize",
                 "information": 100
               }
@@ -25536,41 +25536,41 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b71",
-        "text": "￼（Classification of Finite Simple Groups）：单群是指没有非平凡正规子群的群，该定理历经五十多年、集合上万页论文才完成，2000 年之后还陆续修补过若干错误，但数学界早已广泛使用其结论而极少有人通读全文；",
+        "text": "￼ （Classification of Finite Simple Groups）：单群是指没有非平凡正规子群的群，该定理历经五十多年、集合上万页论文才完成，2000 年之后还陆续修补过若干错误，但数学界早已广泛使用其结论而极少有人通读全文；",
         "ranges": [
           {
             "start": 1,
-            "end": 121
+            "end": 122
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 121,
-            "text": "￼（Classification of Finite Simple Groups）：单群是指没有非平凡正规子群的群，该定理历经五十多年、集合上万页论文才完成，2000 年之后还陆续修补过若干错误，但数学界早已广泛使用其结论而极少有人通读全文；",
+            "end": 122,
+            "text": "￼ （Classification of Finite Simple Groups）：单群是指没有非平凡正规子群的群，该定理历经五十多年、集合上万页论文才完成，2000 年之后还陆续修补过若干错误，但数学界早已广泛使用其结论而极少有人通读全文；",
             "importance": 25,
             "words": [
               {
-                "start": 2,
-                "end": 40,
+                "start": 3,
+                "end": 41,
                 "text": "Classification of Finite Simple Groups",
                 "information": 50
               },
               {
-                "start": 42,
-                "end": 44,
+                "start": 43,
+                "end": 45,
                 "text": "单群",
                 "information": 50
               },
               {
-                "start": 46,
-                "end": 55,
+                "start": 47,
+                "end": 56,
                 "text": "没有非平凡正规子群",
                 "information": 50
               },
               {
-                "start": 90,
-                "end": 97,
+                "start": 91,
+                "end": 98,
                 "text": "修补过若干错误",
                 "information": 25
               }
@@ -25580,35 +25580,35 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b72",
-        "text": "￼（Four Color Theorem）：依赖计算机辅助完成了极为冗长的穷举验证，但大家也都在放心使用；",
+        "text": "￼ （Four Color Theorem）：依赖计算机辅助完成了极为冗长的穷举验证，但大家也都在放心使用；",
         "ranges": [
           {
             "start": 1,
-            "end": 53
+            "end": 54
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 53,
-            "text": "￼（Four Color Theorem）：依赖计算机辅助完成了极为冗长的穷举验证，但大家也都在放心使用；",
+            "end": 54,
+            "text": "￼ （Four Color Theorem）：依赖计算机辅助完成了极为冗长的穷举验证，但大家也都在放心使用；",
             "importance": 25,
             "words": [
               {
-                "start": 2,
-                "end": 20,
+                "start": 3,
+                "end": 21,
                 "text": "Four Color Theorem",
                 "information": 50
               },
               {
-                "start": 24,
-                "end": 29,
+                "start": 25,
+                "end": 30,
                 "text": "计算机辅助",
                 "information": 50
               },
               {
-                "start": 37,
-                "end": 41,
+                "start": 38,
+                "end": 42,
                 "text": "穷举验证",
                 "information": 50
               }
@@ -25618,55 +25618,55 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b73",
-        "text": "￼：日常开发中每个人都在使用，却几乎不可能把全部源码读完。如今随着 AI 与形式化验证的发展（例如把数学论文形式化为代码），“万物皆代码”的趋势正在让超长机器证明成为现实。",
+        "text": "￼ ：日常开发中每个人都在使用，却几乎不可能把全部源码读完。如今随着 AI 与形式化验证的发展（例如把数学论文形式化为代码），“万物皆代码”的趋势正在让超长机器证明成为现实。",
         "ranges": [
           {
             "start": 1,
-            "end": 86
+            "end": 87
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 29,
-            "text": "￼：日常开发中每个人都在使用，却几乎不可能把全部源码读完。",
+            "end": 30,
+            "text": "￼ ：日常开发中每个人都在使用，却几乎不可能把全部源码读完。",
             "importance": 25,
             "words": [
               {
-                "start": 24,
-                "end": 26,
+                "start": 25,
+                "end": 27,
                 "text": "源码",
                 "information": 25
               }
             ]
           },
           {
-            "start": 29,
-            "end": 86,
+            "start": 30,
+            "end": 87,
             "text": "如今随着 AI 与形式化验证的发展（例如把数学论文形式化为代码），“万物皆代码”的趋势正在让超长机器证明成为现实。",
             "importance": 25,
             "words": [
               {
-                "start": 34,
-                "end": 36,
+                "start": 35,
+                "end": 37,
                 "text": "AI",
                 "information": 50
               },
               {
-                "start": 38,
-                "end": 43,
+                "start": 39,
+                "end": 44,
                 "text": "形式化验证",
                 "information": 75
               },
               {
-                "start": 63,
-                "end": 68,
+                "start": 64,
+                "end": 69,
                 "text": "万物皆代码",
                 "information": 25
               },
               {
-                "start": 77,
-                "end": 81,
+                "start": 78,
+                "end": 82,
                 "text": "机器证明",
                 "information": 50
               }
@@ -25676,7 +25676,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b74",
-        "text": "老师还对比了具体问题的去随机化与一般性去随机化：此前课堂上在 LeetCode 上看过的 ￼（多数元素）问题，随机算法是随机抓取元素并计数检验；而我们可以用一个确定性的 ￼（维持一个候选值与计数器，遇相同元素加 ￼、不同减 ￼，减到负数时更换候选元素）来实现去随机化。同样，快速排序是随机算法，而堆排序、归并排序可以看作对排序算法的去随机化替代。但 OpenAI 的结果不是针对某一道具体题目，而是对￼给出了一般性的去随机化定理——任何 ￼ 空间的随机算法都不再需要随机数。",
+        "text": "老师还对比了具体问题的去随机化与一般性去随机化：此前课堂上在 LeetCode 上看过的 ￼ （多数元素）问题，随机算法是随机抓取元素并计数检验；而我们可以用一个确定性的 ￼ （维持一个候选值与计数器，遇相同元素加 ￼、不同减 ￼，减到负数时更换候选元素）来实现去随机化。同样，快速排序是随机算法，而堆排序、归并排序可以看作对排序算法的去随机化替代。但 OpenAI 的结果不是针对某一道具体题目，而是对 ￼ 给出了一般性的去随机化定理——任何 ￼ 空间的随机算法都不再需要随机数。",
         "ranges": [
           {
             "start": 0,
@@ -25684,34 +25684,34 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 46,
-            "end": 85
+            "end": 86
           },
           {
-            "start": 86,
-            "end": 106
+            "start": 87,
+            "end": 108
           },
           {
-            "start": 107,
-            "end": 112
+            "start": 109,
+            "end": 114
           },
           {
-            "start": 113,
-            "end": 200
+            "start": 115,
+            "end": 203
           },
           {
-            "start": 201,
-            "end": 219
+            "start": 204,
+            "end": 223
           },
           {
-            "start": 220,
-            "end": 237
+            "start": 224,
+            "end": 241
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 72,
-            "text": "老师还对比了具体问题的去随机化与一般性去随机化：此前课堂上在 LeetCode 上看过的 ￼（多数元素）问题，随机算法是随机抓取元素并计数检验；",
+            "end": 73,
+            "text": "老师还对比了具体问题的去随机化与一般性去随机化：此前课堂上在 LeetCode 上看过的 ￼ （多数元素）问题，随机算法是随机抓取元素并计数检验；",
             "importance": 50,
             "words": [
               {
@@ -25727,116 +25727,116 @@ export const READING_EMPHASIS = {
                 "information": 75
               },
               {
-                "start": 47,
-                "end": 51,
+                "start": 48,
+                "end": 52,
                 "text": "多数元素",
                 "information": 50
               },
               {
-                "start": 60,
-                "end": 64,
+                "start": 61,
+                "end": 65,
                 "text": "随机抓取",
                 "information": 50
               }
             ]
           },
           {
-            "start": 72,
-            "end": 134,
-            "text": "而我们可以用一个确定性的 ￼（维持一个候选值与计数器，遇相同元素加 ￼、不同减 ￼，减到负数时更换候选元素）来实现去随机化。",
+            "start": 73,
+            "end": 136,
+            "text": "而我们可以用一个确定性的 ￼ （维持一个候选值与计数器，遇相同元素加 ￼、不同减 ￼，减到负数时更换候选元素）来实现去随机化。",
             "importance": 50,
             "words": [
               {
-                "start": 80,
-                "end": 83,
+                "start": 81,
+                "end": 84,
                 "text": "确定性",
                 "information": 75
               },
               {
-                "start": 91,
-                "end": 94,
+                "start": 93,
+                "end": 96,
                 "text": "候选值",
                 "information": 50
               },
               {
-                "start": 95,
-                "end": 98,
+                "start": 97,
+                "end": 100,
                 "text": "计数器",
                 "information": 50
               },
               {
-                "start": 119,
-                "end": 125,
+                "start": 121,
+                "end": 127,
                 "text": "更换候选元素",
                 "information": 50
               },
               {
-                "start": 129,
-                "end": 133,
+                "start": 131,
+                "end": 135,
                 "text": "去随机化",
                 "information": 75
               }
             ]
           },
           {
-            "start": 134,
-            "end": 173,
+            "start": 136,
+            "end": 175,
             "text": "同样，快速排序是随机算法，而堆排序、归并排序可以看作对排序算法的去随机化替代。",
             "importance": 50,
             "words": [
               {
-                "start": 137,
-                "end": 141,
+                "start": 139,
+                "end": 143,
                 "text": "快速排序",
                 "information": 50
               },
               {
-                "start": 142,
-                "end": 146,
+                "start": 144,
+                "end": 148,
                 "text": "随机算法",
                 "information": 50
               },
               {
-                "start": 148,
-                "end": 151,
+                "start": 150,
+                "end": 153,
                 "text": "堆排序",
                 "information": 50
               },
               {
-                "start": 152,
-                "end": 156,
+                "start": 154,
+                "end": 158,
                 "text": "归并排序",
                 "information": 50
               },
               {
-                "start": 166,
-                "end": 172,
+                "start": 168,
+                "end": 174,
                 "text": "去随机化替代",
                 "information": 50
               }
             ]
           },
           {
-            "start": 173,
-            "end": 237,
-            "text": "但 OpenAI 的结果不是针对某一道具体题目，而是对￼给出了一般性的去随机化定理——任何 ￼ 空间的随机算法都不再需要随机数。",
+            "start": 175,
+            "end": 241,
+            "text": "但 OpenAI 的结果不是针对某一道具体题目，而是对 ￼ 给出了一般性的去随机化定理——任何 ￼ 空间的随机算法都不再需要随机数。",
             "importance": 100,
             "words": [
               {
-                "start": 204,
-                "end": 214,
+                "start": 208,
+                "end": 218,
                 "text": "一般性的去随机化定理",
                 "information": 100
               },
               {
-                "start": 221,
-                "end": 228,
+                "start": 225,
+                "end": 232,
                 "text": "空间的随机算法",
                 "information": 50
               },
               {
-                "start": 229,
-                "end": 236,
+                "start": 233,
+                "end": 240,
                 "text": "不再需要随机数",
                 "information": 100
               }
@@ -25894,7 +25894,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b76",
-        "text": "￼：￼（Derandomization）是指将一个随机算法转化为确定性算法，同时尽可能保持其原有计算复杂性的过程。",
+        "text": "￼：￼ （Derandomization）是指将一个随机算法转化为确定性算法，同时尽可能保持其原有计算复杂性的过程。",
         "ranges": [
           {
             "start": 1,
@@ -25902,37 +25902,37 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 3,
-            "end": 57
+            "end": 58
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 57,
-            "text": "￼：￼（Derandomization）是指将一个随机算法转化为确定性算法，同时尽可能保持其原有计算复杂性的过程。",
+            "end": 58,
+            "text": "￼：￼ （Derandomization）是指将一个随机算法转化为确定性算法，同时尽可能保持其原有计算复杂性的过程。",
             "importance": 75,
             "words": [
               {
-                "start": 4,
-                "end": 19,
+                "start": 5,
+                "end": 20,
                 "text": "Derandomization",
                 "information": 75
               },
               {
-                "start": 25,
-                "end": 29,
+                "start": 26,
+                "end": 30,
                 "text": "随机算法",
                 "information": 75
               },
               {
-                "start": 32,
-                "end": 37,
+                "start": 33,
+                "end": 38,
                 "text": "确定性算法",
                 "information": 75
               },
               {
-                "start": 46,
-                "end": 53,
+                "start": 47,
+                "end": 54,
                 "text": "原有计算复杂性",
                 "information": 50
               }
@@ -26247,7 +26247,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b83",
-        "text": "若接受次数超过 ￼（即超过半数），则接受；否则拒绝。\n虽然枚举需要指数时间（太慢，无法归入 ￼），但每次模拟可以￼，计数器也只需 ￼ 比特，因此总空间仍为多项式级别，故 ￼。",
+        "text": "若接受次数超过 ￼（即超过半数），则接受；否则拒绝。\n虽然枚举需要指数时间（太慢，无法归入 ￼），但每次模拟可以 ￼ ，计数器也只需 ￼ 比特，因此总空间仍为多项式级别，故 ￼。",
         "ranges": [
           {
             "start": 0,
@@ -26259,19 +26259,19 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 47,
-            "end": 56
+            "end": 57
           },
           {
-            "start": 57,
-            "end": 65
+            "start": 58,
+            "end": 67
           },
           {
-            "start": 66,
-            "end": 85
-          },
-          {
-            "start": 86,
+            "start": 68,
             "end": 87
+          },
+          {
+            "start": 88,
+            "end": 89
           }
         ],
         "sentences": [
@@ -26311,8 +26311,8 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 27,
-            "end": 87,
-            "text": "虽然枚举需要指数时间（太慢，无法归入 ￼），但每次模拟可以￼，计数器也只需 ￼ 比特，因此总空间仍为多项式级别，故 ￼。",
+            "end": 89,
+            "text": "虽然枚举需要指数时间（太慢，无法归入 ￼），但每次模拟可以 ￼ ，计数器也只需 ￼ 比特，因此总空间仍为多项式级别，故 ￼。",
             "importance": 100,
             "words": [
               {
@@ -26322,14 +26322,14 @@ export const READING_EMPHASIS = {
                 "information": 75
               },
               {
-                "start": 58,
-                "end": 61,
+                "start": 60,
+                "end": 63,
                 "text": "计数器",
                 "information": 50
               },
               {
-                "start": 72,
-                "end": 82,
+                "start": 74,
+                "end": 84,
                 "text": "总空间仍为多项式级别",
                 "information": 100
               }
@@ -26339,7 +26339,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b84",
-        "text": "大约四十年前，Sipser、Gács 与 Lautemann 证明了一个深刻定理，把 ￼ 进一步收紧到了￼（Polynomial Hierarchy, PH）的第二层中。",
+        "text": "大约四十年前，Sipser、Gács 与 Lautemann 证明了一个深刻定理，把 ￼ 进一步收紧到了 ￼ （Polynomial Hierarchy, PH）的第二层中。",
         "ranges": [
           {
             "start": 0,
@@ -26347,18 +26347,18 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 44,
-            "end": 52
+            "end": 53
           },
           {
-            "start": 53,
-            "end": 85
+            "start": 54,
+            "end": 87
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 85,
-            "text": "大约四十年前，Sipser、Gács 与 Lautemann 证明了一个深刻定理，把 ￼ 进一步收紧到了￼（Polynomial Hierarchy, PH）的第二层中。",
+            "end": 87,
+            "text": "大约四十年前，Sipser、Gács 与 Lautemann 证明了一个深刻定理，把 ￼ 进一步收紧到了 ￼ （Polynomial Hierarchy, PH）的第二层中。",
             "importance": 75,
             "words": [
               {
@@ -26380,20 +26380,20 @@ export const READING_EMPHASIS = {
                 "information": 50
               },
               {
-                "start": 54,
-                "end": 74,
+                "start": 56,
+                "end": 76,
                 "text": "Polynomial Hierarchy",
                 "information": 75
               },
               {
-                "start": 76,
-                "end": 78,
+                "start": 78,
+                "end": 80,
                 "text": "PH",
                 "information": 75
               },
               {
-                "start": 80,
-                "end": 83,
+                "start": 82,
+                "end": 85,
                 "text": "第二层",
                 "information": 75
               }
@@ -26580,7 +26580,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b88",
-        "text": "老师用博弈的直觉解释了 ￼ 与 ￼ 的区别：￼ 对应可以交替进行￼的双人博弈，而多项式层级 ￼、￼ 只允许交替进行￼（例如 ￼ 和 ￼ 都只玩两轮，区别仅在于谁先出招——先存在后全称，还是先全称后存在）。",
+        "text": "老师用博弈的直觉解释了 ￼ 与 ￼ 的区别：￼ 对应可以交替进行 ￼ 的双人博弈，而多项式层级 ￼、￼ 只允许交替进行 ￼ （例如 ￼ 和 ￼ 都只玩两轮，区别仅在于谁先出招——先存在后全称，还是先全称后存在）。",
         "ranges": [
           {
             "start": 0,
@@ -26596,38 +26596,38 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 23,
-            "end": 32
+            "end": 33
           },
           {
-            "start": 33,
-            "end": 46
-          },
-          {
-            "start": 47,
+            "start": 34,
             "end": 48
           },
           {
             "start": 49,
-            "end": 57
+            "end": 50
           },
           {
-            "start": 58,
-            "end": 62
+            "start": 51,
+            "end": 60
           },
           {
-            "start": 63,
+            "start": 61,
             "end": 66
           },
           {
             "start": 67,
-            "end": 102
+            "end": 70
+          },
+          {
+            "start": 71,
+            "end": 106
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 102,
-            "text": "老师用博弈的直觉解释了 ￼ 与 ￼ 的区别：￼ 对应可以交替进行￼的双人博弈，而多项式层级 ￼、￼ 只允许交替进行￼（例如 ￼ 和 ￼ 都只玩两轮，区别仅在于谁先出招——先存在后全称，还是先全称后存在）。",
+            "end": 106,
+            "text": "老师用博弈的直觉解释了 ￼ 与 ￼ 的区别：￼ 对应可以交替进行 ￼ 的双人博弈，而多项式层级 ￼、￼ 只允许交替进行 ￼ （例如 ￼ 和 ￼ 都只玩两轮，区别仅在于谁先出招——先存在后全称，还是先全称后存在）。",
             "importance": 50,
             "words": [
               {
@@ -26643,32 +26643,32 @@ export const READING_EMPHASIS = {
                 "information": 75
               },
               {
-                "start": 34,
-                "end": 38,
+                "start": 36,
+                "end": 40,
                 "text": "双人博弈",
                 "information": 50
               },
               {
-                "start": 40,
-                "end": 45,
+                "start": 42,
+                "end": 47,
                 "text": "多项式层级",
                 "information": 75
               },
               {
-                "start": 69,
-                "end": 73,
+                "start": 73,
+                "end": 77,
                 "text": "只玩两轮",
                 "information": 75
               },
               {
-                "start": 85,
-                "end": 91,
+                "start": 89,
+                "end": 95,
                 "text": "先存在后全称",
                 "information": 75
               },
               {
-                "start": 94,
-                "end": 100,
+                "start": 98,
+                "end": 104,
                 "text": "先全称后存在",
                 "information": 75
               }
@@ -26678,7 +26678,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b89",
-        "text": "￼：￼。若 ￼，则 ￼。",
+        "text": "￼：￼ 。若 ￼，则 ￼。",
         "ranges": [
           {
             "start": 1,
@@ -26686,28 +26686,28 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 3,
-            "end": 6
+            "end": 7
           },
           {
-            "start": 7,
-            "end": 10
+            "start": 8,
+            "end": 11
           },
           {
-            "start": 11,
-            "end": 12
+            "start": 12,
+            "end": 13
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 4,
-            "text": "￼：￼。",
+            "end": 5,
+            "text": "￼：￼ 。",
             "importance": 75,
             "words": []
           },
           {
-            "start": 4,
-            "end": 12,
+            "start": 5,
+            "end": 13,
             "text": "若 ￼，则 ￼。",
             "importance": 100,
             "words": []
@@ -26818,7 +26818,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b91",
-        "text": "￼：￼。",
+        "text": "￼：￼ 。",
         "ranges": [
           {
             "start": 1,
@@ -26826,14 +26826,14 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 3,
-            "end": 4
+            "end": 5
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 4,
-            "text": "￼：￼。",
+            "end": 5,
+            "text": "￼：￼ 。",
             "importance": 75,
             "words": []
           }
@@ -26909,50 +26909,46 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b94",
-        "text": "￼：设 ￼。先利用错误放大，假设判定 ￼ 的概率图灵机 ￼ 使用 ￼ 比特随机串（￼ 为关于 ￼ 的多项式），且错误概率至多为 ￼。定义使 ￼ 接受的随机串集合 ￼。则：\n\n￼\n￼\n\n",
+        "text": "￼ ：设 ￼。先利用错误放大，假设判定 ￼ 的概率图灵机 ￼ 使用 ￼ 比特随机串（￼ 为关于 ￼ 的多项式），且错误概率至多为 ￼。定义使 ￼ 接受的随机串集合 ￼。则：\n\n￼\n￼\n\n",
         "ranges": [
           {
             "start": 1,
-            "end": 4
+            "end": 5
           },
           {
-            "start": 5,
-            "end": 19
+            "start": 6,
+            "end": 20
           },
           {
-            "start": 20,
-            "end": 28
+            "start": 21,
+            "end": 29
           },
           {
-            "start": 29,
-            "end": 33
+            "start": 30,
+            "end": 34
           },
           {
-            "start": 34,
-            "end": 41
+            "start": 35,
+            "end": 42
           },
           {
-            "start": 42,
-            "end": 47
+            "start": 43,
+            "end": 48
           },
           {
-            "start": 48,
-            "end": 64
+            "start": 49,
+            "end": 65
           },
           {
-            "start": 65,
-            "end": 70
+            "start": 66,
+            "end": 71
           },
           {
-            "start": 71,
-            "end": 81
+            "start": 72,
+            "end": 82
           },
           {
-            "start": 82,
-            "end": 85
-          },
-          {
-            "start": 85,
+            "start": 83,
             "end": 86
           },
           {
@@ -26960,95 +26956,99 @@ export const READING_EMPHASIS = {
             "end": 87
           },
           {
-            "start": 88,
-            "end": 89
+            "start": 87,
+            "end": 88
           },
           {
-            "start": 90,
-            "end": 91
+            "start": 89,
+            "end": 90
           },
           {
             "start": 91,
             "end": 92
+          },
+          {
+            "start": 92,
+            "end": 93
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 6,
-            "text": "￼：设 ￼。",
+            "end": 7,
+            "text": "￼ ：设 ￼。",
             "importance": 25,
             "words": []
           },
           {
-            "start": 6,
-            "end": 66,
+            "start": 7,
+            "end": 67,
             "text": "先利用错误放大，假设判定 ￼ 的概率图灵机 ￼ 使用 ￼ 比特随机串（￼ 为关于 ￼ 的多项式），且错误概率至多为 ￼。",
             "importance": 75,
             "words": [
               {
-                "start": 9,
-                "end": 13,
+                "start": 10,
+                "end": 14,
                 "text": "错误放大",
                 "information": 75
               },
               {
-                "start": 22,
-                "end": 27,
+                "start": 23,
+                "end": 28,
                 "text": "概率图灵机",
                 "information": 50
               },
               {
-                "start": 37,
-                "end": 40,
+                "start": 38,
+                "end": 41,
                 "text": "随机串",
                 "information": 50
               },
               {
-                "start": 50,
-                "end": 53,
+                "start": 51,
+                "end": 54,
                 "text": "多项式",
                 "information": 50
               },
               {
-                "start": 56,
-                "end": 63,
+                "start": 57,
+                "end": 64,
                 "text": "错误概率至多为",
                 "information": 75
               }
             ]
           },
           {
-            "start": 66,
-            "end": 83,
+            "start": 67,
+            "end": 84,
             "text": "定义使 ￼ 接受的随机串集合 ￼。",
             "importance": 50,
             "words": [
               {
-                "start": 75,
-                "end": 80,
+                "start": 76,
+                "end": 81,
                 "text": "随机串集合",
                 "information": 75
               }
             ]
           },
           {
-            "start": 83,
-            "end": 87,
+            "start": 84,
+            "end": 88,
             "text": "则：\n\n",
             "importance": 0,
             "words": []
           },
           {
-            "start": 87,
-            "end": 89,
+            "start": 88,
+            "end": 90,
             "text": "￼\n",
             "importance": 0,
             "words": []
           },
           {
-            "start": 89,
-            "end": 92,
+            "start": 90,
+            "end": 93,
             "text": "￼\n\n",
             "importance": 0,
             "words": []
@@ -27111,81 +27111,81 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b97",
-        "text": "￼：将 ￼ 视为二元域 ￼ 上的线性空间，加法为按位异或（模 2 加法）￼。对任意平移向量 ￼，定义平移集合 ￼。",
+        "text": "￼ ：将 ￼ 视为二元域 ￼ 上的线性空间，加法为按位异或（模 2 加法）￼。对任意平移向量 ￼，定义平移集合 ￼。",
         "ranges": [
           {
             "start": 1,
-            "end": 4
+            "end": 5
           },
           {
-            "start": 5,
-            "end": 12
+            "start": 6,
+            "end": 13
           },
           {
-            "start": 13,
-            "end": 36
+            "start": 14,
+            "end": 37
           },
           {
-            "start": 37,
-            "end": 46
+            "start": 38,
+            "end": 47
           },
           {
-            "start": 47,
-            "end": 55
+            "start": 48,
+            "end": 56
           },
           {
-            "start": 56,
-            "end": 57
+            "start": 57,
+            "end": 58
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 38,
-            "text": "￼：将 ￼ 视为二元域 ￼ 上的线性空间，加法为按位异或（模 2 加法）￼。",
+            "end": 39,
+            "text": "￼ ：将 ￼ 视为二元域 ￼ 上的线性空间，加法为按位异或（模 2 加法）￼。",
             "importance": 75,
             "words": [
               {
-                "start": 8,
-                "end": 11,
+                "start": 9,
+                "end": 12,
                 "text": "二元域",
                 "information": 75
               },
               {
-                "start": 16,
-                "end": 20,
+                "start": 17,
+                "end": 21,
                 "text": "线性空间",
                 "information": 75
               },
               {
-                "start": 24,
-                "end": 28,
+                "start": 25,
+                "end": 29,
                 "text": "按位异或",
                 "information": 75
               },
               {
-                "start": 29,
-                "end": 35,
+                "start": 30,
+                "end": 36,
                 "text": "模 2 加法",
                 "information": 50
               }
             ]
           },
           {
-            "start": 38,
-            "end": 57,
+            "start": 39,
+            "end": 58,
             "text": "对任意平移向量 ￼，定义平移集合 ￼。",
             "importance": 50,
             "words": [
               {
-                "start": 41,
-                "end": 45,
+                "start": 42,
+                "end": 46,
                 "text": "平移向量",
                 "information": 75
               },
               {
-                "start": 50,
-                "end": 54,
+                "start": 51,
+                "end": 55,
                 "text": "平移集合",
                 "information": 75
               }
@@ -27195,19 +27195,15 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b98",
-        "text": "￼：我们证明 ￼ 使得 ￼。\n\n￼\n\n",
+        "text": "￼ ：我们证明 ￼ 使得 ￼。\n\n￼\n\n",
         "ranges": [
           {
             "start": 1,
-            "end": 7
+            "end": 8
           },
           {
-            "start": 8,
-            "end": 12
-          },
-          {
-            "start": 13,
-            "end": 14
+            "start": 9,
+            "end": 13
           },
           {
             "start": 14,
@@ -27218,32 +27214,36 @@ export const READING_EMPHASIS = {
             "end": 16
           },
           {
-            "start": 17,
-            "end": 18
+            "start": 16,
+            "end": 17
           },
           {
             "start": 18,
             "end": 19
+          },
+          {
+            "start": 19,
+            "end": 20
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 16,
-            "text": "￼：我们证明 ￼ 使得 ￼。\n\n",
+            "end": 17,
+            "text": "￼ ：我们证明 ￼ 使得 ￼。\n\n",
             "importance": 75,
             "words": [
               {
-                "start": 4,
-                "end": 6,
+                "start": 5,
+                "end": 7,
                 "text": "证明",
                 "information": 50
               }
             ]
           },
           {
-            "start": 16,
-            "end": 19,
+            "start": 17,
+            "end": 20,
             "text": "￼\n\n",
             "importance": 0,
             "words": []
@@ -27296,7 +27296,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b100",
-        "text": "情形二（￼）：采用概率方法（随机选取证明存在性）。独立均匀随机地选取 ￼。对任意固定的 ￼，￼ 没有被第 ￼ 个平移 ￼ 覆盖的概率等价于 ￼，由于 ￼ 均匀随机，￼ 也均匀随机，故该概率至多为 ￼。由独立性，￼ 未被任何 ￼ 覆盖的概率至多为 ￼。再应用概率论中最常用的￼（Union Bound，即 ￼），至少存在一个 ￼ 未被覆盖的概率至多为",
+        "text": "情形二（￼）：采用概率方法（随机选取证明存在性）。独立均匀随机地选取 ￼。对任意固定的 ￼，￼ 没有被第 ￼ 个平移 ￼ 覆盖的概率等价于 ￼，由于 ￼ 均匀随机，￼ 也均匀随机，故该概率至多为 ￼。由独立性，￼ 未被任何 ￼ 覆盖的概率至多为 ￼。再应用概率论中最常用的 ￼ （Union Bound，即 ￼），至少存在一个 ￼ 未被覆盖的概率至多为",
         "ranges": [
           {
             "start": 0,
@@ -27352,19 +27352,19 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 124,
-            "end": 136
+            "end": 137
           },
           {
-            "start": 137,
-            "end": 152
+            "start": 138,
+            "end": 154
           },
           {
-            "start": 153,
-            "end": 162
+            "start": 155,
+            "end": 164
           },
           {
-            "start": 163,
-            "end": 174
+            "start": 165,
+            "end": 176
           }
         ],
         "sentences": [
@@ -27474,31 +27474,31 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 125,
-            "end": 174,
-            "text": "再应用概率论中最常用的￼（Union Bound，即 ￼），至少存在一个 ￼ 未被覆盖的概率至多为",
+            "end": 176,
+            "text": "再应用概率论中最常用的 ￼ （Union Bound，即 ￼），至少存在一个 ￼ 未被覆盖的概率至多为",
             "importance": 75,
             "words": [
               {
-                "start": 138,
-                "end": 149,
+                "start": 140,
+                "end": 151,
                 "text": "Union Bound",
                 "information": 100
               },
               {
-                "start": 155,
-                "end": 161,
+                "start": 157,
+                "end": 163,
                 "text": "至少存在一个",
                 "information": 75
               },
               {
-                "start": 164,
-                "end": 168,
+                "start": 166,
+                "end": 170,
                 "text": "未被覆盖",
                 "information": 75
               },
               {
-                "start": 171,
-                "end": 174,
+                "start": 173,
+                "end": 176,
                 "text": "至多为",
                 "information": 75
               }
@@ -27508,7 +27508,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b101",
-        "text": "4. ￼：由覆盖引理，",
+        "text": "4. ￼ ：由覆盖引理，",
         "ranges": [
           {
             "start": 0,
@@ -27516,7 +27516,7 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 4,
-            "end": 11
+            "end": 12
           }
         ],
         "sentences": [
@@ -27529,13 +27529,13 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 3,
-            "end": 11,
-            "text": "￼：由覆盖引理，",
+            "end": 12,
+            "text": "￼ ：由覆盖引理，",
             "importance": 25,
             "words": [
               {
-                "start": 6,
-                "end": 10,
+                "start": 7,
+                "end": 11,
                 "text": "覆盖引理",
                 "information": 75
               }
@@ -27639,7 +27639,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b103",
-        "text": "除了 ￼ 这条条件路径外，人们更希望在 ￼ 的假设下也能证明 ￼。1997 年，Impagliazzo 与 Wigderson 给出了一个堪称“tour de force / masterpiece”（杰作）的条件性去随机化定理，揭示了￼（hardness）与￼（pseudorandomness）之间的深刻联系。",
+        "text": "除了 ￼ 这条条件路径外，人们更希望在 ￼ 的假设下也能证明 ￼。1997 年，Impagliazzo 与 Wigderson 给出了一个堪称“tour de force / masterpiece”（杰作）的条件性去随机化定理，揭示了 ￼ （hardness）与 ￼ （pseudorandomness）之间的深刻联系。",
         "ranges": [
           {
             "start": 0,
@@ -27655,15 +27655,15 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 32,
-            "end": 118
+            "end": 119
           },
           {
-            "start": 119,
-            "end": 130
+            "start": 120,
+            "end": 133
           },
           {
-            "start": 131,
-            "end": 157
+            "start": 134,
+            "end": 161
           }
         ],
         "sentences": [
@@ -27689,8 +27689,8 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 33,
-            "end": 157,
-            "text": "1997 年，Impagliazzo 与 Wigderson 给出了一个堪称“tour de force / masterpiece”（杰作）的条件性去随机化定理，揭示了￼（hardness）与￼（pseudorandomness）之间的深刻联系。",
+            "end": 161,
+            "text": "1997 年，Impagliazzo 与 Wigderson 给出了一个堪称“tour de force / masterpiece”（杰作）的条件性去随机化定理，揭示了 ￼ （hardness）与 ￼ （pseudorandomness）之间的深刻联系。",
             "importance": 75,
             "words": [
               {
@@ -27712,14 +27712,14 @@ export const READING_EMPHASIS = {
                 "information": 75
               },
               {
-                "start": 120,
-                "end": 128,
+                "start": 122,
+                "end": 130,
                 "text": "hardness",
                 "information": 100
               },
               {
-                "start": 132,
-                "end": 148,
+                "start": 136,
+                "end": 152,
                 "text": "pseudorandomness",
                 "information": 100
               }
@@ -27729,7 +27729,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b104",
-        "text": "￼：￼。若指数时间复杂度类 ￼ 中存在某个布尔函数，计算它需要大小至少为 ￼ 的布尔电路，则 ￼。",
+        "text": "￼：￼ 。若指数时间复杂度类 ￼ 中存在某个布尔函数，计算它需要大小至少为 ￼ 的布尔电路，则 ￼。",
         "ranges": [
           {
             "start": 1,
@@ -27737,50 +27737,50 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 3,
-            "end": 14
+            "end": 15
           },
           {
-            "start": 15,
-            "end": 37
+            "start": 16,
+            "end": 38
           },
           {
-            "start": 38,
-            "end": 47
+            "start": 39,
+            "end": 48
           },
           {
-            "start": 48,
-            "end": 49
+            "start": 49,
+            "end": 50
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 4,
-            "text": "￼：￼。",
+            "end": 5,
+            "text": "￼：￼ 。",
             "importance": 75,
             "words": []
           },
           {
-            "start": 4,
-            "end": 49,
+            "start": 5,
+            "end": 50,
             "text": "若指数时间复杂度类 ￼ 中存在某个布尔函数，计算它需要大小至少为 ￼ 的布尔电路，则 ￼。",
             "importance": 100,
             "words": [
               {
-                "start": 5,
-                "end": 13,
+                "start": 6,
+                "end": 14,
                 "text": "指数时间复杂度类",
                 "information": 75
               },
               {
-                "start": 21,
-                "end": 25,
+                "start": 22,
+                "end": 26,
                 "text": "布尔函数",
                 "information": 75
               },
               {
-                "start": 40,
-                "end": 44,
+                "start": 41,
+                "end": 45,
                 "text": "布尔电路",
                 "information": 75
               }
@@ -27790,26 +27790,26 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b105",
-        "text": "其核心思想是：一个足够困难的确定性函数，可以被用来充当￼（Pseudorandom Generator, PRG），把很短的种子扩展成很长的伪随机比特流，从而对 ￼ 实现去随机化。",
+        "text": "其核心思想是：一个足够困难的确定性函数，可以被用来充当 ￼ （Pseudorandom Generator, PRG），把很短的种子扩展成很长的伪随机比特流，从而对 ￼ 实现去随机化。",
         "ranges": [
           {
             "start": 0,
-            "end": 27
+            "end": 28
           },
           {
-            "start": 28,
-            "end": 81
+            "start": 29,
+            "end": 83
           },
           {
-            "start": 82,
-            "end": 90
+            "start": 84,
+            "end": 92
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 90,
-            "text": "其核心思想是：一个足够困难的确定性函数，可以被用来充当￼（Pseudorandom Generator, PRG），把很短的种子扩展成很长的伪随机比特流，从而对 ￼ 实现去随机化。",
+            "end": 92,
+            "text": "其核心思想是：一个足够困难的确定性函数，可以被用来充当 ￼ （Pseudorandom Generator, PRG），把很短的种子扩展成很长的伪随机比特流，从而对 ￼ 实现去随机化。",
             "importance": 100,
             "words": [
               {
@@ -27819,32 +27819,32 @@ export const READING_EMPHASIS = {
                 "information": 100
               },
               {
-                "start": 29,
-                "end": 51,
+                "start": 31,
+                "end": 53,
                 "text": "Pseudorandom Generator",
                 "information": 75
               },
               {
-                "start": 53,
-                "end": 56,
+                "start": 55,
+                "end": 58,
                 "text": "PRG",
                 "information": 75
               },
               {
-                "start": 60,
-                "end": 64,
+                "start": 62,
+                "end": 66,
                 "text": "短的种子",
                 "information": 75
               },
               {
-                "start": 70,
-                "end": 76,
+                "start": 72,
+                "end": 78,
                 "text": "伪随机比特流",
                 "information": 75
               },
               {
-                "start": 85,
-                "end": 89,
+                "start": 87,
+                "end": 91,
                 "text": "去随机化",
                 "information": 75
               }
@@ -28156,7 +28156,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b110",
-        "text": "老师用一个思想实验引出这一定义：假设面前有两个黑盒按钮，一个内部连接着宇宙背景噪声，每次按下能吐出 ￼ 比特的￼串；另一个内部运行着 C 语言的 ￼，每次按下也吐出 ￼ 比特的￼串。如果伪随机串规律太明显（比如 ￼ 或呈现周期性），一眼就能识破；但如果它构造得很狡猾，我们如何从理论上界定“它与真随机无法区分”？",
+        "text": "老师用一个思想实验引出这一定义：假设面前有两个黑盒按钮，一个内部连接着宇宙背景噪声，每次按下能吐出 ￼ 比特的 ￼ 串；另一个内部运行着 C 语言的 ￼，每次按下也吐出 ￼ 比特的 ￼ 串。如果伪随机串规律太明显（比如 ￼ 或呈现周期性），一眼就能识破；但如果它构造得很狡猾，我们如何从理论上界定“它与真随机无法区分”？",
         "ranges": [
           {
             "start": 0,
@@ -28164,34 +28164,34 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 51,
-            "end": 55
+            "end": 56
           },
           {
-            "start": 56,
-            "end": 73
+            "start": 57,
+            "end": 75
           },
           {
-            "start": 74,
-            "end": 83
+            "start": 76,
+            "end": 85
           },
           {
-            "start": 84,
-            "end": 88
+            "start": 86,
+            "end": 91
           },
           {
-            "start": 89,
-            "end": 106
+            "start": 92,
+            "end": 110
           },
           {
-            "start": 107,
-            "end": 156
+            "start": 111,
+            "end": 160
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 58,
-            "text": "老师用一个思想实验引出这一定义：假设面前有两个黑盒按钮，一个内部连接着宇宙背景噪声，每次按下能吐出 ￼ 比特的￼串；",
+            "end": 60,
+            "text": "老师用一个思想实验引出这一定义：假设面前有两个黑盒按钮，一个内部连接着宇宙背景噪声，每次按下能吐出 ￼ 比特的 ￼ 串；",
             "importance": 25,
             "words": [
               {
@@ -28213,56 +28213,56 @@ export const READING_EMPHASIS = {
                 "information": 25
               },
               {
-                "start": 56,
-                "end": 57,
+                "start": 58,
+                "end": 59,
                 "text": "串",
                 "information": 25
               }
             ]
           },
           {
-            "start": 58,
-            "end": 91,
-            "text": "另一个内部运行着 C 语言的 ￼，每次按下也吐出 ￼ 比特的￼串。",
+            "start": 60,
+            "end": 95,
+            "text": "另一个内部运行着 C 语言的 ￼，每次按下也吐出 ￼ 比特的 ￼ 串。",
             "importance": 25,
             "words": [
               {
-                "start": 89,
-                "end": 90,
+                "start": 93,
+                "end": 94,
                 "text": "串",
                 "information": 25
               }
             ]
           },
           {
-            "start": 91,
-            "end": 123,
+            "start": 95,
+            "end": 127,
             "text": "如果伪随机串规律太明显（比如 ￼ 或呈现周期性），一眼就能识破；",
             "importance": 25,
             "words": [
               {
-                "start": 111,
-                "end": 114,
+                "start": 115,
+                "end": 118,
                 "text": "周期性",
                 "information": 50
               },
               {
-                "start": 120,
-                "end": 122,
+                "start": 124,
+                "end": 126,
                 "text": "识破",
                 "information": 50
               }
             ]
           },
           {
-            "start": 123,
-            "end": 156,
+            "start": 127,
+            "end": 160,
             "text": "但如果它构造得很狡猾，我们如何从理论上界定“它与真随机无法区分”？",
             "importance": 50,
             "words": [
               {
-                "start": 146,
-                "end": 154,
+                "start": 150,
+                "end": 158,
                 "text": "与真随机无法区分",
                 "information": 100
               }
@@ -28272,42 +28272,42 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b111",
-        "text": "理论计算机科学的精彩之处在于将“伪随机”定义为一种￼：相对于多项式时间概率图灵机（PPT）构成的￼（Distinguisher）￼，如果 ￼ 无法分辨“由短的真随机种子经过 ￼ 拉长后的输出”和“真正的均匀随机长串”，我们就称 ￼ 是伪随机的。",
+        "text": "理论计算机科学的精彩之处在于将“伪随机”定义为一种 ￼ ：相对于多项式时间概率图灵机（PPT）构成的 ￼ （Distinguisher）￼，如果 ￼ 无法分辨“由短的真随机种子经过 ￼ 拉长后的输出”和“真正的均匀随机长串”，我们就称 ￼ 是伪随机的。",
         "ranges": [
           {
             "start": 0,
-            "end": 25
+            "end": 26
           },
           {
-            "start": 26,
-            "end": 48
+            "start": 27,
+            "end": 51
           },
           {
-            "start": 49,
-            "end": 64
+            "start": 52,
+            "end": 68
           },
           {
-            "start": 65,
-            "end": 69
+            "start": 69,
+            "end": 73
           },
           {
-            "start": 70,
-            "end": 87
+            "start": 74,
+            "end": 91
           },
           {
-            "start": 88,
-            "end": 114
+            "start": 92,
+            "end": 118
           },
           {
-            "start": 115,
-            "end": 122
+            "start": 119,
+            "end": 126
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 122,
-            "text": "理论计算机科学的精彩之处在于将“伪随机”定义为一种￼：相对于多项式时间概率图灵机（PPT）构成的￼（Distinguisher）￼，如果 ￼ 无法分辨“由短的真随机种子经过 ￼ 拉长后的输出”和“真正的均匀随机长串”，我们就称 ￼ 是伪随机的。",
+            "end": 126,
+            "text": "理论计算机科学的精彩之处在于将“伪随机”定义为一种 ￼ ：相对于多项式时间概率图灵机（PPT）构成的 ￼ （Distinguisher）￼，如果 ￼ 无法分辨“由短的真随机种子经过 ￼ 拉长后的输出”和“真正的均匀随机长串”，我们就称 ￼ 是伪随机的。",
             "importance": 100,
             "words": [
               {
@@ -28317,44 +28317,44 @@ export const READING_EMPHASIS = {
                 "information": 75
               },
               {
-                "start": 30,
-                "end": 40,
+                "start": 32,
+                "end": 42,
                 "text": "多项式时间概率图灵机",
                 "information": 75
               },
               {
-                "start": 41,
-                "end": 44,
+                "start": 43,
+                "end": 46,
                 "text": "PPT",
                 "information": 50
               },
               {
-                "start": 50,
-                "end": 63,
+                "start": 54,
+                "end": 67,
                 "text": "Distinguisher",
                 "information": 100
               },
               {
-                "start": 71,
-                "end": 75,
+                "start": 75,
+                "end": 79,
                 "text": "无法分辨",
                 "information": 100
               },
               {
-                "start": 79,
-                "end": 84,
+                "start": 83,
+                "end": 88,
                 "text": "真随机种子",
                 "information": 75
               },
               {
-                "start": 89,
-                "end": 95,
+                "start": 93,
+                "end": 99,
                 "text": "拉长后的输出",
                 "information": 75
               },
               {
-                "start": 101,
-                "end": 107,
+                "start": 105,
+                "end": 111,
                 "text": "均匀随机长串",
                 "information": 75
               }
@@ -28364,7 +28364,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b112",
-        "text": "￼：￼。一个确定性多项式时间算法 ￼ 被称为伪随机生成器，若它满足以下两个条件：",
+        "text": "￼：￼ 。一个确定性多项式时间算法 ￼ 被称为伪随机生成器，若它满足以下两个条件：",
         "ranges": [
           {
             "start": 1,
@@ -28372,36 +28372,36 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 3,
-            "end": 17
+            "end": 18
           },
           {
-            "start": 18,
-            "end": 40
+            "start": 19,
+            "end": 41
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 4,
-            "text": "￼：￼。",
+            "end": 5,
+            "text": "￼：￼ 。",
             "importance": 75,
             "words": []
           },
           {
-            "start": 4,
-            "end": 40,
+            "start": 5,
+            "end": 41,
             "text": "一个确定性多项式时间算法 ￼ 被称为伪随机生成器，若它满足以下两个条件：",
             "importance": 100,
             "words": [
               {
-                "start": 6,
-                "end": 16,
+                "start": 7,
+                "end": 17,
                 "text": "确定性多项式时间算法",
                 "information": 100
               },
               {
-                "start": 22,
-                "end": 28,
+                "start": 23,
+                "end": 29,
                 "text": "伪随机生成器",
                 "information": 75
               }
@@ -28411,37 +28411,37 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b113",
-        "text": "￼（Stretch）：￼（至少能把输入种子拉长 ￼ 比特）；",
+        "text": "￼ （Stretch）：￼（至少能把输入种子拉长 ￼ 比特）；",
         "ranges": [
           {
             "start": 1,
-            "end": 11
+            "end": 12
           },
           {
-            "start": 12,
-            "end": 24
+            "start": 13,
+            "end": 25
           },
           {
-            "start": 25,
-            "end": 30
+            "start": 26,
+            "end": 31
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 30,
-            "text": "￼（Stretch）：￼（至少能把输入种子拉长 ￼ 比特）；",
+            "end": 31,
+            "text": "￼ （Stretch）：￼（至少能把输入种子拉长 ￼ 比特）；",
             "importance": 100,
             "words": [
               {
-                "start": 2,
-                "end": 9,
+                "start": 3,
+                "end": 10,
                 "text": "Stretch",
                 "information": 75
               },
               {
-                "start": 17,
-                "end": 23,
+                "start": 18,
+                "end": 24,
                 "text": "输入种子拉长",
                 "information": 75
               }
@@ -28451,45 +28451,45 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b114",
-        "text": "￼（Pseudorandomness / 计算不可区分性）：对任意多项式时间概率图灵机（区分器）￼，",
+        "text": "￼ （Pseudorandomness / 计算不可区分性）：对任意多项式时间概率图灵机（区分器）￼，",
         "ranges": [
           {
             "start": 1,
-            "end": 48
+            "end": 49
           },
           {
-            "start": 49,
-            "end": 50
+            "start": 50,
+            "end": 51
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 50,
-            "text": "￼（Pseudorandomness / 计算不可区分性）：对任意多项式时间概率图灵机（区分器）￼，",
+            "end": 51,
+            "text": "￼ （Pseudorandomness / 计算不可区分性）：对任意多项式时间概率图灵机（区分器）￼，",
             "importance": 100,
             "words": [
               {
-                "start": 2,
-                "end": 18,
+                "start": 3,
+                "end": 19,
                 "text": "Pseudorandomness",
                 "information": 75
               },
               {
-                "start": 21,
-                "end": 28,
+                "start": 22,
+                "end": 29,
                 "text": "计算不可区分性",
                 "information": 100
               },
               {
-                "start": 31,
-                "end": 43,
+                "start": 32,
+                "end": 44,
                 "text": "任意多项式时间概率图灵机",
                 "information": 100
               },
               {
-                "start": 44,
-                "end": 47,
+                "start": 45,
+                "end": 48,
                 "text": "区分器",
                 "information": 75
               }
@@ -28499,7 +28499,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b115",
-        "text": "其中 ￼ 表示 ￼ 上的均匀随机分布，￼ 表示比任何逆多项式都小得多的￼（negligible function）。",
+        "text": "其中 ￼ 表示 ￼ 上的均匀随机分布，￼ 表示比任何逆多项式都小得多的 ￼ （negligible function）。",
         "ranges": [
           {
             "start": 0,
@@ -28515,18 +28515,18 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 20,
-            "end": 35
+            "end": 36
           },
           {
-            "start": 36,
-            "end": 58
+            "start": 37,
+            "end": 60
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 58,
-            "text": "其中 ￼ 表示 ￼ 上的均匀随机分布，￼ 表示比任何逆多项式都小得多的￼（negligible function）。",
+            "end": 60,
+            "text": "其中 ￼ 表示 ￼ 上的均匀随机分布，￼ 表示比任何逆多项式都小得多的 ￼ （negligible function）。",
             "importance": 75,
             "words": [
               {
@@ -28542,8 +28542,8 @@ export const READING_EMPHASIS = {
                 "information": 100
               },
               {
-                "start": 37,
-                "end": 56,
+                "start": 39,
+                "end": 58,
                 "text": "negligible function",
                 "information": 75
               }
@@ -28655,165 +28655,165 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b118",
-        "text": "￼：若区分器 ￼ 只检查输出串的第 ￼ 位，为 ￼ 则输出 ￼（接受），为 ￼ 则输出 ￼（拒绝）。对于真随机串 ￼，￼ 输出 ￼ 的概率是 ￼；若某个伪随机串的第 ￼ 位永远是 ￼，则 ￼ 输出 ￼ 的概率是 ￼（若恒为 ￼ 则为 ￼）。两者之差为 ￼，是不可忽略的常数，因此该生成器无法通过 ￼ 的检验。",
+        "text": "￼ ：若区分器 ￼ 只检查输出串的第 ￼ 位，为 ￼ 则输出 ￼（接受），为 ￼ 则输出 ￼（拒绝）。对于真随机串 ￼，￼ 输出 ￼ 的概率是 ￼；若某个伪随机串的第 ￼ 位永远是 ￼，则 ￼ 输出 ￼ 的概率是 ￼（若恒为 ￼ 则为 ￼）。两者之差为 ￼，是不可忽略的常数，因此该生成器无法通过 ￼ 的检验。",
         "ranges": [
           {
             "start": 1,
-            "end": 7
+            "end": 8
           },
           {
-            "start": 8,
-            "end": 18
+            "start": 9,
+            "end": 19
           },
           {
-            "start": 19,
-            "end": 24
+            "start": 20,
+            "end": 25
           },
           {
-            "start": 25,
-            "end": 30
+            "start": 26,
+            "end": 31
           },
           {
-            "start": 31,
-            "end": 38
+            "start": 32,
+            "end": 39
           },
           {
-            "start": 39,
-            "end": 44
+            "start": 40,
+            "end": 45
           },
           {
-            "start": 45,
-            "end": 57
+            "start": 46,
+            "end": 58
           },
           {
-            "start": 58,
-            "end": 59
+            "start": 59,
+            "end": 60
           },
           {
-            "start": 60,
-            "end": 64
+            "start": 61,
+            "end": 65
           },
           {
-            "start": 65,
-            "end": 71
+            "start": 66,
+            "end": 72
           },
           {
-            "start": 72,
-            "end": 83
+            "start": 73,
+            "end": 84
           },
           {
-            "start": 84,
-            "end": 90
+            "start": 85,
+            "end": 91
           },
           {
-            "start": 91,
-            "end": 94
+            "start": 92,
+            "end": 95
           },
           {
-            "start": 95,
-            "end": 99
+            "start": 96,
+            "end": 100
           },
           {
-            "start": 100,
-            "end": 106
+            "start": 101,
+            "end": 107
           },
           {
-            "start": 107,
-            "end": 112
+            "start": 108,
+            "end": 113
           },
           {
-            "start": 113,
-            "end": 117
+            "start": 114,
+            "end": 118
           },
           {
-            "start": 118,
-            "end": 126
+            "start": 119,
+            "end": 127
           },
           {
-            "start": 127,
-            "end": 148
+            "start": 128,
+            "end": 149
           },
           {
-            "start": 149,
-            "end": 154
+            "start": 150,
+            "end": 155
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 50,
-            "text": "￼：若区分器 ￼ 只检查输出串的第 ￼ 位，为 ￼ 则输出 ￼（接受），为 ￼ 则输出 ￼（拒绝）。",
+            "end": 51,
+            "text": "￼ ：若区分器 ￼ 只检查输出串的第 ￼ 位，为 ￼ 则输出 ￼（接受），为 ￼ 则输出 ￼（拒绝）。",
             "importance": 50,
             "words": [
               {
-                "start": 3,
-                "end": 6,
+                "start": 4,
+                "end": 7,
                 "text": "区分器",
                 "information": 50
               },
               {
-                "start": 10,
-                "end": 15,
+                "start": 11,
+                "end": 16,
                 "text": "检查输出串",
                 "information": 50
               }
             ]
           },
           {
-            "start": 50,
-            "end": 73,
+            "start": 51,
+            "end": 74,
             "text": "对于真随机串 ￼，￼ 输出 ￼ 的概率是 ￼；",
             "importance": 50,
             "words": [
               {
-                "start": 52,
-                "end": 56,
+                "start": 53,
+                "end": 57,
                 "text": "真随机串",
                 "information": 50
               },
               {
-                "start": 67,
-                "end": 69,
+                "start": 68,
+                "end": 70,
                 "text": "概率",
                 "information": 50
               }
             ]
           },
           {
-            "start": 73,
-            "end": 120,
+            "start": 74,
+            "end": 121,
             "text": "若某个伪随机串的第 ￼ 位永远是 ￼，则 ￼ 输出 ￼ 的概率是 ￼（若恒为 ￼ 则为 ￼）。",
             "importance": 50,
             "words": [
               {
-                "start": 76,
-                "end": 80,
+                "start": 77,
+                "end": 81,
                 "text": "伪随机串",
                 "information": 50
               },
               {
-                "start": 102,
-                "end": 104,
+                "start": 103,
+                "end": 105,
                 "text": "概率",
                 "information": 50
               }
             ]
           },
           {
-            "start": 120,
-            "end": 154,
+            "start": 121,
+            "end": 155,
             "text": "两者之差为 ￼，是不可忽略的常数，因此该生成器无法通过 ￼ 的检验。",
             "importance": 50,
             "words": [
               {
-                "start": 129,
-                "end": 136,
+                "start": 130,
+                "end": 137,
                 "text": "不可忽略的常数",
                 "information": 100
               },
               {
-                "start": 143,
-                "end": 147,
+                "start": 144,
+                "end": 148,
                 "text": "无法通过",
                 "information": 75
               }
@@ -28823,113 +28823,113 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b119",
-        "text": "￼：假设一个狡猾的生成器前 ￼ 位都是真随机，但最后一位偷懒设为前 ￼ 位的异或校验和（类似于书籍 ISBN 编码的最后一位校验位）。若区分器 ￼ 把输入的所有比特全部异或起来输出，对真随机串而言输出 ￼ 的概率仍为 ￼，但对该生成器而言全部异或的结果恒为 ￼，两者概率差同样是常数，立即被 ￼ 识破。",
+        "text": "￼ ：假设一个狡猾的生成器前 ￼ 位都是真随机，但最后一位偷懒设为前 ￼ 位的异或校验和（类似于书籍 ISBN 编码的最后一位校验位）。若区分器 ￼ 把输入的所有比特全部异或起来输出，对真随机串而言输出 ￼ 的概率仍为 ￼，但对该生成器而言全部异或的结果恒为 ￼，两者概率差同样是常数，立即被 ￼ 识破。",
         "ranges": [
           {
             "start": 1,
-            "end": 14
+            "end": 15
           },
           {
-            "start": 15,
-            "end": 34
+            "start": 16,
+            "end": 35
           },
           {
-            "start": 35,
-            "end": 72
+            "start": 36,
+            "end": 73
           },
           {
-            "start": 73,
-            "end": 101
+            "start": 74,
+            "end": 102
           },
           {
-            "start": 102,
-            "end": 109
+            "start": 103,
+            "end": 110
           },
           {
-            "start": 110,
-            "end": 129
+            "start": 111,
+            "end": 130
           },
           {
-            "start": 130,
-            "end": 146
+            "start": 131,
+            "end": 147
           },
           {
-            "start": 147,
-            "end": 151
+            "start": 148,
+            "end": 152
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 67,
-            "text": "￼：假设一个狡猾的生成器前 ￼ 位都是真随机，但最后一位偷懒设为前 ￼ 位的异或校验和（类似于书籍 ISBN 编码的最后一位校验位）。",
+            "end": 68,
+            "text": "￼ ：假设一个狡猾的生成器前 ￼ 位都是真随机，但最后一位偷懒设为前 ￼ 位的异或校验和（类似于书籍 ISBN 编码的最后一位校验位）。",
             "importance": 50,
             "words": [
               {
-                "start": 19,
-                "end": 22,
+                "start": 20,
+                "end": 23,
                 "text": "真随机",
                 "information": 50
               },
               {
-                "start": 38,
-                "end": 43,
+                "start": 39,
+                "end": 44,
                 "text": "异或校验和",
                 "information": 75
               },
               {
-                "start": 62,
-                "end": 65,
+                "start": 63,
+                "end": 66,
                 "text": "校验位",
                 "information": 50
               }
             ]
           },
           {
-            "start": 67,
-            "end": 151,
+            "start": 68,
+            "end": 152,
             "text": "若区分器 ￼ 把输入的所有比特全部异或起来输出，对真随机串而言输出 ￼ 的概率仍为 ￼，但对该生成器而言全部异或的结果恒为 ￼，两者概率差同样是常数，立即被 ￼ 识破。",
             "importance": 50,
             "words": [
               {
-                "start": 68,
-                "end": 71,
+                "start": 69,
+                "end": 72,
                 "text": "区分器",
                 "information": 50
               },
               {
-                "start": 82,
-                "end": 86,
+                "start": 83,
+                "end": 87,
                 "text": "全部异或",
                 "information": 75
               },
               {
-                "start": 92,
-                "end": 96,
+                "start": 93,
+                "end": 97,
                 "text": "真随机串",
                 "information": 50
               },
               {
-                "start": 126,
-                "end": 128,
+                "start": 127,
+                "end": 129,
                 "text": "恒为",
                 "information": 75
               },
               {
-                "start": 133,
-                "end": 136,
+                "start": 134,
+                "end": 137,
                 "text": "概率差",
                 "information": 50
               },
               {
-                "start": 139,
-                "end": 141,
+                "start": 140,
+                "end": 142,
                 "text": "常数",
                 "information": 75
               },
               {
-                "start": 148,
-                "end": 150,
+                "start": 149,
+                "end": 151,
                 "text": "识破",
                 "information": 50
               }
@@ -28939,7 +28939,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b120",
-        "text": "老师还对比了另一种定义“随机性”的著名视角——苏联数学家 Kolmogorov 提出的 ￼（Kolmogorov Complexity）：",
+        "text": "老师还对比了另一种定义“随机性”的著名视角——苏联数学家 Kolmogorov 提出的 ￼ （Kolmogorov Complexity）：",
         "ranges": [
           {
             "start": 0,
@@ -28947,14 +28947,14 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 45,
-            "end": 69
+            "end": 70
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 69,
-            "text": "老师还对比了另一种定义“随机性”的著名视角——苏联数学家 Kolmogorov 提出的 ￼（Kolmogorov Complexity）：",
+            "end": 70,
+            "text": "老师还对比了另一种定义“随机性”的著名视角——苏联数学家 Kolmogorov 提出的 ￼ （Kolmogorov Complexity）：",
             "importance": 50,
             "words": [
               {
@@ -28970,8 +28970,8 @@ export const READING_EMPHASIS = {
                 "information": 75
               },
               {
-                "start": 46,
-                "end": 67,
+                "start": 47,
+                "end": 68,
                 "text": "Kolmogorov Complexity",
                 "information": 75
               }
@@ -28981,33 +28981,33 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b121",
-        "text": "￼（PRG）：针对的是一个￼（能否被多项式时间区分器分辨）；",
+        "text": "￼ （PRG）：针对的是一个 ￼ （能否被多项式时间区分器分辨）；",
         "ranges": [
           {
             "start": 1,
-            "end": 13
+            "end": 15
           },
           {
-            "start": 14,
-            "end": 30
+            "start": 16,
+            "end": 33
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 30,
-            "text": "￼（PRG）：针对的是一个￼（能否被多项式时间区分器分辨）；",
+            "end": 33,
+            "text": "￼ （PRG）：针对的是一个 ￼ （能否被多项式时间区分器分辨）；",
             "importance": 75,
             "words": [
               {
-                "start": 2,
-                "end": 5,
+                "start": 3,
+                "end": 6,
                 "text": "PRG",
                 "information": 75
               },
               {
-                "start": 15,
-                "end": 28,
+                "start": 18,
+                "end": 31,
                 "text": "能否被多项式时间区分器分辨",
                 "information": 75
               }
@@ -29017,135 +29017,135 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b122",
-        "text": "￼（Kolmogorov 复杂度）：针对的是一个￼ ￼。定义 ￼ 为能够输出 ￼ 的最短 C 语言程序（或 Python / C++ 程序，不同语言之间至多相差一个常数 ￼）的长度。一个具体字符串 ￼ 被称为随机的，当且仅当 ￼（即其最短程序长度基本等于它自身长度，无法用 ￼ 循环等短代码压缩生成，只能把 ￼ 硬编码在程序里）。",
+        "text": "￼ （Kolmogorov 复杂度）：针对的是一个 ￼ ￼。定义 ￼ 为能够输出 ￼ 的最短 C 语言程序（或 Python / C++ 程序，不同语言之间至多相差一个常数 ￼）的长度。一个具体字符串 ￼ 被称为随机的，当且仅当 ￼（即其最短程序长度基本等于它自身长度，无法用 ￼ 循环等短代码压缩生成，只能把 ￼ 硬编码在程序里）。",
         "ranges": [
           {
             "start": 1,
-            "end": 24
-          },
-          {
-            "start": 25,
             "end": 26
           },
           {
             "start": 27,
-            "end": 31
+            "end": 28
           },
           {
-            "start": 32,
-            "end": 39
+            "start": 29,
+            "end": 33
           },
           {
-            "start": 40,
-            "end": 85
+            "start": 34,
+            "end": 41
           },
           {
-            "start": 86,
-            "end": 99
+            "start": 42,
+            "end": 87
           },
           {
-            "start": 100,
-            "end": 113
+            "start": 88,
+            "end": 101
           },
           {
-            "start": 114,
-            "end": 137
+            "start": 102,
+            "end": 115
           },
           {
-            "start": 138,
-            "end": 154
+            "start": 116,
+            "end": 139
           },
           {
-            "start": 155,
-            "end": 165
+            "start": 140,
+            "end": 156
+          },
+          {
+            "start": 157,
+            "end": 167
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 28,
-            "text": "￼（Kolmogorov 复杂度）：针对的是一个￼ ￼。",
+            "end": 30,
+            "text": "￼ （Kolmogorov 复杂度）：针对的是一个 ￼ ￼。",
             "importance": 75,
             "words": [
               {
-                "start": 2,
-                "end": 16,
+                "start": 3,
+                "end": 17,
                 "text": "Kolmogorov 复杂度",
                 "information": 75
               }
             ]
           },
           {
-            "start": 28,
-            "end": 91,
+            "start": 30,
+            "end": 93,
             "text": "定义 ￼ 为能够输出 ￼ 的最短 C 语言程序（或 Python / C++ 程序，不同语言之间至多相差一个常数 ￼）的长度。",
             "importance": 75,
             "words": [
               {
-                "start": 28,
-                "end": 30,
+                "start": 30,
+                "end": 32,
                 "text": "定义",
                 "information": 50
               },
               {
-                "start": 42,
-                "end": 44,
+                "start": 44,
+                "end": 46,
                 "text": "最短",
                 "information": 100
               },
               {
-                "start": 78,
-                "end": 84,
+                "start": 80,
+                "end": 86,
                 "text": "相差一个常数",
                 "information": 50
               },
               {
-                "start": 88,
-                "end": 90,
+                "start": 90,
+                "end": 92,
                 "text": "长度",
                 "information": 50
               }
             ]
           },
           {
-            "start": 91,
-            "end": 165,
+            "start": 93,
+            "end": 167,
             "text": "一个具体字符串 ￼ 被称为随机的，当且仅当 ￼（即其最短程序长度基本等于它自身长度，无法用 ￼ 循环等短代码压缩生成，只能把 ￼ 硬编码在程序里）。",
             "importance": 75,
             "words": [
               {
-                "start": 104,
-                "end": 107,
+                "start": 106,
+                "end": 109,
                 "text": "随机的",
                 "information": 75
               },
               {
-                "start": 108,
-                "end": 112,
+                "start": 110,
+                "end": 114,
                 "text": "当且仅当",
                 "information": 100
               },
               {
-                "start": 123,
-                "end": 132,
+                "start": 125,
+                "end": 134,
                 "text": "基本等于它自身长度",
                 "information": 75
               },
               {
-                "start": 133,
-                "end": 135,
+                "start": 135,
+                "end": 137,
                 "text": "无法",
                 "information": 75
               },
               {
-                "start": 145,
-                "end": 149,
+                "start": 147,
+                "end": 151,
                 "text": "压缩生成",
                 "information": 75
               },
               {
-                "start": 156,
-                "end": 159,
+                "start": 158,
+                "end": 161,
                 "text": "硬编码",
                 "information": 50
               }
@@ -29237,7 +29237,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b124",
-        "text": "￼：￼。若存在伪随机生成器 ￼，则对任意多项式 ￼，都存在伪随机生成器 ￼。",
+        "text": "￼：￼ 。若存在伪随机生成器 ￼，则对任意多项式 ￼，都存在伪随机生成器 ￼。",
         "ranges": [
           {
             "start": 1,
@@ -29245,50 +29245,50 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 3,
-            "end": 14
+            "end": 15
           },
           {
-            "start": 15,
-            "end": 24
+            "start": 16,
+            "end": 25
           },
           {
-            "start": 25,
-            "end": 36
+            "start": 26,
+            "end": 37
           },
           {
-            "start": 37,
-            "end": 38
+            "start": 38,
+            "end": 39
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 4,
-            "text": "￼：￼。",
+            "end": 5,
+            "text": "￼：￼ 。",
             "importance": 75,
             "words": []
           },
           {
-            "start": 4,
-            "end": 38,
+            "start": 5,
+            "end": 39,
             "text": "若存在伪随机生成器 ￼，则对任意多项式 ￼，都存在伪随机生成器 ￼。",
             "importance": 100,
             "words": [
               {
-                "start": 7,
-                "end": 13,
+                "start": 8,
+                "end": 14,
                 "text": "伪随机生成器",
                 "information": 75
               },
               {
-                "start": 18,
-                "end": 23,
+                "start": 19,
+                "end": 24,
                 "text": "任意多项式",
                 "information": 100
               },
               {
-                "start": 29,
-                "end": 35,
+                "start": 30,
+                "end": 36,
                 "text": "伪随机生成器",
                 "information": 75
               }
@@ -29298,58 +29298,58 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b125",
-        "text": "￼：设 ￼，其中 ￼ 为前 ￼ 比特，￼ 为最后 ￼ 比特。递归定义 ￼，对 ￼ 定义",
+        "text": "￼ ：设 ￼，其中 ￼ 为前 ￼ 比特，￼ 为最后 ￼ 比特。递归定义 ￼，对 ￼ 定义",
         "ranges": [
           {
             "start": 1,
-            "end": 4
+            "end": 5
           },
           {
-            "start": 5,
-            "end": 9
+            "start": 6,
+            "end": 10
           },
           {
-            "start": 10,
-            "end": 14
+            "start": 11,
+            "end": 15
           },
           {
-            "start": 15,
-            "end": 19
+            "start": 16,
+            "end": 20
           },
           {
-            "start": 20,
-            "end": 25
+            "start": 21,
+            "end": 26
           },
           {
-            "start": 26,
-            "end": 35
+            "start": 27,
+            "end": 36
           },
           {
-            "start": 36,
-            "end": 39
+            "start": 37,
+            "end": 40
           },
           {
-            "start": 40,
-            "end": 43
+            "start": 41,
+            "end": 44
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 30,
-            "text": "￼：设 ￼，其中 ￼ 为前 ￼ 比特，￼ 为最后 ￼ 比特。",
+            "end": 31,
+            "text": "￼ ：设 ￼，其中 ￼ 为前 ￼ 比特，￼ 为最后 ￼ 比特。",
             "importance": 50,
             "words": []
           },
           {
-            "start": 30,
-            "end": 43,
+            "start": 31,
+            "end": 44,
             "text": "递归定义 ￼，对 ￼ 定义",
             "importance": 50,
             "words": [
               {
-                "start": 30,
-                "end": 34,
+                "start": 31,
+                "end": 35,
                 "text": "递归定义",
                 "information": 75
               }
@@ -29478,27 +29478,27 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b127",
-        "text": "￼：（￼，Hybrid Argument）",
+        "text": "￼：（ ￼ ，Hybrid Argument）",
         "ranges": [
           {
             "start": 1,
-            "end": 3
+            "end": 4
           },
           {
-            "start": 4,
-            "end": 21
+            "start": 5,
+            "end": 23
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 21,
-            "text": "￼：（￼，Hybrid Argument）",
+            "end": 23,
+            "text": "￼：（ ￼ ，Hybrid Argument）",
             "importance": 50,
             "words": [
               {
-                "start": 5,
-                "end": 20,
+                "start": 7,
+                "end": 22,
                 "text": "Hybrid Argument",
                 "information": 100
               }
@@ -29508,37 +29508,37 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b128",
-        "text": "￼：令 ￼，定义一列从伪随机过渡到真随机的中间分布 ￼：",
+        "text": "￼ ：令 ￼，定义一列从伪随机过渡到真随机的中间分布 ￼：",
         "ranges": [
           {
             "start": 1,
-            "end": 4
+            "end": 5
           },
           {
-            "start": 5,
-            "end": 26
+            "start": 6,
+            "end": 27
           },
           {
-            "start": 27,
-            "end": 28
+            "start": 28,
+            "end": 29
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 28,
-            "text": "￼：令 ￼，定义一列从伪随机过渡到真随机的中间分布 ￼：",
+            "end": 29,
+            "text": "￼ ：令 ￼，定义一列从伪随机过渡到真随机的中间分布 ￼：",
             "importance": 75,
             "words": [
               {
-                "start": 10,
-                "end": 20,
+                "start": 11,
+                "end": 21,
                 "text": "从伪随机过渡到真随机",
                 "information": 75
               },
               {
-                "start": 21,
-                "end": 25,
+                "start": 22,
+                "end": 26,
                 "text": "中间分布",
                 "information": 75
               }
@@ -29548,7 +29548,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b129",
-        "text": "其中前后两部分独立采样。显然 ￼（完全伪随机），￼（完全真随机）。\n2. ￼：假设 ￼ 不是伪随机的，则存在某个多项式时间区分器 ￼ 能以不可忽略的优势 ￼（即至少某逆多项式）区分 ￼ 与 ￼。令 ￼，由假设 ￼。根据三角不等式，",
+        "text": "其中前后两部分独立采样。显然 ￼（完全伪随机），￼（完全真随机）。\n2. ￼ ：假设 ￼ 不是伪随机的，则存在某个多项式时间区分器 ￼ 能以不可忽略的优势 ￼（即至少某逆多项式）区分 ￼ 与 ￼。令 ￼，由假设 ￼。根据三角不等式，",
         "ranges": [
           {
             "start": 0,
@@ -29564,35 +29564,35 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 38,
-            "end": 42
+            "end": 43
           },
           {
-            "start": 43,
-            "end": 65
+            "start": 44,
+            "end": 66
           },
           {
-            "start": 66,
-            "end": 77
+            "start": 67,
+            "end": 78
           },
           {
-            "start": 78,
-            "end": 91
+            "start": 79,
+            "end": 92
           },
           {
-            "start": 92,
-            "end": 95
+            "start": 93,
+            "end": 96
           },
           {
-            "start": 96,
-            "end": 99
+            "start": 97,
+            "end": 100
           },
           {
-            "start": 100,
-            "end": 105
+            "start": 101,
+            "end": 106
           },
           {
-            "start": 106,
-            "end": 115
+            "start": 107,
+            "end": 116
           }
         ],
         "sentences": [
@@ -29639,65 +29639,65 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 37,
-            "end": 97,
-            "text": "￼：假设 ￼ 不是伪随机的，则存在某个多项式时间区分器 ￼ 能以不可忽略的优势 ￼（即至少某逆多项式）区分 ￼ 与 ￼。",
+            "end": 98,
+            "text": "￼ ：假设 ￼ 不是伪随机的，则存在某个多项式时间区分器 ￼ 能以不可忽略的优势 ￼（即至少某逆多项式）区分 ￼ 与 ￼。",
             "importance": 75,
             "words": [
               {
-                "start": 44,
-                "end": 50,
+                "start": 45,
+                "end": 51,
                 "text": "不是伪随机的",
                 "information": 75
               },
               {
-                "start": 56,
-                "end": 64,
+                "start": 57,
+                "end": 65,
                 "text": "多项式时间区分器",
                 "information": 75
               },
               {
-                "start": 69,
-                "end": 76,
+                "start": 70,
+                "end": 77,
                 "text": "不可忽略的优势",
                 "information": 100
               },
               {
-                "start": 83,
-                "end": 87,
+                "start": 84,
+                "end": 88,
                 "text": "逆多项式",
                 "information": 75
               },
               {
-                "start": 88,
-                "end": 90,
+                "start": 89,
+                "end": 91,
                 "text": "区分",
                 "information": 50
               }
             ]
           },
           {
-            "start": 97,
-            "end": 107,
+            "start": 98,
+            "end": 108,
             "text": "令 ￼，由假设 ￼。",
             "importance": 25,
             "words": [
               {
-                "start": 102,
-                "end": 104,
+                "start": 103,
+                "end": 105,
                 "text": "假设",
                 "information": 25
               }
             ]
           },
           {
-            "start": 107,
-            "end": 115,
+            "start": 108,
+            "end": 116,
             "text": "根据三角不等式，",
             "importance": 50,
             "words": [
               {
-                "start": 109,
-                "end": 114,
+                "start": 110,
+                "end": 115,
                 "text": "三角不等式",
                 "information": 75
               }
@@ -29707,7 +29707,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b130",
-        "text": "由平均论证（averaging argument），必然存在某个下标 ￼ 使得 ￼。因为 ￼ 不可忽略而 ￼ 是多项式，所以 ￼ 依然是不可忽略的，即 ￼ 可以区分相邻的两个分布 ￼ 与 ￼。\n3. ￼：利用 ￼ 构造一个针对原始 ￼-比特拉长生成器 ￼ 的区分器 ￼（输入 ￼）：",
+        "text": "由平均论证（averaging argument），必然存在某个下标 ￼ 使得 ￼。因为 ￼ 不可忽略而 ￼ 是多项式，所以 ￼ 依然是不可忽略的，即 ￼ 可以区分相邻的两个分布 ￼ 与 ￼。\n3. ￼ ：利用 ￼ 构造一个针对原始 ￼-比特拉长生成器 ￼ 的区分器 ￼（输入 ￼）：",
         "ranges": [
           {
             "start": 0,
@@ -29747,27 +29747,27 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 101,
-            "end": 105
+            "end": 106
           },
           {
-            "start": 106,
-            "end": 116
+            "start": 107,
+            "end": 117
           },
           {
-            "start": 117,
-            "end": 126
+            "start": 118,
+            "end": 127
           },
           {
-            "start": 127,
-            "end": 133
+            "start": 128,
+            "end": 134
           },
           {
-            "start": 134,
-            "end": 138
+            "start": 135,
+            "end": 139
           },
           {
-            "start": 139,
-            "end": 141
+            "start": 140,
+            "end": 142
           }
         ],
         "sentences": [
@@ -29832,25 +29832,25 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 100,
-            "end": 141,
-            "text": "￼：利用 ￼ 构造一个针对原始 ￼-比特拉长生成器 ￼ 的区分器 ￼（输入 ￼）：",
+            "end": 142,
+            "text": "￼ ：利用 ￼ 构造一个针对原始 ￼-比特拉长生成器 ￼ 的区分器 ￼（输入 ￼）：",
             "importance": 75,
             "words": [
               {
-                "start": 107,
-                "end": 109,
+                "start": 108,
+                "end": 110,
                 "text": "构造",
                 "information": 50
               },
               {
-                "start": 120,
-                "end": 125,
+                "start": 121,
+                "end": 126,
                 "text": "拉长生成器",
                 "information": 50
               },
               {
-                "start": 129,
-                "end": 132,
+                "start": 130,
+                "end": 133,
                 "text": "区分器",
                 "information": 75
               }
@@ -30534,22 +30534,22 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b142",
-        "text": "在现代密码学和金融工程中，伪随机生成器与另一个基础概念——￼（One-Way Function, OWF）密切相关。",
+        "text": "在现代密码学和金融工程中，伪随机生成器与另一个基础概念—— ￼ （One-Way Function, OWF）密切相关。",
         "ranges": [
           {
             "start": 0,
-            "end": 29
+            "end": 30
           },
           {
-            "start": 30,
-            "end": 58
+            "start": 31,
+            "end": 60
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 58,
-            "text": "在现代密码学和金融工程中，伪随机生成器与另一个基础概念——￼（One-Way Function, OWF）密切相关。",
+            "end": 60,
+            "text": "在现代密码学和金融工程中，伪随机生成器与另一个基础概念—— ￼ （One-Way Function, OWF）密切相关。",
             "importance": 50,
             "words": [
               {
@@ -30571,14 +30571,14 @@ export const READING_EMPHASIS = {
                 "information": 75
               },
               {
-                "start": 31,
-                "end": 47,
+                "start": 33,
+                "end": 49,
                 "text": "One-Way Function",
                 "information": 75
               },
               {
-                "start": 49,
-                "end": 52,
+                "start": 51,
+                "end": 54,
                 "text": "OWF",
                 "information": 75
               }
@@ -30588,7 +30588,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b143",
-        "text": "￼：一个函数 ￼ 被称为￼，若它满足：",
+        "text": "￼：一个函数 ￼ 被称为 ￼ ，若它满足：",
         "ranges": [
           {
             "start": 1,
@@ -30596,18 +30596,18 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 8,
-            "end": 12
+            "end": 13
           },
           {
-            "start": 13,
-            "end": 19
+            "start": 14,
+            "end": 21
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 19,
-            "text": "￼：一个函数 ￼ 被称为￼，若它满足：",
+            "end": 21,
+            "text": "￼：一个函数 ￼ 被称为 ￼ ，若它满足：",
             "importance": 75,
             "words": [
               {
@@ -30622,33 +30622,33 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b144",
-        "text": "￼（Easy to compute）：存在多项式时间确定性算法可计算 ￼；",
+        "text": "￼ （Easy to compute）：存在多项式时间确定性算法可计算 ￼；",
         "ranges": [
           {
             "start": 1,
-            "end": 35
+            "end": 36
           },
           {
-            "start": 36,
-            "end": 37
+            "start": 37,
+            "end": 38
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 37,
-            "text": "￼（Easy to compute）：存在多项式时间确定性算法可计算 ￼；",
+            "end": 38,
+            "text": "￼ （Easy to compute）：存在多项式时间确定性算法可计算 ￼；",
             "importance": 100,
             "words": [
               {
-                "start": 2,
-                "end": 17,
+                "start": 3,
+                "end": 18,
                 "text": "Easy to compute",
                 "information": 75
               },
               {
-                "start": 21,
-                "end": 31,
+                "start": 22,
+                "end": 32,
                 "text": "多项式时间确定性算法",
                 "information": 100
               }
@@ -30658,39 +30658,39 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b145",
-        "text": "￼（Hard to invert on average）：对任意多项式时间概率图灵机（敌手 Adversary）￼，",
+        "text": "￼ （Hard to invert on average）：对任意多项式时间概率图灵机（敌手 Adversary）￼，",
         "ranges": [
           {
             "start": 1,
-            "end": 56
+            "end": 57
           },
           {
-            "start": 57,
-            "end": 58
+            "start": 58,
+            "end": 59
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 58,
-            "text": "￼（Hard to invert on average）：对任意多项式时间概率图灵机（敌手 Adversary）￼，",
+            "end": 59,
+            "text": "￼ （Hard to invert on average）：对任意多项式时间概率图灵机（敌手 Adversary）￼，",
             "importance": 100,
             "words": [
               {
-                "start": 2,
-                "end": 27,
+                "start": 3,
+                "end": 28,
                 "text": "Hard to invert on average",
                 "information": 100
               },
               {
-                "start": 30,
-                "end": 42,
+                "start": 31,
+                "end": 43,
                 "text": "任意多项式时间概率图灵机",
                 "information": 100
               },
               {
-                "start": 46,
-                "end": 55,
+                "start": 47,
+                "end": 56,
                 "text": "Adversary",
                 "information": 75
               }
@@ -30726,95 +30726,95 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b147",
-        "text": "￼：为了防止 ￼ 的输出长度显著短于输入长度 ￼（例如常数长度），否则敌手 ￼ 的运行时间按 ￼ 计算会过短而无法体现“关于原输入长度 ￼ 的多项式时间”，填充 ￼ 个 ￼ 可确保输入给 ￼ 的长度至少为 ￼。",
+        "text": "￼ ：为了防止 ￼ 的输出长度显著短于输入长度 ￼（例如常数长度），否则敌手 ￼ 的运行时间按 ￼ 计算会过短而无法体现“关于原输入长度 ￼ 的多项式时间”，填充 ￼ 个 ￼ 可确保输入给 ￼ 的长度至少为 ￼。",
         "ranges": [
           {
             "start": 1,
-            "end": 7
+            "end": 8
           },
           {
-            "start": 8,
-            "end": 23
+            "start": 9,
+            "end": 24
           },
           {
-            "start": 24,
-            "end": 38
+            "start": 25,
+            "end": 39
           },
           {
-            "start": 39,
-            "end": 47
+            "start": 40,
+            "end": 48
           },
           {
-            "start": 48,
-            "end": 68
+            "start": 49,
+            "end": 69
           },
           {
-            "start": 69,
-            "end": 81
+            "start": 70,
+            "end": 82
           },
           {
-            "start": 82,
-            "end": 85
+            "start": 83,
+            "end": 86
           },
           {
-            "start": 86,
-            "end": 94
+            "start": 87,
+            "end": 95
           },
           {
-            "start": 95,
-            "end": 103
+            "start": 96,
+            "end": 104
           },
           {
-            "start": 104,
-            "end": 105
+            "start": 105,
+            "end": 106
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 105,
-            "text": "￼：为了防止 ￼ 的输出长度显著短于输入长度 ￼（例如常数长度），否则敌手 ￼ 的运行时间按 ￼ 计算会过短而无法体现“关于原输入长度 ￼ 的多项式时间”，填充 ￼ 个 ￼ 可确保输入给 ￼ 的长度至少为 ￼。",
+            "end": 106,
+            "text": "￼ ：为了防止 ￼ 的输出长度显著短于输入长度 ￼（例如常数长度），否则敌手 ￼ 的运行时间按 ￼ 计算会过短而无法体现“关于原输入长度 ￼ 的多项式时间”，填充 ￼ 个 ￼ 可确保输入给 ￼ 的长度至少为 ￼。",
             "importance": 75,
             "words": [
               {
-                "start": 10,
-                "end": 22,
+                "start": 11,
+                "end": 23,
                 "text": "输出长度显著短于输入长度",
                 "information": 75
               },
               {
-                "start": 41,
-                "end": 45,
+                "start": 42,
+                "end": 46,
                 "text": "运行时间",
                 "information": 50
               },
               {
-                "start": 62,
-                "end": 67,
+                "start": 63,
+                "end": 68,
                 "text": "原输入长度",
                 "information": 50
               },
               {
-                "start": 71,
-                "end": 76,
+                "start": 72,
+                "end": 77,
                 "text": "多项式时间",
                 "information": 75
               },
               {
-                "start": 78,
-                "end": 80,
+                "start": 79,
+                "end": 81,
                 "text": "填充",
                 "information": 50
               },
               {
-                "start": 88,
-                "end": 90,
+                "start": 89,
+                "end": 91,
                 "text": "确保",
                 "information": 50
               },
               {
-                "start": 97,
-                "end": 102,
+                "start": 98,
+                "end": 103,
                 "text": "长度至少为",
                 "information": 75
               }
@@ -30824,45 +30824,45 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b148",
-        "text": "￼：因为 ￼ 不一定是单射，只要敌手能找到 ￼ 的￼ ￼，就算求逆成功。",
+        "text": "￼ ：因为 ￼ 不一定是单射，只要敌手能找到 ￼ 的 ￼ ￼，就算求逆成功。",
         "ranges": [
           {
             "start": 1,
-            "end": 5
+            "end": 6
           },
           {
-            "start": 6,
-            "end": 22
+            "start": 7,
+            "end": 23
           },
           {
-            "start": 23,
-            "end": 25
-          },
-          {
-            "start": 26,
+            "start": 24,
             "end": 27
           },
           {
             "start": 28,
-            "end": 36
+            "end": 29
+          },
+          {
+            "start": 30,
+            "end": 38
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 36,
-            "text": "￼：因为 ￼ 不一定是单射，只要敌手能找到 ￼ 的￼ ￼，就算求逆成功。",
+            "end": 38,
+            "text": "￼ ：因为 ￼ 不一定是单射，只要敌手能找到 ￼ 的 ￼ ￼，就算求逆成功。",
             "importance": 75,
             "words": [
               {
-                "start": 7,
-                "end": 13,
+                "start": 8,
+                "end": 14,
                 "text": "不一定是单射",
                 "information": 100
               },
               {
-                "start": 31,
-                "end": 35,
+                "start": 33,
+                "end": 37,
                 "text": "求逆成功",
                 "information": 75
               }
@@ -30872,117 +30872,117 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b149",
-        "text": "￼：单向函数定义的困难性是￼上的（均匀随机抽取 ￼），而 ￼ 问题的困难性是￼意义上的。因此，“单向函数存在”是比 ￼ 更强的假设；若 ￼，则单向函数与 PRG 都不存在。",
+        "text": "￼ ：单向函数定义的困难性是 ￼ 上的（均匀随机抽取 ￼），而 ￼ 问题的困难性是 ￼ 意义上的。因此，“单向函数存在”是比 ￼ 更强的假设；若 ￼，则单向函数与 PRG 都不存在。",
         "ranges": [
           {
             "start": 1,
-            "end": 13
+            "end": 15
           },
           {
-            "start": 14,
-            "end": 24
+            "start": 16,
+            "end": 27
           },
           {
-            "start": 25,
-            "end": 29
+            "start": 28,
+            "end": 32
           },
           {
-            "start": 30,
-            "end": 38
+            "start": 33,
+            "end": 42
           },
           {
-            "start": 39,
-            "end": 58
+            "start": 43,
+            "end": 63
           },
           {
-            "start": 59,
-            "end": 68
+            "start": 64,
+            "end": 73
           },
           {
-            "start": 69,
-            "end": 86
+            "start": 74,
+            "end": 91
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 44,
-            "text": "￼：单向函数定义的困难性是￼上的（均匀随机抽取 ￼），而 ￼ 问题的困难性是￼意义上的。",
+            "end": 49,
+            "text": "￼ ：单向函数定义的困难性是 ￼ 上的（均匀随机抽取 ￼），而 ￼ 问题的困难性是 ￼ 意义上的。",
             "importance": 100,
             "words": [
               {
-                "start": 2,
-                "end": 6,
+                "start": 3,
+                "end": 7,
                 "text": "单向函数",
                 "information": 75
               },
               {
-                "start": 9,
-                "end": 12,
+                "start": 10,
+                "end": 13,
                 "text": "困难性",
                 "information": 75
               },
               {
-                "start": 17,
-                "end": 23,
+                "start": 20,
+                "end": 26,
                 "text": "均匀随机抽取",
                 "information": 50
               },
               {
-                "start": 31,
-                "end": 33,
+                "start": 34,
+                "end": 36,
                 "text": "问题",
                 "information": 25
               },
               {
-                "start": 34,
-                "end": 37,
+                "start": 37,
+                "end": 40,
                 "text": "困难性",
                 "information": 50
               }
             ]
           },
           {
-            "start": 44,
-            "end": 66,
+            "start": 49,
+            "end": 71,
             "text": "因此，“单向函数存在”是比 ￼ 更强的假设；",
             "importance": 100,
             "words": [
               {
-                "start": 48,
-                "end": 54,
+                "start": 53,
+                "end": 59,
                 "text": "单向函数存在",
                 "information": 75
               },
               {
-                "start": 60,
-                "end": 65,
+                "start": 65,
+                "end": 70,
                 "text": "更强的假设",
                 "information": 100
               }
             ]
           },
           {
-            "start": 66,
-            "end": 86,
+            "start": 71,
+            "end": 91,
             "text": "若 ￼，则单向函数与 PRG 都不存在。",
             "importance": 75,
             "words": [
               {
-                "start": 71,
-                "end": 75,
+                "start": 76,
+                "end": 80,
                 "text": "单向函数",
                 "information": 75
               },
               {
-                "start": 77,
-                "end": 80,
+                "start": 82,
+                "end": 85,
                 "text": "PRG",
                 "information": 75
               },
               {
-                "start": 81,
-                "end": 85,
+                "start": 86,
+                "end": 90,
                 "text": "都不存在",
                 "information": 100
               }
@@ -31024,125 +31024,125 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b151",
-        "text": "￼：目前普遍猜想其为单向函数。HTTPS 协议利用它保证信息完整性与不可篡改性；￼的原理也是将过去约 ￼ 分钟的交易记录（如 Alice 转给 Bob 多少钱等签名交易）打包，再通过暴力枚举猜测一个随机数（nonce），使得整体做哈希后输出的前 ￼ 位或 ￼ 位全为 ￼，这正是利用了哈希函数的单向性（验证容易、找原像只能暴力枚举）。",
+        "text": "￼ ：目前普遍猜想其为单向函数。HTTPS 协议利用它保证信息完整性与不可篡改性； ￼ 的原理也是将过去约 ￼ 分钟的交易记录（如 Alice 转给 Bob 多少钱等签名交易）打包，再通过暴力枚举猜测一个随机数（nonce），使得整体做哈希后输出的前 ￼ 位或 ￼ 位全为 ￼，这正是利用了哈希函数的单向性（验证容易、找原像只能暴力枚举）。",
         "ranges": [
           {
             "start": 1,
-            "end": 40
+            "end": 42
           },
           {
-            "start": 41,
-            "end": 51
+            "start": 43,
+            "end": 54
           },
           {
-            "start": 52,
-            "end": 123
+            "start": 55,
+            "end": 126
           },
           {
-            "start": 124,
-            "end": 128
+            "start": 127,
+            "end": 131
           },
           {
-            "start": 129,
-            "end": 134
+            "start": 132,
+            "end": 137
           },
           {
-            "start": 135,
-            "end": 167
+            "start": 138,
+            "end": 170
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 15,
-            "text": "￼：目前普遍猜想其为单向函数。",
+            "end": 16,
+            "text": "￼ ：目前普遍猜想其为单向函数。",
             "importance": 50,
             "words": [
               {
-                "start": 4,
-                "end": 8,
+                "start": 5,
+                "end": 9,
                 "text": "普遍猜想",
                 "information": 50
               },
               {
-                "start": 10,
-                "end": 14,
+                "start": 11,
+                "end": 15,
                 "text": "单向函数",
                 "information": 75
               }
             ]
           },
           {
-            "start": 15,
-            "end": 40,
-            "text": "HTTPS 协议利用它保证信息完整性与不可篡改性；",
+            "start": 16,
+            "end": 42,
+            "text": "HTTPS 协议利用它保证信息完整性与不可篡改性； ",
             "importance": 50,
             "words": [
               {
-                "start": 15,
-                "end": 23,
+                "start": 16,
+                "end": 24,
                 "text": "HTTPS 协议",
                 "information": 50
               },
               {
-                "start": 28,
-                "end": 33,
+                "start": 29,
+                "end": 34,
                 "text": "信息完整性",
                 "information": 75
               },
               {
-                "start": 34,
-                "end": 39,
+                "start": 35,
+                "end": 40,
                 "text": "不可篡改性",
                 "information": 75
               }
             ]
           },
           {
-            "start": 40,
-            "end": 167,
-            "text": "￼的原理也是将过去约 ￼ 分钟的交易记录（如 Alice 转给 Bob 多少钱等签名交易）打包，再通过暴力枚举猜测一个随机数（nonce），使得整体做哈希后输出的前 ￼ 位或 ￼ 位全为 ￼，这正是利用了哈希函数的单向性（验证容易、找原像只能暴力枚举）。",
+            "start": 42,
+            "end": 170,
+            "text": "￼ 的原理也是将过去约 ￼ 分钟的交易记录（如 Alice 转给 Bob 多少钱等签名交易）打包，再通过暴力枚举猜测一个随机数（nonce），使得整体做哈希后输出的前 ￼ 位或 ￼ 位全为 ￼，这正是利用了哈希函数的单向性（验证容易、找原像只能暴力枚举）。",
             "importance": 50,
             "words": [
               {
-                "start": 56,
-                "end": 60,
+                "start": 59,
+                "end": 63,
                 "text": "交易记录",
                 "information": 25
               },
               {
-                "start": 91,
-                "end": 95,
+                "start": 94,
+                "end": 98,
                 "text": "暴力枚举",
                 "information": 75
               },
               {
-                "start": 99,
-                "end": 102,
+                "start": 102,
+                "end": 105,
                 "text": "随机数",
                 "information": 50
               },
               {
-                "start": 103,
-                "end": 108,
+                "start": 106,
+                "end": 111,
                 "text": "nonce",
                 "information": 50
               },
               {
-                "start": 142,
-                "end": 150,
+                "start": 145,
+                "end": 153,
                 "text": "哈希函数的单向性",
                 "information": 75
               },
               {
-                "start": 151,
-                "end": 155,
+                "start": 154,
+                "end": 158,
                 "text": "验证容易",
                 "information": 75
               },
               {
-                "start": 156,
-                "end": 165,
+                "start": 159,
+                "end": 168,
                 "text": "找原像只能暴力枚举",
                 "information": 75
               }
@@ -31152,69 +31152,69 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b152",
-        "text": "￼：输入两个大质数 ￼，输出乘积 ￼（若非质数则未定义）。乘法极易计算，但大整数分解却被认为非常困难。",
+        "text": "￼ ：输入两个大质数 ￼，输出乘积 ￼（若非质数则未定义）。乘法极易计算，但大整数分解却被认为非常困难。",
         "ranges": [
           {
             "start": 1,
-            "end": 10
+            "end": 11
           },
           {
-            "start": 11,
-            "end": 17
+            "start": 12,
+            "end": 18
           },
           {
-            "start": 18,
-            "end": 51
+            "start": 19,
+            "end": 52
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 29,
-            "text": "￼：输入两个大质数 ￼，输出乘积 ￼（若非质数则未定义）。",
+            "end": 30,
+            "text": "￼ ：输入两个大质数 ￼，输出乘积 ￼（若非质数则未定义）。",
             "importance": 50,
             "words": [
               {
-                "start": 6,
-                "end": 9,
+                "start": 7,
+                "end": 10,
                 "text": "大质数",
                 "information": 75
               },
               {
-                "start": 14,
-                "end": 16,
+                "start": 15,
+                "end": 17,
                 "text": "乘积",
                 "information": 50
               },
               {
-                "start": 24,
-                "end": 27,
+                "start": 25,
+                "end": 28,
                 "text": "未定义",
                 "information": 50
               }
             ]
           },
           {
-            "start": 29,
-            "end": 51,
+            "start": 30,
+            "end": 52,
             "text": "乘法极易计算，但大整数分解却被认为非常困难。",
             "importance": 50,
             "words": [
               {
-                "start": 29,
-                "end": 35,
+                "start": 30,
+                "end": 36,
                 "text": "乘法极易计算",
                 "information": 75
               },
               {
-                "start": 37,
-                "end": 42,
+                "start": 38,
+                "end": 43,
                 "text": "大整数分解",
                 "information": 75
               },
               {
-                "start": 46,
-                "end": 50,
+                "start": 47,
+                "end": 51,
                 "text": "非常困难",
                 "information": 75
               }
@@ -31224,33 +31224,33 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b153",
-        "text": "￼：￼，正向计算容易，求离散对数困难。",
+        "text": "￼ ：￼，正向计算容易，求离散对数困难。",
         "ranges": [
           {
             "start": 1,
-            "end": 2
+            "end": 3
           },
           {
-            "start": 3,
-            "end": 19
+            "start": 4,
+            "end": 20
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 19,
-            "text": "￼：￼，正向计算容易，求离散对数困难。",
+            "end": 20,
+            "text": "￼ ：￼，正向计算容易，求离散对数困难。",
             "importance": 50,
             "words": [
               {
-                "start": 4,
-                "end": 10,
+                "start": 5,
+                "end": 11,
                 "text": "正向计算容易",
                 "information": 75
               },
               {
-                "start": 11,
-                "end": 18,
+                "start": 12,
+                "end": 19,
                 "text": "求离散对数困难",
                 "information": 75
               }
@@ -31420,7 +31420,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b156",
-        "text": "￼：￼。伪随机生成器存在，当且仅当单向函数存在。",
+        "text": "￼：￼ 。伪随机生成器存在，当且仅当单向函数存在。",
         "ranges": [
           {
             "start": 1,
@@ -31428,38 +31428,38 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 3,
-            "end": 24
+            "end": 25
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 4,
-            "text": "￼：￼。",
+            "end": 5,
+            "text": "￼：￼ 。",
             "importance": 75,
             "words": []
           },
           {
-            "start": 4,
-            "end": 24,
+            "start": 5,
+            "end": 25,
             "text": "伪随机生成器存在，当且仅当单向函数存在。",
             "importance": 100,
             "words": [
               {
-                "start": 4,
-                "end": 12,
+                "start": 5,
+                "end": 13,
                 "text": "伪随机生成器存在",
                 "information": 100
               },
               {
-                "start": 13,
-                "end": 17,
+                "start": 14,
+                "end": 18,
                 "text": "当且仅当",
                 "information": 100
               },
               {
-                "start": 17,
-                "end": 23,
+                "start": 18,
+                "end": 24,
                 "text": "单向函数存在",
                 "information": 100
               }
@@ -31525,41 +31525,41 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b158",
-        "text": "课程最后一部分转向￼（Logarithmic Space）复杂度类 ￼ 与 ￼。",
+        "text": "课程最后一部分转向 ￼ （Logarithmic Space）复杂度类 ￼ 与 ￼。",
         "ranges": [
           {
             "start": 0,
-            "end": 9
+            "end": 10
           },
           {
-            "start": 10,
-            "end": 34
+            "start": 11,
+            "end": 36
           },
           {
-            "start": 35,
-            "end": 38
-          },
-          {
-            "start": 39,
+            "start": 37,
             "end": 40
+          },
+          {
+            "start": 41,
+            "end": 42
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 40,
-            "text": "课程最后一部分转向￼（Logarithmic Space）复杂度类 ￼ 与 ￼。",
+            "end": 42,
+            "text": "课程最后一部分转向 ￼ （Logarithmic Space）复杂度类 ￼ 与 ￼。",
             "importance": 50,
             "words": [
               {
-                "start": 11,
-                "end": 28,
+                "start": 13,
+                "end": 30,
                 "text": "Logarithmic Space",
                 "information": 75
               },
               {
-                "start": 29,
-                "end": 33,
+                "start": 31,
+                "end": 35,
                 "text": "复杂度类",
                 "information": 50
               }
@@ -31687,43 +31687,43 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b161",
-        "text": "￼（Input tape）：长度为 ￼，￼，不计入空间消耗（否则机器可以直接把输入带当作工作内存）；",
+        "text": "￼ （Input tape）：长度为 ￼， ￼ ，不计入空间消耗（否则机器可以直接把输入带当作工作内存）；",
         "ranges": [
           {
             "start": 1,
-            "end": 18
+            "end": 19
           },
           {
-            "start": 19,
-            "end": 20
+            "start": 20,
+            "end": 22
           },
           {
-            "start": 21,
-            "end": 50
+            "start": 23,
+            "end": 53
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 50,
-            "text": "￼（Input tape）：长度为 ￼，￼，不计入空间消耗（否则机器可以直接把输入带当作工作内存）；",
+            "end": 53,
+            "text": "￼ （Input tape）：长度为 ￼， ￼ ，不计入空间消耗（否则机器可以直接把输入带当作工作内存）；",
             "importance": 100,
             "words": [
               {
-                "start": 2,
-                "end": 12,
+                "start": 3,
+                "end": 13,
                 "text": "Input tape",
                 "information": 75
               },
               {
-                "start": 22,
-                "end": 29,
+                "start": 25,
+                "end": 32,
                 "text": "不计入空间消耗",
                 "information": 100
               },
               {
-                "start": 44,
-                "end": 48,
+                "start": 47,
+                "end": 51,
                 "text": "工作内存",
                 "information": 50
               }
@@ -31733,39 +31733,39 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b162",
-        "text": "￼（Work tapes）：常数条可读可写的工作带，总空间消耗限制为 ￼。",
+        "text": "￼ （Work tapes）：常数条可读可写的工作带，总空间消耗限制为 ￼。",
         "ranges": [
           {
             "start": 1,
-            "end": 35
+            "end": 36
           },
           {
-            "start": 36,
-            "end": 37
+            "start": 37,
+            "end": 38
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 37,
-            "text": "￼（Work tapes）：常数条可读可写的工作带，总空间消耗限制为 ￼。",
+            "end": 38,
+            "text": "￼ （Work tapes）：常数条可读可写的工作带，总空间消耗限制为 ￼。",
             "importance": 100,
             "words": [
               {
-                "start": 2,
-                "end": 12,
+                "start": 3,
+                "end": 13,
                 "text": "Work tapes",
                 "information": 75
               },
               {
-                "start": 14,
-                "end": 25,
+                "start": 15,
+                "end": 26,
                 "text": "常数条可读可写的工作带",
                 "information": 100
               },
               {
-                "start": 26,
-                "end": 34,
+                "start": 27,
+                "end": 35,
                 "text": "总空间消耗限制为",
                 "information": 75
               }
@@ -31775,26 +31775,26 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b163",
-        "text": "与判定问题相对，若图灵机需要计算一个函数并输出结果，则引入￼ ￼。",
+        "text": "与判定问题相对，若图灵机需要计算一个函数并输出结果，则引入 ￼ ￼。",
         "ranges": [
           {
             "start": 0,
-            "end": 29
+            "end": 30
           },
           {
-            "start": 30,
-            "end": 31
+            "start": 31,
+            "end": 32
           },
           {
-            "start": 32,
-            "end": 33
+            "start": 33,
+            "end": 34
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 33,
-            "text": "与判定问题相对，若图灵机需要计算一个函数并输出结果，则引入￼ ￼。",
+            "end": 34,
+            "text": "与判定问题相对，若图灵机需要计算一个函数并输出结果，则引入 ￼ ￼。",
             "importance": 75,
             "words": [
               {
@@ -31815,7 +31815,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b164",
-        "text": "￼：￼ 是所有可由使用 ￼ 工作空间的确定性图灵机计算的函数类。该模型包含三条带：只读的 ￼ 比特输入带、可读写的 ￼ 比特工作带，以及一条￼（只能写不能回读）的输出带；空间复杂度只统计工作带占用的空间。",
+        "text": "￼：￼ 是所有可由使用 ￼ 工作空间的确定性图灵机计算的函数类。该模型包含三条带：只读的 ￼ 比特输入带、可读写的 ￼ 比特工作带，以及一条 ￼ （只能写不能回读）的输出带；空间复杂度只统计工作带占用的空间。",
         "ranges": [
           {
             "start": 1,
@@ -31835,11 +31835,11 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 59,
-            "end": 70
+            "end": 71
           },
           {
-            "start": 71,
-            "end": 102
+            "start": 72,
+            "end": 104
           }
         ],
         "sentences": [
@@ -31871,8 +31871,8 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 32,
-            "end": 85,
-            "text": "该模型包含三条带：只读的 ￼ 比特输入带、可读写的 ￼ 比特工作带，以及一条￼（只能写不能回读）的输出带；",
+            "end": 87,
+            "text": "该模型包含三条带：只读的 ￼ 比特输入带、可读写的 ￼ 比特工作带，以及一条 ￼ （只能写不能回读）的输出带；",
             "importance": 75,
             "words": [
               {
@@ -31906,34 +31906,34 @@ export const READING_EMPHASIS = {
                 "information": 75
               },
               {
-                "start": 72,
-                "end": 79,
+                "start": 74,
+                "end": 81,
                 "text": "只能写不能回读",
                 "information": 100
               },
               {
-                "start": 81,
-                "end": 84,
+                "start": 83,
+                "end": 86,
                 "text": "输出带",
                 "information": 75
               }
             ]
           },
           {
-            "start": 85,
-            "end": 102,
+            "start": 87,
+            "end": 104,
             "text": "空间复杂度只统计工作带占用的空间。",
             "importance": 75,
             "words": [
               {
-                "start": 85,
-                "end": 90,
+                "start": 87,
+                "end": 92,
                 "text": "空间复杂度",
                 "information": 75
               },
               {
-                "start": 90,
-                "end": 101,
+                "start": 92,
+                "end": 103,
                 "text": "只统计工作带占用的空间",
                 "information": 100
               }
@@ -31969,7 +31969,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b166",
-        "text": "￼：￼（￼）。回文串语言不是正则语言，但它属于 ￼。由于不能修改输入带，我们只需在工作带上维护两个指针下标计数器 ￼（从 ￼ 开始向右）和 ￼（从 ￼ 开始向左），用二进制存储这两个下标仅需 ￼ 空间，循环比较输入带第 ￼ 位与第 ￼ 位是否相等即可。",
+        "text": "￼：￼ （￼）。回文串语言不是正则语言，但它属于 ￼。由于不能修改输入带，我们只需在工作带上维护两个指针下标计数器 ￼（从 ￼ 开始向右）和 ￼（从 ￼ 开始向左），用二进制存储这两个下标仅需 ￼ 空间，循环比较输入带第 ￼ 位与第 ￼ 位是否相等即可。",
         "ranges": [
           {
             "start": 1,
@@ -31977,106 +31977,106 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 3,
-            "end": 4
+            "end": 5
           },
           {
-            "start": 5,
-            "end": 24
+            "start": 6,
+            "end": 25
           },
           {
-            "start": 25,
-            "end": 57
+            "start": 26,
+            "end": 58
           },
           {
-            "start": 58,
-            "end": 61
+            "start": 59,
+            "end": 62
           },
           {
-            "start": 62,
-            "end": 70
+            "start": 63,
+            "end": 71
           },
           {
-            "start": 71,
-            "end": 74
+            "start": 72,
+            "end": 75
           },
           {
-            "start": 75,
-            "end": 96
+            "start": 76,
+            "end": 97
           },
           {
-            "start": 97,
-            "end": 110
+            "start": 98,
+            "end": 111
           },
           {
-            "start": 111,
-            "end": 116
+            "start": 112,
+            "end": 117
           },
           {
-            "start": 117,
-            "end": 126
+            "start": 118,
+            "end": 127
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 7,
-            "text": "￼：￼（￼）。",
+            "end": 8,
+            "text": "￼：￼ （￼）。",
             "importance": 50,
             "words": []
           },
           {
-            "start": 7,
-            "end": 26,
+            "start": 8,
+            "end": 27,
             "text": "回文串语言不是正则语言，但它属于 ￼。",
             "importance": 50,
             "words": [
               {
-                "start": 7,
-                "end": 12,
+                "start": 8,
+                "end": 13,
                 "text": "回文串语言",
                 "information": 50
               },
               {
-                "start": 12,
-                "end": 18,
+                "start": 13,
+                "end": 19,
                 "text": "不是正则语言",
                 "information": 75
               }
             ]
           },
           {
-            "start": 26,
-            "end": 126,
+            "start": 27,
+            "end": 127,
             "text": "由于不能修改输入带，我们只需在工作带上维护两个指针下标计数器 ￼（从 ￼ 开始向右）和 ￼（从 ￼ 开始向左），用二进制存储这两个下标仅需 ￼ 空间，循环比较输入带第 ￼ 位与第 ￼ 位是否相等即可。",
             "importance": 50,
             "words": [
               {
-                "start": 28,
-                "end": 35,
+                "start": 29,
+                "end": 36,
                 "text": "不能修改输入带",
                 "information": 75
               },
               {
-                "start": 47,
-                "end": 56,
+                "start": 48,
+                "end": 57,
                 "text": "两个指针下标计数器",
                 "information": 75
               },
               {
-                "start": 83,
-                "end": 88,
+                "start": 84,
+                "end": 89,
                 "text": "二进制存储",
                 "information": 50
               },
               {
-                "start": 98,
-                "end": 100,
+                "start": 99,
+                "end": 101,
                 "text": "空间",
                 "information": 50
               },
               {
-                "start": 101,
-                "end": 105,
+                "start": 102,
+                "end": 106,
                 "text": "循环比较",
                 "information": 50
               }
@@ -32086,7 +32086,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b167",
-        "text": "￼：￼（￼ 且 ￼）。在随机对数空间 ￼ 中，可以随机猜一个下标 ￼ 并遍历计数检验，计数器长度仅为 ￼；而采用去随机化的 ￼，只需在工作带上存储当前候选元素 ￼、计数器 ￼ 以及遍历下标 ￼，每个数位长为 ￼，因此总空间为 ￼，属于 ￼。老师补充说明：在现实计算机中整数常被固定为 32 位或 64 位，甚至整个宇宙的原子数在渐近意义上也是 ￼，但这在复杂度理论中没有意义，我们必须考虑输入规模趋于无穷的渐近版本，此时元素位长与下标均为 ￼。",
+        "text": "￼：￼ （￼ 且 ￼）。在随机对数空间 ￼ 中，可以随机猜一个下标 ￼ 并遍历计数检验，计数器长度仅为 ￼；而采用去随机化的 ￼ ，只需在工作带上存储当前候选元素 ￼、计数器 ￼ 以及遍历下标 ￼，每个数位长为 ￼，因此总空间为 ￼，属于 ￼。老师补充说明：在现实计算机中整数常被固定为 32 位或 64 位，甚至整个宇宙的原子数在渐近意义上也是 ￼，但这在复杂度理论中没有意义，我们必须考虑输入规模趋于无穷的渐近版本，此时元素位长与下标均为 ￼。",
         "ranges": [
           {
             "start": 1,
@@ -32094,176 +32094,176 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 3,
-            "end": 4
+            "end": 5
           },
           {
-            "start": 5,
-            "end": 8
+            "start": 6,
+            "end": 9
           },
           {
-            "start": 9,
-            "end": 19
+            "start": 10,
+            "end": 20
           },
           {
-            "start": 20,
-            "end": 33
+            "start": 21,
+            "end": 34
           },
           {
-            "start": 34,
-            "end": 51
+            "start": 35,
+            "end": 52
           },
           {
-            "start": 52,
-            "end": 62
+            "start": 53,
+            "end": 63
           },
           {
-            "start": 63,
-            "end": 80
+            "start": 64,
+            "end": 82
           },
           {
-            "start": 81,
-            "end": 86
+            "start": 83,
+            "end": 88
           },
           {
-            "start": 87,
-            "end": 95
+            "start": 89,
+            "end": 97
           },
           {
-            "start": 96,
-            "end": 104
+            "start": 98,
+            "end": 106
           },
           {
-            "start": 105,
-            "end": 113
+            "start": 107,
+            "end": 115
           },
           {
-            "start": 114,
-            "end": 118
+            "start": 116,
+            "end": 120
           },
           {
-            "start": 119,
-            "end": 172
+            "start": 121,
+            "end": 174
           },
           {
-            "start": 173,
-            "end": 220
-          },
-          {
-            "start": 221,
+            "start": 175,
             "end": 222
+          },
+          {
+            "start": 223,
+            "end": 224
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 11,
-            "text": "￼：￼（￼ 且 ￼）。",
+            "end": 12,
+            "text": "￼：￼ （￼ 且 ￼）。",
             "importance": 50,
             "words": []
           },
           {
-            "start": 11,
-            "end": 53,
+            "start": 12,
+            "end": 54,
             "text": "在随机对数空间 ￼ 中，可以随机猜一个下标 ￼ 并遍历计数检验，计数器长度仅为 ￼；",
             "importance": 50,
             "words": [
               {
-                "start": 12,
-                "end": 18,
+                "start": 13,
+                "end": 19,
                 "text": "随机对数空间",
                 "information": 50
               },
               {
-                "start": 25,
-                "end": 28,
+                "start": 26,
+                "end": 29,
                 "text": "随机猜",
                 "information": 50
               },
               {
-                "start": 36,
-                "end": 42,
+                "start": 37,
+                "end": 43,
                 "text": "遍历计数检验",
                 "information": 50
               },
               {
-                "start": 43,
-                "end": 48,
+                "start": 44,
+                "end": 49,
                 "text": "计数器长度",
                 "information": 50
               }
             ]
           },
           {
-            "start": 53,
-            "end": 120,
-            "text": "而采用去随机化的 ￼，只需在工作带上存储当前候选元素 ￼、计数器 ￼ 以及遍历下标 ￼，每个数位长为 ￼，因此总空间为 ￼，属于 ￼。",
+            "start": 54,
+            "end": 122,
+            "text": "而采用去随机化的 ￼ ，只需在工作带上存储当前候选元素 ￼、计数器 ￼ 以及遍历下标 ￼，每个数位长为 ￼，因此总空间为 ￼，属于 ￼。",
             "importance": 50,
             "words": [
               {
-                "start": 56,
-                "end": 60,
+                "start": 57,
+                "end": 61,
                 "text": "去随机化",
                 "information": 75
               },
               {
-                "start": 75,
-                "end": 79,
+                "start": 77,
+                "end": 81,
                 "text": "候选元素",
                 "information": 50
               },
               {
-                "start": 82,
-                "end": 85,
+                "start": 84,
+                "end": 87,
                 "text": "计数器",
                 "information": 50
               },
               {
-                "start": 90,
-                "end": 94,
+                "start": 92,
+                "end": 96,
                 "text": "遍历下标",
                 "information": 50
               },
               {
-                "start": 108,
-                "end": 111,
+                "start": 110,
+                "end": 113,
                 "text": "总空间",
                 "information": 50
               }
             ]
           },
           {
-            "start": 120,
-            "end": 222,
+            "start": 122,
+            "end": 224,
             "text": "老师补充说明：在现实计算机中整数常被固定为 32 位或 64 位，甚至整个宇宙的原子数在渐近意义上也是 ￼，但这在复杂度理论中没有意义，我们必须考虑输入规模趋于无穷的渐近版本，此时元素位长与下标均为 ￼。",
             "importance": 50,
             "words": [
               {
-                "start": 164,
-                "end": 168,
+                "start": 166,
+                "end": 170,
                 "text": "渐近意义",
                 "information": 50
               },
               {
-                "start": 183,
-                "end": 187,
+                "start": 185,
+                "end": 189,
                 "text": "没有意义",
                 "information": 75
               },
               {
-                "start": 194,
-                "end": 202,
+                "start": 196,
+                "end": 204,
                 "text": "输入规模趋于无穷",
                 "information": 75
               },
               {
-                "start": 203,
-                "end": 207,
+                "start": 205,
+                "end": 209,
                 "text": "渐近版本",
                 "information": 75
               },
               {
-                "start": 210,
-                "end": 217,
+                "start": 212,
+                "end": 219,
                 "text": "元素位长与下标",
                 "information": 50
               }
@@ -32273,7 +32273,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b168",
-        "text": "￼：￼（￼）。计算两个 ￼ 比特整数 ￼ 和 ￼ 的和，只需用下标 ￼ 记录当前扫描到的最低位或对应位位置，以及 ￼ 比特的进位信息，一边计算一边向只写输出带输出结果，所需工作空间同样为 ￼。",
+        "text": "￼：￼ （￼）。计算两个 ￼ 比特整数 ￼ 和 ￼ 的和，只需用下标 ￼ 记录当前扫描到的最低位或对应位位置，以及 ￼ 比特的进位信息，一边计算一边向只写输出带输出结果，所需工作空间同样为 ￼。",
         "ranges": [
           {
             "start": 1,
@@ -32281,72 +32281,72 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 3,
-            "end": 4
+            "end": 5
           },
           {
-            "start": 5,
-            "end": 12
+            "start": 6,
+            "end": 13
           },
           {
-            "start": 13,
-            "end": 19
+            "start": 14,
+            "end": 20
           },
           {
-            "start": 20,
-            "end": 23
+            "start": 21,
+            "end": 24
           },
           {
-            "start": 24,
-            "end": 34
+            "start": 25,
+            "end": 35
           },
           {
-            "start": 35,
-            "end": 57
+            "start": 36,
+            "end": 58
           },
           {
-            "start": 58,
-            "end": 94
+            "start": 59,
+            "end": 95
           },
           {
-            "start": 95,
-            "end": 96
+            "start": 96,
+            "end": 97
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 7,
-            "text": "￼：￼（￼）。",
+            "end": 8,
+            "text": "￼：￼ （￼）。",
             "importance": 50,
             "words": []
           },
           {
-            "start": 7,
-            "end": 96,
+            "start": 8,
+            "end": 97,
             "text": "计算两个 ￼ 比特整数 ￼ 和 ￼ 的和，只需用下标 ￼ 记录当前扫描到的最低位或对应位位置，以及 ￼ 比特的进位信息，一边计算一边向只写输出带输出结果，所需工作空间同样为 ￼。",
             "importance": 50,
             "words": [
               {
-                "start": 44,
-                "end": 47,
+                "start": 45,
+                "end": 48,
                 "text": "最低位",
                 "information": 50
               },
               {
-                "start": 62,
-                "end": 66,
+                "start": 63,
+                "end": 67,
                 "text": "进位信息",
                 "information": 75
               },
               {
-                "start": 74,
-                "end": 79,
+                "start": 75,
+                "end": 80,
                 "text": "只写输出带",
                 "information": 75
               },
               {
-                "start": 86,
-                "end": 90,
+                "start": 87,
+                "end": 91,
                 "text": "工作空间",
                 "information": 50
               }
@@ -32410,7 +32410,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b170",
-        "text": "￼：￼（￼）。检查一个输入图 ￼ 中是否包含三角形，只需枚举三个顶点下标 ￼，并反复读取只读输入带检查 ￼、￼、￼ 这三条边是否同时存在即可。同理，检查图 ￼ 中是否包含任意固定规模的子图 ￼（如四边形等），都属于 ￼。",
+        "text": "￼：￼ （￼）。检查一个输入图 ￼ 中是否包含三角形，只需枚举三个顶点下标 ￼，并反复读取只读输入带检查 ￼、￼、￼ 这三条边是否同时存在即可。同理，检查图 ￼ 中是否包含任意固定规模的子图 ￼（如四边形等），都属于 ￼。",
         "ranges": [
           {
             "start": 1,
@@ -32418,94 +32418,94 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 3,
-            "end": 4
+            "end": 5
           },
           {
-            "start": 5,
-            "end": 15
+            "start": 6,
+            "end": 16
           },
           {
-            "start": 16,
-            "end": 37
+            "start": 17,
+            "end": 38
           },
           {
-            "start": 38,
-            "end": 52
+            "start": 39,
+            "end": 53
           },
           {
-            "start": 53,
-            "end": 54
+            "start": 54,
+            "end": 55
           },
           {
-            "start": 55,
-            "end": 56
+            "start": 56,
+            "end": 57
           },
           {
-            "start": 57,
-            "end": 78
+            "start": 58,
+            "end": 79
           },
           {
-            "start": 79,
-            "end": 95
+            "start": 80,
+            "end": 96
           },
           {
-            "start": 96,
-            "end": 108
+            "start": 97,
+            "end": 109
           },
           {
-            "start": 109,
-            "end": 110
+            "start": 110,
+            "end": 111
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 7,
-            "text": "￼：￼（￼）。",
+            "end": 8,
+            "text": "￼：￼ （￼）。",
             "importance": 50,
             "words": []
           },
           {
-            "start": 7,
-            "end": 71,
+            "start": 8,
+            "end": 72,
             "text": "检查一个输入图 ￼ 中是否包含三角形，只需枚举三个顶点下标 ￼，并反复读取只读输入带检查 ￼、￼、￼ 这三条边是否同时存在即可。",
             "importance": 50,
             "words": [
               {
-                "start": 22,
-                "end": 25,
+                "start": 23,
+                "end": 26,
                 "text": "三角形",
                 "information": 50
               },
               {
-                "start": 28,
-                "end": 36,
+                "start": 29,
+                "end": 37,
                 "text": "枚举三个顶点下标",
                 "information": 75
               },
               {
-                "start": 40,
-                "end": 49,
+                "start": 41,
+                "end": 50,
                 "text": "反复读取只读输入带",
                 "information": 75
               },
               {
-                "start": 64,
-                "end": 68,
+                "start": 65,
+                "end": 69,
                 "text": "同时存在",
                 "information": 50
               }
             ]
           },
           {
-            "start": 71,
-            "end": 110,
+            "start": 72,
+            "end": 111,
             "text": "同理，检查图 ￼ 中是否包含任意固定规模的子图 ￼（如四边形等），都属于 ￼。",
             "importance": 50,
             "words": [
               {
-                "start": 85,
-                "end": 94,
+                "start": 86,
+                "end": 95,
                 "text": "任意固定规模的子图",
                 "information": 100
               }
@@ -32515,65 +32515,65 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b171",
-        "text": "最后，老师提出了一个非常有趣的问题——￼（Undirected Reachability, ￼）：给定无向图 ￼ 和两个顶点 ￼，判断 ￼ 与 ￼ 是否连通。",
+        "text": "最后，老师提出了一个非常有趣的问题—— ￼ （Undirected Reachability, ￼）：给定无向图 ￼ 和两个顶点 ￼，判断 ￼ 与 ￼ 是否连通。",
         "ranges": [
           {
             "start": 0,
-            "end": 19
+            "end": 20
           },
           {
-            "start": 20,
-            "end": 46
+            "start": 21,
+            "end": 48
           },
           {
-            "start": 47,
-            "end": 55
+            "start": 49,
+            "end": 57
           },
           {
-            "start": 56,
-            "end": 63
+            "start": 58,
+            "end": 65
           },
           {
-            "start": 64,
-            "end": 68
+            "start": 66,
+            "end": 70
           },
           {
-            "start": 69,
-            "end": 72
+            "start": 71,
+            "end": 74
           },
           {
-            "start": 73,
-            "end": 79
+            "start": 75,
+            "end": 81
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 79,
-            "text": "最后，老师提出了一个非常有趣的问题——￼（Undirected Reachability, ￼）：给定无向图 ￼ 和两个顶点 ￼，判断 ￼ 与 ￼ 是否连通。",
+            "end": 81,
+            "text": "最后，老师提出了一个非常有趣的问题—— ￼ （Undirected Reachability, ￼）：给定无向图 ￼ 和两个顶点 ￼，判断 ￼ 与 ￼ 是否连通。",
             "importance": 75,
             "words": [
               {
-                "start": 21,
-                "end": 44,
+                "start": 23,
+                "end": 46,
                 "text": "Undirected Reachability",
                 "information": 75
               },
               {
-                "start": 51,
-                "end": 54,
+                "start": 53,
+                "end": 56,
                 "text": "无向图",
                 "information": 75
               },
               {
-                "start": 58,
-                "end": 62,
+                "start": 60,
+                "end": 64,
                 "text": "两个顶点",
                 "information": 50
               },
               {
-                "start": 74,
-                "end": 78,
+                "start": 76,
+                "end": 80,
                 "text": "是否连通",
                 "information": 75
               }
@@ -32723,7 +32723,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b174",
-        "text": "￼：￼。￼。即无向图可达性问题可以不用随机数，仅使用 ￼ 空间确定性地在多项式时间内求解。",
+        "text": "￼：￼ 。￼。即无向图可达性问题可以不用随机数，仅使用 ￼ 空间确定性地在多项式时间内求解。",
         "ranges": [
           {
             "start": 1,
@@ -32731,65 +32731,65 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 3,
-            "end": 4
+            "end": 5
           },
           {
-            "start": 5,
-            "end": 27
+            "start": 6,
+            "end": 28
           },
           {
-            "start": 28,
-            "end": 45
+            "start": 29,
+            "end": 46
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 4,
-            "text": "￼：￼。",
+            "end": 5,
+            "text": "￼：￼ 。",
             "importance": 75,
             "words": []
           },
           {
-            "start": 4,
-            "end": 6,
+            "start": 5,
+            "end": 7,
             "text": "￼。",
             "importance": 100,
             "words": []
           },
           {
-            "start": 6,
-            "end": 45,
+            "start": 7,
+            "end": 46,
             "text": "即无向图可达性问题可以不用随机数，仅使用 ￼ 空间确定性地在多项式时间内求解。",
             "importance": 100,
             "words": [
               {
-                "start": 7,
-                "end": 15,
+                "start": 8,
+                "end": 16,
                 "text": "无向图可达性问题",
                 "information": 75
               },
               {
-                "start": 17,
-                "end": 22,
+                "start": 18,
+                "end": 23,
                 "text": "不用随机数",
                 "information": 100
               },
               {
-                "start": 29,
-                "end": 31,
+                "start": 30,
+                "end": 32,
                 "text": "空间",
                 "information": 50
               },
               {
-                "start": 31,
-                "end": 35,
+                "start": 32,
+                "end": 36,
                 "text": "确定性地",
                 "information": 100
               },
               {
-                "start": 36,
-                "end": 44,
+                "start": 37,
+                "end": 45,
                 "text": "多项式时间内求解",
                 "information": 75
               }
@@ -32903,22 +32903,22 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b176",
-        "text": "在讲解伪随机生成器拉长定理的混合论证时，老师体谅大家目前各方面压力都不小，明确说明本讲中较为困难的理论证明（如 Hybrid Argument 等高难度推导）￼；同学们复习时重点看平时作业以及课堂练习即可。",
+        "text": "在讲解伪随机生成器拉长定理的混合论证时，老师体谅大家目前各方面压力都不小，明确说明本讲中较为困难的理论证明（如 Hybrid Argument 等高难度推导） ￼ ；同学们复习时重点看平时作业以及课堂练习即可。",
         "ranges": [
           {
             "start": 0,
-            "end": 79
+            "end": 80
           },
           {
-            "start": 80,
-            "end": 103
+            "start": 81,
+            "end": 105
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 81,
-            "text": "在讲解伪随机生成器拉长定理的混合论证时，老师体谅大家目前各方面压力都不小，明确说明本讲中较为困难的理论证明（如 Hybrid Argument 等高难度推导）￼；",
+            "end": 83,
+            "text": "在讲解伪随机生成器拉长定理的混合论证时，老师体谅大家目前各方面压力都不小，明确说明本讲中较为困难的理论证明（如 Hybrid Argument 等高难度推导） ￼ ；",
             "importance": 25,
             "words": [
               {
@@ -32936,20 +32936,20 @@ export const READING_EMPHASIS = {
             ]
           },
           {
-            "start": 81,
-            "end": 103,
+            "start": 83,
+            "end": 105,
             "text": "同学们复习时重点看平时作业以及课堂练习即可。",
             "importance": 25,
             "words": [
               {
-                "start": 90,
-                "end": 94,
+                "start": 92,
+                "end": 96,
                 "text": "平时作业",
                 "information": 50
               },
               {
-                "start": 96,
-                "end": 100,
+                "start": 98,
+                "end": 102,
                 "text": "课堂练习",
                 "information": 50
               }
@@ -33011,7 +33011,7 @@ export const READING_EMPHASIS = {
     "schemaVersion": 2,
     "method": "luna-sentence-word-v1",
     "offsetEncoding": "utf16",
-    "snapshotHash": "4f9e71b5b3db5e4e04c852a0f7579b7c25d3b850930cc72e92ed21f524b2488c",
+    "snapshotHash": "2f97e9556effd31b9cb5d2888f02dfbca1c946766872c7fa12e543135c4422ac",
     "blocks": [
       {
         "id": "b1",
@@ -33117,7 +33117,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b2",
-        "text": "承接上次课末尾的内容，设随机变量 ￼ ￼（independent and identically distributed, i.i.d.）于￼（Normal Distribution）￼。本节首先考察两个基本统计量——样本均值 ￼ 与样本方差 ￼ 的联合分布，它们的定义分别为：",
+        "text": "承接上次课末尾的内容，设随机变量 ￼ ￼ （independent and identically distributed, i.i.d.）于 ￼ （Normal Distribution）￼。本节首先考察两个基本统计量——样本均值 ￼ 与样本方差 ￼ 的联合分布，它们的定义分别为：",
         "ranges": [
           {
             "start": 0,
@@ -33129,30 +33129,30 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 20,
-            "end": 70
+            "end": 72
           },
           {
-            "start": 71,
-            "end": 92
+            "start": 73,
+            "end": 95
           },
           {
-            "start": 93,
-            "end": 114
+            "start": 96,
+            "end": 117
           },
           {
-            "start": 115,
-            "end": 122
+            "start": 118,
+            "end": 125
           },
           {
-            "start": 123,
-            "end": 139
+            "start": 126,
+            "end": 142
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 94,
-            "text": "承接上次课末尾的内容，设随机变量 ￼ ￼（independent and identically distributed, i.i.d.）于￼（Normal Distribution）￼。",
+            "end": 97,
+            "text": "承接上次课末尾的内容，设随机变量 ￼ ￼ （independent and identically distributed, i.i.d.）于 ￼ （Normal Distribution）￼。",
             "importance": 75,
             "words": [
               {
@@ -33162,52 +33162,52 @@ export const READING_EMPHASIS = {
                 "information": 50
               },
               {
-                "start": 21,
-                "end": 60,
+                "start": 22,
+                "end": 61,
                 "text": "independent and identically distributed",
                 "information": 75
               },
               {
-                "start": 62,
-                "end": 68,
+                "start": 63,
+                "end": 69,
                 "text": "i.i.d.",
                 "information": 75
               },
               {
-                "start": 72,
-                "end": 91,
+                "start": 75,
+                "end": 94,
                 "text": "Normal Distribution",
                 "information": 75
               }
             ]
           },
           {
-            "start": 94,
-            "end": 139,
+            "start": 97,
+            "end": 142,
             "text": "本节首先考察两个基本统计量——样本均值 ￼ 与样本方差 ￼ 的联合分布，它们的定义分别为：",
             "importance": 50,
             "words": [
               {
-                "start": 102,
-                "end": 107,
+                "start": 105,
+                "end": 110,
                 "text": "基本统计量",
                 "information": 50
               },
               {
-                "start": 109,
-                "end": 113,
+                "start": 112,
+                "end": 116,
                 "text": "样本均值",
                 "information": 75
               },
               {
-                "start": 117,
-                "end": 121,
+                "start": 120,
+                "end": 124,
                 "text": "样本方差",
                 "information": 75
               },
               {
-                "start": 125,
-                "end": 129,
+                "start": 128,
+                "end": 132,
                 "text": "联合分布",
                 "information": 75
               }
@@ -33217,7 +33217,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b3",
-        "text": "为了求出 ￼ 与 ￼ 的联合分布，核心思路是注意到 ￼ 的表达式中减去了 ￼，即减去了 ￼，因此可以通过构造一个￼（Orthogonal Matrix）￼ 对样本向量作正交变换，将 ￼ 分离为新向量的第一个分量。",
+        "text": "为了求出 ￼ 与 ￼ 的联合分布，核心思路是注意到 ￼ 的表达式中减去了 ￼，即减去了 ￼，因此可以通过构造一个 ￼ （Orthogonal Matrix）￼ 对样本向量作正交变换，将 ￼ 分离为新向量的第一个分量。",
         "ranges": [
           {
             "start": 0,
@@ -33241,26 +33241,26 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 45,
-            "end": 56
+            "end": 57
           },
           {
-            "start": 57,
-            "end": 76
+            "start": 58,
+            "end": 78
           },
           {
-            "start": 77,
-            "end": 91
+            "start": 79,
+            "end": 93
           },
           {
-            "start": 92,
-            "end": 106
+            "start": 94,
+            "end": 108
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 106,
-            "text": "为了求出 ￼ 与 ￼ 的联合分布，核心思路是注意到 ￼ 的表达式中减去了 ￼，即减去了 ￼，因此可以通过构造一个￼（Orthogonal Matrix）￼ 对样本向量作正交变换，将 ￼ 分离为新向量的第一个分量。",
+            "end": 108,
+            "text": "为了求出 ￼ 与 ￼ 的联合分布，核心思路是注意到 ￼ 的表达式中减去了 ￼，即减去了 ￼，因此可以通过构造一个 ￼ （Orthogonal Matrix）￼ 对样本向量作正交变换，将 ￼ 分离为新向量的第一个分量。",
             "importance": 100,
             "words": [
               {
@@ -33276,32 +33276,32 @@ export const READING_EMPHASIS = {
                 "information": 50
               },
               {
-                "start": 58,
-                "end": 75,
+                "start": 60,
+                "end": 77,
                 "text": "Orthogonal Matrix",
                 "information": 75
               },
               {
-                "start": 79,
-                "end": 83,
+                "start": 81,
+                "end": 85,
                 "text": "样本向量",
                 "information": 50
               },
               {
-                "start": 84,
-                "end": 88,
+                "start": 86,
+                "end": 90,
                 "text": "正交变换",
                 "information": 100
               },
               {
-                "start": 93,
-                "end": 95,
+                "start": 95,
+                "end": 97,
                 "text": "分离",
                 "information": 75
               },
               {
-                "start": 100,
-                "end": 105,
+                "start": 102,
+                "end": 107,
                 "text": "第一个分量",
                 "information": 75
               }
@@ -33540,7 +33540,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b8",
-        "text": "该矩阵为上三角矩阵且对角元均非零，故是非奇异矩阵，其 ￼ 个行向量线性无关。对这 ￼ 个线性无关的行向量施以标准的￼（Gram-Schmidt Orthogonalization）方法，即可得到一组单位正交的行向量，且第一行（本身已是单位向量）保持不变。由此证得满足条件的首行正交矩阵 ￼ 必然存在。",
+        "text": "该矩阵为上三角矩阵且对角元均非零，故是非奇异矩阵，其 ￼ 个行向量线性无关。对这 ￼ 个线性无关的行向量施以标准的 ￼ （Gram-Schmidt Orthogonalization）方法，即可得到一组单位正交的行向量，且第一行（本身已是单位向量）保持不变。由此证得满足条件的首行正交矩阵 ￼ 必然存在。",
         "ranges": [
           {
             "start": 0,
@@ -33552,15 +33552,15 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 42,
-            "end": 57
+            "end": 58
           },
           {
-            "start": 58,
-            "end": 143
+            "start": 59,
+            "end": 145
           },
           {
-            "start": 144,
-            "end": 150
+            "start": 146,
+            "end": 152
           }
         ],
         "sentences": [
@@ -33598,8 +33598,8 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 38,
-            "end": 127,
-            "text": "对这 ￼ 个线性无关的行向量施以标准的￼（Gram-Schmidt Orthogonalization）方法，即可得到一组单位正交的行向量，且第一行（本身已是单位向量）保持不变。",
+            "end": 129,
+            "text": "对这 ￼ 个线性无关的行向量施以标准的 ￼ （Gram-Schmidt Orthogonalization）方法，即可得到一组单位正交的行向量，且第一行（本身已是单位向量）保持不变。",
             "importance": 80,
             "words": [
               {
@@ -33609,40 +33609,40 @@ export const READING_EMPHASIS = {
                 "information": 50
               },
               {
-                "start": 59,
-                "end": 89,
+                "start": 61,
+                "end": 91,
                 "text": "Gram-Schmidt Orthogonalization",
                 "information": 100
               },
               {
-                "start": 99,
-                "end": 103,
+                "start": 101,
+                "end": 105,
                 "text": "单位正交",
                 "information": 75
               },
               {
-                "start": 122,
-                "end": 126,
+                "start": 124,
+                "end": 128,
                 "text": "保持不变",
                 "information": 75
               }
             ]
           },
           {
-            "start": 127,
-            "end": 150,
+            "start": 129,
+            "end": 152,
             "text": "由此证得满足条件的首行正交矩阵 ￼ 必然存在。",
             "importance": 75,
             "words": [
               {
-                "start": 138,
-                "end": 142,
+                "start": 140,
+                "end": 144,
                 "text": "正交矩阵",
                 "information": 75
               },
               {
-                "start": 145,
-                "end": 149,
+                "start": 147,
+                "end": 151,
                 "text": "必然存在",
                 "information": 75
               }
@@ -33778,31 +33778,31 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b11",
-        "text": "￼：由于 ￼ 的第一行全为 ￼，有",
+        "text": "￼ ：由于 ￼ 的第一行全为 ￼，有",
         "ranges": [
           {
             "start": 1,
-            "end": 5
+            "end": 6
           },
           {
-            "start": 6,
-            "end": 14
+            "start": 7,
+            "end": 15
           },
           {
-            "start": 15,
-            "end": 17
+            "start": 16,
+            "end": 18
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 17,
-            "text": "￼：由于 ￼ 的第一行全为 ￼，有",
+            "end": 18,
+            "text": "￼ ：由于 ￼ 的第一行全为 ￼，有",
             "importance": 40,
             "words": [
               {
-                "start": 8,
-                "end": 11,
+                "start": 9,
+                "end": 12,
                 "text": "第一行",
                 "information": 50
               }
@@ -33812,29 +33812,29 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b12",
-        "text": "￼：由期望的线性性质，",
+        "text": "￼ ：由期望的线性性质，",
         "ranges": [
           {
             "start": 1,
-            "end": 11
+            "end": 12
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 11,
-            "text": "￼：由期望的线性性质，",
+            "end": 12,
+            "text": "￼ ：由期望的线性性质，",
             "importance": 40,
             "words": [
               {
-                "start": 3,
-                "end": 5,
+                "start": 4,
+                "end": 6,
                 "text": "期望",
                 "information": 50
               },
               {
-                "start": 6,
-                "end": 10,
+                "start": 7,
+                "end": 11,
                 "text": "线性性质",
                 "information": 75
               }
@@ -33952,69 +33952,69 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b14",
-        "text": "￼：因为 ￼ 独立同分布且方差为 ￼，所以 ￼。由协方差矩阵的性质及 ￼ 的正交性（￼），有",
+        "text": "￼ ：因为 ￼ 独立同分布且方差为 ￼，所以 ￼。由协方差矩阵的性质及 ￼ 的正交性（￼），有",
         "ranges": [
           {
             "start": 1,
-            "end": 5
+            "end": 6
           },
           {
-            "start": 6,
-            "end": 17
+            "start": 7,
+            "end": 18
           },
           {
-            "start": 18,
-            "end": 22
+            "start": 19,
+            "end": 23
           },
           {
-            "start": 23,
-            "end": 35
+            "start": 24,
+            "end": 36
           },
           {
-            "start": 36,
-            "end": 42
+            "start": 37,
+            "end": 43
           },
           {
-            "start": 43,
-            "end": 46
+            "start": 44,
+            "end": 47
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 24,
-            "text": "￼：因为 ￼ 独立同分布且方差为 ￼，所以 ￼。",
+            "end": 25,
+            "text": "￼ ：因为 ￼ 独立同分布且方差为 ￼，所以 ￼。",
             "importance": 65,
             "words": [
               {
-                "start": 7,
-                "end": 12,
+                "start": 8,
+                "end": 13,
                 "text": "独立同分布",
                 "information": 75
               },
               {
-                "start": 13,
-                "end": 15,
+                "start": 14,
+                "end": 16,
                 "text": "方差",
                 "information": 50
               }
             ]
           },
           {
-            "start": 24,
-            "end": 46,
+            "start": 25,
+            "end": 47,
             "text": "由协方差矩阵的性质及 ￼ 的正交性（￼），有",
             "importance": 65,
             "words": [
               {
-                "start": 25,
-                "end": 30,
+                "start": 26,
+                "end": 31,
                 "text": "协方差矩阵",
                 "information": 75
               },
               {
-                "start": 38,
-                "end": 41,
+                "start": 39,
+                "end": 42,
                 "text": "正交性",
                 "information": 75
               }
@@ -34153,26 +34153,26 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b16",
-        "text": "￼：计算 ￼，利用 ￼：",
+        "text": "￼ ：计算 ￼，利用 ￼：",
         "ranges": [
           {
             "start": 1,
-            "end": 5
+            "end": 6
           },
           {
-            "start": 6,
-            "end": 10
+            "start": 7,
+            "end": 11
           },
           {
-            "start": 11,
-            "end": 12
+            "start": 12,
+            "end": 13
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 12,
-            "text": "￼：计算 ￼，利用 ￼：",
+            "end": 13,
+            "text": "￼ ：计算 ￼，利用 ￼：",
             "importance": 50,
             "words": []
           }
@@ -34221,7 +34221,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b18",
-        "text": "这说明 ￼ 可以写成 ￼ 个独立正态随机变量 ￼ 的平方和。\n5. ￼：对 ￼ 分别除以 ￼ 进行标准化，由于 ￼ 且 ￼，故 ￼ 独立同分布于标准正态分布 ￼。将上式两边同除以 ￼：",
+        "text": "这说明 ￼ 可以写成 ￼ 个独立正态随机变量 ￼ 的平方和。\n5. ￼ ：对 ￼ 分别除以 ￼ 进行标准化，由于 ￼ 且 ￼，故 ￼ 独立同分布于标准正态分布 ￼。将上式两边同除以 ￼：",
         "ranges": [
           {
             "start": 0,
@@ -34241,35 +34241,35 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 35,
-            "end": 38
+            "end": 39
           },
           {
-            "start": 39,
-            "end": 45
+            "start": 40,
+            "end": 46
           },
           {
-            "start": 46,
-            "end": 56
+            "start": 47,
+            "end": 57
           },
           {
-            "start": 57,
-            "end": 60
+            "start": 58,
+            "end": 61
           },
           {
-            "start": 61,
-            "end": 64
+            "start": 62,
+            "end": 65
           },
           {
-            "start": 65,
-            "end": 79
+            "start": 66,
+            "end": 80
           },
           {
-            "start": 80,
-            "end": 90
+            "start": 81,
+            "end": 91
           },
           {
-            "start": 91,
-            "end": 92
+            "start": 92,
+            "end": 93
           }
         ],
         "sentences": [
@@ -34302,33 +34302,33 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 34,
-            "end": 81,
-            "text": "￼：对 ￼ 分别除以 ￼ 进行标准化，由于 ￼ 且 ￼，故 ￼ 独立同分布于标准正态分布 ￼。",
+            "end": 82,
+            "text": "￼ ：对 ￼ 分别除以 ￼ 进行标准化，由于 ￼ 且 ￼，故 ￼ 独立同分布于标准正态分布 ￼。",
             "importance": 75,
             "words": [
               {
-                "start": 49,
-                "end": 52,
+                "start": 50,
+                "end": 53,
                 "text": "标准化",
                 "information": 75
               },
               {
-                "start": 66,
-                "end": 71,
+                "start": 67,
+                "end": 72,
                 "text": "独立同分布",
                 "information": 75
               },
               {
-                "start": 72,
-                "end": 78,
+                "start": 73,
+                "end": 79,
                 "text": "标准正态分布",
                 "information": 75
               }
             ]
           },
           {
-            "start": 81,
-            "end": 92,
+            "start": 82,
+            "end": 93,
             "text": "将上式两边同除以 ￼：",
             "importance": 35,
             "words": []
@@ -34337,7 +34337,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b19",
-        "text": "作为 ￼ 个独立标准正态随机变量的平方和，该统计量服从自由度为 ￼ 的￼（Chi-square Distribution, ￼），即 ￼。\n6. ￼：因为 ￼ 相互独立，所以 ￼ 与 ￼ 相互独立，即 ￼ 与 ￼ 相互独立，从而 ￼ 与 ￼ 相互独立。",
+        "text": "作为 ￼ 个独立标准正态随机变量的平方和，该统计量服从自由度为 ￼ 的 ￼ （Chi-square Distribution, ￼），即 ￼。\n6. ￼ ：因为 ￼ 相互独立，所以 ￼ 与 ￼ 相互独立，即 ￼ 与 ￼ 相互独立，从而 ￼ 与 ￼ 相互独立。",
         "ranges": [
           {
             "start": 0,
@@ -34349,58 +34349,58 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 33,
-            "end": 35
+            "end": 36
           },
           {
-            "start": 36,
-            "end": 62
+            "start": 37,
+            "end": 64
           },
           {
-            "start": 63,
-            "end": 67
+            "start": 65,
+            "end": 69
           },
           {
-            "start": 68,
-            "end": 73
+            "start": 70,
+            "end": 75
           },
           {
-            "start": 74,
-            "end": 78
+            "start": 76,
+            "end": 81
           },
           {
-            "start": 79,
-            "end": 88
+            "start": 82,
+            "end": 91
           },
           {
-            "start": 89,
-            "end": 92
+            "start": 92,
+            "end": 95
           },
           {
-            "start": 93,
-            "end": 101
+            "start": 96,
+            "end": 104
           },
           {
-            "start": 102,
-            "end": 105
+            "start": 105,
+            "end": 108
           },
           {
-            "start": 106,
-            "end": 115
+            "start": 109,
+            "end": 118
           },
           {
-            "start": 116,
-            "end": 119
+            "start": 119,
+            "end": 122
           },
           {
-            "start": 120,
-            "end": 126
+            "start": 123,
+            "end": 129
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 70,
-            "text": "作为 ￼ 个独立标准正态随机变量的平方和，该统计量服从自由度为 ￼ 的￼（Chi-square Distribution, ￼），即 ￼。\n",
+            "end": 72,
+            "text": "作为 ￼ 个独立标准正态随机变量的平方和，该统计量服从自由度为 ￼ 的 ￼ （Chi-square Distribution, ￼），即 ￼。\n",
             "importance": 95,
             "words": [
               {
@@ -34422,41 +34422,41 @@ export const READING_EMPHASIS = {
                 "information": 75
               },
               {
-                "start": 37,
-                "end": 60,
+                "start": 39,
+                "end": 62,
                 "text": "Chi-square Distribution",
                 "information": 100
               }
             ]
           },
           {
-            "start": 70,
-            "end": 73,
+            "start": 72,
+            "end": 75,
             "text": "6. ",
             "importance": 0,
             "words": []
           },
           {
-            "start": 73,
-            "end": 126,
-            "text": "￼：因为 ￼ 相互独立，所以 ￼ 与 ￼ 相互独立，即 ￼ 与 ￼ 相互独立，从而 ￼ 与 ￼ 相互独立。",
+            "start": 75,
+            "end": 129,
+            "text": "￼ ：因为 ￼ 相互独立，所以 ￼ 与 ￼ 相互独立，即 ￼ 与 ￼ 相互独立，从而 ￼ 与 ￼ 相互独立。",
             "importance": 90,
             "words": [
               {
-                "start": 80,
-                "end": 84,
+                "start": 83,
+                "end": 87,
                 "text": "相互独立",
                 "information": 100
               },
               {
-                "start": 94,
-                "end": 98,
+                "start": 97,
+                "end": 101,
                 "text": "相互独立",
                 "information": 100
               },
               {
-                "start": 107,
-                "end": 111,
+                "start": 110,
+                "end": 114,
                 "text": "相互独立",
                 "information": 100
               }
@@ -34570,34 +34570,34 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b24",
-        "text": "有了上述三条结论后，就可以构造不含未知方差的常用统计量，使之服从**￼ 分布**（Student's ￼-distribution）或**￼ 分布**（￼-distribution）。",
+        "text": "有了上述三条结论后，就可以构造不含未知方差的常用统计量，使之服从 ￼ （Student's ￼-distribution）或 ￼ （￼-distribution）。",
         "ranges": [
           {
             "start": 0,
-            "end": 34
+            "end": 33
           },
           {
-            "start": 35,
-            "end": 51
+            "start": 34,
+            "end": 46
           },
           {
-            "start": 52,
-            "end": 69
+            "start": 47,
+            "end": 63
           },
           {
-            "start": 70,
-            "end": 76
+            "start": 64,
+            "end": 66
           },
           {
-            "start": 77,
-            "end": 92
+            "start": 67,
+            "end": 82
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 92,
-            "text": "有了上述三条结论后，就可以构造不含未知方差的常用统计量，使之服从**￼ 分布**（Student's ￼-distribution）或**￼ 分布**（￼-distribution）。",
+            "end": 82,
+            "text": "有了上述三条结论后，就可以构造不含未知方差的常用统计量，使之服从 ￼ （Student's ￼-distribution）或 ￼ （￼-distribution）。",
             "importance": 85,
             "words": [
               {
@@ -34613,14 +34613,14 @@ export const READING_EMPHASIS = {
                 "information": 50
               },
               {
-                "start": 41,
-                "end": 50,
+                "start": 36,
+                "end": 45,
                 "text": "Student's",
                 "information": 75
               },
               {
-                "start": 52,
-                "end": 65,
+                "start": 47,
+                "end": 60,
                 "text": "-distribution",
                 "information": 50
               }
@@ -35420,7 +35420,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b40",
-        "text": "在数理统计中，当总体的概率分布形式已知（或部分已知）、但含有未知参数 ￼（￼ 为参数空间）时，若对未知参数 ￼ 提出一个论断（即假设，例如 ￼），需要利用样本数据来判断该论断是真是假，这类问题称为￼（Hypothesis Testing）问题。",
+        "text": "在数理统计中，当总体的概率分布形式已知（或部分已知）、但含有未知参数 ￼（￼ 为参数空间）时，若对未知参数 ￼ 提出一个论断（即假设，例如 ￼），需要利用样本数据来判断该论断是真是假，这类问题称为 ￼ （Hypothesis Testing）问题。",
         "ranges": [
           {
             "start": 0,
@@ -35440,18 +35440,18 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 71,
-            "end": 98
+            "end": 99
           },
           {
-            "start": 99,
-            "end": 122
+            "start": 100,
+            "end": 124
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 122,
-            "text": "在数理统计中，当总体的概率分布形式已知（或部分已知）、但含有未知参数 ￼（￼ 为参数空间）时，若对未知参数 ￼ 提出一个论断（即假设，例如 ￼），需要利用样本数据来判断该论断是真是假，这类问题称为￼（Hypothesis Testing）问题。",
+            "end": 124,
+            "text": "在数理统计中，当总体的概率分布形式已知（或部分已知）、但含有未知参数 ￼（￼ 为参数空间）时，若对未知参数 ￼ 提出一个论断（即假设，例如 ￼），需要利用样本数据来判断该论断是真是假，这类问题称为 ￼ （Hypothesis Testing）问题。",
             "importance": 100,
             "words": [
               {
@@ -35485,8 +35485,8 @@ export const READING_EMPHASIS = {
                 "information": 75
               },
               {
-                "start": 100,
-                "end": 118,
+                "start": 102,
+                "end": 120,
                 "text": "Hypothesis Testing",
                 "information": 100
               }
@@ -35580,29 +35580,29 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b43",
-        "text": "￼：从总体中抽取一个样本（例如从日光灯管中抽几根进行寿命测试），以获取关于未知参数的信息。",
+        "text": "￼ ：从总体中抽取一个样本（例如从日光灯管中抽几根进行寿命测试），以获取关于未知参数的信息。",
         "ranges": [
           {
             "start": 1,
-            "end": 45
+            "end": 46
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 45,
-            "text": "￼：从总体中抽取一个样本（例如从日光灯管中抽几根进行寿命测试），以获取关于未知参数的信息。",
+            "end": 46,
+            "text": "￼ ：从总体中抽取一个样本（例如从日光灯管中抽几根进行寿命测试），以获取关于未知参数的信息。",
             "importance": 65,
             "words": [
               {
-                "start": 6,
-                "end": 12,
+                "start": 7,
+                "end": 13,
                 "text": "抽取一个样本",
                 "information": 75
               },
               {
-                "start": 37,
-                "end": 41,
+                "start": 38,
+                "end": 42,
                 "text": "未知参数",
                 "information": 50
               }
@@ -35612,95 +35612,95 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b44",
-        "text": "￼：对样本进行加工，构造一个统计量 ￼。统计量不能平白无故地构造，必须满足当原假设为真时，￼ 的取值具有某种趋势，倾向于落在某个规定的范围 ￼ 内（即 ￼）。例如，若假设灯管为正品，在寿命测试中平均寿命理论上应当较长，不可能刚点亮不超过 ￼ 小时就全部熄灭，否则就不能作为支持原假设的证据。",
+        "text": "￼ ：对样本进行加工，构造一个统计量 ￼。统计量不能平白无故地构造，必须满足当原假设为真时，￼ 的取值具有某种趋势，倾向于落在某个规定的范围 ￼ 内（即 ￼）。例如，若假设灯管为正品，在寿命测试中平均寿命理论上应当较长，不可能刚点亮不超过 ￼ 小时就全部熄灭，否则就不能作为支持原假设的证据。",
         "ranges": [
           {
             "start": 1,
-            "end": 18
+            "end": 19
           },
           {
-            "start": 19,
-            "end": 45
+            "start": 20,
+            "end": 46
           },
           {
-            "start": 46,
-            "end": 70
+            "start": 47,
+            "end": 71
           },
           {
-            "start": 71,
-            "end": 76
+            "start": 72,
+            "end": 77
           },
           {
-            "start": 77,
-            "end": 119
+            "start": 78,
+            "end": 120
           },
           {
-            "start": 120,
-            "end": 145
+            "start": 121,
+            "end": 146
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 20,
-            "text": "￼：对样本进行加工，构造一个统计量 ￼。",
+            "end": 21,
+            "text": "￼ ：对样本进行加工，构造一个统计量 ￼。",
             "importance": 65,
             "words": [
               {
-                "start": 10,
-                "end": 12,
+                "start": 11,
+                "end": 13,
                 "text": "构造",
                 "information": 50
               },
               {
-                "start": 14,
-                "end": 17,
+                "start": 15,
+                "end": 18,
                 "text": "统计量",
                 "information": 75
               }
             ]
           },
           {
-            "start": 20,
-            "end": 79,
+            "start": 21,
+            "end": 80,
             "text": "统计量不能平白无故地构造，必须满足当原假设为真时，￼ 的取值具有某种趋势，倾向于落在某个规定的范围 ￼ 内（即 ￼）。",
             "importance": 95,
             "words": [
               {
-                "start": 38,
-                "end": 43,
+                "start": 39,
+                "end": 44,
                 "text": "原假设为真",
                 "information": 75
               },
               {
-                "start": 52,
-                "end": 56,
+                "start": 53,
+                "end": 57,
                 "text": "某种趋势",
                 "information": 100
               },
               {
-                "start": 64,
-                "end": 69,
+                "start": 65,
+                "end": 70,
                 "text": "规定的范围",
                 "information": 75
               }
             ]
           },
           {
-            "start": 79,
-            "end": 145,
+            "start": 80,
+            "end": 146,
             "text": "例如，若假设灯管为正品，在寿命测试中平均寿命理论上应当较长，不可能刚点亮不超过 ￼ 小时就全部熄灭，否则就不能作为支持原假设的证据。",
             "importance": 55,
             "words": [
               {
-                "start": 97,
-                "end": 101,
+                "start": 98,
+                "end": 102,
                 "text": "平均寿命",
                 "information": 50
               },
               {
-                "start": 136,
-                "end": 141,
+                "start": 137,
+                "end": 142,
                 "text": "支持原假设",
                 "information": 50
               }
@@ -35750,7 +35750,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b46",
-        "text": "￼：第一类错误。当原假设实际上是真的，但统计量 ￼ 的观测值没有落在规定的范围 ￼ 内（￼），从而误判原假设不成立（拒绝了为真的原假设），这种错误称为￼（Type I Error）。",
+        "text": "￼：第一类错误。当原假设实际上是真的，但统计量 ￼ 的观测值没有落在规定的范围 ￼ 内（￼），从而误判原假设不成立（拒绝了为真的原假设），这种错误称为 ￼ （Type I Error）。",
         "ranges": [
           {
             "start": 1,
@@ -35766,11 +35766,11 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 45,
-            "end": 75
+            "end": 76
           },
           {
-            "start": 76,
-            "end": 91
+            "start": 77,
+            "end": 93
           }
         ],
         "sentences": [
@@ -35790,8 +35790,8 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 8,
-            "end": 91,
-            "text": "当原假设实际上是真的，但统计量 ￼ 的观测值没有落在规定的范围 ￼ 内（￼），从而误判原假设不成立（拒绝了为真的原假设），这种错误称为￼（Type I Error）。",
+            "end": 93,
+            "text": "当原假设实际上是真的，但统计量 ￼ 的观测值没有落在规定的范围 ￼ 内（￼），从而误判原假设不成立（拒绝了为真的原假设），这种错误称为 ￼ （Type I Error）。",
             "importance": 100,
             "words": [
               {
@@ -35813,8 +35813,8 @@ export const READING_EMPHASIS = {
                 "information": 100
               },
               {
-                "start": 77,
-                "end": 89,
+                "start": 79,
+                "end": 91,
                 "text": "Type I Error",
                 "information": 100
               }
@@ -35824,7 +35824,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b47",
-        "text": "￼：第二类错误。当原假设实际上是假的，但统计量 ￼ 的取值恰好落在规定的范围 ￼ 内（￼），从而误认为原假设成立（接受了为假的原假设），这种错误称为￼（Type II Error）。",
+        "text": "￼：第二类错误。当原假设实际上是假的，但统计量 ￼ 的取值恰好落在规定的范围 ￼ 内（￼），从而误认为原假设成立（接受了为假的原假设），这种错误称为 ￼ （Type II Error）。",
         "ranges": [
           {
             "start": 1,
@@ -35840,11 +35840,11 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 44,
-            "end": 74
+            "end": 75
           },
           {
-            "start": 75,
-            "end": 91
+            "start": 76,
+            "end": 93
           }
         ],
         "sentences": [
@@ -35864,8 +35864,8 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 8,
-            "end": 91,
-            "text": "当原假设实际上是假的，但统计量 ￼ 的取值恰好落在规定的范围 ￼ 内（￼），从而误认为原假设成立（接受了为假的原假设），这种错误称为￼（Type II Error）。",
+            "end": 93,
+            "text": "当原假设实际上是假的，但统计量 ￼ 的取值恰好落在规定的范围 ￼ 内（￼），从而误认为原假设成立（接受了为假的原假设），这种错误称为 ￼ （Type II Error）。",
             "importance": 100,
             "words": [
               {
@@ -35887,8 +35887,8 @@ export const READING_EMPHASIS = {
                 "information": 100
               },
               {
-                "start": 76,
-                "end": 89,
+                "start": 78,
+                "end": 91,
                 "text": "Type II Error",
                 "information": 100
               }
@@ -36256,22 +36256,22 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b54",
-        "text": "￼：￼；",
+        "text": "￼ ：￼；",
         "ranges": [
           {
             "start": 1,
-            "end": 2
+            "end": 3
           },
           {
-            "start": 3,
-            "end": 4
+            "start": 4,
+            "end": 5
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 4,
-            "text": "￼：￼；",
+            "end": 5,
+            "text": "￼ ：￼；",
             "importance": 60,
             "words": []
           }
@@ -36279,22 +36279,22 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b55",
-        "text": "￼：￼。",
+        "text": "￼ ：￼。",
         "ranges": [
           {
             "start": 1,
-            "end": 2
+            "end": 3
           },
           {
-            "start": 3,
-            "end": 4
+            "start": 4,
+            "end": 5
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 4,
-            "text": "￼：￼。",
+            "end": 5,
+            "text": "￼ ：￼。",
             "importance": 60,
             "words": []
           }
@@ -36644,22 +36644,22 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b62",
-        "text": "由于两类错误无法同时最小化，假设检验确立了一个核心原则：￼。原假设通常是根据历史经验慎重提出的，没有足够充分的理由不能推翻。",
+        "text": "由于两类错误无法同时最小化，假设检验确立了一个核心原则： ￼ 。原假设通常是根据历史经验慎重提出的，没有足够充分的理由不能推翻。",
         "ranges": [
           {
             "start": 0,
-            "end": 28
+            "end": 29
           },
           {
-            "start": 29,
-            "end": 62
+            "start": 30,
+            "end": 64
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 30,
-            "text": "由于两类错误无法同时最小化，假设检验确立了一个核心原则：￼。",
+            "end": 32,
+            "text": "由于两类错误无法同时最小化，假设检验确立了一个核心原则： ￼ 。",
             "importance": 100,
             "words": [
               {
@@ -36677,20 +36677,20 @@ export const READING_EMPHASIS = {
             ]
           },
           {
-            "start": 30,
-            "end": 62,
+            "start": 32,
+            "end": 64,
             "text": "原假设通常是根据历史经验慎重提出的，没有足够充分的理由不能推翻。",
             "importance": 80,
             "words": [
               {
-                "start": 30,
-                "end": 33,
+                "start": 32,
+                "end": 35,
                 "text": "原假设",
                 "information": 75
               },
               {
-                "start": 57,
-                "end": 61,
+                "start": 59,
+                "end": 63,
                 "text": "不能推翻",
                 "information": 75
               }
@@ -36700,37 +36700,37 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b63",
-        "text": "基于这一原则，引入￼（Significance Level）￼，将假设检验转化为如下带约束的最优化问题：",
+        "text": "基于这一原则，引入 ￼ （Significance Level）￼，将假设检验转化为如下带约束的最优化问题：",
         "ranges": [
           {
             "start": 0,
-            "end": 9
+            "end": 10
           },
           {
-            "start": 10,
-            "end": 30
+            "start": 11,
+            "end": 32
           },
           {
-            "start": 31,
-            "end": 52
+            "start": 33,
+            "end": 54
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 52,
-            "text": "基于这一原则，引入￼（Significance Level）￼，将假设检验转化为如下带约束的最优化问题：",
+            "end": 54,
+            "text": "基于这一原则，引入 ￼ （Significance Level）￼，将假设检验转化为如下带约束的最优化问题：",
             "importance": 100,
             "words": [
               {
-                "start": 11,
-                "end": 29,
+                "start": 13,
+                "end": 31,
                 "text": "Significance Level",
                 "information": 100
               },
               {
-                "start": 42,
-                "end": 51,
+                "start": 44,
+                "end": 53,
                 "text": "带约束的最优化问题",
                 "information": 100
               }
@@ -36876,7 +36876,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b66",
-        "text": "￼：原假设与备选假设。在假设检验问题中，受保护的假设 ￼ 称为￼（Null Hypothesis, ￼），不被保护的对立假设 ￼ 称为￼（Alternative Hypothesis, ￼）。",
+        "text": "￼：原假设与备选假设。在假设检验问题中，受保护的假设 ￼ 称为 ￼ （Null Hypothesis, ￼），不被保护的对立假设 ￼ 称为 ￼ （Alternative Hypothesis, ￼）。",
         "ranges": [
           {
             "start": 1,
@@ -36884,27 +36884,27 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 28,
-            "end": 31
+            "end": 32
           },
           {
-            "start": 32,
-            "end": 50
+            "start": 33,
+            "end": 52
           },
           {
-            "start": 51,
-            "end": 63
+            "start": 53,
+            "end": 65
           },
           {
-            "start": 64,
-            "end": 67
+            "start": 66,
+            "end": 70
           },
           {
-            "start": 68,
-            "end": 93
+            "start": 71,
+            "end": 97
           },
           {
-            "start": 94,
-            "end": 96
+            "start": 98,
+            "end": 100
           }
         ],
         "sentences": [
@@ -36930,8 +36930,8 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 11,
-            "end": 96,
-            "text": "在假设检验问题中，受保护的假设 ￼ 称为￼（Null Hypothesis, ￼），不被保护的对立假设 ￼ 称为￼（Alternative Hypothesis, ￼）。",
+            "end": 100,
+            "text": "在假设检验问题中，受保护的假设 ￼ 称为 ￼ （Null Hypothesis, ￼），不被保护的对立假设 ￼ 称为 ￼ （Alternative Hypothesis, ￼）。",
             "importance": 100,
             "words": [
               {
@@ -36941,20 +36941,20 @@ export const READING_EMPHASIS = {
                 "information": 100
               },
               {
-                "start": 33,
-                "end": 48,
+                "start": 35,
+                "end": 50,
                 "text": "Null Hypothesis",
                 "information": 100
               },
               {
-                "start": 53,
-                "end": 62,
+                "start": 55,
+                "end": 64,
                 "text": "不被保护的对立假设",
                 "information": 100
               },
               {
-                "start": 69,
-                "end": 91,
+                "start": 73,
+                "end": 95,
                 "text": "Alternative Hypothesis",
                 "information": 100
               }
@@ -36964,7 +36964,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b67",
-        "text": "￼：由于假设检验的原则是保护原假设，原假设 ￼ 与备选假设 ￼ 是￼的。若把某个命题设为 ￼ 检验通过了，并不意味着把它和 ￼ 对调后原命题就一定会被拒绝。",
+        "text": "￼：由于假设检验的原则是保护原假设，原假设 ￼ 与备选假设 ￼ 是 ￼ 的。若把某个命题设为 ￼ 检验通过了，并不意味着把它和 ￼ 对调后原命题就一定会被拒绝。",
         "ranges": [
           {
             "start": 1,
@@ -36976,26 +36976,26 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 31,
-            "end": 33
+            "end": 34
           },
           {
-            "start": 34,
-            "end": 45
+            "start": 35,
+            "end": 47
           },
           {
-            "start": 46,
-            "end": 62
+            "start": 48,
+            "end": 64
           },
           {
-            "start": 63,
-            "end": 78
+            "start": 65,
+            "end": 80
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 36,
-            "text": "￼：由于假设检验的原则是保护原假设，原假设 ￼ 与备选假设 ￼ 是￼的。",
+            "end": 38,
+            "text": "￼：由于假设检验的原则是保护原假设，原假设 ￼ 与备选假设 ￼ 是 ￼ 的。",
             "importance": 100,
             "words": [
               {
@@ -37019,26 +37019,26 @@ export const READING_EMPHASIS = {
             ]
           },
           {
-            "start": 36,
-            "end": 78,
+            "start": 38,
+            "end": 80,
             "text": "若把某个命题设为 ￼ 检验通过了，并不意味着把它和 ￼ 对调后原命题就一定会被拒绝。",
             "importance": 85,
             "words": [
               {
-                "start": 47,
-                "end": 51,
+                "start": 49,
+                "end": 53,
                 "text": "检验通过",
                 "information": 50
               },
               {
-                "start": 53,
-                "end": 58,
+                "start": 55,
+                "end": 60,
                 "text": "并不意味着",
                 "information": 100
               },
               {
-                "start": 64,
-                "end": 66,
+                "start": 66,
+                "end": 68,
                 "text": "对调",
                 "information": 75
               }
@@ -37188,7 +37188,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b71",
-        "text": "老师进一步指出假设检验与点估计（矩估计、最大似然估计）的本质区别：在作矩估计和最大似然估计时，不一定需要知道估计量的分布；但在假设检验中，为了计算 ￼ 以求出拒绝域，￼，否则即使统计量构造得再好也无法实际实施检验。",
+        "text": "老师进一步指出假设检验与点估计（矩估计、最大似然估计）的本质区别：在作矩估计和最大似然估计时，不一定需要知道估计量的分布；但在假设检验中，为了计算 ￼ 以求出拒绝域， ￼ ，否则即使统计量构造得再好也无法实际实施检验。",
         "ranges": [
           {
             "start": 0,
@@ -37196,11 +37196,11 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 75,
-            "end": 83
+            "end": 84
           },
           {
-            "start": 84,
-            "end": 107
+            "start": 85,
+            "end": 109
           }
         ],
         "sentences": [
@@ -37232,8 +37232,8 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 61,
-            "end": 107,
-            "text": "但在假设检验中，为了计算 ￼ 以求出拒绝域，￼，否则即使统计量构造得再好也无法实际实施检验。",
+            "end": 109,
+            "text": "但在假设检验中，为了计算 ￼ 以求出拒绝域， ￼ ，否则即使统计量构造得再好也无法实际实施检验。",
             "importance": 100,
             "words": [
               {
@@ -37249,8 +37249,8 @@ export const READING_EMPHASIS = {
                 "information": 75
               },
               {
-                "start": 98,
-                "end": 106,
+                "start": 100,
+                "end": 108,
                 "text": "无法实际实施检验",
                 "information": 75
               }
@@ -37536,7 +37536,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b77",
-        "text": "设总体 ￼，考察对数学期望 ￼ 的￼（Two-sided Test）：",
+        "text": "设总体 ￼，考察对数学期望 ￼ 的 ￼ （Two-sided Test）：",
         "ranges": [
           {
             "start": 0,
@@ -37548,18 +37548,18 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 15,
-            "end": 17
+            "end": 18
           },
           {
-            "start": 18,
-            "end": 35
+            "start": 19,
+            "end": 37
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 35,
-            "text": "设总体 ￼，考察对数学期望 ￼ 的￼（Two-sided Test）：",
+            "end": 37,
+            "text": "设总体 ￼，考察对数学期望 ￼ 的 ￼ （Two-sided Test）：",
             "importance": 70,
             "words": [
               {
@@ -37569,8 +37569,8 @@ export const READING_EMPHASIS = {
                 "information": 50
               },
               {
-                "start": 19,
-                "end": 33,
+                "start": 21,
+                "end": 35,
                 "text": "Two-sided Test",
                 "information": 100
               }
@@ -37728,103 +37728,103 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b81",
-        "text": "￼：在 ￼ 为真时，￼ 期望为 ￼，取值主要集中在 ￼ 附近，因此 ￼ 具有偏小的趋势；若 ￼ 偏离 ￼ 很大，则怀疑 ￼ 不成立。故拒绝域形式为 ￼（接受域为 ￼）。",
+        "text": "￼ ：在 ￼ 为真时，￼ 期望为 ￼，取值主要集中在 ￼ 附近，因此 ￼ 具有偏小的趋势；若 ￼ 偏离 ￼ 很大，则怀疑 ￼ 不成立。故拒绝域形式为 ￼（接受域为 ￼）。",
         "ranges": [
           {
             "start": 1,
-            "end": 4
+            "end": 5
           },
           {
-            "start": 5,
-            "end": 10
+            "start": 6,
+            "end": 11
           },
           {
-            "start": 11,
-            "end": 16
+            "start": 12,
+            "end": 17
           },
           {
-            "start": 17,
-            "end": 26
+            "start": 18,
+            "end": 27
           },
           {
-            "start": 27,
-            "end": 34
+            "start": 28,
+            "end": 35
           },
           {
-            "start": 35,
-            "end": 46
+            "start": 36,
+            "end": 47
           },
           {
-            "start": 47,
-            "end": 51
+            "start": 48,
+            "end": 52
           },
           {
-            "start": 52,
-            "end": 60
+            "start": 53,
+            "end": 61
           },
           {
-            "start": 61,
-            "end": 74
+            "start": 62,
+            "end": 75
           },
           {
-            "start": 75,
-            "end": 81
+            "start": 76,
+            "end": 82
           },
           {
-            "start": 82,
-            "end": 84
+            "start": 83,
+            "end": 85
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 44,
-            "text": "￼：在 ￼ 为真时，￼ 期望为 ￼，取值主要集中在 ￼ 附近，因此 ￼ 具有偏小的趋势；",
+            "end": 45,
+            "text": "￼ ：在 ￼ 为真时，￼ 期望为 ￼，取值主要集中在 ￼ 附近，因此 ￼ 具有偏小的趋势；",
             "importance": 70,
             "words": [
               {
-                "start": 38,
-                "end": 43,
+                "start": 39,
+                "end": 44,
                 "text": "偏小的趋势",
                 "information": 75
               }
             ]
           },
           {
-            "start": 44,
-            "end": 66,
+            "start": 45,
+            "end": 67,
             "text": "若 ￼ 偏离 ￼ 很大，则怀疑 ￼ 不成立。",
             "importance": 65,
             "words": [
               {
-                "start": 48,
-                "end": 50,
+                "start": 49,
+                "end": 51,
                 "text": "偏离",
                 "information": 75
               },
               {
-                "start": 62,
-                "end": 65,
+                "start": 63,
+                "end": 66,
                 "text": "不成立",
                 "information": 75
               }
             ]
           },
           {
-            "start": 66,
-            "end": 84,
+            "start": 67,
+            "end": 85,
             "text": "故拒绝域形式为 ￼（接受域为 ￼）。",
             "importance": 80,
             "words": [
               {
-                "start": 67,
-                "end": 70,
+                "start": 68,
+                "end": 71,
                 "text": "拒绝域",
                 "information": 75
               },
               {
-                "start": 76,
-                "end": 79,
+                "start": 77,
+                "end": 80,
                 "text": "接受域",
                 "information": 50
               }
@@ -37834,37 +37834,37 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b82",
-        "text": "￼：此时 ￼ 仅为一个单点，令犯第一类错误概率等于 ￼：",
+        "text": "￼ ：此时 ￼ 仅为一个单点，令犯第一类错误概率等于 ￼：",
         "ranges": [
           {
             "start": 1,
-            "end": 5
+            "end": 6
           },
           {
-            "start": 6,
-            "end": 26
+            "start": 7,
+            "end": 27
           },
           {
-            "start": 27,
-            "end": 28
+            "start": 28,
+            "end": 29
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 28,
-            "text": "￼：此时 ￼ 仅为一个单点，令犯第一类错误概率等于 ￼：",
+            "end": 29,
+            "text": "￼ ：此时 ￼ 仅为一个单点，令犯第一类错误概率等于 ￼：",
             "importance": 70,
             "words": [
               {
-                "start": 11,
-                "end": 13,
+                "start": 12,
+                "end": 14,
                 "text": "单点",
                 "information": 75
               },
               {
-                "start": 16,
-                "end": 23,
+                "start": 17,
+                "end": 24,
                 "text": "第一类错误概率",
                 "information": 75
               }
@@ -37874,49 +37874,49 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b83",
-        "text": "￼：因为标准正态分布密度函数是偶函数，在对称区间 ￼ 与 ￼ 上的积分相等，故",
+        "text": "￼ ：因为标准正态分布密度函数是偶函数，在对称区间 ￼ 与 ￼ 上的积分相等，故",
         "ranges": [
           {
             "start": 1,
-            "end": 25
+            "end": 26
           },
           {
-            "start": 26,
-            "end": 29
+            "start": 27,
+            "end": 30
           },
           {
-            "start": 30,
-            "end": 39
+            "start": 31,
+            "end": 40
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 39,
-            "text": "￼：因为标准正态分布密度函数是偶函数，在对称区间 ￼ 与 ￼ 上的积分相等，故",
+            "end": 40,
+            "text": "￼ ：因为标准正态分布密度函数是偶函数，在对称区间 ￼ 与 ￼ 上的积分相等，故",
             "importance": 75,
             "words": [
               {
-                "start": 4,
-                "end": 10,
+                "start": 5,
+                "end": 11,
                 "text": "标准正态分布",
                 "information": 50
               },
               {
-                "start": 15,
-                "end": 18,
+                "start": 16,
+                "end": 19,
                 "text": "偶函数",
                 "information": 75
               },
               {
-                "start": 20,
-                "end": 24,
+                "start": 21,
+                "end": 25,
                 "text": "对称区间",
                 "information": 75
               },
               {
-                "start": 33,
-                "end": 37,
+                "start": 34,
+                "end": 38,
                 "text": "积分相等",
                 "information": 75
               }
@@ -37967,51 +37967,51 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b85",
-        "text": "￼：采样并计算统计量 ￼，若 ￼ 则拒绝 ￼，否则接受 ￼。",
+        "text": "￼ ：采样并计算统计量 ￼，若 ￼ 则拒绝 ￼，否则接受 ￼。",
         "ranges": [
           {
             "start": 1,
-            "end": 11
+            "end": 12
           },
           {
-            "start": 12,
-            "end": 15
+            "start": 13,
+            "end": 16
           },
           {
-            "start": 16,
-            "end": 21
+            "start": 17,
+            "end": 22
           },
           {
-            "start": 22,
-            "end": 28
+            "start": 23,
+            "end": 29
           },
           {
-            "start": 29,
-            "end": 30
+            "start": 30,
+            "end": 31
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 30,
-            "text": "￼：采样并计算统计量 ￼，若 ￼ 则拒绝 ￼，否则接受 ￼。",
+            "end": 31,
+            "text": "￼ ：采样并计算统计量 ￼，若 ￼ 则拒绝 ￼，否则接受 ￼。",
             "importance": 80,
             "words": [
               {
-                "start": 7,
-                "end": 10,
+                "start": 8,
+                "end": 11,
                 "text": "统计量",
                 "information": 50
               },
               {
-                "start": 18,
-                "end": 20,
+                "start": 19,
+                "end": 21,
                 "text": "拒绝",
                 "information": 75
               },
               {
-                "start": 25,
-                "end": 27,
+                "start": 26,
+                "end": 28,
                 "text": "接受",
                 "information": 50
               }
@@ -38135,51 +38135,51 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b88",
-        "text": "￼：在 ￼ 为真时，由 ￼、￼ 且两者独立，作比值消去未知 ￼，得统计量：",
+        "text": "￼ ：在 ￼ 为真时，由 ￼、￼ 且两者独立，作比值消去未知 ￼，得统计量：",
         "ranges": [
           {
             "start": 1,
-            "end": 4
+            "end": 5
           },
           {
-            "start": 5,
-            "end": 12
+            "start": 6,
+            "end": 13
           },
           {
-            "start": 13,
-            "end": 14
+            "start": 14,
+            "end": 15
           },
           {
-            "start": 15,
-            "end": 30
+            "start": 16,
+            "end": 31
           },
           {
-            "start": 31,
-            "end": 37
+            "start": 32,
+            "end": 38
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 37,
-            "text": "￼：在 ￼ 为真时，由 ￼、￼ 且两者独立，作比值消去未知 ￼，得统计量：",
+            "end": 38,
+            "text": "￼ ：在 ￼ 为真时，由 ￼、￼ 且两者独立，作比值消去未知 ￼，得统计量：",
             "importance": 80,
             "words": [
               {
-                "start": 17,
-                "end": 21,
+                "start": 18,
+                "end": 22,
                 "text": "两者独立",
                 "information": 75
               },
               {
-                "start": 25,
-                "end": 29,
+                "start": 26,
+                "end": 30,
                 "text": "消去未知",
                 "information": 100
               },
               {
-                "start": 33,
-                "end": 36,
+                "start": 34,
+                "end": 37,
                 "text": "统计量",
                 "information": 50
               }
@@ -38189,7 +38189,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b89",
-        "text": "该式不再含有任何未知参数。\n2. ￼：在 ￼ 为真时，￼ 具有偏小的趋势，故拒绝域形式为 ￼。\n3. ￼：与正态分布类似，￼ 分布的密度函数也是对称的偶函数，因此",
+        "text": "该式不再含有任何未知参数。\n2. ￼ ：在 ￼ 为真时，￼ 具有偏小的趋势，故拒绝域形式为 ￼。\n3. ￼ ：与正态分布类似，￼ 分布的密度函数也是对称的偶函数，因此",
         "ranges": [
           {
             "start": 0,
@@ -38197,27 +38197,27 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 18,
-            "end": 21
+            "end": 22
           },
           {
-            "start": 22,
-            "end": 27
+            "start": 23,
+            "end": 28
           },
           {
-            "start": 28,
-            "end": 45
+            "start": 29,
+            "end": 46
           },
           {
-            "start": 46,
-            "end": 51
+            "start": 47,
+            "end": 52
           },
           {
-            "start": 52,
-            "end": 61
+            "start": 53,
+            "end": 63
           },
           {
-            "start": 62,
-            "end": 81
+            "start": 64,
+            "end": 83
           }
         ],
         "sentences": [
@@ -38244,46 +38244,46 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 17,
-            "end": 48,
-            "text": "￼：在 ￼ 为真时，￼ 具有偏小的趋势，故拒绝域形式为 ￼。\n",
+            "end": 49,
+            "text": "￼ ：在 ￼ 为真时，￼ 具有偏小的趋势，故拒绝域形式为 ￼。\n",
             "importance": 65,
             "words": [
               {
-                "start": 31,
-                "end": 36,
+                "start": 32,
+                "end": 37,
                 "text": "偏小的趋势",
                 "information": 75
               },
               {
-                "start": 38,
-                "end": 41,
+                "start": 39,
+                "end": 42,
                 "text": "拒绝域",
                 "information": 75
               }
             ]
           },
           {
-            "start": 48,
-            "end": 51,
+            "start": 49,
+            "end": 52,
             "text": "3. ",
             "importance": 0,
             "words": []
           },
           {
-            "start": 51,
-            "end": 81,
-            "text": "￼：与正态分布类似，￼ 分布的密度函数也是对称的偶函数，因此",
+            "start": 52,
+            "end": 83,
+            "text": "￼ ：与正态分布类似，￼ 分布的密度函数也是对称的偶函数，因此",
             "importance": 70,
             "words": [
               {
-                "start": 66,
-                "end": 70,
+                "start": 68,
+                "end": 72,
                 "text": "密度函数",
                 "information": 50
               },
               {
-                "start": 72,
-                "end": 78,
+                "start": 74,
+                "end": 80,
                 "text": "对称的偶函数",
                 "information": 75
               }
@@ -38293,7 +38293,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b90",
-        "text": "从而 ￼，解得 ￼（即自由度为 ￼ 的 ￼ 分布的 ￼ 分位数）。\n4. ￼：做一次采样算出 ￼，若 ￼ 则拒绝 ￼，否则接受 ￼。",
+        "text": "从而 ￼，解得 ￼（即自由度为 ￼ 的 ￼ 分布的 ￼ 分位数）。\n4. ￼ ：做一次采样算出 ￼，若 ￼ 则拒绝 ￼，否则接受 ￼。",
         "ranges": [
           {
             "start": 0,
@@ -38321,23 +38321,23 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 38,
-            "end": 47
+            "end": 48
           },
           {
-            "start": 48,
-            "end": 51
+            "start": 49,
+            "end": 52
           },
           {
-            "start": 52,
-            "end": 57
+            "start": 53,
+            "end": 58
           },
           {
-            "start": 58,
-            "end": 64
+            "start": 59,
+            "end": 65
           },
           {
-            "start": 65,
-            "end": 66
+            "start": 66,
+            "end": 67
           }
         ],
         "sentences": [
@@ -38370,19 +38370,19 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 37,
-            "end": 66,
-            "text": "￼：做一次采样算出 ￼，若 ￼ 则拒绝 ￼，否则接受 ￼。",
+            "end": 67,
+            "text": "￼ ：做一次采样算出 ￼，若 ￼ 则拒绝 ￼，否则接受 ￼。",
             "importance": 80,
             "words": [
               {
-                "start": 54,
-                "end": 56,
+                "start": 55,
+                "end": 57,
                 "text": "拒绝",
                 "information": 75
               },
               {
-                "start": 61,
-                "end": 63,
+                "start": 62,
+                "end": 64,
                 "text": "接受",
                 "information": 50
               }
@@ -38977,27 +38977,27 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b105",
-        "text": "下面考察更复杂的￼（One-sided Test）问题：",
+        "text": "下面考察更复杂的 ￼ （One-sided Test）问题：",
         "ranges": [
           {
             "start": 0,
-            "end": 8
+            "end": 9
           },
           {
-            "start": 9,
-            "end": 28
+            "start": 10,
+            "end": 30
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 28,
-            "text": "下面考察更复杂的￼（One-sided Test）问题：",
+            "end": 30,
+            "text": "下面考察更复杂的 ￼ （One-sided Test）问题：",
             "importance": 50,
             "words": [
               {
-                "start": 10,
-                "end": 24,
+                "start": 12,
+                "end": 26,
                 "text": "One-sided Test",
                 "information": 100
               }
@@ -39287,111 +39287,111 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b112",
-        "text": "￼：要使 ￼ 最大，等价于使 ￼ 最小；由于 ￼ 是严格单调递增函数，这等价于使 ￼ 最小，即 ￼ 最大、￼ 最大。在 ￼ 的范围内，￼ 最大取到边界点 ￼。",
+        "text": "￼ ：要使 ￼ 最大，等价于使 ￼ 最小；由于 ￼ 是严格单调递增函数，这等价于使 ￼ 最小，即 ￼ 最大、￼ 最大。在 ￼ 的范围内，￼ 最大取到边界点 ￼。",
         "ranges": [
           {
             "start": 1,
-            "end": 5
+            "end": 6
           },
           {
-            "start": 6,
-            "end": 15
+            "start": 7,
+            "end": 16
           },
           {
-            "start": 16,
-            "end": 23
+            "start": 17,
+            "end": 24
           },
           {
-            "start": 24,
-            "end": 41
+            "start": 25,
+            "end": 42
           },
           {
-            "start": 42,
-            "end": 48
+            "start": 43,
+            "end": 49
           },
           {
-            "start": 49,
-            "end": 53
+            "start": 50,
+            "end": 54
           },
           {
-            "start": 54,
-            "end": 60
+            "start": 55,
+            "end": 61
           },
           {
-            "start": 61,
-            "end": 67
+            "start": 62,
+            "end": 68
           },
           {
-            "start": 68,
-            "end": 77
+            "start": 69,
+            "end": 78
           },
           {
-            "start": 78,
-            "end": 79
+            "start": 79,
+            "end": 80
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 20,
-            "text": "￼：要使 ￼ 最大，等价于使 ￼ 最小；",
+            "end": 21,
+            "text": "￼ ：要使 ￼ 最大，等价于使 ￼ 最小；",
             "importance": 70,
             "words": [
               {
-                "start": 7,
-                "end": 9,
+                "start": 8,
+                "end": 10,
                 "text": "最大",
                 "information": 50
               },
               {
-                "start": 10,
-                "end": 13,
+                "start": 11,
+                "end": 14,
                 "text": "等价于",
                 "information": 50
               },
               {
-                "start": 17,
-                "end": 19,
+                "start": 18,
+                "end": 20,
                 "text": "最小",
                 "information": 50
               }
             ]
           },
           {
-            "start": 20,
-            "end": 58,
+            "start": 21,
+            "end": 59,
             "text": "由于 ￼ 是严格单调递增函数，这等价于使 ￼ 最小，即 ￼ 最大、￼ 最大。",
             "importance": 85,
             "words": [
               {
-                "start": 26,
-                "end": 34,
+                "start": 27,
+                "end": 35,
                 "text": "严格单调递增函数",
                 "information": 100
               },
               {
-                "start": 43,
-                "end": 45,
+                "start": 44,
+                "end": 46,
                 "text": "最小",
                 "information": 50
               },
               {
-                "start": 50,
-                "end": 52,
+                "start": 51,
+                "end": 53,
                 "text": "最大",
                 "information": 50
               }
             ]
           },
           {
-            "start": 58,
-            "end": 79,
+            "start": 59,
+            "end": 80,
             "text": "在 ￼ 的范围内，￼ 最大取到边界点 ￼。",
             "importance": 85,
             "words": [
               {
-                "start": 73,
-                "end": 76,
+                "start": 74,
+                "end": 77,
                 "text": "边界点",
                 "information": 100
               }
@@ -39776,73 +39776,73 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b121",
-        "text": "￼：与情形一同理，要使上式最大，等价于使 ￼ 最小；因 ￼ 严格单调递增，等价于使 ￼ 最小，即 ￼ 最大，在 ￼ 下最大值在边界 ￼ 处取到。",
+        "text": "￼ ：与情形一同理，要使上式最大，等价于使 ￼ 最小；因 ￼ 严格单调递增，等价于使 ￼ 最小，即 ￼ 最大，在 ￼ 下最大值在边界 ￼ 处取到。",
         "ranges": [
           {
             "start": 1,
-            "end": 21
+            "end": 22
           },
           {
-            "start": 22,
-            "end": 28
+            "start": 23,
+            "end": 29
           },
           {
-            "start": 29,
-            "end": 42
+            "start": 30,
+            "end": 43
           },
           {
-            "start": 43,
-            "end": 49
+            "start": 44,
+            "end": 50
           },
           {
-            "start": 50,
-            "end": 56
+            "start": 51,
+            "end": 57
           },
           {
-            "start": 57,
-            "end": 66
+            "start": 58,
+            "end": 67
           },
           {
-            "start": 67,
-            "end": 72
+            "start": 68,
+            "end": 73
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 26,
-            "text": "￼：与情形一同理，要使上式最大，等价于使 ￼ 最小；",
+            "end": 27,
+            "text": "￼ ：与情形一同理，要使上式最大，等价于使 ￼ 最小；",
             "importance": 60,
             "words": [
               {
-                "start": 13,
-                "end": 15,
+                "start": 14,
+                "end": 16,
                 "text": "最大",
                 "information": 50
               },
               {
-                "start": 23,
-                "end": 25,
+                "start": 24,
+                "end": 26,
                 "text": "最小",
                 "information": 50
               }
             ]
           },
           {
-            "start": 26,
-            "end": 72,
+            "start": 27,
+            "end": 73,
             "text": "因 ￼ 严格单调递增，等价于使 ￼ 最小，即 ￼ 最大，在 ￼ 下最大值在边界 ￼ 处取到。",
             "importance": 85,
             "words": [
               {
-                "start": 30,
-                "end": 36,
+                "start": 31,
+                "end": 37,
                 "text": "严格单调递增",
                 "information": 100
               },
               {
-                "start": 63,
-                "end": 65,
+                "start": 64,
+                "end": 66,
                 "text": "边界",
                 "information": 100
               }
@@ -40230,7 +40230,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b129",
-        "text": "这里立即遇到一个困难：只有一个方程，却有两个未知数 ￼ 和 ￼（并且 ￼ 分布密度函数不是对称的，无法像正态分布或 ￼ 分布那样利用对称性直接消去一个未知数）。一个方程解不出两个未知数，为此提出两种解决思路：一是￼，二是￼。",
+        "text": "这里立即遇到一个困难：只有一个方程，却有两个未知数 ￼ 和 ￼（并且 ￼ 分布密度函数不是对称的，无法像正态分布或 ￼ 分布那样利用对称性直接消去一个未知数）。一个方程解不出两个未知数，为此提出两种解决思路：一是 ￼ ，二是 ￼ 。",
         "ranges": [
           {
             "start": 0,
@@ -40250,15 +40250,15 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 59,
-            "end": 106
+            "end": 107
           },
           {
-            "start": 107,
-            "end": 110
+            "start": 108,
+            "end": 113
           },
           {
-            "start": 111,
-            "end": 112
+            "start": 114,
+            "end": 116
           }
         ],
         "sentences": [
@@ -40302,8 +40302,8 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 80,
-            "end": 112,
-            "text": "一个方程解不出两个未知数，为此提出两种解决思路：一是￼，二是￼。",
+            "end": 116,
+            "text": "一个方程解不出两个未知数，为此提出两种解决思路：一是 ￼ ，二是 ￼ 。",
             "importance": 80,
             "words": [
               {
@@ -40846,37 +40846,37 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b141",
-        "text": "￼：老师在课尾宣布本次课结束，并提及布置作业，同时向学生询问“第二章的作业我们布置了吗”。字幕中未记录具体的作业题号、题目内容及提交截止时间，具体要求以课程平台或课堂后续通知为准。",
+        "text": "￼ ：老师在课尾宣布本次课结束，并提及布置作业，同时向学生询问“第二章的作业我们布置了吗”。字幕中未记录具体的作业题号、题目内容及提交截止时间，具体要求以课程平台或课堂后续通知为准。",
         "ranges": [
           {
             "start": 1,
-            "end": 90
+            "end": 91
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 45,
-            "text": "￼：老师在课尾宣布本次课结束，并提及布置作业，同时向学生询问“第二章的作业我们布置了吗”。",
+            "end": 46,
+            "text": "￼ ：老师在课尾宣布本次课结束，并提及布置作业，同时向学生询问“第二章的作业我们布置了吗”。",
             "importance": 20,
             "words": [
               {
-                "start": 18,
-                "end": 22,
+                "start": 19,
+                "end": 23,
                 "text": "布置作业",
                 "information": 25
               }
             ]
           },
           {
-            "start": 45,
-            "end": 90,
+            "start": 46,
+            "end": 91,
             "text": "字幕中未记录具体的作业题号、题目内容及提交截止时间，具体要求以课程平台或课堂后续通知为准。",
             "importance": 20,
             "words": [
               {
-                "start": 71,
-                "end": 75,
+                "start": 72,
+                "end": 76,
                 "text": "具体要求",
                 "information": 25
               }
@@ -40886,29 +40886,29 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b142",
-        "text": "￼：下课前有学生就方差检验中的分部积分步骤提出疑问，老师回应称该步仅是基本的分部积分运算，提醒同学们务必掌握。",
+        "text": "￼ ：下课前有学生就方差检验中的分部积分步骤提出疑问，老师回应称该步仅是基本的分部积分运算，提醒同学们务必掌握。",
         "ranges": [
           {
             "start": 1,
-            "end": 55
+            "end": 56
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 55,
-            "text": "￼：下课前有学生就方差检验中的分部积分步骤提出疑问，老师回应称该步仅是基本的分部积分运算，提醒同学们务必掌握。",
+            "end": 56,
+            "text": "￼ ：下课前有学生就方差检验中的分部积分步骤提出疑问，老师回应称该步仅是基本的分部积分运算，提醒同学们务必掌握。",
             "importance": 35,
             "words": [
               {
-                "start": 9,
-                "end": 13,
+                "start": 10,
+                "end": 14,
                 "text": "方差检验",
                 "information": 50
               },
               {
-                "start": 38,
-                "end": 44,
+                "start": 39,
+                "end": 45,
                 "text": "分部积分运算",
                 "information": 50
               }
