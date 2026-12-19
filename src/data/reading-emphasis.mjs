@@ -2,6 +2,31027 @@
 import { validateReadingAnalysis } from '../lib/reading-analysis.mjs';
 
 export const READING_EMPHASIS = {
+  "/course-note/computation/2026-12-16/": {
+    "schemaVersion": 2,
+    "method": "luna-sentence-word-v1",
+    "offsetEncoding": "utf16",
+    "snapshotHash": "8cee47d6f8e08e7caf574e7da3298ef3f9fdbe5107ca9a821a872d383500796c",
+    "blocks": [
+      {
+        "id": "b1",
+        "text": "￼: 2026年12月16日 第3-5节￼\n￼: 无向图 ST 连通性与 RL、Reingold 去随机化与扩展图、有向图 ST 连通性与 NL 完全、2-SAT、PCP 定理与可概率验证证明、有限域二次方程组（QUADEQ）、纠错码与 Hadamard 码",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 20
+          },
+          {
+            "start": 21,
+            "end": 22
+          },
+          {
+            "start": 23,
+            "end": 129
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 22,
+            "text": "￼: 2026年12月16日 第3-5节￼\n",
+            "importance": 15,
+            "words": [
+              {
+                "start": 3,
+                "end": 14,
+                "text": "2026年12月16日",
+                "information": 40
+              },
+              {
+                "start": 15,
+                "end": 20,
+                "text": "第3-5节",
+                "information": 25
+              }
+            ]
+          },
+          {
+            "start": 22,
+            "end": 129,
+            "text": "￼: 无向图 ST 连通性与 RL、Reingold 去随机化与扩展图、有向图 ST 连通性与 NL 完全、2-SAT、PCP 定理与可概率验证证明、有限域二次方程组（QUADEQ）、纠错码与 Hadamard 码",
+            "importance": 70,
+            "words": [
+              {
+                "start": 25,
+                "end": 35,
+                "text": "无向图 ST 连通性",
+                "information": 80
+              },
+              {
+                "start": 37,
+                "end": 39,
+                "text": "RL",
+                "information": 75
+              },
+              {
+                "start": 40,
+                "end": 53,
+                "text": "Reingold 去随机化",
+                "information": 80
+              },
+              {
+                "start": 54,
+                "end": 57,
+                "text": "扩展图",
+                "information": 75
+              },
+              {
+                "start": 58,
+                "end": 68,
+                "text": "有向图 ST 连通性",
+                "information": 80
+              },
+              {
+                "start": 70,
+                "end": 75,
+                "text": "NL 完全",
+                "information": 80
+              },
+              {
+                "start": 76,
+                "end": 81,
+                "text": "2-SAT",
+                "information": 75
+              },
+              {
+                "start": 82,
+                "end": 88,
+                "text": "PCP 定理",
+                "information": 85
+              },
+              {
+                "start": 89,
+                "end": 96,
+                "text": "可概率验证证明",
+                "information": 80
+              },
+              {
+                "start": 97,
+                "end": 105,
+                "text": "有限域二次方程组",
+                "information": 75
+              },
+              {
+                "start": 106,
+                "end": 112,
+                "text": "QUADEQ",
+                "information": 75
+              },
+              {
+                "start": 114,
+                "end": 117,
+                "text": "纠错码",
+                "information": 75
+              },
+              {
+                "start": 119,
+                "end": 129,
+                "text": "Hadamard 码",
+                "information": 80
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b2",
+        "text": "上节课讨论了对数空间复杂性类 ￼ ：算法只能使用 ￼ 的工作空间，因此其运行时间自然也在多项式时间内。尽管空间限制非常严格， ￼ 仍然可以解决一些重要问题，其中典型代表是 ￼ （Undirected s-t Connectivity, USTCON）。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 15
+          },
+          {
+            "start": 16,
+            "end": 25
+          },
+          {
+            "start": 26,
+            "end": 63
+          },
+          {
+            "start": 64,
+            "end": 86
+          },
+          {
+            "start": 87,
+            "end": 126
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 51,
+            "text": "上节课讨论了对数空间复杂性类 ￼ ：算法只能使用 ￼ 的工作空间，因此其运行时间自然也在多项式时间内。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 6,
+                "end": 14,
+                "text": "对数空间复杂性类",
+                "information": 80
+              },
+              {
+                "start": 20,
+                "end": 24,
+                "text": "只能使用",
+                "information": 70
+              },
+              {
+                "start": 28,
+                "end": 32,
+                "text": "工作空间",
+                "information": 75
+              },
+              {
+                "start": 36,
+                "end": 40,
+                "text": "运行时间",
+                "information": 60
+              },
+              {
+                "start": 44,
+                "end": 49,
+                "text": "多项式时间",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 51,
+            "end": 126,
+            "text": "尽管空间限制非常严格， ￼ 仍然可以解决一些重要问题，其中典型代表是 ￼ （Undirected s-t Connectivity, USTCON）。",
+            "importance": 80,
+            "words": [
+              {
+                "start": 53,
+                "end": 61,
+                "text": "空间限制非常严格",
+                "information": 55
+              },
+              {
+                "start": 73,
+                "end": 77,
+                "text": "重要问题",
+                "information": 45
+              },
+              {
+                "start": 80,
+                "end": 84,
+                "text": "典型代表",
+                "information": 40
+              },
+              {
+                "start": 89,
+                "end": 116,
+                "text": "Undirected s-t Connectivity",
+                "information": 75
+              },
+              {
+                "start": 118,
+                "end": 124,
+                "text": "USTCON",
+                "information": 85
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b3",
+        "text": "实际上， ￼ ，但确定性对数空间算法的证明比较复杂，不够直观。本节先证明一个较弱但极其漂亮的结论： ￼ ，即存在一个只使用对数空间、且具有单侧错误的随机化算法：如果无向图 ￼ 中 ￼ 与 ￼ 连通，算法以至少 ￼ 的概率输出“是”；如果不连通，算法一定输出“否”。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          },
+          {
+            "start": 6,
+            "end": 50
+          },
+          {
+            "start": 51,
+            "end": 86
+          },
+          {
+            "start": 87,
+            "end": 90
+          },
+          {
+            "start": 91,
+            "end": 94
+          },
+          {
+            "start": 95,
+            "end": 105
+          },
+          {
+            "start": 106,
+            "end": 132
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 31,
+            "text": "实际上， ￼ ，但确定性对数空间算法的证明比较复杂，不够直观。",
+            "importance": 65,
+            "words": [
+              {
+                "start": 9,
+                "end": 18,
+                "text": "确定性对数空间算法",
+                "information": 75
+              },
+              {
+                "start": 19,
+                "end": 25,
+                "text": "证明比较复杂",
+                "information": 45
+              }
+            ]
+          },
+          {
+            "start": 31,
+            "end": 116,
+            "text": "本节先证明一个较弱但极其漂亮的结论： ￼ ，即存在一个只使用对数空间、且具有单侧错误的随机化算法：如果无向图 ￼ 中 ￼ 与 ￼ 连通，算法以至少 ￼ 的概率输出“是”；",
+            "importance": 95,
+            "words": [
+              {
+                "start": 38,
+                "end": 40,
+                "text": "较弱",
+                "information": 40
+              },
+              {
+                "start": 58,
+                "end": 65,
+                "text": "只使用对数空间",
+                "information": 85
+              },
+              {
+                "start": 69,
+                "end": 73,
+                "text": "单侧错误",
+                "information": 90
+              },
+              {
+                "start": 74,
+                "end": 79,
+                "text": "随机化算法",
+                "information": 80
+              },
+              {
+                "start": 82,
+                "end": 85,
+                "text": "无向图",
+                "information": 80
+              },
+              {
+                "start": 96,
+                "end": 98,
+                "text": "连通",
+                "information": 75
+              },
+              {
+                "start": 102,
+                "end": 104,
+                "text": "至少",
+                "information": 85
+              },
+              {
+                "start": 108,
+                "end": 115,
+                "text": "概率输出“是”",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 116,
+            "end": 132,
+            "text": "如果不连通，算法一定输出“否”。",
+            "importance": 95,
+            "words": [
+              {
+                "start": 118,
+                "end": 121,
+                "text": "不连通",
+                "information": 95
+              },
+              {
+                "start": 124,
+                "end": 131,
+                "text": "一定输出“否”",
+                "information": 95
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b4",
+        "text": "￼：无向图 ST 连通性的随机游走算法。从起点 ￼ 出发，每一步从当前顶点的所有邻居中均匀随机地选择一个走过去；总共运行 ￼ 步（更紧的分析表明 ￼ 步可能已足够，但 ￼ 步肯定足够）。若途中经过终点 ￼ ，输出“是”；若走完规定步数仍未到达 ￼ ，输出“否”。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 24
+          },
+          {
+            "start": 25,
+            "end": 61
+          },
+          {
+            "start": 62,
+            "end": 73
+          },
+          {
+            "start": 74,
+            "end": 84
+          },
+          {
+            "start": 85,
+            "end": 101
+          },
+          {
+            "start": 102,
+            "end": 122
+          },
+          {
+            "start": 123,
+            "end": 131
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 20,
+            "text": "￼：无向图 ST 连通性的随机游走算法。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 2,
+                "end": 12,
+                "text": "无向图 ST 连通性",
+                "information": 80
+              },
+              {
+                "start": 13,
+                "end": 19,
+                "text": "随机游走算法",
+                "information": 90
+              }
+            ]
+          },
+          {
+            "start": 20,
+            "end": 56,
+            "text": "从起点 ￼ 出发，每一步从当前顶点的所有邻居中均匀随机地选择一个走过去；",
+            "importance": 85,
+            "words": [
+              {
+                "start": 21,
+                "end": 23,
+                "text": "起点",
+                "information": 60
+              },
+              {
+                "start": 38,
+                "end": 42,
+                "text": "所有邻居",
+                "information": 65
+              },
+              {
+                "start": 43,
+                "end": 47,
+                "text": "均匀随机",
+                "information": 90
+              },
+              {
+                "start": 48,
+                "end": 52,
+                "text": "选择一个",
+                "information": 55
+              }
+            ]
+          },
+          {
+            "start": 56,
+            "end": 93,
+            "text": "总共运行 ￼ 步（更紧的分析表明 ￼ 步可能已足够，但 ￼ 步肯定足够）。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 56,
+                "end": 60,
+                "text": "总共运行",
+                "information": 60
+              },
+              {
+                "start": 65,
+                "end": 70,
+                "text": "更紧的分析",
+                "information": 45
+              },
+              {
+                "start": 87,
+                "end": 91,
+                "text": "肯定足够",
+                "information": 65
+              }
+            ]
+          },
+          {
+            "start": 93,
+            "end": 110,
+            "text": "若途中经过终点 ￼ ，输出“是”；",
+            "importance": 70,
+            "words": [
+              {
+                "start": 96,
+                "end": 100,
+                "text": "经过终点",
+                "information": 70
+              },
+              {
+                "start": 104,
+                "end": 109,
+                "text": "输出“是”",
+                "information": 70
+              }
+            ]
+          },
+          {
+            "start": 110,
+            "end": 131,
+            "text": "若走完规定步数仍未到达 ￼ ，输出“否”。",
+            "importance": 70,
+            "words": [
+              {
+                "start": 111,
+                "end": 117,
+                "text": "走完规定步数",
+                "information": 55
+              },
+              {
+                "start": 117,
+                "end": 121,
+                "text": "仍未到达",
+                "information": 80
+              },
+              {
+                "start": 125,
+                "end": 130,
+                "text": "输出“否”",
+                "information": 70
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b5",
+        "text": "该算法惊人地简单，其空间复杂度显然是 ￼ ：在运行过程中，算法只需要维护两个数——当前所在顶点的编号以及已经走过的步数计数器。由于顶点数为 ￼ 、总步数为 ￼ ，这两个数各占 ￼ 比特即可。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 19
+          },
+          {
+            "start": 20,
+            "end": 70
+          },
+          {
+            "start": 71,
+            "end": 78
+          },
+          {
+            "start": 79,
+            "end": 88
+          },
+          {
+            "start": 89,
+            "end": 95
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 63,
+            "text": "该算法惊人地简单，其空间复杂度显然是 ￼ ：在运行过程中，算法只需要维护两个数——当前所在顶点的编号以及已经走过的步数计数器。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 10,
+                "end": 15,
+                "text": "空间复杂度",
+                "information": 80
+              },
+              {
+                "start": 34,
+                "end": 39,
+                "text": "维护两个数",
+                "information": 75
+              },
+              {
+                "start": 41,
+                "end": 50,
+                "text": "当前所在顶点的编号",
+                "information": 75
+              },
+              {
+                "start": 57,
+                "end": 62,
+                "text": "步数计数器",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 63,
+            "end": 95,
+            "text": "由于顶点数为 ￼ 、总步数为 ￼ ，这两个数各占 ￼ 比特即可。",
+            "importance": 70,
+            "words": [
+              {
+                "start": 65,
+                "end": 68,
+                "text": "顶点数",
+                "information": 55
+              },
+              {
+                "start": 73,
+                "end": 76,
+                "text": "总步数",
+                "information": 55
+              },
+              {
+                "start": 85,
+                "end": 87,
+                "text": "各占",
+                "information": 50
+              },
+              {
+                "start": 90,
+                "end": 92,
+                "text": "比特",
+                "information": 60
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b6",
+        "text": "刚看到这个算法时，很自然会产生一个疑问：随机游走会不会掉进图里的某个长链条或巨大环路里出不来？其实在无向图中，即使掉进一条长度为 ￼ 的链条或一个大环里，它仍然可以原路走出来。这种在一条线上来回游走的过程，就像抛硬币一样（此前讨论 Chernoff 界时分析过）：正面次数与反面次数之差的绝对值量级约为 ￼ ，因此走大约 ￼ 步之后，它就会跨过长度为 ￼ 的路径回到出口或走到 ￼ 。这也恰恰解释了为什么该算法依赖于图是无向图——如果是有向图，可以构造一个只进不出的有向链条或陷阱，随机游走一旦掉进去就再也出不来了。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 65
+          },
+          {
+            "start": 66,
+            "end": 152
+          },
+          {
+            "start": 153,
+            "end": 161
+          },
+          {
+            "start": 162,
+            "end": 176
+          },
+          {
+            "start": 177,
+            "end": 189
+          },
+          {
+            "start": 190,
+            "end": 258
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 47,
+            "text": "刚看到这个算法时，很自然会产生一个疑问：随机游走会不会掉进图里的某个长链条或巨大环路里出不来？",
+            "importance": 35,
+            "words": [
+              {
+                "start": 20,
+                "end": 24,
+                "text": "随机游走",
+                "information": 55
+              },
+              {
+                "start": 34,
+                "end": 37,
+                "text": "长链条",
+                "information": 50
+              },
+              {
+                "start": 38,
+                "end": 42,
+                "text": "巨大环路",
+                "information": 50
+              },
+              {
+                "start": 43,
+                "end": 46,
+                "text": "出不来",
+                "information": 60
+              }
+            ]
+          },
+          {
+            "start": 47,
+            "end": 88,
+            "text": "其实在无向图中，即使掉进一条长度为 ￼ 的链条或一个大环里，它仍然可以原路走出来。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 50,
+                "end": 53,
+                "text": "无向图",
+                "information": 80
+              },
+              {
+                "start": 68,
+                "end": 70,
+                "text": "链条",
+                "information": 50
+              },
+              {
+                "start": 73,
+                "end": 75,
+                "text": "大环",
+                "information": 50
+              },
+              {
+                "start": 82,
+                "end": 87,
+                "text": "原路走出来",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 88,
+            "end": 192,
+            "text": "这种在一条线上来回游走的过程，就像抛硬币一样（此前讨论 Chernoff 界时分析过）：正面次数与反面次数之差的绝对值量级约为 ￼ ，因此走大约 ￼ 步之后，它就会跨过长度为 ￼ 的路径回到出口或走到 ￼ 。",
+            "importance": 60,
+            "words": [
+              {
+                "start": 105,
+                "end": 108,
+                "text": "抛硬币",
+                "information": 55
+              },
+              {
+                "start": 116,
+                "end": 126,
+                "text": "Chernoff 界",
+                "information": 60
+              },
+              {
+                "start": 132,
+                "end": 143,
+                "text": "正面次数与反面次数之差",
+                "information": 55
+              },
+              {
+                "start": 144,
+                "end": 149,
+                "text": "绝对值量级",
+                "information": 50
+              },
+              {
+                "start": 170,
+                "end": 172,
+                "text": "跨过",
+                "information": 45
+              },
+              {
+                "start": 181,
+                "end": 185,
+                "text": "回到出口",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 192,
+            "end": 258,
+            "text": "这也恰恰解释了为什么该算法依赖于图是无向图——如果是有向图，可以构造一个只进不出的有向链条或陷阱，随机游走一旦掉进去就再也出不来了。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 205,
+                "end": 213,
+                "text": "依赖于图是无向图",
+                "information": 90
+              },
+              {
+                "start": 218,
+                "end": 221,
+                "text": "有向图",
+                "information": 80
+              },
+              {
+                "start": 228,
+                "end": 232,
+                "text": "只进不出",
+                "information": 85
+              },
+              {
+                "start": 233,
+                "end": 237,
+                "text": "有向链条",
+                "information": 65
+              },
+              {
+                "start": 238,
+                "end": 240,
+                "text": "陷阱",
+                "information": 65
+              },
+              {
+                "start": 251,
+                "end": 256,
+                "text": "再也出不来",
+                "information": 80
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b7",
+        "text": "下面给出上述算法正确性的组合证明。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 17
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 17,
+            "text": "下面给出上述算法正确性的组合证明。",
+            "importance": 25,
+            "words": [
+              {
+                "start": 6,
+                "end": 11,
+                "text": "算法正确性",
+                "information": 60
+              },
+              {
+                "start": 12,
+                "end": 16,
+                "text": "组合证明",
+                "information": 70
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b8",
+        "text": "￼： ￼ （Hitting Time）。设 ￼ 是一个无向图， ￼ 、 ￼ ， ￼ 为目标顶点。在上述随机游走模型下，对任意顶点 ￼ ，定义 ￼ 为从 ￼ 出发到达 ￼ 所需的期望步数；若 ￼ 与 ￼ 不连通，则规定 ￼ 。特别地， ￼ 。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 3
+          },
+          {
+            "start": 4,
+            "end": 22
+          },
+          {
+            "start": 23,
+            "end": 32
+          },
+          {
+            "start": 33,
+            "end": 36
+          },
+          {
+            "start": 37,
+            "end": 40
+          },
+          {
+            "start": 41,
+            "end": 65
+          },
+          {
+            "start": 66,
+            "end": 71
+          },
+          {
+            "start": 72,
+            "end": 76
+          },
+          {
+            "start": 77,
+            "end": 83
+          },
+          {
+            "start": 84,
+            "end": 95
+          },
+          {
+            "start": 96,
+            "end": 99
+          },
+          {
+            "start": 100,
+            "end": 109
+          },
+          {
+            "start": 110,
+            "end": 117
+          },
+          {
+            "start": 118,
+            "end": 120
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 20,
+            "text": "￼： ￼ （Hitting Time）。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 6,
+                "end": 18,
+                "text": "Hitting Time",
+                "information": 90
+              }
+            ]
+          },
+          {
+            "start": 20,
+            "end": 48,
+            "text": "设 ￼ 是一个无向图， ￼ 、 ￼ ， ￼ 为目标顶点。",
+            "importance": 70,
+            "words": [
+              {
+                "start": 27,
+                "end": 30,
+                "text": "无向图",
+                "information": 75
+              },
+              {
+                "start": 43,
+                "end": 47,
+                "text": "目标顶点",
+                "information": 70
+              }
+            ]
+          },
+          {
+            "start": 48,
+            "end": 93,
+            "text": "在上述随机游走模型下，对任意顶点 ￼ ，定义 ￼ 为从 ￼ 出发到达 ￼ 所需的期望步数；",
+            "importance": 95,
+            "words": [
+              {
+                "start": 51,
+                "end": 57,
+                "text": "随机游走模型",
+                "information": 65
+              },
+              {
+                "start": 60,
+                "end": 64,
+                "text": "任意顶点",
+                "information": 60
+              },
+              {
+                "start": 68,
+                "end": 70,
+                "text": "定义",
+                "information": 55
+              },
+              {
+                "start": 78,
+                "end": 82,
+                "text": "出发到达",
+                "information": 60
+              },
+              {
+                "start": 88,
+                "end": 92,
+                "text": "期望步数",
+                "information": 95
+              }
+            ]
+          },
+          {
+            "start": 93,
+            "end": 112,
+            "text": "若 ￼ 与 ￼ 不连通，则规定 ￼ 。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 101,
+                "end": 104,
+                "text": "不连通",
+                "information": 90
+              },
+              {
+                "start": 106,
+                "end": 108,
+                "text": "规定",
+                "information": 55
+              }
+            ]
+          },
+          {
+            "start": 112,
+            "end": 120,
+            "text": "特别地， ￼ 。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 112,
+                "end": 115,
+                "text": "特别地",
+                "information": 35
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b9",
+        "text": "在进入正式推导前，老师顺带提到了随机游走的现实应用：Google 等搜索引擎早期给网页排序的思路，就是把网页看作有向图（若网页 A 有超链接指向网页 B 就连一条边），在图上做随机游走并让步数趋于无穷，按平稳状态下停留在各网页的概率排序。例如搜索“保险”时，若有一百个包含该关键词的网页，就根据随机游走停留在每个网页的概率来决定谁排在前面。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 170
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 119,
+            "text": "在进入正式推导前，老师顺带提到了随机游走的现实应用：Google 等搜索引擎早期给网页排序的思路，就是把网页看作有向图（若网页 A 有超链接指向网页 B 就连一条边），在图上做随机游走并让步数趋于无穷，按平稳状态下停留在各网页的概率排序。",
+            "importance": 35,
+            "words": [
+              {
+                "start": 21,
+                "end": 25,
+                "text": "现实应用",
+                "information": 35
+              },
+              {
+                "start": 26,
+                "end": 32,
+                "text": "Google",
+                "information": 40
+              },
+              {
+                "start": 41,
+                "end": 45,
+                "text": "网页排序",
+                "information": 55
+              },
+              {
+                "start": 56,
+                "end": 59,
+                "text": "有向图",
+                "information": 60
+              },
+              {
+                "start": 67,
+                "end": 70,
+                "text": "超链接",
+                "information": 45
+              },
+              {
+                "start": 88,
+                "end": 92,
+                "text": "随机游走",
+                "information": 60
+              },
+              {
+                "start": 102,
+                "end": 106,
+                "text": "平稳状态",
+                "information": 65
+              },
+              {
+                "start": 107,
+                "end": 109,
+                "text": "停留",
+                "information": 45
+              },
+              {
+                "start": 114,
+                "end": 118,
+                "text": "概率排序",
+                "information": 60
+              }
+            ]
+          },
+          {
+            "start": 119,
+            "end": 170,
+            "text": "例如搜索“保险”时，若有一百个包含该关键词的网页，就根据随机游走停留在每个网页的概率来决定谁排在前面。",
+            "importance": 20,
+            "words": [
+              {
+                "start": 124,
+                "end": 126,
+                "text": "保险",
+                "information": 20
+              },
+              {
+                "start": 137,
+                "end": 140,
+                "text": "关键词",
+                "information": 30
+              },
+              {
+                "start": 151,
+                "end": 161,
+                "text": "停留在每个网页的概率",
+                "information": 45
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b10",
+        "text": "￼：证明无向图中任意与 ￼ 相邻的顶点 ￼ 满足 ￼ ，进而 ￼ 。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 12
+          },
+          {
+            "start": 13,
+            "end": 20
+          },
+          {
+            "start": 21,
+            "end": 25
+          },
+          {
+            "start": 26,
+            "end": 31
+          },
+          {
+            "start": 32,
+            "end": 34
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 34,
+            "text": "￼：证明无向图中任意与 ￼ 相邻的顶点 ￼ 满足 ￼ ，进而 ￼ 。",
+            "importance": 95,
+            "words": [
+              {
+                "start": 4,
+                "end": 7,
+                "text": "无向图",
+                "information": 70
+              },
+              {
+                "start": 14,
+                "end": 19,
+                "text": "相邻的顶点",
+                "information": 85
+              },
+              {
+                "start": 22,
+                "end": 24,
+                "text": "满足",
+                "information": 50
+              },
+              {
+                "start": 28,
+                "end": 30,
+                "text": "进而",
+                "information": 45
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b11",
+        "text": "￼：对任意 ￼ ，从 ￼ 出发走一步会以等概率 ￼ 移动到它的某个邻居 ￼ ，之后还需期望 ￼ 步到达 ￼ 。因此",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 6
+          },
+          {
+            "start": 7,
+            "end": 11
+          },
+          {
+            "start": 12,
+            "end": 24
+          },
+          {
+            "start": 25,
+            "end": 36
+          },
+          {
+            "start": 37,
+            "end": 46
+          },
+          {
+            "start": 47,
+            "end": 52
+          },
+          {
+            "start": 53,
+            "end": 57
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 55,
+            "text": "￼：对任意 ￼ ，从 ￼ 出发走一步会以等概率 ￼ 移动到它的某个邻居 ￼ ，之后还需期望 ￼ 步到达 ￼ 。",
+            "importance": 80,
+            "words": [
+              {
+                "start": 20,
+                "end": 23,
+                "text": "等概率",
+                "information": 75
+              },
+              {
+                "start": 26,
+                "end": 29,
+                "text": "移动到",
+                "information": 45
+              },
+              {
+                "start": 33,
+                "end": 35,
+                "text": "邻居",
+                "information": 60
+              },
+              {
+                "start": 43,
+                "end": 45,
+                "text": "期望",
+                "information": 65
+              }
+            ]
+          },
+          {
+            "start": 55,
+            "end": 57,
+            "text": "因此",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b12",
+        "text": "￼：两边同时乘以 ￼ 并将求和项移到左边，得到",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 9
+          },
+          {
+            "start": 10,
+            "end": 23
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 23,
+            "text": "￼：两边同时乘以 ￼ 并将求和项移到左边，得到",
+            "importance": 55,
+            "words": [
+              {
+                "start": 4,
+                "end": 8,
+                "text": "同时乘以",
+                "information": 50
+              },
+              {
+                "start": 13,
+                "end": 20,
+                "text": "求和项移到左边",
+                "information": 55
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b13",
+        "text": "￼：把上述等式对所有满足 ￼ 的顶点 ￼ 相加，右边由 ￼ （Handshaking Lemma）可知所有顶点度数之和等于 ￼ ，扣除未参与求和的顶点 ￼ 的度数后为 ￼ ：",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 13
+          },
+          {
+            "start": 14,
+            "end": 19
+          },
+          {
+            "start": 20,
+            "end": 28
+          },
+          {
+            "start": 29,
+            "end": 62
+          },
+          {
+            "start": 63,
+            "end": 76
+          },
+          {
+            "start": 77,
+            "end": 84
+          },
+          {
+            "start": 85,
+            "end": 87
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 87,
+            "text": "￼：把上述等式对所有满足 ￼ 的顶点 ￼ 相加，右边由 ￼ （Handshaking Lemma）可知所有顶点度数之和等于 ￼ ，扣除未参与求和的顶点 ￼ 的度数后为 ￼ ：",
+            "importance": 75,
+            "words": [
+              {
+                "start": 3,
+                "end": 7,
+                "text": "上述等式",
+                "information": 45
+              },
+              {
+                "start": 16,
+                "end": 18,
+                "text": "顶点",
+                "information": 45
+              },
+              {
+                "start": 21,
+                "end": 23,
+                "text": "相加",
+                "information": 50
+              },
+              {
+                "start": 31,
+                "end": 48,
+                "text": "Handshaking Lemma",
+                "information": 80
+              },
+              {
+                "start": 51,
+                "end": 59,
+                "text": "所有顶点度数之和",
+                "information": 70
+              },
+              {
+                "start": 65,
+                "end": 67,
+                "text": "扣除",
+                "information": 55
+              },
+              {
+                "start": 79,
+                "end": 81,
+                "text": "度数",
+                "information": 55
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b14",
+        "text": "￼：考虑任意一条与 ￼ 无关的边 ￼ （即 ￼ 且 ￼ ）。它在左边求和中被计入了两次：枚举到 ￼ 时贡献 ￼ ，枚举到 ￼ 时贡献 ￼ ，一正一负正好完全消去。因此左边只剩下与 ￼ 直接相连的项。由于 ￼ ，这些剩余项化简为",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 10
+          },
+          {
+            "start": 11,
+            "end": 17
+          },
+          {
+            "start": 18,
+            "end": 22
+          },
+          {
+            "start": 23,
+            "end": 26
+          },
+          {
+            "start": 27,
+            "end": 48
+          },
+          {
+            "start": 49,
+            "end": 54
+          },
+          {
+            "start": 55,
+            "end": 61
+          },
+          {
+            "start": 62,
+            "end": 67
+          },
+          {
+            "start": 68,
+            "end": 90
+          },
+          {
+            "start": 91,
+            "end": 102
+          },
+          {
+            "start": 103,
+            "end": 113
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 30,
+            "text": "￼：考虑任意一条与 ￼ 无关的边 ￼ （即 ￼ 且 ￼ ）。",
+            "importance": 70,
+            "words": [
+              {
+                "start": 12,
+                "end": 16,
+                "text": "无关的边",
+                "information": 70
+              }
+            ]
+          },
+          {
+            "start": 30,
+            "end": 81,
+            "text": "它在左边求和中被计入了两次：枚举到 ￼ 时贡献 ￼ ，枚举到 ￼ 时贡献 ￼ ，一正一负正好完全消去。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 38,
+                "end": 43,
+                "text": "计入了两次",
+                "information": 70
+              },
+              {
+                "start": 51,
+                "end": 53,
+                "text": "贡献",
+                "information": 50
+              },
+              {
+                "start": 70,
+                "end": 74,
+                "text": "一正一负",
+                "information": 60
+              },
+              {
+                "start": 76,
+                "end": 80,
+                "text": "完全消去",
+                "information": 85
+              }
+            ]
+          },
+          {
+            "start": 81,
+            "end": 99,
+            "text": "因此左边只剩下与 ￼ 直接相连的项。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 85,
+                "end": 88,
+                "text": "只剩下",
+                "information": 65
+              },
+              {
+                "start": 92,
+                "end": 98,
+                "text": "直接相连的项",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 99,
+            "end": 113,
+            "text": "由于 ￼ ，这些剩余项化简为",
+            "importance": 50,
+            "words": [
+              {
+                "start": 107,
+                "end": 112,
+                "text": "剩余项化简",
+                "information": 55
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b15",
+        "text": "￼：因为每个 ￼ 且 ￼ ，对任意与 ￼ 相邻的顶点 ￼ 都有",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 7
+          },
+          {
+            "start": 8,
+            "end": 11
+          },
+          {
+            "start": 12,
+            "end": 19
+          },
+          {
+            "start": 20,
+            "end": 27
+          },
+          {
+            "start": 28,
+            "end": 31
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 31,
+            "text": "￼：因为每个 ￼ 且 ￼ ，对任意与 ￼ 相邻的顶点 ￼ 都有",
+            "importance": 85,
+            "words": [
+              {
+                "start": 21,
+                "end": 26,
+                "text": "相邻的顶点",
+                "information": 80
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b16",
+        "text": "这一结论的物理含义是：只要两个顶点之间有边直接相连，从其中一个随机游走到另一个的期望时间都不超过 ￼ 。\n6. ￼：假设 ￼ 与 ￼ 连通，则存在一条简单路径 ￼ ，其中 ￼ 。尽管图中可能还有其他更短或别的路径，我们完全可以忽略其他路径，强行要求随机游走按顺序先从 ￼ 击中 ￼ 、再从 ￼ 击中 ￼ ，直到击中 ￼ 。由期望的线性性，总期望步数不超过各段击中时间之和：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 49
+          },
+          {
+            "start": 50,
+            "end": 56
+          },
+          {
+            "start": 57,
+            "end": 61
+          },
+          {
+            "start": 62,
+            "end": 65
+          },
+          {
+            "start": 66,
+            "end": 80
+          },
+          {
+            "start": 81,
+            "end": 86
+          },
+          {
+            "start": 87,
+            "end": 134
+          },
+          {
+            "start": 135,
+            "end": 139
+          },
+          {
+            "start": 140,
+            "end": 145
+          },
+          {
+            "start": 146,
+            "end": 150
+          },
+          {
+            "start": 151,
+            "end": 158
+          },
+          {
+            "start": 159,
+            "end": 186
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 53,
+            "text": "这一结论的物理含义是：只要两个顶点之间有边直接相连，从其中一个随机游走到另一个的期望时间都不超过 ￼ 。\n",
+            "importance": 90,
+            "words": [
+              {
+                "start": 5,
+                "end": 9,
+                "text": "物理含义",
+                "information": 45
+              },
+              {
+                "start": 19,
+                "end": 25,
+                "text": "有边直接相连",
+                "information": 85
+              },
+              {
+                "start": 31,
+                "end": 35,
+                "text": "随机游走",
+                "information": 60
+              },
+              {
+                "start": 40,
+                "end": 44,
+                "text": "期望时间",
+                "information": 75
+              },
+              {
+                "start": 45,
+                "end": 48,
+                "text": "不超过",
+                "information": 85
+              }
+            ]
+          },
+          {
+            "start": 53,
+            "end": 56,
+            "text": "6. ",
+            "importance": 0,
+            "words": []
+          },
+          {
+            "start": 56,
+            "end": 89,
+            "text": "￼：假设 ￼ 与 ￼ 连通，则存在一条简单路径 ￼ ，其中 ￼ 。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 67,
+                "end": 69,
+                "text": "连通",
+                "information": 75
+              },
+              {
+                "start": 75,
+                "end": 79,
+                "text": "简单路径",
+                "information": 85
+              }
+            ]
+          },
+          {
+            "start": 89,
+            "end": 161,
+            "text": "尽管图中可能还有其他更短或别的路径，我们完全可以忽略其他路径，强行要求随机游走按顺序先从 ￼ 击中 ￼ 、再从 ￼ 击中 ￼ ，直到击中 ￼ 。",
+            "importance": 70,
+            "words": [
+              {
+                "start": 113,
+                "end": 119,
+                "text": "忽略其他路径",
+                "information": 65
+              },
+              {
+                "start": 120,
+                "end": 124,
+                "text": "强行要求",
+                "information": 50
+              },
+              {
+                "start": 128,
+                "end": 131,
+                "text": "按顺序",
+                "information": 65
+              },
+              {
+                "start": 136,
+                "end": 138,
+                "text": "击中",
+                "information": 70
+              }
+            ]
+          },
+          {
+            "start": 161,
+            "end": 186,
+            "text": "由期望的线性性，总期望步数不超过各段击中时间之和：",
+            "importance": 80,
+            "words": [
+              {
+                "start": 162,
+                "end": 168,
+                "text": "期望的线性性",
+                "information": 90
+              },
+              {
+                "start": 169,
+                "end": 174,
+                "text": "总期望步数",
+                "information": 70
+              },
+              {
+                "start": 174,
+                "end": 177,
+                "text": "不超过",
+                "information": 80
+              },
+              {
+                "start": 177,
+                "end": 185,
+                "text": "各段击中时间之和",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b17",
+        "text": "（因为简单无向图的边数 ￼ 最多为 ￼ ）。\n7. ￼：既然当 ￼ 与 ￼ 连通时到达 ￼ 的期望步数不超过 ￼ ，只要让算法运行期望步数的常数倍——例如 ￼ 倍或 ￼ 倍（取 ￼ 倍时未到达的概率 ￼ ）——由 ￼ （Markov's inequality），在规定步数内尚未到达 ￼ 的概率不超过 ￼ （或 ￼ ）。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 12
+          },
+          {
+            "start": 13,
+            "end": 18
+          },
+          {
+            "start": 19,
+            "end": 26
+          },
+          {
+            "start": 27,
+            "end": 32
+          },
+          {
+            "start": 33,
+            "end": 36
+          },
+          {
+            "start": 37,
+            "end": 44
+          },
+          {
+            "start": 45,
+            "end": 55
+          },
+          {
+            "start": 56,
+            "end": 78
+          },
+          {
+            "start": 79,
+            "end": 83
+          },
+          {
+            "start": 84,
+            "end": 89
+          },
+          {
+            "start": 90,
+            "end": 100
+          },
+          {
+            "start": 101,
+            "end": 107
+          },
+          {
+            "start": 108,
+            "end": 142
+          },
+          {
+            "start": 143,
+            "end": 151
+          },
+          {
+            "start": 152,
+            "end": 156
+          },
+          {
+            "start": 157,
+            "end": 160
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 23,
+            "text": "（因为简单无向图的边数 ￼ 最多为 ￼ ）。\n",
+            "importance": 50,
+            "words": [
+              {
+                "start": 3,
+                "end": 8,
+                "text": "简单无向图",
+                "information": 65
+              },
+              {
+                "start": 9,
+                "end": 11,
+                "text": "边数",
+                "information": 55
+              },
+              {
+                "start": 14,
+                "end": 17,
+                "text": "最多为",
+                "information": 70
+              }
+            ]
+          },
+          {
+            "start": 23,
+            "end": 26,
+            "text": "7. ",
+            "importance": 0,
+            "words": []
+          },
+          {
+            "start": 26,
+            "end": 160,
+            "text": "￼：既然当 ￼ 与 ￼ 连通时到达 ￼ 的期望步数不超过 ￼ ，只要让算法运行期望步数的常数倍——例如 ￼ 倍或 ￼ 倍（取 ￼ 倍时未到达的概率 ￼ ）——由 ￼ （Markov's inequality），在规定步数内尚未到达 ￼ 的概率不超过 ￼ （或 ￼ ）。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 38,
+                "end": 40,
+                "text": "连通",
+                "information": 70
+              },
+              {
+                "start": 47,
+                "end": 54,
+                "text": "期望步数不超过",
+                "information": 80
+              },
+              {
+                "start": 70,
+                "end": 73,
+                "text": "常数倍",
+                "information": 70
+              },
+              {
+                "start": 93,
+                "end": 99,
+                "text": "未到达的概率",
+                "information": 75
+              },
+              {
+                "start": 110,
+                "end": 129,
+                "text": "Markov's inequality",
+                "information": 90
+              },
+              {
+                "start": 147,
+                "end": 150,
+                "text": "不超过",
+                "information": 80
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b18",
+        "text": "若 ￼ 与 ￼ 不连通，随机游走永远不可能到达 ￼ ，因此一定输出“否”。由此完成 ￼ 的证明。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 2
+          },
+          {
+            "start": 3,
+            "end": 6
+          },
+          {
+            "start": 7,
+            "end": 24
+          },
+          {
+            "start": 25,
+            "end": 42
+          },
+          {
+            "start": 43,
+            "end": 48
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 37,
+            "text": "若 ￼ 与 ￼ 不连通，随机游走永远不可能到达 ￼ ，因此一定输出“否”。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 8,
+                "end": 11,
+                "text": "不连通",
+                "information": 90
+              },
+              {
+                "start": 16,
+                "end": 21,
+                "text": "永远不可能",
+                "information": 85
+              },
+              {
+                "start": 29,
+                "end": 36,
+                "text": "一定输出“否”",
+                "information": 90
+              }
+            ]
+          },
+          {
+            "start": 37,
+            "end": 48,
+            "text": "由此完成 ￼ 的证明。",
+            "importance": 80,
+            "words": [
+              {
+                "start": 45,
+                "end": 47,
+                "text": "证明",
+                "information": 55
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b19",
+        "text": "2005 年，Omer Reingold 证明了一个非常漂亮的结果：把上述无向图 ST 连通性的随机游走算法完全去随机化，给出了不使用任何随机数的确定性对数空间算法，从而证明 ￼ 。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 88
+          },
+          {
+            "start": 89,
+            "end": 91
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 91,
+            "text": "2005 年，Omer Reingold 证明了一个非常漂亮的结果：把上述无向图 ST 连通性的随机游走算法完全去随机化，给出了不使用任何随机数的确定性对数空间算法，从而证明 ￼ 。",
+            "importance": 100,
+            "words": [
+              {
+                "start": 0,
+                "end": 6,
+                "text": "2005 年",
+                "information": 45
+              },
+              {
+                "start": 7,
+                "end": 20,
+                "text": "Omer Reingold",
+                "information": 85
+              },
+              {
+                "start": 54,
+                "end": 60,
+                "text": "完全去随机化",
+                "information": 95
+              },
+              {
+                "start": 64,
+                "end": 72,
+                "text": "不使用任何随机数",
+                "information": 85
+              },
+              {
+                "start": 73,
+                "end": 82,
+                "text": "确定性对数空间算法",
+                "information": 95
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b20",
+        "text": "老师还提及近期看到的两则前沿与学术动态：一是关于今年 OpenAI 将所有 ￼ 算法去随机化的相关讨论；二是 CMU 某位学者在网上发帖称，观察到黎曼猜想、ABC 猜想等几个重要数学大结果的证明框架中，关键一步都用到了计算复杂性理论里的 Cook–Levin 定理（而且是线性大小的构造，比课堂上讲的平方构造更高效）以及对角线化论证，说明计算理论在数学中仍处于非常核心的位置。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 38
+          },
+          {
+            "start": 39,
+            "end": 188
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 52,
+            "text": "老师还提及近期看到的两则前沿与学术动态：一是关于今年 OpenAI 将所有 ￼ 算法去随机化的相关讨论；",
+            "importance": 25,
+            "words": [
+              {
+                "start": 12,
+                "end": 19,
+                "text": "前沿与学术动态",
+                "information": 30
+              },
+              {
+                "start": 27,
+                "end": 33,
+                "text": "OpenAI",
+                "information": 35
+              },
+              {
+                "start": 42,
+                "end": 46,
+                "text": "去随机化",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 52,
+            "end": 188,
+            "text": "二是 CMU 某位学者在网上发帖称，观察到黎曼猜想、ABC 猜想等几个重要数学大结果的证明框架中，关键一步都用到了计算复杂性理论里的 Cook–Levin 定理（而且是线性大小的构造，比课堂上讲的平方构造更高效）以及对角线化论证，说明计算理论在数学中仍处于非常核心的位置。",
+            "importance": 30,
+            "words": [
+              {
+                "start": 55,
+                "end": 58,
+                "text": "CMU",
+                "information": 25
+              },
+              {
+                "start": 73,
+                "end": 77,
+                "text": "黎曼猜想",
+                "information": 35
+              },
+              {
+                "start": 78,
+                "end": 84,
+                "text": "ABC 猜想",
+                "information": 35
+              },
+              {
+                "start": 119,
+                "end": 132,
+                "text": "Cook–Levin 定理",
+                "information": 60
+              },
+              {
+                "start": 136,
+                "end": 143,
+                "text": "线性大小的构造",
+                "information": 50
+              },
+              {
+                "start": 150,
+                "end": 154,
+                "text": "平方构造",
+                "information": 45
+              },
+              {
+                "start": 160,
+                "end": 166,
+                "text": "对角线化论证",
+                "information": 55
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b21",
+        "text": "老师用一个生动的思想实验引入去随机化：假设你被丢进一个拥有 ￼ 个顶点的巨大迷宫，每个房间有编号，你的装备只有一张纸、一支铅笔和一块橡皮，问你能不能走出迷宫。用刚才的随机游走算法，随便走就能走出去；但如果把你放到没有重力的太空里，没法抛硬币、没有随机数生成器，该怎么办？这时就需要 Reingold 的确定性算法。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 30
+          },
+          {
+            "start": 31,
+            "end": 157
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 79,
+            "text": "老师用一个生动的思想实验引入去随机化：假设你被丢进一个拥有 ￼ 个顶点的巨大迷宫，每个房间有编号，你的装备只有一张纸、一支铅笔和一块橡皮，问你能不能走出迷宫。",
+            "importance": 40,
+            "words": [
+              {
+                "start": 8,
+                "end": 12,
+                "text": "思想实验",
+                "information": 45
+              },
+              {
+                "start": 14,
+                "end": 18,
+                "text": "去随机化",
+                "information": 60
+              },
+              {
+                "start": 36,
+                "end": 40,
+                "text": "巨大迷宫",
+                "information": 40
+              },
+              {
+                "start": 74,
+                "end": 78,
+                "text": "走出迷宫",
+                "information": 40
+              }
+            ]
+          },
+          {
+            "start": 79,
+            "end": 99,
+            "text": "用刚才的随机游走算法，随便走就能走出去；",
+            "importance": 35,
+            "words": [
+              {
+                "start": 83,
+                "end": 89,
+                "text": "随机游走算法",
+                "information": 55
+              },
+              {
+                "start": 95,
+                "end": 98,
+                "text": "走出去",
+                "information": 40
+              }
+            ]
+          },
+          {
+            "start": 99,
+            "end": 135,
+            "text": "但如果把你放到没有重力的太空里，没法抛硬币、没有随机数生成器，该怎么办？",
+            "importance": 40,
+            "words": [
+              {
+                "start": 106,
+                "end": 110,
+                "text": "没有重力",
+                "information": 25
+              },
+              {
+                "start": 115,
+                "end": 120,
+                "text": "没法抛硬币",
+                "information": 50
+              },
+              {
+                "start": 121,
+                "end": 129,
+                "text": "没有随机数生成器",
+                "information": 65
+              }
+            ]
+          },
+          {
+            "start": 135,
+            "end": 157,
+            "text": "这时就需要 Reingold 的确定性算法。",
+            "importance": 55,
+            "words": [
+              {
+                "start": 141,
+                "end": 149,
+                "text": "Reingold",
+                "information": 75
+              },
+              {
+                "start": 151,
+                "end": 156,
+                "text": "确定性算法",
+                "information": 80
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b22",
+        "text": "课堂上没有时间展开 Reingold 算法的完整证明，但老师讲清了它的核心思想：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 40
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 40,
+            "text": "课堂上没有时间展开 Reingold 算法的完整证明，但老师讲清了它的核心思想：",
+            "importance": 35,
+            "words": [
+              {
+                "start": 10,
+                "end": 21,
+                "text": "Reingold 算法",
+                "information": 65
+              },
+              {
+                "start": 35,
+                "end": 39,
+                "text": "核心思想",
+                "information": 60
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b23",
+        "text": "通过一系列图乘积（graph product）之类的变换，把原图 ￼ 变成一个新图 ￼ 。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 33
+          },
+          {
+            "start": 34,
+            "end": 42
+          },
+          {
+            "start": 43,
+            "end": 45
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 45,
+            "text": "通过一系列图乘积（graph product）之类的变换，把原图 ￼ 变成一个新图 ￼ 。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 5,
+                "end": 8,
+                "text": "图乘积",
+                "information": 85
+              },
+              {
+                "start": 9,
+                "end": 22,
+                "text": "graph product",
+                "information": 75
+              },
+              {
+                "start": 26,
+                "end": 28,
+                "text": "变换",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b24",
+        "text": "￼ 的每个顶点度数都是常数（constant degree），并且 ￼ 是一个 ￼ （Expander Graph）。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 34
+          },
+          {
+            "start": 35,
+            "end": 40
+          },
+          {
+            "start": 41,
+            "end": 59
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 59,
+            "text": "￼ 的每个顶点度数都是常数（constant degree），并且 ￼ 是一个 ￼ （Expander Graph）。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 7,
+                "end": 13,
+                "text": "度数都是常数",
+                "information": 85
+              },
+              {
+                "start": 14,
+                "end": 29,
+                "text": "constant degree",
+                "information": 75
+              },
+              {
+                "start": 43,
+                "end": 57,
+                "text": "Expander Graph",
+                "information": 90
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b25",
+        "text": "扩展图有一个极好的性质：任意两点间的最短路径长度（即图的直径，diameter）为 ￼ 。因此 ￼ 中从 ￼ 到 ￼ 的连通路径长度不超过 ￼ 。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 42
+          },
+          {
+            "start": 43,
+            "end": 48
+          },
+          {
+            "start": 49,
+            "end": 53
+          },
+          {
+            "start": 54,
+            "end": 57
+          },
+          {
+            "start": 58,
+            "end": 70
+          },
+          {
+            "start": 71,
+            "end": 73
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 45,
+            "text": "扩展图有一个极好的性质：任意两点间的最短路径长度（即图的直径，diameter）为 ￼ 。",
+            "importance": 95,
+            "words": [
+              {
+                "start": 0,
+                "end": 3,
+                "text": "扩展图",
+                "information": 80
+              },
+              {
+                "start": 18,
+                "end": 24,
+                "text": "最短路径长度",
+                "information": 85
+              },
+              {
+                "start": 26,
+                "end": 30,
+                "text": "图的直径",
+                "information": 80
+              },
+              {
+                "start": 31,
+                "end": 39,
+                "text": "diameter",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 45,
+            "end": 73,
+            "text": "因此 ￼ 中从 ￼ 到 ￼ 的连通路径长度不超过 ￼ 。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 60,
+                "end": 66,
+                "text": "连通路径长度",
+                "information": 75
+              },
+              {
+                "start": 66,
+                "end": 69,
+                "text": "不超过",
+                "information": 80
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b26",
+        "text": "由于度数 ￼ 是常数、路径长度是 ￼ ，直接枚举所有长度不超过 ￼ 的路径总数只有 ￼ ，多项式量级完全可以在对数空间内穷举。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          },
+          {
+            "start": 6,
+            "end": 17
+          },
+          {
+            "start": 18,
+            "end": 32
+          },
+          {
+            "start": 33,
+            "end": 42
+          },
+          {
+            "start": 43,
+            "end": 63
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 63,
+            "text": "由于度数 ￼ 是常数、路径长度是 ￼ ，直接枚举所有长度不超过 ￼ 的路径总数只有 ￼ ，多项式量级完全可以在对数空间内穷举。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 8,
+                "end": 10,
+                "text": "常数",
+                "information": 65
+              },
+              {
+                "start": 11,
+                "end": 15,
+                "text": "路径长度",
+                "information": 65
+              },
+              {
+                "start": 20,
+                "end": 24,
+                "text": "直接枚举",
+                "information": 75
+              },
+              {
+                "start": 35,
+                "end": 39,
+                "text": "路径总数",
+                "information": 65
+              },
+              {
+                "start": 45,
+                "end": 50,
+                "text": "多项式量级",
+                "information": 80
+              },
+              {
+                "start": 55,
+                "end": 62,
+                "text": "对数空间内穷举",
+                "information": 90
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b27",
+        "text": "更巧妙的是，变换后的图 ￼ 不需要整体显式算出来再以邻接表形式输出——那样会超出对数空间。事实上可以“一边走、一边算”（on demand / on-the-fly）：走到某个顶点时，只需局部计算出它的邻居是谁即可，不需要知道全局信息（比如在迷宫某个位置时，不需要知道远处 103 号房间连着谁）。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 12
+          },
+          {
+            "start": 13,
+            "end": 149
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 45,
+            "text": "更巧妙的是，变换后的图 ￼ 不需要整体显式算出来再以邻接表形式输出——那样会超出对数空间。",
+            "importance": 80,
+            "words": [
+              {
+                "start": 14,
+                "end": 17,
+                "text": "不需要",
+                "information": 80
+              },
+              {
+                "start": 17,
+                "end": 24,
+                "text": "整体显式算出来",
+                "information": 75
+              },
+              {
+                "start": 26,
+                "end": 29,
+                "text": "邻接表",
+                "information": 60
+              },
+              {
+                "start": 38,
+                "end": 44,
+                "text": "超出对数空间",
+                "information": 85
+              }
+            ]
+          },
+          {
+            "start": 45,
+            "end": 149,
+            "text": "事实上可以“一边走、一边算”（on demand / on-the-fly）：走到某个顶点时，只需局部计算出它的邻居是谁即可，不需要知道全局信息（比如在迷宫某个位置时，不需要知道远处 103 号房间连着谁）。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 51,
+                "end": 58,
+                "text": "一边走、一边算",
+                "information": 85
+              },
+              {
+                "start": 60,
+                "end": 69,
+                "text": "on demand",
+                "information": 70
+              },
+              {
+                "start": 72,
+                "end": 82,
+                "text": "on-the-fly",
+                "information": 75
+              },
+              {
+                "start": 94,
+                "end": 99,
+                "text": "局部计算出",
+                "information": 80
+              },
+              {
+                "start": 101,
+                "end": 103,
+                "text": "邻居",
+                "information": 65
+              },
+              {
+                "start": 108,
+                "end": 117,
+                "text": "不需要知道全局信息",
+                "information": 85
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b28",
+        "text": "因此回到 ￼ 个节点的迷宫问题上：空间完全够用，一张纸就够了；虽然时间仍是 ￼ 或 ￼ 这样的多项式量级，而且老师打趣说最后“橡皮擦可能会被擦光”，但空间复杂度确实是对数级。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          },
+          {
+            "start": 6,
+            "end": 38
+          },
+          {
+            "start": 39,
+            "end": 42
+          },
+          {
+            "start": 43,
+            "end": 87
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 31,
+            "text": "因此回到 ￼ 个节点的迷宫问题上：空间完全够用，一张纸就够了；",
+            "importance": 45,
+            "words": [
+              {
+                "start": 17,
+                "end": 23,
+                "text": "空间完全够用",
+                "information": 65
+              },
+              {
+                "start": 24,
+                "end": 27,
+                "text": "一张纸",
+                "information": 30
+              }
+            ]
+          },
+          {
+            "start": 31,
+            "end": 87,
+            "text": "虽然时间仍是 ￼ 或 ￼ 这样的多项式量级，而且老师打趣说最后“橡皮擦可能会被擦光”，但空间复杂度确实是对数级。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 47,
+                "end": 52,
+                "text": "多项式量级",
+                "information": 65
+              },
+              {
+                "start": 75,
+                "end": 80,
+                "text": "空间复杂度",
+                "information": 65
+              },
+              {
+                "start": 83,
+                "end": 86,
+                "text": "对数级",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b29",
+        "text": "扩展图是图论中的核心概念，也是去随机化中极其有用的工具（许多去随机化结果都依赖扩展图）。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 44
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 44,
+            "text": "扩展图是图论中的核心概念，也是去随机化中极其有用的工具（许多去随机化结果都依赖扩展图）。",
+            "importance": 65,
+            "words": [
+              {
+                "start": 0,
+                "end": 3,
+                "text": "扩展图",
+                "information": 80
+              },
+              {
+                "start": 8,
+                "end": 12,
+                "text": "核心概念",
+                "information": 55
+              },
+              {
+                "start": 15,
+                "end": 19,
+                "text": "去随机化",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b30",
+        "text": "￼： ￼ （Expander Graph）。直观地说，对于图 ￼ （ ￼ ）中任意一个“小”的顶点子集 ￼ （例如 ￼ ，具体常数不重要），记 ￼ 为所有与 ￼ 中顶点相邻的顶点集合，则其外边界 ￼ 的大小满足",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 3
+          },
+          {
+            "start": 4,
+            "end": 31
+          },
+          {
+            "start": 32,
+            "end": 35
+          },
+          {
+            "start": 36,
+            "end": 52
+          },
+          {
+            "start": 53,
+            "end": 58
+          },
+          {
+            "start": 59,
+            "end": 72
+          },
+          {
+            "start": 73,
+            "end": 79
+          },
+          {
+            "start": 80,
+            "end": 98
+          },
+          {
+            "start": 99,
+            "end": 105
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 22,
+            "text": "￼： ￼ （Expander Graph）。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 6,
+                "end": 20,
+                "text": "Expander Graph",
+                "information": 90
+              }
+            ]
+          },
+          {
+            "start": 22,
+            "end": 105,
+            "text": "直观地说，对于图 ￼ （ ￼ ）中任意一个“小”的顶点子集 ￼ （例如 ￼ ，具体常数不重要），记 ￼ 为所有与 ￼ 中顶点相邻的顶点集合，则其外边界 ￼ 的大小满足",
+            "importance": 95,
+            "words": [
+              {
+                "start": 47,
+                "end": 51,
+                "text": "顶点子集",
+                "information": 65
+              },
+              {
+                "start": 84,
+                "end": 91,
+                "text": "相邻的顶点集合",
+                "information": 70
+              },
+              {
+                "start": 94,
+                "end": 97,
+                "text": "外边界",
+                "information": 85
+              },
+              {
+                "start": 101,
+                "end": 105,
+                "text": "大小满足",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b31",
+        "text": "同时，在常数度图里，外边界大小至多也是 ￼ 。也就是说，任何小集合向外“扩展”出去的邻居数量都与集合本身大小成正比。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 20
+          },
+          {
+            "start": 21,
+            "end": 58
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 23,
+            "text": "同时，在常数度图里，外边界大小至多也是 ￼ 。",
+            "importance": 70,
+            "words": [
+              {
+                "start": 4,
+                "end": 8,
+                "text": "常数度图",
+                "information": 75
+              },
+              {
+                "start": 10,
+                "end": 15,
+                "text": "外边界大小",
+                "information": 70
+              },
+              {
+                "start": 15,
+                "end": 17,
+                "text": "至多",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 23,
+            "end": 58,
+            "text": "也就是说，任何小集合向外“扩展”出去的邻居数量都与集合本身大小成正比。",
+            "importance": 80,
+            "words": [
+              {
+                "start": 30,
+                "end": 33,
+                "text": "小集合",
+                "information": 65
+              },
+              {
+                "start": 36,
+                "end": 38,
+                "text": "扩展",
+                "information": 70
+              },
+              {
+                "start": 42,
+                "end": 46,
+                "text": "邻居数量",
+                "information": 65
+              },
+              {
+                "start": 54,
+                "end": 57,
+                "text": "成正比",
+                "information": 85
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b32",
+        "text": "￼： ￼ 二维网格图（grid）不是扩展图。如果在网格中取一个大小为 ￼ 的蓝色正方形子集，它向外扩展出去的红色边界顶点数量只有 ￼ ，远小于 ￼ ，因此不具备扩展性。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 3
+          },
+          {
+            "start": 4,
+            "end": 35
+          },
+          {
+            "start": 36,
+            "end": 65
+          },
+          {
+            "start": 66,
+            "end": 72
+          },
+          {
+            "start": 73,
+            "end": 84
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 22,
+            "text": "￼： ￼ 二维网格图（grid）不是扩展图。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 5,
+                "end": 10,
+                "text": "二维网格图",
+                "information": 80
+              },
+              {
+                "start": 11,
+                "end": 15,
+                "text": "grid",
+                "information": 65
+              },
+              {
+                "start": 16,
+                "end": 21,
+                "text": "不是扩展图",
+                "information": 90
+              }
+            ]
+          },
+          {
+            "start": 22,
+            "end": 84,
+            "text": "如果在网格中取一个大小为 ￼ 的蓝色正方形子集，它向外扩展出去的红色边界顶点数量只有 ￼ ，远小于 ￼ ，因此不具备扩展性。",
+            "importance": 70,
+            "words": [
+              {
+                "start": 40,
+                "end": 45,
+                "text": "正方形子集",
+                "information": 60
+              },
+              {
+                "start": 56,
+                "end": 62,
+                "text": "边界顶点数量",
+                "information": 65
+              },
+              {
+                "start": 68,
+                "end": 71,
+                "text": "远小于",
+                "information": 80
+              },
+              {
+                "start": 77,
+                "end": 83,
+                "text": "不具备扩展性",
+                "information": 85
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b33",
+        "text": "￼：如果随机地构造一张图（例如每个顶点随机连向 10 条边），它大概率就是扩展图。但在去随机化场景下，我们需要用确定性的方式显式构造扩展图，而这样的显式构造非常困难，已知方法整体并不多。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 93
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 41,
+            "text": "￼：如果随机地构造一张图（例如每个顶点随机连向 10 条边），它大概率就是扩展图。",
+            "importance": 65,
+            "words": [
+              {
+                "start": 4,
+                "end": 9,
+                "text": "随机地构造",
+                "information": 75
+              },
+              {
+                "start": 32,
+                "end": 35,
+                "text": "大概率",
+                "information": 65
+              },
+              {
+                "start": 37,
+                "end": 40,
+                "text": "扩展图",
+                "information": 70
+              }
+            ]
+          },
+          {
+            "start": 41,
+            "end": 93,
+            "text": "但在去随机化场景下，我们需要用确定性的方式显式构造扩展图，而这样的显式构造非常困难，已知方法整体并不多。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 43,
+                "end": 49,
+                "text": "去随机化场景",
+                "information": 65
+              },
+              {
+                "start": 56,
+                "end": 62,
+                "text": "确定性的方式",
+                "information": 80
+              },
+              {
+                "start": 62,
+                "end": 69,
+                "text": "显式构造扩展图",
+                "information": 90
+              },
+              {
+                "start": 78,
+                "end": 82,
+                "text": "非常困难",
+                "information": 80
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b34",
+        "text": "接着讨论 ￼ （Directed s-t Connectivity, STCON）。显然它至少和无向图一样难，因为任何无向图都可以转化为有向图（无向图是它的特例）。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          },
+          {
+            "start": 6,
+            "end": 82
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 42,
+            "text": "接着讨论 ￼ （Directed s-t Connectivity, STCON）。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 8,
+                "end": 33,
+                "text": "Directed s-t Connectivity",
+                "information": 75
+              },
+              {
+                "start": 35,
+                "end": 40,
+                "text": "STCON",
+                "information": 85
+              }
+            ]
+          },
+          {
+            "start": 42,
+            "end": 82,
+            "text": "显然它至少和无向图一样难，因为任何无向图都可以转化为有向图（无向图是它的特例）。",
+            "importance": 65,
+            "words": [
+              {
+                "start": 45,
+                "end": 54,
+                "text": "至少和无向图一样难",
+                "information": 80
+              },
+              {
+                "start": 59,
+                "end": 62,
+                "text": "无向图",
+                "information": 60
+              },
+              {
+                "start": 68,
+                "end": 71,
+                "text": "有向图",
+                "information": 65
+              },
+              {
+                "start": 78,
+                "end": 80,
+                "text": "特例",
+                "information": 60
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b35",
+        "text": "￼： ￼ 。这是因为 ￼ （nondeterminism）与概率性不同：非确定性图灵机每一步都能“猜对”。所以只需从 ￼ 开始，非确定性地猜测下一步走哪条出边，最多走 ￼ 步（或 ￼ 步），检查是否到达 ￼ 。途中同样只需记录当前顶点编号和步数计数器，总空间为 ￼ 。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 3
+          },
+          {
+            "start": 4,
+            "end": 11
+          },
+          {
+            "start": 12,
+            "end": 59
+          },
+          {
+            "start": 60,
+            "end": 84
+          },
+          {
+            "start": 85,
+            "end": 90
+          },
+          {
+            "start": 91,
+            "end": 102
+          },
+          {
+            "start": 103,
+            "end": 131
+          },
+          {
+            "start": 132,
+            "end": 134
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 6,
+            "text": "￼： ￼ 。",
+            "importance": 95,
+            "words": []
+          },
+          {
+            "start": 6,
+            "end": 53,
+            "text": "这是因为 ￼ （nondeterminism）与概率性不同：非确定性图灵机每一步都能“猜对”。",
+            "importance": 80,
+            "words": [
+              {
+                "start": 14,
+                "end": 28,
+                "text": "nondeterminism",
+                "information": 80
+              },
+              {
+                "start": 30,
+                "end": 35,
+                "text": "概率性不同",
+                "information": 75
+              },
+              {
+                "start": 36,
+                "end": 43,
+                "text": "非确定性图灵机",
+                "information": 80
+              },
+              {
+                "start": 49,
+                "end": 51,
+                "text": "猜对",
+                "information": 70
+              }
+            ]
+          },
+          {
+            "start": 53,
+            "end": 105,
+            "text": "所以只需从 ￼ 开始，非确定性地猜测下一步走哪条出边，最多走 ￼ 步（或 ￼ 步），检查是否到达 ￼ 。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 64,
+                "end": 71,
+                "text": "非确定性地猜测",
+                "information": 80
+              },
+              {
+                "start": 77,
+                "end": 79,
+                "text": "出边",
+                "information": 65
+              },
+              {
+                "start": 80,
+                "end": 83,
+                "text": "最多走",
+                "information": 60
+              },
+              {
+                "start": 95,
+                "end": 101,
+                "text": "检查是否到达",
+                "information": 60
+              }
+            ]
+          },
+          {
+            "start": 105,
+            "end": 134,
+            "text": "途中同样只需记录当前顶点编号和步数计数器，总空间为 ￼ 。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 113,
+                "end": 119,
+                "text": "当前顶点编号",
+                "information": 65
+              },
+              {
+                "start": 120,
+                "end": 125,
+                "text": "步数计数器",
+                "information": 65
+              },
+              {
+                "start": 126,
+                "end": 129,
+                "text": "总空间",
+                "information": 70
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b36",
+        "text": "更进一步， ￼ 不仅是 ￼ 中的问题，还是 ￼ （NL-complete）问题。于是核心开放问题 ￼ 就等价于：有向图 ST 连通性是否存在确定性对数空间算法？业界普遍猜想 ￼ 。正如 ￼ 问的是“非确定性能否显著增强多项式时间计算能力”， ￼ 问的是“非确定性能否显著增强对数空间计算能力”。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 6
+          },
+          {
+            "start": 7,
+            "end": 12
+          },
+          {
+            "start": 13,
+            "end": 22
+          },
+          {
+            "start": 23,
+            "end": 49
+          },
+          {
+            "start": 50,
+            "end": 87
+          },
+          {
+            "start": 88,
+            "end": 93
+          },
+          {
+            "start": 94,
+            "end": 121
+          },
+          {
+            "start": 122,
+            "end": 147
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 40,
+            "text": "更进一步， ￼ 不仅是 ￼ 中的问题，还是 ￼ （NL-complete）问题。",
+            "importance": 95,
+            "words": [
+              {
+                "start": 25,
+                "end": 36,
+                "text": "NL-complete",
+                "information": 95
+              }
+            ]
+          },
+          {
+            "start": 40,
+            "end": 80,
+            "text": "于是核心开放问题 ￼ 就等价于：有向图 ST 连通性是否存在确定性对数空间算法？",
+            "importance": 90,
+            "words": [
+              {
+                "start": 42,
+                "end": 48,
+                "text": "核心开放问题",
+                "information": 75
+              },
+              {
+                "start": 52,
+                "end": 55,
+                "text": "等价于",
+                "information": 75
+              },
+              {
+                "start": 56,
+                "end": 66,
+                "text": "有向图 ST 连通性",
+                "information": 80
+              },
+              {
+                "start": 70,
+                "end": 79,
+                "text": "确定性对数空间算法",
+                "information": 90
+              }
+            ]
+          },
+          {
+            "start": 80,
+            "end": 90,
+            "text": "业界普遍猜想 ￼ 。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 82,
+                "end": 86,
+                "text": "普遍猜想",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 90,
+            "end": 147,
+            "text": "正如 ￼ 问的是“非确定性能否显著增强多项式时间计算能力”， ￼ 问的是“非确定性能否显著增强对数空间计算能力”。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 99,
+                "end": 103,
+                "text": "非确定性",
+                "information": 75
+              },
+              {
+                "start": 105,
+                "end": 109,
+                "text": "显著增强",
+                "information": 75
+              },
+              {
+                "start": 109,
+                "end": 118,
+                "text": "多项式时间计算能力",
+                "information": 70
+              },
+              {
+                "start": 137,
+                "end": 145,
+                "text": "对数空间计算能力",
+                "information": 80
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b37",
+        "text": "对比之前证明的 ￼ （Savitch's Theorem）：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 8
+          },
+          {
+            "start": 9,
+            "end": 30
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 30,
+            "text": "对比之前证明的 ￼ （Savitch's Theorem）：",
+            "importance": 80,
+            "words": [
+              {
+                "start": 11,
+                "end": 28,
+                "text": "Savitch's Theorem",
+                "information": 90
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b38",
+        "text": "对于多项式空间而言 ￼ ，但对于对数空间， ￼ 变成 ￼ 是否有本质分离仍未解决。历史上已有不少严肃的组合进攻方向，例如研究 ST 连通性是否没有多项式大小的 ￼ （switching network）；老师还提到大约在 2005 年附近，相关学者（见末尾待核实事项）证明了单调版本下 ￼ ，为 ￼ 提供了一定证据。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 10
+          },
+          {
+            "start": 11,
+            "end": 22
+          },
+          {
+            "start": 23,
+            "end": 27
+          },
+          {
+            "start": 28,
+            "end": 80
+          },
+          {
+            "start": 81,
+            "end": 143
+          },
+          {
+            "start": 144,
+            "end": 148
+          },
+          {
+            "start": 149,
+            "end": 158
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 41,
+            "text": "对于多项式空间而言 ￼ ，但对于对数空间， ￼ 变成 ￼ 是否有本质分离仍未解决。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 2,
+                "end": 7,
+                "text": "多项式空间",
+                "information": 70
+              },
+              {
+                "start": 16,
+                "end": 20,
+                "text": "对数空间",
+                "information": 75
+              },
+              {
+                "start": 32,
+                "end": 36,
+                "text": "本质分离",
+                "information": 80
+              },
+              {
+                "start": 36,
+                "end": 40,
+                "text": "仍未解决",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 41,
+            "end": 102,
+            "text": "历史上已有不少严肃的组合进攻方向，例如研究 ST 连通性是否没有多项式大小的 ￼ （switching network）；",
+            "importance": 55,
+            "words": [
+              {
+                "start": 51,
+                "end": 57,
+                "text": "组合进攻方向",
+                "information": 50
+              },
+              {
+                "start": 73,
+                "end": 78,
+                "text": "多项式大小",
+                "information": 65
+              },
+              {
+                "start": 83,
+                "end": 100,
+                "text": "switching network",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 102,
+            "end": 158,
+            "text": "老师还提到大约在 2005 年附近，相关学者（见末尾待核实事项）证明了单调版本下 ￼ ，为 ￼ 提供了一定证据。",
+            "importance": 55,
+            "words": [
+              {
+                "start": 137,
+                "end": 141,
+                "text": "单调版本",
+                "information": 75
+              },
+              {
+                "start": 150,
+                "end": 157,
+                "text": "提供了一定证据",
+                "information": 60
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b39",
+        "text": "为什么在定义 ￼-完全时不能使用之前定义 ￼-完全时的 ￼ （多项式时间多一归约）？因为整个 ￼ 都包含在 ￼ 里面（可以通过配置图把任意 ￼ 问题看成有向图连通性，而有向图连通性显然在 ￼ 中）。如果使用的归约能力比被研究的复杂性类本身还强或一样强，会导致该类中的几乎所有非平凡问题都变成完全问题，定义就失去了意义。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 7
+          },
+          {
+            "start": 8,
+            "end": 21
+          },
+          {
+            "start": 22,
+            "end": 28
+          },
+          {
+            "start": 29,
+            "end": 47
+          },
+          {
+            "start": 48,
+            "end": 54
+          },
+          {
+            "start": 55,
+            "end": 70
+          },
+          {
+            "start": 71,
+            "end": 94
+          },
+          {
+            "start": 95,
+            "end": 159
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 42,
+            "text": "为什么在定义 ￼-完全时不能使用之前定义 ￼-完全时的 ￼ （多项式时间多一归约）？",
+            "importance": 80,
+            "words": [
+              {
+                "start": 9,
+                "end": 11,
+                "text": "完全",
+                "information": 55
+              },
+              {
+                "start": 31,
+                "end": 40,
+                "text": "多项式时间多一归约",
+                "information": 80
+              }
+            ]
+          },
+          {
+            "start": 42,
+            "end": 99,
+            "text": "因为整个 ￼ 都包含在 ￼ 里面（可以通过配置图把任意 ￼ 问题看成有向图连通性，而有向图连通性显然在 ￼ 中）。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 63,
+                "end": 66,
+                "text": "配置图",
+                "information": 70
+              },
+              {
+                "start": 76,
+                "end": 82,
+                "text": "有向图连通性",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 99,
+            "end": 159,
+            "text": "如果使用的归约能力比被研究的复杂性类本身还强或一样强，会导致该类中的几乎所有非平凡问题都变成完全问题，定义就失去了意义。",
+            "importance": 95,
+            "words": [
+              {
+                "start": 104,
+                "end": 108,
+                "text": "归约能力",
+                "information": 85
+              },
+              {
+                "start": 108,
+                "end": 125,
+                "text": "比被研究的复杂性类本身还强或一样强",
+                "information": 90
+              },
+              {
+                "start": 133,
+                "end": 149,
+                "text": "几乎所有非平凡问题都变成完全问题",
+                "information": 85
+              },
+              {
+                "start": 153,
+                "end": 155,
+                "text": "失去",
+                "information": 65
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b40",
+        "text": "￼：定义某复杂性类的完全问题时，所采用的归约函数类必须弱于（真包含于）该复杂性类本身。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 43
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 43,
+            "text": "￼：定义某复杂性类的完全问题时，所采用的归约函数类必须弱于（真包含于）该复杂性类本身。",
+            "importance": 100,
+            "words": [
+              {
+                "start": 10,
+                "end": 14,
+                "text": "完全问题",
+                "information": 75
+              },
+              {
+                "start": 20,
+                "end": 25,
+                "text": "归约函数类",
+                "information": 90
+              },
+              {
+                "start": 25,
+                "end": 29,
+                "text": "必须弱于",
+                "information": 95
+              },
+              {
+                "start": 30,
+                "end": 34,
+                "text": "真包含于",
+                "information": 85
+              },
+              {
+                "start": 36,
+                "end": 42,
+                "text": "复杂性类本身",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b41",
+        "text": "因此，在 ￼ 中必须使用 ￼ （Log-space Reduction），其依赖的函数类记为 ￼ （function ￼ ）。计算 ￼ 函数的图灵机具有只读输入带、 ￼ 大小的工作带，以及一条只能从左向右逐位写出的只写输出带（像流/stream 一样一位一位吐出来，不能回头修改，也没有足够空间把整个输出存进内存）。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          },
+          {
+            "start": 6,
+            "end": 13
+          },
+          {
+            "start": 14,
+            "end": 47
+          },
+          {
+            "start": 48,
+            "end": 59
+          },
+          {
+            "start": 60,
+            "end": 66
+          },
+          {
+            "start": 67,
+            "end": 83
+          },
+          {
+            "start": 84,
+            "end": 158
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 63,
+            "text": "因此，在 ￼ 中必须使用 ￼ （Log-space Reduction），其依赖的函数类记为 ￼ （function ￼ ）。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 16,
+                "end": 35,
+                "text": "Log-space Reduction",
+                "information": 90
+              },
+              {
+                "start": 41,
+                "end": 44,
+                "text": "函数类",
+                "information": 70
+              },
+              {
+                "start": 50,
+                "end": 58,
+                "text": "function",
+                "information": 65
+              }
+            ]
+          },
+          {
+            "start": 63,
+            "end": 158,
+            "text": "计算 ￼ 函数的图灵机具有只读输入带、 ￼ 大小的工作带，以及一条只能从左向右逐位写出的只写输出带（像流/stream 一样一位一位吐出来，不能回头修改，也没有足够空间把整个输出存进内存）。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 76,
+                "end": 81,
+                "text": "只读输入带",
+                "information": 85
+              },
+              {
+                "start": 88,
+                "end": 91,
+                "text": "工作带",
+                "information": 75
+              },
+              {
+                "start": 98,
+                "end": 106,
+                "text": "从左向右逐位写出",
+                "information": 80
+              },
+              {
+                "start": 107,
+                "end": 112,
+                "text": "只写输出带",
+                "information": 90
+              },
+              {
+                "start": 133,
+                "end": 139,
+                "text": "不能回头修改",
+                "information": 80
+              },
+              {
+                "start": 141,
+                "end": 156,
+                "text": "没有足够空间把整个输出存进内存",
+                "information": 85
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b42",
+        "text": "￼： ￼ （Log-space Reduction）。语言 ￼ 对数空间归约到语言 ￼ （记作 ￼ ），当且仅当存在一个函数 ￼ ，使得对所有输入 ￼ ，都有",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 3
+          },
+          {
+            "start": 4,
+            "end": 30
+          },
+          {
+            "start": 31,
+            "end": 42
+          },
+          {
+            "start": 43,
+            "end": 48
+          },
+          {
+            "start": 49,
+            "end": 63
+          },
+          {
+            "start": 64,
+            "end": 74
+          },
+          {
+            "start": 75,
+            "end": 79
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 27,
+            "text": "￼： ￼ （Log-space Reduction）。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 6,
+                "end": 25,
+                "text": "Log-space Reduction",
+                "information": 90
+              }
+            ]
+          },
+          {
+            "start": 27,
+            "end": 79,
+            "text": "语言 ￼ 对数空间归约到语言 ￼ （记作 ￼ ），当且仅当存在一个函数 ￼ ，使得对所有输入 ￼ ，都有",
+            "importance": 90,
+            "words": [
+              {
+                "start": 27,
+                "end": 29,
+                "text": "语言",
+                "information": 50
+              },
+              {
+                "start": 32,
+                "end": 39,
+                "text": "对数空间归约到",
+                "information": 85
+              },
+              {
+                "start": 52,
+                "end": 56,
+                "text": "当且仅当",
+                "information": 90
+              },
+              {
+                "start": 56,
+                "end": 62,
+                "text": "存在一个函数",
+                "information": 65
+              },
+              {
+                "start": 69,
+                "end": 73,
+                "text": "所有输入",
+                "information": 60
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b43",
+        "text": "￼： ￼ 对函数复合封闭：若 ￼ ，则 ￼ 。因此对数空间归约满足传递性：若 ￼ 且 ￼ ，则 ￼ 。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 3
+          },
+          {
+            "start": 4,
+            "end": 15
+          },
+          {
+            "start": 16,
+            "end": 20
+          },
+          {
+            "start": 21,
+            "end": 39
+          },
+          {
+            "start": 40,
+            "end": 43
+          },
+          {
+            "start": 44,
+            "end": 48
+          },
+          {
+            "start": 49,
+            "end": 51
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 23,
+            "text": "￼： ￼ 对函数复合封闭：若 ￼ ，则 ￼ 。",
+            "importance": 95,
+            "words": [
+              {
+                "start": 5,
+                "end": 12,
+                "text": "对函数复合封闭",
+                "information": 95
+              }
+            ]
+          },
+          {
+            "start": 23,
+            "end": 51,
+            "text": "因此对数空间归约满足传递性：若 ￼ 且 ￼ ，则 ￼ 。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 25,
+                "end": 31,
+                "text": "对数空间归约",
+                "information": 75
+              },
+              {
+                "start": 31,
+                "end": 36,
+                "text": "满足传递性",
+                "information": 90
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b44",
+        "text": "￼：回忆 Karp 归约的复合证明很简单：先运行 ￼ 算出 ￼ 并存下来，再把它喂给 ￼ 。但在对数空间里不能把整个 ￼ 存下来，因此需要采用 ￼ （on-demand / on-the-fly）的技巧：",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 25
+          },
+          {
+            "start": 26,
+            "end": 30
+          },
+          {
+            "start": 31,
+            "end": 43
+          },
+          {
+            "start": 44,
+            "end": 59
+          },
+          {
+            "start": 60,
+            "end": 72
+          },
+          {
+            "start": 73,
+            "end": 102
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 46,
+            "text": "￼：回忆 Karp 归约的复合证明很简单：先运行 ￼ 算出 ￼ 并存下来，再把它喂给 ￼ 。",
+            "importance": 55,
+            "words": [
+              {
+                "start": 5,
+                "end": 12,
+                "text": "Karp 归约",
+                "information": 65
+              },
+              {
+                "start": 13,
+                "end": 17,
+                "text": "复合证明",
+                "information": 55
+              },
+              {
+                "start": 33,
+                "end": 36,
+                "text": "存下来",
+                "information": 65
+              }
+            ]
+          },
+          {
+            "start": 46,
+            "end": 102,
+            "text": "但在对数空间里不能把整个 ￼ 存下来，因此需要采用 ￼ （on-demand / on-the-fly）的技巧：",
+            "importance": 90,
+            "words": [
+              {
+                "start": 48,
+                "end": 52,
+                "text": "对数空间",
+                "information": 75
+              },
+              {
+                "start": 53,
+                "end": 58,
+                "text": "不能把整个",
+                "information": 80
+              },
+              {
+                "start": 61,
+                "end": 64,
+                "text": "存下来",
+                "information": 70
+              },
+              {
+                "start": 75,
+                "end": 84,
+                "text": "on-demand",
+                "information": 75
+              },
+              {
+                "start": 87,
+                "end": 97,
+                "text": "on-the-fly",
+                "information": 80
+              },
+              {
+                "start": 99,
+                "end": 101,
+                "text": "技巧",
+                "information": 45
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b45",
+        "text": "运行计算 ￼ 的对数空间图灵机，假设它当前需要读取其输入（即 ￼ ）的第 ￼ 位。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          },
+          {
+            "start": 6,
+            "end": 31
+          },
+          {
+            "start": 32,
+            "end": 37
+          },
+          {
+            "start": 38,
+            "end": 41
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 41,
+            "text": "运行计算 ￼ 的对数空间图灵机，假设它当前需要读取其输入（即 ￼ ）的第 ￼ 位。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 8,
+                "end": 15,
+                "text": "对数空间图灵机",
+                "information": 65
+              },
+              {
+                "start": 23,
+                "end": 25,
+                "text": "读取",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b46",
+        "text": "此时暂停 ￼ ，只保存一个指向 ￼ 下标 ￼ 的指针（因为 ￼ 的运行时间必为多项式，其输出长度也是多项式，所以记录下标 ￼ 只需 ￼ 空间）。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          },
+          {
+            "start": 6,
+            "end": 16
+          },
+          {
+            "start": 17,
+            "end": 21
+          },
+          {
+            "start": 22,
+            "end": 30
+          },
+          {
+            "start": 31,
+            "end": 61
+          },
+          {
+            "start": 62,
+            "end": 66
+          },
+          {
+            "start": 67,
+            "end": 72
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 72,
+            "text": "此时暂停 ￼ ，只保存一个指向 ￼ 下标 ￼ 的指针（因为 ￼ 的运行时间必为多项式，其输出长度也是多项式，所以记录下标 ￼ 只需 ￼ 空间）。",
+            "importance": 80,
+            "words": [
+              {
+                "start": 2,
+                "end": 4,
+                "text": "暂停",
+                "information": 65
+              },
+              {
+                "start": 24,
+                "end": 26,
+                "text": "指针",
+                "information": 70
+              },
+              {
+                "start": 33,
+                "end": 42,
+                "text": "运行时间必为多项式",
+                "information": 80
+              },
+              {
+                "start": 44,
+                "end": 53,
+                "text": "输出长度也是多项式",
+                "information": 80
+              },
+              {
+                "start": 56,
+                "end": 60,
+                "text": "记录下标",
+                "information": 70
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b47",
+        "text": "从头运行计算 ￼ 的对数空间图灵机（与 ￼ 共享只读输入 ￼ ），并配一个计数器；前面吐出的位全部丢弃，直到恰好输出第 ￼ 位时返回该比特给 ￼ ，然后丢弃 ￼ 的工作带内容并继续运行 ￼ 。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 7
+          },
+          {
+            "start": 8,
+            "end": 20
+          },
+          {
+            "start": 21,
+            "end": 29
+          },
+          {
+            "start": 30,
+            "end": 60
+          },
+          {
+            "start": 61,
+            "end": 71
+          },
+          {
+            "start": 72,
+            "end": 79
+          },
+          {
+            "start": 80,
+            "end": 93
+          },
+          {
+            "start": 94,
+            "end": 96
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 41,
+            "text": "从头运行计算 ￼ 的对数空间图灵机（与 ￼ 共享只读输入 ￼ ），并配一个计数器；",
+            "importance": 75,
+            "words": [
+              {
+                "start": 0,
+                "end": 4,
+                "text": "从头运行",
+                "information": 75
+              },
+              {
+                "start": 22,
+                "end": 28,
+                "text": "共享只读输入",
+                "information": 75
+              },
+              {
+                "start": 37,
+                "end": 40,
+                "text": "计数器",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 41,
+            "end": 96,
+            "text": "前面吐出的位全部丢弃，直到恰好输出第 ￼ 位时返回该比特给 ￼ ，然后丢弃 ￼ 的工作带内容并继续运行 ￼ 。",
+            "importance": 80,
+            "words": [
+              {
+                "start": 47,
+                "end": 51,
+                "text": "全部丢弃",
+                "information": 75
+              },
+              {
+                "start": 64,
+                "end": 69,
+                "text": "返回该比特",
+                "information": 70
+              },
+              {
+                "start": 76,
+                "end": 78,
+                "text": "丢弃",
+                "information": 65
+              },
+              {
+                "start": 82,
+                "end": 87,
+                "text": "工作带内容",
+                "information": 65
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b48",
+        "text": "注意这里只是单层调用而非递归，工作空间为 ￼ 的空间加上 ￼ 的空间加上下标与计数器，总量仍为 ￼ 。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 21
+          },
+          {
+            "start": 22,
+            "end": 29
+          },
+          {
+            "start": 30,
+            "end": 48
+          },
+          {
+            "start": 49,
+            "end": 51
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 51,
+            "text": "注意这里只是单层调用而非递归，工作空间为 ￼ 的空间加上 ￼ 的空间加上下标与计数器，总量仍为 ￼ 。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 6,
+                "end": 14,
+                "text": "单层调用而非递归",
+                "information": 95
+              },
+              {
+                "start": 15,
+                "end": 19,
+                "text": "工作空间",
+                "information": 70
+              },
+              {
+                "start": 36,
+                "end": 42,
+                "text": "下标与计数器",
+                "information": 65
+              },
+              {
+                "start": 43,
+                "end": 45,
+                "text": "总量",
+                "information": 55
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b49",
+        "text": "类比 ￼-难、 ￼-完全和 ￼-完全的定义：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 3
+          },
+          {
+            "start": 4,
+            "end": 8
+          },
+          {
+            "start": 9,
+            "end": 14
+          },
+          {
+            "start": 15,
+            "end": 22
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 22,
+            "text": "类比 ￼-难、 ￼-完全和 ￼-完全的定义：",
+            "importance": 25,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b50",
+        "text": "￼： ￼ （NL-hard and NL-complete）。若对所有 ￼ 都有 ￼ ，则称 ￼ 是 NL-难的；若 ￼ 同时满足 ￼ 且 ￼ 是 NL-难的，则称 ￼ 是 NL-完全的。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 3
+          },
+          {
+            "start": 4,
+            "end": 36
+          },
+          {
+            "start": 37,
+            "end": 41
+          },
+          {
+            "start": 42,
+            "end": 47
+          },
+          {
+            "start": 48,
+            "end": 59
+          },
+          {
+            "start": 60,
+            "end": 66
+          },
+          {
+            "start": 67,
+            "end": 70
+          },
+          {
+            "start": 71,
+            "end": 83
+          },
+          {
+            "start": 84,
+            "end": 94
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 31,
+            "text": "￼： ￼ （NL-hard and NL-complete）。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 6,
+                "end": 29,
+                "text": "NL-hard and NL-complete",
+                "information": 90
+              }
+            ]
+          },
+          {
+            "start": 31,
+            "end": 57,
+            "text": "若对所有 ￼ 都有 ￼ ，则称 ￼ 是 NL-难的；",
+            "importance": 95,
+            "words": [
+              {
+                "start": 32,
+                "end": 35,
+                "text": "对所有",
+                "information": 75
+              },
+              {
+                "start": 51,
+                "end": 55,
+                "text": "NL-难",
+                "information": 90
+              }
+            ]
+          },
+          {
+            "start": 57,
+            "end": 94,
+            "text": "若 ￼ 同时满足 ￼ 且 ￼ 是 NL-难的，则称 ￼ 是 NL-完全的。",
+            "importance": 95,
+            "words": [
+              {
+                "start": 61,
+                "end": 65,
+                "text": "同时满足",
+                "information": 70
+              },
+              {
+                "start": 74,
+                "end": 78,
+                "text": "NL-难",
+                "information": 80
+              },
+              {
+                "start": 87,
+                "end": 92,
+                "text": "NL-完全",
+                "information": 95
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b51",
+        "text": "￼：有向图 ￼ 是 NL-完全问题。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 6
+          },
+          {
+            "start": 7,
+            "end": 18
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 18,
+            "text": "￼：有向图 ￼ 是 NL-完全问题。",
+            "importance": 100,
+            "words": [
+              {
+                "start": 2,
+                "end": 5,
+                "text": "有向图",
+                "information": 70
+              },
+              {
+                "start": 10,
+                "end": 17,
+                "text": "NL-完全问题",
+                "information": 95
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b52",
+        "text": "￼：前面已经说明 ￼ ，下面证明任意语言 ￼ 均可对数空间归约到 ￼ 。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 9
+          },
+          {
+            "start": 10,
+            "end": 21
+          },
+          {
+            "start": 22,
+            "end": 33
+          },
+          {
+            "start": 34,
+            "end": 36
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 36,
+            "text": "￼：前面已经说明 ￼ ，下面证明任意语言 ￼ 均可对数空间归约到 ￼ 。",
+            "importance": 70,
+            "words": [
+              {
+                "start": 16,
+                "end": 20,
+                "text": "任意语言",
+                "information": 65
+              },
+              {
+                "start": 25,
+                "end": 31,
+                "text": "对数空间归约",
+                "information": 80
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b53",
+        "text": "设非确定性对数空间图灵机 ￼ 判定语言 ￼ ，对给定输入 ￼ ，构造 ￼ 在输入 ￼ 上的 ￼ （Configuration Graph） ￼ 。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 13
+          },
+          {
+            "start": 14,
+            "end": 20
+          },
+          {
+            "start": 21,
+            "end": 29
+          },
+          {
+            "start": 30,
+            "end": 35
+          },
+          {
+            "start": 36,
+            "end": 41
+          },
+          {
+            "start": 42,
+            "end": 46
+          },
+          {
+            "start": 47,
+            "end": 70
+          },
+          {
+            "start": 71,
+            "end": 73
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 73,
+            "text": "设非确定性对数空间图灵机 ￼ 判定语言 ￼ ，对给定输入 ￼ ，构造 ￼ 在输入 ￼ 上的 ￼ （Configuration Graph） ￼ 。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 1,
+                "end": 12,
+                "text": "非确定性对数空间图灵机",
+                "information": 80
+              },
+              {
+                "start": 15,
+                "end": 19,
+                "text": "判定语言",
+                "information": 55
+              },
+              {
+                "start": 49,
+                "end": 68,
+                "text": "Configuration Graph",
+                "information": 90
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b54",
+        "text": "图中每个顶点是 ￼ 运行过程中的一个配置/快照（snapshot），包含了当前状态、工作带内容及所有读写头指针位置等信息；因为空间为 ￼ ，顶点数是 ￼ 的多项式。若配置 ￼ 能通过 ￼ 的一条转移规则在一步内到达配置 ￼ ，则在图中连一条有向边 ￼ 。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 8
+          },
+          {
+            "start": 9,
+            "end": 67
+          },
+          {
+            "start": 68,
+            "end": 75
+          },
+          {
+            "start": 76,
+            "end": 86
+          },
+          {
+            "start": 87,
+            "end": 92
+          },
+          {
+            "start": 93,
+            "end": 110
+          },
+          {
+            "start": 111,
+            "end": 124
+          },
+          {
+            "start": 125,
+            "end": 127
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 61,
+            "text": "图中每个顶点是 ￼ 运行过程中的一个配置/快照（snapshot），包含了当前状态、工作带内容及所有读写头指针位置等信息；",
+            "importance": 80,
+            "words": [
+              {
+                "start": 4,
+                "end": 6,
+                "text": "顶点",
+                "information": 55
+              },
+              {
+                "start": 18,
+                "end": 23,
+                "text": "配置/快照",
+                "information": 75
+              },
+              {
+                "start": 24,
+                "end": 32,
+                "text": "snapshot",
+                "information": 60
+              },
+              {
+                "start": 37,
+                "end": 41,
+                "text": "当前状态",
+                "information": 60
+              },
+              {
+                "start": 42,
+                "end": 47,
+                "text": "工作带内容",
+                "information": 65
+              },
+              {
+                "start": 50,
+                "end": 57,
+                "text": "读写头指针位置",
+                "information": 65
+              }
+            ]
+          },
+          {
+            "start": 61,
+            "end": 82,
+            "text": "因为空间为 ￼ ，顶点数是 ￼ 的多项式。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 63,
+                "end": 66,
+                "text": "空间为",
+                "information": 60
+              },
+              {
+                "start": 70,
+                "end": 73,
+                "text": "顶点数",
+                "information": 70
+              },
+              {
+                "start": 78,
+                "end": 81,
+                "text": "多项式",
+                "information": 85
+              }
+            ]
+          },
+          {
+            "start": 82,
+            "end": 127,
+            "text": "若配置 ￼ 能通过 ￼ 的一条转移规则在一步内到达配置 ￼ ，则在图中连一条有向边 ￼ 。",
+            "importance": 80,
+            "words": [
+              {
+                "start": 97,
+                "end": 101,
+                "text": "转移规则",
+                "information": 75
+              },
+              {
+                "start": 102,
+                "end": 107,
+                "text": "一步内到达",
+                "information": 75
+              },
+              {
+                "start": 120,
+                "end": 123,
+                "text": "有向边",
+                "information": 70
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b55",
+        "text": "令起点 ￼ 为初始配置，终点 ￼ 为唯一的接受配置（可假设接受前清空工作带）。由于 ￼ 是非确定性的，配置图并非一条链，而是可能分叉的有向图。显然：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 4
+          },
+          {
+            "start": 5,
+            "end": 15
+          },
+          {
+            "start": 16,
+            "end": 42
+          },
+          {
+            "start": 43,
+            "end": 74
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 39,
+            "text": "令起点 ￼ 为初始配置，终点 ￼ 为唯一的接受配置（可假设接受前清空工作带）。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 1,
+                "end": 3,
+                "text": "起点",
+                "information": 60
+              },
+              {
+                "start": 7,
+                "end": 11,
+                "text": "初始配置",
+                "information": 75
+              },
+              {
+                "start": 12,
+                "end": 14,
+                "text": "终点",
+                "information": 60
+              },
+              {
+                "start": 18,
+                "end": 25,
+                "text": "唯一的接受配置",
+                "information": 80
+              },
+              {
+                "start": 32,
+                "end": 37,
+                "text": "清空工作带",
+                "information": 60
+              }
+            ]
+          },
+          {
+            "start": 39,
+            "end": 71,
+            "text": "由于 ￼ 是非确定性的，配置图并非一条链，而是可能分叉的有向图。",
+            "importance": 65,
+            "words": [
+              {
+                "start": 45,
+                "end": 49,
+                "text": "非确定性",
+                "information": 75
+              },
+              {
+                "start": 51,
+                "end": 59,
+                "text": "配置图并非一条链",
+                "information": 70
+              },
+              {
+                "start": 62,
+                "end": 70,
+                "text": "可能分叉的有向图",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 71,
+            "end": 74,
+            "text": "显然：",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b56",
+        "text": "该规约可在对数空间内完成：我们既可以枚举所有顶点对 ￼ ，依据 ￼ 的转移规则检查 ￼ 是否为合法边并逐位输出整张图；也可以采用按需计算（on-the-fly）的方式，在算法询问“哪些顶点与 ￼ 相连”时，仅凭 ￼ 、 ￼ 与 ￼ 的局部转移规则在 ￼ 空间内即时判定边是否存在。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 26
+          },
+          {
+            "start": 27,
+            "end": 32
+          },
+          {
+            "start": 33,
+            "end": 42
+          },
+          {
+            "start": 43,
+            "end": 96
+          },
+          {
+            "start": 97,
+            "end": 106
+          },
+          {
+            "start": 107,
+            "end": 110
+          },
+          {
+            "start": 111,
+            "end": 114
+          },
+          {
+            "start": 115,
+            "end": 125
+          },
+          {
+            "start": 126,
+            "end": 140
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 59,
+            "text": "该规约可在对数空间内完成：我们既可以枚举所有顶点对 ￼ ，依据 ￼ 的转移规则检查 ￼ 是否为合法边并逐位输出整张图；",
+            "importance": 80,
+            "words": [
+              {
+                "start": 5,
+                "end": 12,
+                "text": "对数空间内完成",
+                "information": 80
+              },
+              {
+                "start": 18,
+                "end": 25,
+                "text": "枚举所有顶点对",
+                "information": 70
+              },
+              {
+                "start": 35,
+                "end": 39,
+                "text": "转移规则",
+                "information": 65
+              },
+              {
+                "start": 51,
+                "end": 55,
+                "text": "逐位输出",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 59,
+            "end": 140,
+            "text": "也可以采用按需计算（on-the-fly）的方式，在算法询问“哪些顶点与 ￼ 相连”时，仅凭 ￼ 、 ￼ 与 ￼ 的局部转移规则在 ￼ 空间内即时判定边是否存在。",
+            "importance": 80,
+            "words": [
+              {
+                "start": 64,
+                "end": 68,
+                "text": "按需计算",
+                "information": 80
+              },
+              {
+                "start": 69,
+                "end": 79,
+                "text": "on-the-fly",
+                "information": 75
+              },
+              {
+                "start": 117,
+                "end": 123,
+                "text": "局部转移规则",
+                "information": 75
+              },
+              {
+                "start": 130,
+                "end": 139,
+                "text": "即时判定边是否存在",
+                "information": 80
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b57",
+        "text": "与 3-SAT 是 ￼-完全不同，每个子句只含两个文字的 ￼ （2-Satisfiability）问题是 ￼-完全的（此外判断无向图是否为二分图等也与此紧密相关）。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 10
+          },
+          {
+            "start": 11,
+            "end": 29
+          },
+          {
+            "start": 30,
+            "end": 53
+          },
+          {
+            "start": 54,
+            "end": 82
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 82,
+            "text": "与 3-SAT 是 ￼-完全不同，每个子句只含两个文字的 ￼ （2-Satisfiability）问题是 ￼-完全的（此外判断无向图是否为二分图等也与此紧密相关）。",
+            "importance": 100,
+            "words": [
+              {
+                "start": 2,
+                "end": 7,
+                "text": "3-SAT",
+                "information": 65
+              },
+              {
+                "start": 12,
+                "end": 16,
+                "text": "完全不同",
+                "information": 55
+              },
+              {
+                "start": 21,
+                "end": 27,
+                "text": "只含两个文字",
+                "information": 85
+              },
+              {
+                "start": 32,
+                "end": 48,
+                "text": "2-Satisfiability",
+                "information": 75
+              },
+              {
+                "start": 55,
+                "end": 58,
+                "text": "完全的",
+                "information": 90
+              },
+              {
+                "start": 69,
+                "end": 72,
+                "text": "二分图",
+                "information": 55
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b58",
+        "text": "理解 2-SAT 的核心技巧是构造 ￼ （Implication Graph）：对于每个子句 ￼ ，它逻辑等价于",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 18
+          },
+          {
+            "start": 19,
+            "end": 47
+          },
+          {
+            "start": 48,
+            "end": 56
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 56,
+            "text": "理解 2-SAT 的核心技巧是构造 ￼ （Implication Graph）：对于每个子句 ￼ ，它逻辑等价于",
+            "importance": 90,
+            "words": [
+              {
+                "start": 10,
+                "end": 14,
+                "text": "核心技巧",
+                "information": 50
+              },
+              {
+                "start": 21,
+                "end": 38,
+                "text": "Implication Graph",
+                "information": 90
+              },
+              {
+                "start": 44,
+                "end": 46,
+                "text": "子句",
+                "information": 65
+              },
+              {
+                "start": 51,
+                "end": 56,
+                "text": "逻辑等价于",
+                "information": 80
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b59",
+        "text": "（若 ￼ 为假则 ￼ 必为真，若 ￼ 为假则 ￼ 必为真）。于是对每个变量 ￼ 和它的否定 ￼ 各建一个顶点，每有一条蕴含关系 ￼ 就连一条有向边。一个 2-CNF 公式不可满足，当且仅当存在某个变量 ￼ 使得图中同时存在 ￼ 到 ￼ 以及 ￼ 到 ￼ 的路径。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 3
+          },
+          {
+            "start": 4,
+            "end": 9
+          },
+          {
+            "start": 10,
+            "end": 17
+          },
+          {
+            "start": 18,
+            "end": 23
+          },
+          {
+            "start": 24,
+            "end": 38
+          },
+          {
+            "start": 39,
+            "end": 46
+          },
+          {
+            "start": 47,
+            "end": 64
+          },
+          {
+            "start": 65,
+            "end": 101
+          },
+          {
+            "start": 102,
+            "end": 112
+          },
+          {
+            "start": 113,
+            "end": 116
+          },
+          {
+            "start": 117,
+            "end": 121
+          },
+          {
+            "start": 122,
+            "end": 125
+          },
+          {
+            "start": 126,
+            "end": 131
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 30,
+            "text": "（若 ￼ 为假则 ￼ 必为真，若 ￼ 为假则 ￼ 必为真）。",
+            "importance": 65,
+            "words": [
+              {
+                "start": 5,
+                "end": 7,
+                "text": "为假",
+                "information": 60
+              },
+              {
+                "start": 11,
+                "end": 14,
+                "text": "必为真",
+                "information": 60
+              }
+            ]
+          },
+          {
+            "start": 30,
+            "end": 74,
+            "text": "于是对每个变量 ￼ 和它的否定 ￼ 各建一个顶点，每有一条蕴含关系 ￼ 就连一条有向边。",
+            "importance": 80,
+            "words": [
+              {
+                "start": 35,
+                "end": 37,
+                "text": "变量",
+                "information": 55
+              },
+              {
+                "start": 43,
+                "end": 45,
+                "text": "否定",
+                "information": 65
+              },
+              {
+                "start": 48,
+                "end": 54,
+                "text": "各建一个顶点",
+                "information": 70
+              },
+              {
+                "start": 59,
+                "end": 63,
+                "text": "蕴含关系",
+                "information": 75
+              },
+              {
+                "start": 70,
+                "end": 73,
+                "text": "有向边",
+                "information": 65
+              }
+            ]
+          },
+          {
+            "start": 74,
+            "end": 131,
+            "text": "一个 2-CNF 公式不可满足，当且仅当存在某个变量 ￼ 使得图中同时存在 ￼ 到 ￼ 以及 ￼ 到 ￼ 的路径。",
+            "importance": 95,
+            "words": [
+              {
+                "start": 77,
+                "end": 89,
+                "text": "2-CNF 公式不可满足",
+                "information": 90
+              },
+              {
+                "start": 90,
+                "end": 94,
+                "text": "当且仅当",
+                "information": 90
+              },
+              {
+                "start": 94,
+                "end": 100,
+                "text": "存在某个变量",
+                "information": 70
+              },
+              {
+                "start": 107,
+                "end": 111,
+                "text": "同时存在",
+                "information": 85
+              },
+              {
+                "start": 128,
+                "end": 130,
+                "text": "路径",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b60",
+        "text": "先说明 2-UNSAT（进而 2-SAT）在 ￼ 中：只需非确定性地猜出某个变量 ￼ 并验证 ￼ 可达 ￼ 且 ￼ 可达 ￼ 即可；再结合 ￼ （ ￼ ），可知 2-SAT 同样属于 ￼ 。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 23
+          },
+          {
+            "start": 24,
+            "end": 41
+          },
+          {
+            "start": 42,
+            "end": 47
+          },
+          {
+            "start": 48,
+            "end": 52
+          },
+          {
+            "start": 53,
+            "end": 56
+          },
+          {
+            "start": 57,
+            "end": 61
+          },
+          {
+            "start": 62,
+            "end": 70
+          },
+          {
+            "start": 71,
+            "end": 74
+          },
+          {
+            "start": 75,
+            "end": 92
+          },
+          {
+            "start": 93,
+            "end": 95
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 66,
+            "text": "先说明 2-UNSAT（进而 2-SAT）在 ￼ 中：只需非确定性地猜出某个变量 ￼ 并验证 ￼ 可达 ￼ 且 ￼ 可达 ￼ 即可；",
+            "importance": 85,
+            "words": [
+              {
+                "start": 4,
+                "end": 11,
+                "text": "2-UNSAT",
+                "information": 80
+              },
+              {
+                "start": 29,
+                "end": 36,
+                "text": "非确定性地猜出",
+                "information": 75
+              },
+              {
+                "start": 49,
+                "end": 51,
+                "text": "可达",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 66,
+            "end": 95,
+            "text": "再结合 ￼ （ ￼ ），可知 2-SAT 同样属于 ￼ 。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 87,
+                "end": 91,
+                "text": "同样属于",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b61",
+        "text": "￼：将有向图 ￼ 对数空间归约到 2-UNSAT（进而证明 2-SAT 的 NL-难性）。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 7
+          },
+          {
+            "start": 8,
+            "end": 45
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 45,
+            "text": "￼：将有向图 ￼ 对数空间归约到 2-UNSAT（进而证明 2-SAT 的 NL-难性）。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 3,
+                "end": 6,
+                "text": "有向图",
+                "information": 65
+              },
+              {
+                "start": 9,
+                "end": 15,
+                "text": "对数空间归约",
+                "information": 80
+              },
+              {
+                "start": 17,
+                "end": 24,
+                "text": "2-UNSAT",
+                "information": 85
+              },
+              {
+                "start": 38,
+                "end": 43,
+                "text": "NL-难性",
+                "information": 85
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b62",
+        "text": "给定有向图 ￼ 及顶点 ￼ ，为每个顶点 ￼ 引入一个布尔变量 ￼ ，构造 2-CNF 公式 ￼ 包含以下子句：\n\n￼\n￼\n￼\n\n",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 6
+          },
+          {
+            "start": 7,
+            "end": 12
+          },
+          {
+            "start": 13,
+            "end": 21
+          },
+          {
+            "start": 22,
+            "end": 32
+          },
+          {
+            "start": 33,
+            "end": 47
+          },
+          {
+            "start": 48,
+            "end": 56
+          },
+          {
+            "start": 56,
+            "end": 57
+          },
+          {
+            "start": 57,
+            "end": 58
+          },
+          {
+            "start": 59,
+            "end": 60
+          },
+          {
+            "start": 61,
+            "end": 62
+          },
+          {
+            "start": 63,
+            "end": 64
+          },
+          {
+            "start": 64,
+            "end": 65
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 58,
+            "text": "给定有向图 ￼ 及顶点 ￼ ，为每个顶点 ￼ 引入一个布尔变量 ￼ ，构造 2-CNF 公式 ￼ 包含以下子句：\n\n",
+            "importance": 75,
+            "words": [
+              {
+                "start": 2,
+                "end": 5,
+                "text": "有向图",
+                "information": 60
+              },
+              {
+                "start": 9,
+                "end": 11,
+                "text": "顶点",
+                "information": 55
+              },
+              {
+                "start": 27,
+                "end": 31,
+                "text": "布尔变量",
+                "information": 75
+              },
+              {
+                "start": 38,
+                "end": 46,
+                "text": "2-CNF 公式",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 58,
+            "end": 60,
+            "text": "￼\n",
+            "importance": 0,
+            "words": []
+          },
+          {
+            "start": 60,
+            "end": 62,
+            "text": "￼\n",
+            "importance": 0,
+            "words": []
+          },
+          {
+            "start": 62,
+            "end": 65,
+            "text": "￼\n\n",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b63",
+        "text": "强制 ￼ 为真（子句 ￼ ，或 ￼ ）；",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 3
+          },
+          {
+            "start": 4,
+            "end": 11
+          },
+          {
+            "start": 12,
+            "end": 16
+          },
+          {
+            "start": 17,
+            "end": 20
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 20,
+            "text": "强制 ￼ 为真（子句 ￼ ，或 ￼ ）；",
+            "importance": 80,
+            "words": [
+              {
+                "start": 0,
+                "end": 2,
+                "text": "强制",
+                "information": 75
+              },
+              {
+                "start": 5,
+                "end": 7,
+                "text": "为真",
+                "information": 75
+              },
+              {
+                "start": 8,
+                "end": 10,
+                "text": "子句",
+                "information": 55
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b64",
+        "text": "强制 ￼ 为真（即 ￼ 为假，子句 ￼ ）；",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 3
+          },
+          {
+            "start": 4,
+            "end": 10
+          },
+          {
+            "start": 11,
+            "end": 18
+          },
+          {
+            "start": 19,
+            "end": 22
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 22,
+            "text": "强制 ￼ 为真（即 ￼ 为假，子句 ￼ ）；",
+            "importance": 80,
+            "words": [
+              {
+                "start": 0,
+                "end": 2,
+                "text": "强制",
+                "information": 75
+              },
+              {
+                "start": 5,
+                "end": 7,
+                "text": "为真",
+                "information": 75
+              },
+              {
+                "start": 12,
+                "end": 14,
+                "text": "为假",
+                "information": 70
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b65",
+        "text": "对每条有向边 ￼ ，加入子句 ￼ （等价于 ￼ ）。\n显然上述公式可在对数空间内构造出来。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 7
+          },
+          {
+            "start": 8,
+            "end": 15
+          },
+          {
+            "start": 16,
+            "end": 22
+          },
+          {
+            "start": 23,
+            "end": 45
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 27,
+            "text": "对每条有向边 ￼ ，加入子句 ￼ （等价于 ￼ ）。\n",
+            "importance": 85,
+            "words": [
+              {
+                "start": 3,
+                "end": 6,
+                "text": "有向边",
+                "information": 70
+              },
+              {
+                "start": 10,
+                "end": 14,
+                "text": "加入子句",
+                "information": 65
+              },
+              {
+                "start": 18,
+                "end": 21,
+                "text": "等价于",
+                "information": 65
+              }
+            ]
+          },
+          {
+            "start": 27,
+            "end": 45,
+            "text": "显然上述公式可在对数空间内构造出来。",
+            "importance": 70,
+            "words": [
+              {
+                "start": 35,
+                "end": 42,
+                "text": "对数空间内构造",
+                "information": 80
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b66",
+        "text": "￼：设路径为 ￼ 。由子句 ￼ 得 ￼ 必须为真；沿路径逐边应用 ￼ ，依次推得 ￼ 都必须为真；但这与子句 ￼ 矛盾，故 ￼ 不可满足。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 7
+          },
+          {
+            "start": 8,
+            "end": 14
+          },
+          {
+            "start": 15,
+            "end": 18
+          },
+          {
+            "start": 19,
+            "end": 33
+          },
+          {
+            "start": 34,
+            "end": 41
+          },
+          {
+            "start": 42,
+            "end": 55
+          },
+          {
+            "start": 56,
+            "end": 62
+          },
+          {
+            "start": 63,
+            "end": 69
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 10,
+            "text": "￼：设路径为 ￼ 。",
+            "importance": 60,
+            "words": [
+              {
+                "start": 3,
+                "end": 5,
+                "text": "路径",
+                "information": 65
+              }
+            ]
+          },
+          {
+            "start": 10,
+            "end": 25,
+            "text": "由子句 ￼ 得 ￼ 必须为真；",
+            "importance": 65,
+            "words": [
+              {
+                "start": 20,
+                "end": 24,
+                "text": "必须为真",
+                "information": 70
+              }
+            ]
+          },
+          {
+            "start": 25,
+            "end": 49,
+            "text": "沿路径逐边应用 ￼ ，依次推得 ￼ 都必须为真；",
+            "importance": 70,
+            "words": [
+              {
+                "start": 25,
+                "end": 32,
+                "text": "沿路径逐边应用",
+                "information": 65
+              },
+              {
+                "start": 44,
+                "end": 48,
+                "text": "必须为真",
+                "information": 70
+              }
+            ]
+          },
+          {
+            "start": 49,
+            "end": 69,
+            "text": "但这与子句 ￼ 矛盾，故 ￼ 不可满足。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 57,
+                "end": 59,
+                "text": "矛盾",
+                "information": 85
+              },
+              {
+                "start": 64,
+                "end": 68,
+                "text": "不可满足",
+                "information": 90
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b67",
+        "text": "￼：取 ￼ 在图 ￼ 中的可达闭包 ￼ （即所有能从 ￼ 出发到达的顶点集合），令所有 ￼ 的变量 ￼ ，其余 ￼ 的变量 ￼ 。检查全部子句：\n\n￼\n￼\n￼\n\n",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 4
+          },
+          {
+            "start": 5,
+            "end": 9
+          },
+          {
+            "start": 10,
+            "end": 18
+          },
+          {
+            "start": 19,
+            "end": 27
+          },
+          {
+            "start": 28,
+            "end": 44
+          },
+          {
+            "start": 45,
+            "end": 50
+          },
+          {
+            "start": 51,
+            "end": 56
+          },
+          {
+            "start": 57,
+            "end": 62
+          },
+          {
+            "start": 63,
+            "end": 72
+          },
+          {
+            "start": 72,
+            "end": 73
+          },
+          {
+            "start": 73,
+            "end": 74
+          },
+          {
+            "start": 75,
+            "end": 76
+          },
+          {
+            "start": 77,
+            "end": 78
+          },
+          {
+            "start": 79,
+            "end": 80
+          },
+          {
+            "start": 80,
+            "end": 81
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 65,
+            "text": "￼：取 ￼ 在图 ￼ 中的可达闭包 ￼ （即所有能从 ￼ 出发到达的顶点集合），令所有 ￼ 的变量 ￼ ，其余 ￼ 的变量 ￼ 。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 13,
+                "end": 17,
+                "text": "可达闭包",
+                "information": 90
+              },
+              {
+                "start": 25,
+                "end": 26,
+                "text": "从",
+                "information": 40
+              },
+              {
+                "start": 29,
+                "end": 38,
+                "text": "出发到达的顶点集合",
+                "information": 75
+              },
+              {
+                "start": 53,
+                "end": 55,
+                "text": "其余",
+                "information": 55
+              }
+            ]
+          },
+          {
+            "start": 65,
+            "end": 74,
+            "text": "检查全部子句：\n\n",
+            "importance": 20,
+            "words": [
+              {
+                "start": 65,
+                "end": 71,
+                "text": "检查全部子句",
+                "information": 45
+              }
+            ]
+          },
+          {
+            "start": 74,
+            "end": 76,
+            "text": "￼\n",
+            "importance": 0,
+            "words": []
+          },
+          {
+            "start": 76,
+            "end": 78,
+            "text": "￼\n",
+            "importance": 0,
+            "words": []
+          },
+          {
+            "start": 78,
+            "end": 81,
+            "text": "￼\n\n",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b68",
+        "text": "因 ￼ ， ￼ 为真；",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 2
+          },
+          {
+            "start": 3,
+            "end": 6
+          },
+          {
+            "start": 7,
+            "end": 11
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 11,
+            "text": "因 ￼ ， ￼ 为真；",
+            "importance": 65,
+            "words": [
+              {
+                "start": 8,
+                "end": 10,
+                "text": "为真",
+                "information": 70
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b69",
+        "text": "因 ￼ 不可达， ￼ ，故 ￼ 为真；",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 2
+          },
+          {
+            "start": 3,
+            "end": 9
+          },
+          {
+            "start": 10,
+            "end": 14
+          },
+          {
+            "start": 15,
+            "end": 19
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 19,
+            "text": "因 ￼ 不可达， ￼ ，故 ￼ 为真；",
+            "importance": 70,
+            "words": [
+              {
+                "start": 4,
+                "end": 7,
+                "text": "不可达",
+                "information": 80
+              },
+              {
+                "start": 16,
+                "end": 18,
+                "text": "为真",
+                "information": 70
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b70",
+        "text": "对任意边 ￼ ，由于 ￼ 是可达闭包，不会出现 ￼ 且 ￼ 的情况，因此 ￼ 必然为真。\n故 ￼ 可满足。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          },
+          {
+            "start": 6,
+            "end": 11
+          },
+          {
+            "start": 12,
+            "end": 24
+          },
+          {
+            "start": 25,
+            "end": 28
+          },
+          {
+            "start": 29,
+            "end": 37
+          },
+          {
+            "start": 38,
+            "end": 47
+          },
+          {
+            "start": 48,
+            "end": 53
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 45,
+            "text": "对任意边 ￼ ，由于 ￼ 是可达闭包，不会出现 ￼ 且 ￼ 的情况，因此 ￼ 必然为真。\n",
+            "importance": 80,
+            "words": [
+              {
+                "start": 14,
+                "end": 18,
+                "text": "可达闭包",
+                "information": 75
+              },
+              {
+                "start": 19,
+                "end": 23,
+                "text": "不会出现",
+                "information": 85
+              },
+              {
+                "start": 39,
+                "end": 43,
+                "text": "必然为真",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 45,
+            "end": 53,
+            "text": "故 ￼ 可满足。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 49,
+                "end": 52,
+                "text": "可满足",
+                "information": 85
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b71",
+        "text": "目前已知的空间与时间复杂性类包含链为：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 19
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 19,
+            "text": "目前已知的空间与时间复杂性类包含链为：",
+            "importance": 85,
+            "words": [
+              {
+                "start": 5,
+                "end": 14,
+                "text": "空间与时间复杂性类",
+                "information": 75
+              },
+              {
+                "start": 14,
+                "end": 17,
+                "text": "包含链",
+                "information": 85
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b72",
+        "text": "围绕有向图 ST 连通性，老师对比了不同算法的时空权衡（trade-off）：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 39
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 39,
+            "text": "围绕有向图 ST 连通性，老师对比了不同算法的时空权衡（trade-off）：",
+            "importance": 60,
+            "words": [
+              {
+                "start": 2,
+                "end": 12,
+                "text": "有向图 ST 连通性",
+                "information": 70
+              },
+              {
+                "start": 23,
+                "end": 27,
+                "text": "时空权衡",
+                "information": 85
+              },
+              {
+                "start": 28,
+                "end": 37,
+                "text": "trade-off",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b73",
+        "text": "BFS / DFS",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 9
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 9,
+            "text": "BFS / DFS",
+            "importance": 50,
+            "words": [
+              {
+                "start": 0,
+                "end": 9,
+                "text": "BFS / DFS",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b74",
+        "text": "￼ （线性）",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 6
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 6,
+            "text": "￼ （线性）",
+            "importance": 50,
+            "words": [
+              {
+                "start": 3,
+                "end": 5,
+                "text": "线性",
+                "information": 65
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b75",
+        "text": "时间最优，但需存下所有顶点，空间较差",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 18
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 18,
+            "text": "时间最优，但需存下所有顶点，空间较差",
+            "importance": 60,
+            "words": [
+              {
+                "start": 0,
+                "end": 4,
+                "text": "时间最优",
+                "information": 75
+              },
+              {
+                "start": 7,
+                "end": 13,
+                "text": "存下所有顶点",
+                "information": 70
+              },
+              {
+                "start": 14,
+                "end": 18,
+                "text": "空间较差",
+                "information": 70
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b76",
+        "text": "Savitch 算法",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 10
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 10,
+            "text": "Savitch 算法",
+            "importance": 55,
+            "words": [
+              {
+                "start": 0,
+                "end": 10,
+                "text": "Savitch 算法",
+                "information": 80
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b77",
+        "text": "￼ （拟多项式）",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 8
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 8,
+            "text": "￼ （拟多项式）",
+            "importance": 50,
+            "words": [
+              {
+                "start": 3,
+                "end": 7,
+                "text": "拟多项式",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b78",
+        "text": "空间较好，但时间较差",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 10
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 10,
+            "text": "空间较好，但时间较差",
+            "importance": 60,
+            "words": [
+              {
+                "start": 0,
+                "end": 4,
+                "text": "空间较好",
+                "information": 75
+              },
+              {
+                "start": 6,
+                "end": 10,
+                "text": "时间较差",
+                "information": 70
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b79",
+        "text": "非确定性图灵机",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 7
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 7,
+            "text": "非确定性图灵机",
+            "importance": 50,
+            "words": [
+              {
+                "start": 0,
+                "end": 7,
+                "text": "非确定性图灵机",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b80",
+        "text": "直接猜路径，每步猜对",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 10
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 10,
+            "text": "直接猜路径，每步猜对",
+            "importance": 55,
+            "words": [
+              {
+                "start": 0,
+                "end": 5,
+                "text": "直接猜路径",
+                "information": 70
+              },
+              {
+                "start": 6,
+                "end": 10,
+                "text": "每步猜对",
+                "information": 65
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b81",
+        "text": "因此，在确定性图灵机上，一个很自然的问题是：能否把 Savitch 的指数 ￼ 降下来（比如降到 ￼ ）？而猜想 ￼ 正是断言不能降到 ￼ 。同样地， ￼ 也是未解之谜。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 38
+          },
+          {
+            "start": 39,
+            "end": 49
+          },
+          {
+            "start": 50,
+            "end": 57
+          },
+          {
+            "start": 58,
+            "end": 68
+          },
+          {
+            "start": 69,
+            "end": 76
+          },
+          {
+            "start": 77,
+            "end": 85
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 53,
+            "text": "因此，在确定性图灵机上，一个很自然的问题是：能否把 Savitch 的指数 ￼ 降下来（比如降到 ￼ ）？",
+            "importance": 80,
+            "words": [
+              {
+                "start": 4,
+                "end": 10,
+                "text": "确定性图灵机",
+                "information": 70
+              },
+              {
+                "start": 26,
+                "end": 37,
+                "text": "Savitch 的指数",
+                "information": 80
+              },
+              {
+                "start": 40,
+                "end": 43,
+                "text": "降下来",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 53,
+            "end": 71,
+            "text": "而猜想 ￼ 正是断言不能降到 ￼ 。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 54,
+                "end": 56,
+                "text": "猜想",
+                "information": 65
+              },
+              {
+                "start": 61,
+                "end": 67,
+                "text": "断言不能降到",
+                "information": 85
+              }
+            ]
+          },
+          {
+            "start": 71,
+            "end": 85,
+            "text": "同样地， ￼ 也是未解之谜。",
+            "importance": 65,
+            "words": [
+              {
+                "start": 80,
+                "end": 84,
+                "text": "未解之谜",
+                "information": 70
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b82",
+        "text": "￼：与其盲目地把大量资源和精力直接砸到 ￼ 这种最难的问题上，不如先攻克像 ￼ 、 ￼ 这样更基础、相对更容易的分离问题（separation）。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 20
+          },
+          {
+            "start": 21,
+            "end": 38
+          },
+          {
+            "start": 39,
+            "end": 42
+          },
+          {
+            "start": 43,
+            "end": 73
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 73,
+            "text": "￼：与其盲目地把大量资源和精力直接砸到 ￼ 这种最难的问题上，不如先攻克像 ￼ 、 ￼ 这样更基础、相对更容易的分离问题（separation）。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 4,
+                "end": 7,
+                "text": "盲目地",
+                "information": 45
+              },
+              {
+                "start": 24,
+                "end": 29,
+                "text": "最难的问题",
+                "information": 60
+              },
+              {
+                "start": 46,
+                "end": 49,
+                "text": "更基础",
+                "information": 75
+              },
+              {
+                "start": 56,
+                "end": 60,
+                "text": "分离问题",
+                "information": 85
+              },
+              {
+                "start": 61,
+                "end": 71,
+                "text": "separation",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b83",
+        "text": "本节转入本课程压轴内容—— ￼ （Probabilistically Checkable Proof, PCP）定理，老师评价它可能是近 40 年计算理论中最精彩、最不可思议的结果之一。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 14
+          },
+          {
+            "start": 15,
+            "end": 93
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 93,
+            "text": "本节转入本课程压轴内容—— ￼ （Probabilistically Checkable Proof, PCP）定理，老师评价它可能是近 40 年计算理论中最精彩、最不可思议的结果之一。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 7,
+                "end": 11,
+                "text": "压轴内容",
+                "information": 45
+              },
+              {
+                "start": 17,
+                "end": 50,
+                "text": "Probabilistically Checkable Proof",
+                "information": 85
+              },
+              {
+                "start": 52,
+                "end": 55,
+                "text": "PCP",
+                "information": 85
+              },
+              {
+                "start": 67,
+                "end": 81,
+                "text": "近 40 年计算理论中最精彩",
+                "information": 55
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b84",
+        "text": "在引入之前，老师聊到 AI 正在改变科研范式：过去祖冲之把圆周率算到小数点后六七位、或者古希腊时代在两分钟内做两个九位数乘法，都是英雄般的壮举；但今天这些不再显得了不起，科研评价体系会随技术进步变化。不过真正精彩的结果（无论人做还是 AI 做）有三个不变的特征：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 131
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 72,
+            "text": "在引入之前，老师聊到 AI 正在改变科研范式：过去祖冲之把圆周率算到小数点后六七位、或者古希腊时代在两分钟内做两个九位数乘法，都是英雄般的壮举；",
+            "importance": 20,
+            "words": [
+              {
+                "start": 11,
+                "end": 13,
+                "text": "AI",
+                "information": 35
+              },
+              {
+                "start": 18,
+                "end": 22,
+                "text": "科研范式",
+                "information": 45
+              },
+              {
+                "start": 25,
+                "end": 28,
+                "text": "祖冲之",
+                "information": 20
+              },
+              {
+                "start": 29,
+                "end": 32,
+                "text": "圆周率",
+                "information": 20
+              }
+            ]
+          },
+          {
+            "start": 72,
+            "end": 100,
+            "text": "但今天这些不再显得了不起，科研评价体系会随技术进步变化。",
+            "importance": 25,
+            "words": [
+              {
+                "start": 85,
+                "end": 91,
+                "text": "科研评价体系",
+                "information": 45
+              },
+              {
+                "start": 92,
+                "end": 99,
+                "text": "随技术进步变化",
+                "information": 45
+              }
+            ]
+          },
+          {
+            "start": 100,
+            "end": 131,
+            "text": "不过真正精彩的结果（无论人做还是 AI 做）有三个不变的特征：",
+            "importance": 50,
+            "words": [
+              {
+                "start": 102,
+                "end": 109,
+                "text": "真正精彩的结果",
+                "information": 55
+              },
+              {
+                "start": 123,
+                "end": 130,
+                "text": "三个不变的特征",
+                "information": 65
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b85",
+        "text": "￼：就像哥德尔不完备定理一样，非常反常识、初看像天方夜谭。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 29
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 29,
+            "text": "￼：就像哥德尔不完备定理一样，非常反常识、初看像天方夜谭。",
+            "importance": 55,
+            "words": [
+              {
+                "start": 4,
+                "end": 12,
+                "text": "哥德尔不完备定理",
+                "information": 55
+              },
+              {
+                "start": 17,
+                "end": 20,
+                "text": "反常识",
+                "information": 70
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b86",
+        "text": "￼：与许多看似完全无关的问题产生深刻联系。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 21
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 21,
+            "text": "￼：与许多看似完全无关的问题产生深刻联系。",
+            "importance": 55,
+            "words": [
+              {
+                "start": 5,
+                "end": 14,
+                "text": "看似完全无关的问题",
+                "information": 65
+              },
+              {
+                "start": 16,
+                "end": 20,
+                "text": "深刻联系",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b87",
+        "text": "￼：在密码学（cryptography）、加密货币（crypto）和可验证计算等领域发挥核心作用，甚至可能改变未来互联网的基础设施（infrastructure）。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 82
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 82,
+            "text": "￼：在密码学（cryptography）、加密货币（crypto）和可验证计算等领域发挥核心作用，甚至可能改变未来互联网的基础设施（infrastructure）。",
+            "importance": 65,
+            "words": [
+              {
+                "start": 3,
+                "end": 6,
+                "text": "密码学",
+                "information": 70
+              },
+              {
+                "start": 7,
+                "end": 19,
+                "text": "cryptography",
+                "information": 60
+              },
+              {
+                "start": 21,
+                "end": 25,
+                "text": "加密货币",
+                "information": 55
+              },
+              {
+                "start": 26,
+                "end": 32,
+                "text": "crypto",
+                "information": 45
+              },
+              {
+                "start": 34,
+                "end": 39,
+                "text": "可验证计算",
+                "information": 80
+              },
+              {
+                "start": 61,
+                "end": 65,
+                "text": "基础设施",
+                "information": 55
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b88",
+        "text": "我们先回顾传统的证明系统。固定一个语言 ￼ 和输入 ￼ ，存在两方： ￼ （Prover）试图说服 ￼ （Verifier）相信 ￼ ，验证者需要判断证明是否正确。例如：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 20
+          },
+          {
+            "start": 21,
+            "end": 26
+          },
+          {
+            "start": 27,
+            "end": 35
+          },
+          {
+            "start": 36,
+            "end": 50
+          },
+          {
+            "start": 51,
+            "end": 65
+          },
+          {
+            "start": 66,
+            "end": 85
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 13,
+            "text": "我们先回顾传统的证明系统。",
+            "importance": 45,
+            "words": [
+              {
+                "start": 5,
+                "end": 12,
+                "text": "传统的证明系统",
+                "information": 70
+              }
+            ]
+          },
+          {
+            "start": 13,
+            "end": 82,
+            "text": "固定一个语言 ￼ 和输入 ￼ ，存在两方： ￼ （Prover）试图说服 ￼ （Verifier）相信 ￼ ，验证者需要判断证明是否正确。",
+            "importance": 80,
+            "words": [
+              {
+                "start": 17,
+                "end": 19,
+                "text": "语言",
+                "information": 50
+              },
+              {
+                "start": 23,
+                "end": 25,
+                "text": "输入",
+                "information": 50
+              },
+              {
+                "start": 38,
+                "end": 44,
+                "text": "Prover",
+                "information": 80
+              },
+              {
+                "start": 53,
+                "end": 61,
+                "text": "Verifier",
+                "information": 80
+              },
+              {
+                "start": 73,
+                "end": 81,
+                "text": "判断证明是否正确",
+                "information": 70
+              }
+            ]
+          },
+          {
+            "start": 82,
+            "end": 85,
+            "text": "例如：",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b89",
+        "text": "团问题（Clique）：证明者宣称图里有 ￼ 或 ￼ 子图，就把那 100 个顶点编号写下来，验证者逐对检查边是否都存在。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 21
+          },
+          {
+            "start": 22,
+            "end": 25
+          },
+          {
+            "start": 26,
+            "end": 61
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 61,
+            "text": "团问题（Clique）：证明者宣称图里有 ￼ 或 ￼ 子图，就把那 100 个顶点编号写下来，验证者逐对检查边是否都存在。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 0,
+                "end": 3,
+                "text": "团问题",
+                "information": 65
+              },
+              {
+                "start": 4,
+                "end": 10,
+                "text": "Clique",
+                "information": 60
+              },
+              {
+                "start": 27,
+                "end": 29,
+                "text": "子图",
+                "information": 55
+              },
+              {
+                "start": 39,
+                "end": 43,
+                "text": "顶点编号",
+                "information": 50
+              },
+              {
+                "start": 50,
+                "end": 60,
+                "text": "逐对检查边是否都存在",
+                "information": 65
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b90",
+        "text": "哈密顿回路（Hamiltonian Cycle）：证明者把回路路径写出来，验证者沿着路径走一遍确认是否合法。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 54
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 54,
+            "text": "哈密顿回路（Hamiltonian Cycle）：证明者把回路路径写出来，验证者沿着路径走一遍确认是否合法。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 0,
+                "end": 5,
+                "text": "哈密顿回路",
+                "information": 65
+              },
+              {
+                "start": 6,
+                "end": 23,
+                "text": "Hamiltonian Cycle",
+                "information": 60
+              },
+              {
+                "start": 29,
+                "end": 33,
+                "text": "回路路径",
+                "information": 55
+              },
+              {
+                "start": 40,
+                "end": 47,
+                "text": "沿着路径走一遍",
+                "information": 60
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b91",
+        "text": "SAT：证明者把满足赋值写下来，验证者逐个检查每个子句是否被满足。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 33
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 33,
+            "text": "SAT：证明者把满足赋值写下来，验证者逐个检查每个子句是否被满足。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 0,
+                "end": 3,
+                "text": "SAT",
+                "information": 70
+              },
+              {
+                "start": 8,
+                "end": 12,
+                "text": "满足赋值",
+                "information": 65
+              },
+              {
+                "start": 19,
+                "end": 32,
+                "text": "逐个检查每个子句是否被满足",
+                "information": 65
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b92",
+        "text": "就像今天有 AI 公司宣称用几千万行 Lean 代码证明了黎曼猜想，传统做法就是把全部代码公开，让大家逐行检查。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 56
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 56,
+            "text": "就像今天有 AI 公司宣称用几千万行 Lean 代码证明了黎曼猜想，传统做法就是把全部代码公开，让大家逐行检查。",
+            "importance": 30,
+            "words": [
+              {
+                "start": 6,
+                "end": 11,
+                "text": "AI 公司",
+                "information": 25
+              },
+              {
+                "start": 19,
+                "end": 26,
+                "text": "Lean 代码",
+                "information": 45
+              },
+              {
+                "start": 29,
+                "end": 33,
+                "text": "黎曼猜想",
+                "information": 35
+              },
+              {
+                "start": 41,
+                "end": 47,
+                "text": "全部代码公开",
+                "information": 45
+              },
+              {
+                "start": 51,
+                "end": 55,
+                "text": "逐行检查",
+                "information": 60
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b93",
+        "text": "￼： ￼ （传统证明系统）。语言 ￼ ，当且仅当存在一个确定性多项式时间验证者 ￼ 和多项式 ￼ ，使得：",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 3
+          },
+          {
+            "start": 4,
+            "end": 17
+          },
+          {
+            "start": 18,
+            "end": 40
+          },
+          {
+            "start": 41,
+            "end": 47
+          },
+          {
+            "start": 48,
+            "end": 53
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 14,
+            "text": "￼： ￼ （传统证明系统）。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 6,
+                "end": 12,
+                "text": "传统证明系统",
+                "information": 65
+              }
+            ]
+          },
+          {
+            "start": 14,
+            "end": 53,
+            "text": "语言 ￼ ，当且仅当存在一个确定性多项式时间验证者 ￼ 和多项式 ￼ ，使得：",
+            "importance": 90,
+            "words": [
+              {
+                "start": 20,
+                "end": 24,
+                "text": "当且仅当",
+                "information": 85
+              },
+              {
+                "start": 28,
+                "end": 39,
+                "text": "确定性多项式时间验证者",
+                "information": 90
+              },
+              {
+                "start": 43,
+                "end": 46,
+                "text": "多项式",
+                "information": 70
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b94",
+        "text": "￼ （Completeness）：若 ￼ ，则存在长度 ￼ 的证明 ￼ ，使得 ￼ 。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 19
+          },
+          {
+            "start": 20,
+            "end": 28
+          },
+          {
+            "start": 29,
+            "end": 34
+          },
+          {
+            "start": 35,
+            "end": 40
+          },
+          {
+            "start": 41,
+            "end": 43
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 43,
+            "text": "￼ （Completeness）：若 ￼ ，则存在长度 ￼ 的证明 ￼ ，使得 ￼ 。",
+            "importance": 95,
+            "words": [
+              {
+                "start": 3,
+                "end": 15,
+                "text": "Completeness",
+                "information": 90
+              },
+              {
+                "start": 23,
+                "end": 27,
+                "text": "存在长度",
+                "information": 70
+              },
+              {
+                "start": 31,
+                "end": 33,
+                "text": "证明",
+                "information": 65
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b95",
+        "text": "￼ （Soundness）：若 ￼ ，则对所有长度不超过 ￼ 的证明 ￼ ，都有 ￼ （无论怎么造假都无法欺骗验证者）。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 16
+          },
+          {
+            "start": 17,
+            "end": 29
+          },
+          {
+            "start": 30,
+            "end": 35
+          },
+          {
+            "start": 36,
+            "end": 41
+          },
+          {
+            "start": 42,
+            "end": 60
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 60,
+            "text": "￼ （Soundness）：若 ￼ ，则对所有长度不超过 ￼ 的证明 ￼ ，都有 ￼ （无论怎么造假都无法欺骗验证者）。",
+            "importance": 95,
+            "words": [
+              {
+                "start": 3,
+                "end": 12,
+                "text": "Soundness",
+                "information": 90
+              },
+              {
+                "start": 20,
+                "end": 28,
+                "text": "对所有长度不超过",
+                "information": 80
+              },
+              {
+                "start": 32,
+                "end": 34,
+                "text": "证明",
+                "information": 60
+              },
+              {
+                "start": 51,
+                "end": 58,
+                "text": "无法欺骗验证者",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b96",
+        "text": "不可思议的想法来了：如果验证者非常“懒惰”，面对一份可能长达几百万甚至几千万行的证明，他只随机读取其中的 ￼ （比如几十个比特，甚至极端版本下只读 ￼ 个比特！），就能决定接受还是拒绝，并且欺骗他的概率不超过 ￼ （或 ￼ ）——这可能吗？",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 53
+          },
+          {
+            "start": 54,
+            "end": 74
+          },
+          {
+            "start": 75,
+            "end": 105
+          },
+          {
+            "start": 106,
+            "end": 110
+          },
+          {
+            "start": 111,
+            "end": 120
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 80,
+            "text": "不可思议的想法来了：如果验证者非常“懒惰”，面对一份可能长达几百万甚至几千万行的证明，他只随机读取其中的 ￼ （比如几十个比特，甚至极端版本下只读 ￼ 个比特！",
+            "importance": 85,
+            "words": [
+              {
+                "start": 12,
+                "end": 21,
+                "text": "验证者非常“懒惰”",
+                "information": 70
+              },
+              {
+                "start": 44,
+                "end": 49,
+                "text": "只随机读取",
+                "information": 85
+              },
+              {
+                "start": 60,
+                "end": 63,
+                "text": "个比特",
+                "information": 65
+              }
+            ]
+          },
+          {
+            "start": 80,
+            "end": 120,
+            "text": "），就能决定接受还是拒绝，并且欺骗他的概率不超过 ￼ （或 ￼ ）——这可能吗？",
+            "importance": 80,
+            "words": [
+              {
+                "start": 84,
+                "end": 92,
+                "text": "决定接受还是拒绝",
+                "information": 70
+              },
+              {
+                "start": 95,
+                "end": 104,
+                "text": "欺骗他的概率不超过",
+                "information": 85
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b97",
+        "text": "老师先用传统证明说明这为什么反直觉：在 ￼ 团问题里，如果只随机抽一对顶点检查有没有边，假证明只要少几条边就很容易蒙混过关；在几千万行的 Lean 代码证明里，只要藏着几行错误，抽查也几乎不可能抽中。而 PCP 的神奇之处在于：只要证明本身有保证，哪怕单次拒绝假证明的概率只有 ￼ ，重复 ￼ 到 ￼ 次就能把被欺骗的概率降到微乎其微。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 20
+          },
+          {
+            "start": 21,
+            "end": 139
+          },
+          {
+            "start": 140,
+            "end": 145
+          },
+          {
+            "start": 146,
+            "end": 149
+          },
+          {
+            "start": 150,
+            "end": 168
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 62,
+            "text": "老师先用传统证明说明这为什么反直觉：在 ￼ 团问题里，如果只随机抽一对顶点检查有没有边，假证明只要少几条边就很容易蒙混过关；",
+            "importance": 65,
+            "words": [
+              {
+                "start": 14,
+                "end": 17,
+                "text": "反直觉",
+                "information": 60
+              },
+              {
+                "start": 22,
+                "end": 25,
+                "text": "团问题",
+                "information": 50
+              },
+              {
+                "start": 30,
+                "end": 37,
+                "text": "随机抽一对顶点",
+                "information": 65
+              },
+              {
+                "start": 57,
+                "end": 61,
+                "text": "蒙混过关",
+                "information": 65
+              }
+            ]
+          },
+          {
+            "start": 62,
+            "end": 100,
+            "text": "在几千万行的 Lean 代码证明里，只要藏着几行错误，抽查也几乎不可能抽中。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 69,
+                "end": 78,
+                "text": "Lean 代码证明",
+                "information": 40
+              },
+              {
+                "start": 89,
+                "end": 99,
+                "text": "抽查也几乎不可能抽中",
+                "information": 70
+              }
+            ]
+          },
+          {
+            "start": 100,
+            "end": 168,
+            "text": "而 PCP 的神奇之处在于：只要证明本身有保证，哪怕单次拒绝假证明的概率只有 ￼ ，重复 ￼ 到 ￼ 次就能把被欺骗的概率降到微乎其微。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 107,
+                "end": 111,
+                "text": "神奇之处",
+                "information": 40
+              },
+              {
+                "start": 126,
+                "end": 136,
+                "text": "单次拒绝假证明的概率",
+                "information": 80
+              },
+              {
+                "start": 142,
+                "end": 144,
+                "text": "重复",
+                "information": 70
+              },
+              {
+                "start": 161,
+                "end": 167,
+                "text": "降到微乎其微",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b98",
+        "text": "老师也打趣澄清：同学问“老师改作业的时候是不是 PCP，随便读一下？”老师笑答“不是不是，我们会认真改，每一行都看。”而在生活中其实也有类似直觉，比如判断一部电影是不是烂片，有时随便看几眼就知道了。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 99
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 35,
+            "text": "老师也打趣澄清：同学问“老师改作业的时候是不是 PCP，随便读一下？”",
+            "importance": 20,
+            "words": [
+              {
+                "start": 14,
+                "end": 17,
+                "text": "改作业",
+                "information": 25
+              },
+              {
+                "start": 24,
+                "end": 27,
+                "text": "PCP",
+                "information": 35
+              }
+            ]
+          },
+          {
+            "start": 35,
+            "end": 59,
+            "text": "老师笑答“不是不是，我们会认真改，每一行都看。”",
+            "importance": 15,
+            "words": [
+              {
+                "start": 52,
+                "end": 57,
+                "text": "每一行都看",
+                "information": 25
+              }
+            ]
+          },
+          {
+            "start": 59,
+            "end": 99,
+            "text": "而在生活中其实也有类似直觉，比如判断一部电影是不是烂片，有时随便看几眼就知道了。",
+            "importance": 20,
+            "words": [
+              {
+                "start": 84,
+                "end": 86,
+                "text": "烂片",
+                "information": 20
+              },
+              {
+                "start": 89,
+                "end": 94,
+                "text": "随便看几眼",
+                "information": 25
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b99",
+        "text": "￼： ￼ （￼-verifier）。一个随机多项式时间算法（PPTM） ￼ ，给定长度为 ￼ 的输入 ￼ 以及对证明 ￼ 的随机访问（oracle access，记作 ￼ ，其中 ￼ 是随机串）：",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 3
+          },
+          {
+            "start": 4,
+            "end": 6
+          },
+          {
+            "start": 7,
+            "end": 36
+          },
+          {
+            "start": 37,
+            "end": 45
+          },
+          {
+            "start": 46,
+            "end": 51
+          },
+          {
+            "start": 52,
+            "end": 59
+          },
+          {
+            "start": 60,
+            "end": 84
+          },
+          {
+            "start": 85,
+            "end": 90
+          },
+          {
+            "start": 91,
+            "end": 98
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 18,
+            "text": "￼： ￼ （￼-verifier）。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 8,
+                "end": 16,
+                "text": "verifier",
+                "information": 85
+              }
+            ]
+          },
+          {
+            "start": 18,
+            "end": 98,
+            "text": "一个随机多项式时间算法（PPTM） ￼ ，给定长度为 ￼ 的输入 ￼ 以及对证明 ￼ 的随机访问（oracle access，记作 ￼ ，其中 ￼ 是随机串）：",
+            "importance": 90,
+            "words": [
+              {
+                "start": 20,
+                "end": 29,
+                "text": "随机多项式时间算法",
+                "information": 85
+              },
+              {
+                "start": 30,
+                "end": 34,
+                "text": "PPTM",
+                "information": 75
+              },
+              {
+                "start": 62,
+                "end": 66,
+                "text": "随机访问",
+                "information": 75
+              },
+              {
+                "start": 67,
+                "end": 80,
+                "text": "oracle access",
+                "information": 75
+              },
+              {
+                "start": 93,
+                "end": 96,
+                "text": "随机串",
+                "information": 70
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b100",
+        "text": "最多使用 ￼ 个随机比特；",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          },
+          {
+            "start": 6,
+            "end": 13
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 13,
+            "text": "最多使用 ￼ 个随机比特；",
+            "importance": 85,
+            "words": [
+              {
+                "start": 0,
+                "end": 4,
+                "text": "最多使用",
+                "information": 75
+              },
+              {
+                "start": 7,
+                "end": 12,
+                "text": "个随机比特",
+                "information": 80
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b101",
+        "text": "最多读取证明 ￼ 中的 ￼ 个比特；",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 7
+          },
+          {
+            "start": 8,
+            "end": 12
+          },
+          {
+            "start": 13,
+            "end": 18
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 18,
+            "text": "最多读取证明 ￼ 中的 ￼ 个比特；",
+            "importance": 85,
+            "words": [
+              {
+                "start": 0,
+                "end": 6,
+                "text": "最多读取证明",
+                "information": 75
+              },
+              {
+                "start": 14,
+                "end": 17,
+                "text": "个比特",
+                "information": 80
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b102",
+        "text": "输出接受（Accept / ￼ ）或拒绝（Reject / ￼ ）。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 14
+          },
+          {
+            "start": 15,
+            "end": 30
+          },
+          {
+            "start": 31,
+            "end": 34
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 34,
+            "text": "输出接受（Accept / ￼ ）或拒绝（Reject / ￼ ）。",
+            "importance": 65,
+            "words": [
+              {
+                "start": 0,
+                "end": 4,
+                "text": "输出接受",
+                "information": 60
+              },
+              {
+                "start": 5,
+                "end": 11,
+                "text": "Accept",
+                "information": 55
+              },
+              {
+                "start": 18,
+                "end": 20,
+                "text": "拒绝",
+                "information": 60
+              },
+              {
+                "start": 21,
+                "end": 27,
+                "text": "Reject",
+                "information": 55
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b103",
+        "text": "￼： ￼ 。语言 ￼ ，当且仅当存在一个 ￼-验证者 ￼ 满足：",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 3
+          },
+          {
+            "start": 4,
+            "end": 9
+          },
+          {
+            "start": 10,
+            "end": 21
+          },
+          {
+            "start": 22,
+            "end": 27
+          },
+          {
+            "start": 28,
+            "end": 32
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 6,
+            "text": "￼： ￼ 。",
+            "importance": 90,
+            "words": []
+          },
+          {
+            "start": 6,
+            "end": 32,
+            "text": "语言 ￼ ，当且仅当存在一个 ￼-验证者 ￼ 满足：",
+            "importance": 90,
+            "words": [
+              {
+                "start": 12,
+                "end": 16,
+                "text": "当且仅当",
+                "information": 85
+              },
+              {
+                "start": 23,
+                "end": 26,
+                "text": "验证者",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b104",
+        "text": "￼ （Completeness）：若 ￼ ，则存在证明 ￼ ，使得",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 19
+          },
+          {
+            "start": 20,
+            "end": 28
+          },
+          {
+            "start": 29,
+            "end": 33
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 33,
+            "text": "￼ （Completeness）：若 ￼ ，则存在证明 ￼ ，使得",
+            "importance": 95,
+            "words": [
+              {
+                "start": 3,
+                "end": 15,
+                "text": "Completeness",
+                "information": 90
+              },
+              {
+                "start": 23,
+                "end": 27,
+                "text": "存在证明",
+                "information": 85
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b105",
+        "text": "￼ （Soundness）：若 ￼ ，则对任意证明 ￼ ，都有",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 16
+          },
+          {
+            "start": 17,
+            "end": 26
+          },
+          {
+            "start": 27,
+            "end": 31
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 31,
+            "text": "￼ （Soundness）：若 ￼ ，则对任意证明 ￼ ，都有",
+            "importance": 95,
+            "words": [
+              {
+                "start": 3,
+                "end": 12,
+                "text": "Soundness",
+                "information": 90
+              },
+              {
+                "start": 20,
+                "end": 25,
+                "text": "对任意证明",
+                "information": 90
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b106",
+        "text": "这里的常数 ￼ 并不重要，换成 ￼ 或 ￼ 都可以，因为只需独立重复常数次即可放大可靠性。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 6
+          },
+          {
+            "start": 7,
+            "end": 16
+          },
+          {
+            "start": 17,
+            "end": 20
+          },
+          {
+            "start": 21,
+            "end": 45
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 45,
+            "text": "这里的常数 ￼ 并不重要，换成 ￼ 或 ￼ 都可以，因为只需独立重复常数次即可放大可靠性。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 3,
+                "end": 5,
+                "text": "常数",
+                "information": 60
+              },
+              {
+                "start": 8,
+                "end": 12,
+                "text": "并不重要",
+                "information": 75
+              },
+              {
+                "start": 30,
+                "end": 37,
+                "text": "独立重复常数次",
+                "information": 85
+              },
+              {
+                "start": 39,
+                "end": 44,
+                "text": "放大可靠性",
+                "information": 85
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b107",
+        "text": "高效 PCP 之所以能成立，关键在于￼：证明者不是直接把每个变量的赋值平铺直叙地写出来，而是把赋值用 ￼ （Error-Correcting Code）编码后写下来，使得微小的错误会被扩散到全局。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 18
+          },
+          {
+            "start": 19,
+            "end": 51
+          },
+          {
+            "start": 52,
+            "end": 98
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 98,
+            "text": "高效 PCP 之所以能成立，关键在于￼：证明者不是直接把每个变量的赋值平铺直叙地写出来，而是把赋值用 ￼ （Error-Correcting Code）编码后写下来，使得微小的错误会被扩散到全局。",
+            "importance": 95,
+            "words": [
+              {
+                "start": 0,
+                "end": 6,
+                "text": "高效 PCP",
+                "information": 70
+              },
+              {
+                "start": 30,
+                "end": 35,
+                "text": "变量的赋值",
+                "information": 65
+              },
+              {
+                "start": 54,
+                "end": 75,
+                "text": "Error-Correcting Code",
+                "information": 90
+              },
+              {
+                "start": 76,
+                "end": 78,
+                "text": "编码",
+                "information": 75
+              },
+              {
+                "start": 85,
+                "end": 97,
+                "text": "微小的错误会被扩散到全局",
+                "information": 90
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b108",
+        "text": "￼： ￼ （PCP Theorem, 1992，Arora–Safra 1992 及 Arora–Lund–Motwani–Sudan–Szegedy 1992）。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 3
+          },
+          {
+            "start": 4,
+            "end": 82
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 82,
+            "text": "￼： ￼ （PCP Theorem, 1992，Arora–Safra 1992 及 Arora–Lund–Motwani–Sudan–Szegedy 1992）。",
+            "importance": 100,
+            "words": [
+              {
+                "start": 6,
+                "end": 17,
+                "text": "PCP Theorem",
+                "information": 95
+              },
+              {
+                "start": 24,
+                "end": 40,
+                "text": "Arora–Safra 1992",
+                "information": 70
+              },
+              {
+                "start": 43,
+                "end": 80,
+                "text": "Arora–Lund–Motwani–Sudan–Szegedy 1992",
+                "information": 70
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b109",
+        "text": "即每一个 ￼ 语言都有一个可概率验证证明系统，证明长度为多项式，验证者只使用 ￼ 个随机比特（恰好足够在多项式长的证明中随机索引位置），且只需读取 ￼ 个比特就能完成检验。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          },
+          {
+            "start": 6,
+            "end": 39
+          },
+          {
+            "start": 40,
+            "end": 74
+          },
+          {
+            "start": 75,
+            "end": 86
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 86,
+            "text": "即每一个 ￼ 语言都有一个可概率验证证明系统，证明长度为多项式，验证者只使用 ￼ 个随机比特（恰好足够在多项式长的证明中随机索引位置），且只需读取 ￼ 个比特就能完成检验。",
+            "importance": 95,
+            "words": [
+              {
+                "start": 13,
+                "end": 22,
+                "text": "可概率验证证明系统",
+                "information": 80
+              },
+              {
+                "start": 23,
+                "end": 31,
+                "text": "证明长度为多项式",
+                "information": 90
+              },
+              {
+                "start": 41,
+                "end": 46,
+                "text": "个随机比特",
+                "information": 80
+              },
+              {
+                "start": 60,
+                "end": 66,
+                "text": "随机索引位置",
+                "information": 65
+              },
+              {
+                "start": 69,
+                "end": 73,
+                "text": "只需读取",
+                "information": 80
+              },
+              {
+                "start": 76,
+                "end": 79,
+                "text": "个比特",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b110",
+        "text": "老师补充了该定理的历史与工程演进：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 17
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 17,
+            "text": "老师补充了该定理的历史与工程演进：",
+            "importance": 25,
+            "words": [
+              {
+                "start": 9,
+                "end": 16,
+                "text": "历史与工程演进",
+                "information": 45
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b111",
+        "text": "早期的研究从需要 ￼ 次查询、 ￼ 次查询一步步降到 ￼ 次查询；Arora 在其博士论文中给出了突破性的证明（最初常数较大，后来进一步改进到只需读 ￼ 个比特并做异或检查）。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 9
+          },
+          {
+            "start": 10,
+            "end": 16
+          },
+          {
+            "start": 17,
+            "end": 27
+          },
+          {
+            "start": 28,
+            "end": 75
+          },
+          {
+            "start": 76,
+            "end": 88
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 33,
+            "text": "早期的研究从需要 ￼ 次查询、 ￼ 次查询一步步降到 ￼ 次查询；",
+            "importance": 55,
+            "words": [
+              {
+                "start": 12,
+                "end": 14,
+                "text": "查询",
+                "information": 60
+              },
+              {
+                "start": 21,
+                "end": 26,
+                "text": "一步步降到",
+                "information": 55
+              }
+            ]
+          },
+          {
+            "start": 33,
+            "end": 88,
+            "text": "Arora 在其博士论文中给出了突破性的证明（最初常数较大，后来进一步改进到只需读 ￼ 个比特并做异或检查）。",
+            "importance": 60,
+            "words": [
+              {
+                "start": 33,
+                "end": 38,
+                "text": "Arora",
+                "information": 65
+              },
+              {
+                "start": 41,
+                "end": 45,
+                "text": "博士论文",
+                "information": 45
+              },
+              {
+                "start": 71,
+                "end": 74,
+                "text": "只需读",
+                "information": 70
+              },
+              {
+                "start": 82,
+                "end": 86,
+                "text": "异或检查",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b112",
+        "text": "整个 PCP 定理的证明是 ￼ （unconditional），不依赖单向函数等任何密码学假设。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 14
+          },
+          {
+            "start": 15,
+            "end": 48
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 48,
+            "text": "整个 PCP 定理的证明是 ￼ （unconditional），不依赖单向函数等任何密码学假设。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 3,
+                "end": 12,
+                "text": "PCP 定理的证明",
+                "information": 70
+              },
+              {
+                "start": 17,
+                "end": 30,
+                "text": "unconditional",
+                "information": 90
+              },
+              {
+                "start": 32,
+                "end": 39,
+                "text": "不依赖单向函数",
+                "information": 85
+              },
+              {
+                "start": 42,
+                "end": 47,
+                "text": "密码学假设",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b113",
+        "text": "原始理论构造的参数非常庞大（例如证明长度可能是 ￼ 量级），并不实用；直到 2010 年代后期至 2020 年代，配合一些靠谱的密码学假设，才发展出 ￼ 等多对数（polylog）长度的实用短证明系统。例如即使黎曼猜想的 Lean 证明有几千万行，也可以附加一两百行的短证明，验证者只读这短证明就能确信原证明正确。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 24
+          },
+          {
+            "start": 25,
+            "end": 75
+          },
+          {
+            "start": 76,
+            "end": 157
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 35,
+            "text": "原始理论构造的参数非常庞大（例如证明长度可能是 ￼ 量级），并不实用；",
+            "importance": 60,
+            "words": [
+              {
+                "start": 0,
+                "end": 6,
+                "text": "原始理论构造",
+                "information": 60
+              },
+              {
+                "start": 7,
+                "end": 13,
+                "text": "参数非常庞大",
+                "information": 65
+              },
+              {
+                "start": 30,
+                "end": 34,
+                "text": "并不实用",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 35,
+            "end": 101,
+            "text": "直到 2010 年代后期至 2020 年代，配合一些靠谱的密码学假设，才发展出 ￼ 等多对数（polylog）长度的实用短证明系统。",
+            "importance": 70,
+            "words": [
+              {
+                "start": 61,
+                "end": 69,
+                "text": "靠谱的密码学假设",
+                "information": 75
+              },
+              {
+                "start": 78,
+                "end": 81,
+                "text": "多对数",
+                "information": 70
+              },
+              {
+                "start": 82,
+                "end": 89,
+                "text": "polylog",
+                "information": 65
+              },
+              {
+                "start": 93,
+                "end": 100,
+                "text": "实用短证明系统",
+                "information": 80
+              }
+            ]
+          },
+          {
+            "start": 101,
+            "end": 157,
+            "text": "例如即使黎曼猜想的 Lean 证明有几千万行，也可以附加一两百行的短证明，验证者只读这短证明就能确信原证明正确。",
+            "importance": 40,
+            "words": [
+              {
+                "start": 105,
+                "end": 109,
+                "text": "黎曼猜想",
+                "information": 30
+              },
+              {
+                "start": 111,
+                "end": 118,
+                "text": "Lean 证明",
+                "information": 35
+              },
+              {
+                "start": 134,
+                "end": 137,
+                "text": "短证明",
+                "information": 55
+              },
+              {
+                "start": 149,
+                "end": 156,
+                "text": "确信原证明正确",
+                "information": 55
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b114",
+        "text": "￼：那些科学价值极高的理论问题，长期来看在工程和生产实践中往往也具有极高的价值。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 40
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 40,
+            "text": "￼：那些科学价值极高的理论问题，长期来看在工程和生产实践中往往也具有极高的价值。",
+            "importance": 55,
+            "words": [
+              {
+                "start": 4,
+                "end": 15,
+                "text": "科学价值极高的理论问题",
+                "information": 65
+              },
+              {
+                "start": 21,
+                "end": 28,
+                "text": "工程和生产实践",
+                "information": 55
+              },
+              {
+                "start": 34,
+                "end": 39,
+                "text": "极高的价值",
+                "information": 55
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b115",
+        "text": "完整 PCP 定理目前有两个经典证明：一是 Arora 博士论文中的原始证明，二是 Irit Dinur 后来利用扩展图给出的简化证明。本课程打算证明一个弱化但同样震撼的版本：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 88
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 68,
+            "text": "完整 PCP 定理目前有两个经典证明：一是 Arora 博士论文中的原始证明，二是 Irit Dinur 后来利用扩展图给出的简化证明。",
+            "importance": 60,
+            "words": [
+              {
+                "start": 22,
+                "end": 32,
+                "text": "Arora 博士论文",
+                "information": 60
+              },
+              {
+                "start": 42,
+                "end": 52,
+                "text": "Irit Dinur",
+                "information": 70
+              },
+              {
+                "start": 57,
+                "end": 60,
+                "text": "扩展图",
+                "information": 75
+              },
+              {
+                "start": 63,
+                "end": 67,
+                "text": "简化证明",
+                "information": 65
+              }
+            ]
+          },
+          {
+            "start": 68,
+            "end": 88,
+            "text": "本课程打算证明一个弱化但同样震撼的版本：",
+            "importance": 55,
+            "words": [
+              {
+                "start": 77,
+                "end": 79,
+                "text": "弱化",
+                "information": 70
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b116",
+        "text": "￼： ￼ （Weak PCP Theorem）。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 3
+          },
+          {
+            "start": 4,
+            "end": 24
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 24,
+            "text": "￼： ￼ （Weak PCP Theorem）。",
+            "importance": 100,
+            "words": [
+              {
+                "start": 6,
+                "end": 22,
+                "text": "Weak PCP Theorem",
+                "information": 95
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b117",
+        "text": "即证明长度是指数级的，验证者使用 ￼ 个随机比特，但仍只需读取 ￼ （例如几十个比特，课堂口述提及三十多位），可靠性错误率不超过 ￼ 。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 17
+          },
+          {
+            "start": 18,
+            "end": 32
+          },
+          {
+            "start": 33,
+            "end": 65
+          },
+          {
+            "start": 66,
+            "end": 68
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 68,
+            "text": "即证明长度是指数级的，验证者使用 ￼ 个随机比特，但仍只需读取 ￼ （例如几十个比特，课堂口述提及三十多位），可靠性错误率不超过 ￼ 。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 1,
+                "end": 10,
+                "text": "证明长度是指数级的",
+                "information": 90
+              },
+              {
+                "start": 20,
+                "end": 24,
+                "text": "随机比特",
+                "information": 75
+              },
+              {
+                "start": 26,
+                "end": 31,
+                "text": "仍只需读取",
+                "information": 80
+              },
+              {
+                "start": 55,
+                "end": 64,
+                "text": "可靠性错误率不超过",
+                "information": 85
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b118",
+        "text": "证明从有限域 ￼ （模 ￼ 加法，正常乘法）上的二次方程组可满足性问题出发。注意对比：实数域上的二次方程组可满足性是可以判定的，而有限域上的二次方程组问题是 ￼-完全的。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 7
+          },
+          {
+            "start": 8,
+            "end": 12
+          },
+          {
+            "start": 13,
+            "end": 79
+          },
+          {
+            "start": 80,
+            "end": 85
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 38,
+            "text": "证明从有限域 ￼ （模 ￼ 加法，正常乘法）上的二次方程组可满足性问题出发。",
+            "importance": 80,
+            "words": [
+              {
+                "start": 3,
+                "end": 6,
+                "text": "有限域",
+                "information": 80
+              },
+              {
+                "start": 14,
+                "end": 16,
+                "text": "加法",
+                "information": 60
+              },
+              {
+                "start": 19,
+                "end": 21,
+                "text": "乘法",
+                "information": 60
+              },
+              {
+                "start": 24,
+                "end": 35,
+                "text": "二次方程组可满足性问题",
+                "information": 85
+              }
+            ]
+          },
+          {
+            "start": 38,
+            "end": 85,
+            "text": "注意对比：实数域上的二次方程组可满足性是可以判定的，而有限域上的二次方程组问题是 ￼-完全的。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 43,
+                "end": 63,
+                "text": "实数域上的二次方程组可满足性是可以判定的",
+                "information": 85
+              },
+              {
+                "start": 65,
+                "end": 77,
+                "text": "有限域上的二次方程组问题",
+                "information": 80
+              },
+              {
+                "start": 81,
+                "end": 84,
+                "text": "完全的",
+                "information": 90
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b119",
+        "text": "￼： ￼ （有限域 ￼ 上的二次方程组问题）。给定 ￼ 个变量 ￼ 以及 ￼ 个二次方程：",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 3
+          },
+          {
+            "start": 4,
+            "end": 10
+          },
+          {
+            "start": 11,
+            "end": 26
+          },
+          {
+            "start": 27,
+            "end": 32
+          },
+          {
+            "start": 33,
+            "end": 37
+          },
+          {
+            "start": 38,
+            "end": 45
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 23,
+            "text": "￼： ￼ （有限域 ￼ 上的二次方程组问题）。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 6,
+                "end": 9,
+                "text": "有限域",
+                "information": 70
+              },
+              {
+                "start": 14,
+                "end": 21,
+                "text": "二次方程组问题",
+                "information": 85
+              }
+            ]
+          },
+          {
+            "start": 23,
+            "end": 45,
+            "text": "给定 ￼ 个变量 ￼ 以及 ￼ 个二次方程：",
+            "importance": 75,
+            "words": [
+              {
+                "start": 29,
+                "end": 31,
+                "text": "变量",
+                "information": 60
+              },
+              {
+                "start": 40,
+                "end": 44,
+                "text": "二次方程",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b120",
+        "text": "其中 ￼ ， ￼ 。询问是否存在 ￼ 同时满足所有 ￼ 个方程。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 3
+          },
+          {
+            "start": 4,
+            "end": 7
+          },
+          {
+            "start": 8,
+            "end": 17
+          },
+          {
+            "start": 18,
+            "end": 26
+          },
+          {
+            "start": 27,
+            "end": 32
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 10,
+            "text": "其中 ￼ ， ￼ 。",
+            "importance": 55,
+            "words": []
+          },
+          {
+            "start": 10,
+            "end": 32,
+            "text": "询问是否存在 ￼ 同时满足所有 ￼ 个方程。",
+            "importance": 80,
+            "words": [
+              {
+                "start": 12,
+                "end": 16,
+                "text": "是否存在",
+                "information": 75
+              },
+              {
+                "start": 19,
+                "end": 25,
+                "text": "同时满足所有",
+                "information": 85
+              },
+              {
+                "start": 29,
+                "end": 31,
+                "text": "方程",
+                "information": 65
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b121",
+        "text": "￼：根据本节补充材料《lec26_slides_probabilistically_checkable_proof.pdf》第 13 页（幻灯片 12），课件给出了一个具体 3 变量例子说明矩阵写法：例如 ￼ 可写作 ￼ （因为 ￼ 上 ￼ ）。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 103
+          },
+          {
+            "start": 104,
+            "end": 109
+          },
+          {
+            "start": 110,
+            "end": 115
+          },
+          {
+            "start": 116,
+            "end": 119
+          },
+          {
+            "start": 120,
+            "end": 123
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 123,
+            "text": "￼：根据本节补充材料《lec26_slides_probabilistically_checkable_proof.pdf》第 13 页（幻灯片 12），课件给出了一个具体 3 变量例子说明矩阵写法：例如 ￼ 可写作 ￼ （因为 ￼ 上 ￼ ）。",
+            "importance": 45,
+            "words": [
+              {
+                "start": 6,
+                "end": 10,
+                "text": "补充材料",
+                "information": 30
+              },
+              {
+                "start": 95,
+                "end": 99,
+                "text": "矩阵写法",
+                "information": 60
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b122",
+        "text": "￼： ￼ 是 ￼-完全问题。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 3
+          },
+          {
+            "start": 4,
+            "end": 7
+          },
+          {
+            "start": 8,
+            "end": 14
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 14,
+            "text": "￼： ￼ 是 ￼-完全问题。",
+            "importance": 100,
+            "words": [
+              {
+                "start": 9,
+                "end": 13,
+                "text": "完全问题",
+                "information": 95
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b123",
+        "text": "￼：显然 ￼ （给定赋值 ￼ 可在多项式时间内逐个验证所有方程）。下面通过从 ￼ （问给定布尔电路能否输出 ￼ ）规约证明其 ￼-难性（相比之前从 3-SAT 规约，这里只需两行）：",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 5
+          },
+          {
+            "start": 6,
+            "end": 13
+          },
+          {
+            "start": 14,
+            "end": 39
+          },
+          {
+            "start": 40,
+            "end": 54
+          },
+          {
+            "start": 55,
+            "end": 63
+          },
+          {
+            "start": 64,
+            "end": 91
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 33,
+            "text": "￼：显然 ￼ （给定赋值 ￼ 可在多项式时间内逐个验证所有方程）。",
+            "importance": 70,
+            "words": [
+              {
+                "start": 17,
+                "end": 27,
+                "text": "多项式时间内逐个验证",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 33,
+            "end": 91,
+            "text": "下面通过从 ￼ （问给定布尔电路能否输出 ￼ ）规约证明其 ￼-难性（相比之前从 3-SAT 规约，这里只需两行）：",
+            "importance": 85,
+            "words": [
+              {
+                "start": 57,
+                "end": 59,
+                "text": "规约",
+                "information": 75
+              },
+              {
+                "start": 65,
+                "end": 67,
+                "text": "难性",
+                "information": 80
+              },
+              {
+                "start": 74,
+                "end": 79,
+                "text": "3-SAT",
+                "information": 55
+              },
+              {
+                "start": 85,
+                "end": 89,
+                "text": "只需两行",
+                "information": 45
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b124",
+        "text": "为电路中每个逻辑门的输出引入一个变量。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 19
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 19,
+            "text": "为电路中每个逻辑门的输出引入一个变量。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 6,
+                "end": 12,
+                "text": "逻辑门的输出",
+                "information": 75
+              },
+              {
+                "start": 12,
+                "end": 18,
+                "text": "引入一个变量",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b125",
+        "text": "对于 ￼ ￼ ，等价于 ￼ 上的二次方程",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 3
+          },
+          {
+            "start": 4,
+            "end": 5
+          },
+          {
+            "start": 6,
+            "end": 12
+          },
+          {
+            "start": 13,
+            "end": 20
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 20,
+            "text": "对于 ￼ ￼ ，等价于 ￼ 上的二次方程",
+            "importance": 80,
+            "words": [
+              {
+                "start": 8,
+                "end": 11,
+                "text": "等价于",
+                "information": 65
+              },
+              {
+                "start": 16,
+                "end": 20,
+                "text": "二次方程",
+                "information": 70
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b126",
+        "text": "对于 ￼ ￼ ，等价于方程",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 3
+          },
+          {
+            "start": 4,
+            "end": 5
+          },
+          {
+            "start": 6,
+            "end": 13
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 13,
+            "text": "对于 ￼ ￼ ，等价于方程",
+            "importance": 80,
+            "words": [
+              {
+                "start": 8,
+                "end": 13,
+                "text": "等价于方程",
+                "information": 65
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b127",
+        "text": "￼ 可由 NOT 门和 AND 门组合而成，因此这两个门已经完备。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 33
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 33,
+            "text": "￼ 可由 NOT 门和 AND 门组合而成，因此这两个门已经完备。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 3,
+                "end": 21,
+                "text": "由 NOT 门和 AND 门组合而成",
+                "information": 80
+              },
+              {
+                "start": 30,
+                "end": 32,
+                "text": "完备",
+                "information": 80
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b128",
+        "text": "最后添加方程强制电路输出变量等于 ￼ 。规约完成。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 17
+          },
+          {
+            "start": 18,
+            "end": 25
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 20,
+            "text": "最后添加方程强制电路输出变量等于 ￼ 。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 6,
+                "end": 16,
+                "text": "强制电路输出变量等于",
+                "information": 85
+              }
+            ]
+          },
+          {
+            "start": 20,
+            "end": 25,
+            "text": "规约完成。",
+            "importance": 20,
+            "words": [
+              {
+                "start": 20,
+                "end": 24,
+                "text": "规约完成",
+                "information": 40
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b129",
+        "text": "既然要为 ￼ 构造 PCP，先看最直接的想法：证明者直接把赋值 ￼ 写出来，验证者随机挑一个方程编号 ￼ 验证 ￼ 是否成立。这个做法不行：如果证明者在 ￼ 个方程中只违背了 ￼ 个，验证者抽中它的概率只有 ￼ ，非常容易被欺骗。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          },
+          {
+            "start": 6,
+            "end": 32
+          },
+          {
+            "start": 33,
+            "end": 51
+          },
+          {
+            "start": 52,
+            "end": 56
+          },
+          {
+            "start": 57,
+            "end": 77
+          },
+          {
+            "start": 78,
+            "end": 88
+          },
+          {
+            "start": 89,
+            "end": 104
+          },
+          {
+            "start": 105,
+            "end": 115
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 63,
+            "text": "既然要为 ￼ 构造 PCP，先看最直接的想法：证明者直接把赋值 ￼ 写出来，验证者随机挑一个方程编号 ￼ 验证 ￼ 是否成立。",
+            "importance": 65,
+            "words": [
+              {
+                "start": 29,
+                "end": 31,
+                "text": "赋值",
+                "information": 60
+              },
+              {
+                "start": 41,
+                "end": 50,
+                "text": "随机挑一个方程编号",
+                "information": 75
+              },
+              {
+                "start": 53,
+                "end": 55,
+                "text": "验证",
+                "information": 55
+              }
+            ]
+          },
+          {
+            "start": 63,
+            "end": 115,
+            "text": "这个做法不行：如果证明者在 ￼ 个方程中只违背了 ￼ 个，验证者抽中它的概率只有 ￼ ，非常容易被欺骗。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 63,
+                "end": 69,
+                "text": "这个做法不行",
+                "information": 75
+              },
+              {
+                "start": 83,
+                "end": 87,
+                "text": "只违背了",
+                "information": 75
+              },
+              {
+                "start": 95,
+                "end": 103,
+                "text": "抽中它的概率只有",
+                "information": 85
+              },
+              {
+                "start": 107,
+                "end": 114,
+                "text": "非常容易被欺骗",
+                "information": 80
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b130",
+        "text": "如何只做一次检查，就同时检验所有 ￼ 个方程？核心想法是 ￼：均匀随机地挑选系数向量 ￼ ，检验",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 17
+          },
+          {
+            "start": 18,
+            "end": 29
+          },
+          {
+            "start": 30,
+            "end": 43
+          },
+          {
+            "start": 44,
+            "end": 48
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 23,
+            "text": "如何只做一次检查，就同时检验所有 ￼ 个方程？",
+            "importance": 60,
+            "words": [
+              {
+                "start": 2,
+                "end": 8,
+                "text": "只做一次检查",
+                "information": 70
+              },
+              {
+                "start": 10,
+                "end": 16,
+                "text": "同时检验所有",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 23,
+            "end": 48,
+            "text": "核心想法是 ￼：均匀随机地挑选系数向量 ￼ ，检验",
+            "importance": 90,
+            "words": [
+              {
+                "start": 31,
+                "end": 42,
+                "text": "均匀随机地挑选系数向量",
+                "information": 85
+              },
+              {
+                "start": 46,
+                "end": 48,
+                "text": "检验",
+                "information": 55
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b131",
+        "text": "这样每个方程都有 ￼ 的概率被选入组合、 ￼ 的概率不被选入，相当于一次性检验了所有方程。如果要求证明是非交互的，就可以让证明者不辞疲倦地写一张指数长的大表，把所有 ￼ 种可能的 ￼ 对应的组合结果都列出来。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 9
+          },
+          {
+            "start": 10,
+            "end": 21
+          },
+          {
+            "start": 22,
+            "end": 83
+          },
+          {
+            "start": 84,
+            "end": 90
+          },
+          {
+            "start": 91,
+            "end": 104
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 45,
+            "text": "这样每个方程都有 ￼ 的概率被选入组合、 ￼ 的概率不被选入，相当于一次性检验了所有方程。",
+            "importance": 70,
+            "words": [
+              {
+                "start": 15,
+                "end": 19,
+                "text": "选入组合",
+                "information": 65
+              },
+              {
+                "start": 26,
+                "end": 30,
+                "text": "不被选入",
+                "information": 65
+              },
+              {
+                "start": 34,
+                "end": 44,
+                "text": "一次性检验了所有方程",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 45,
+            "end": 104,
+            "text": "如果要求证明是非交互的，就可以让证明者不辞疲倦地写一张指数长的大表，把所有 ￼ 种可能的 ￼ 对应的组合结果都列出来。",
+            "importance": 80,
+            "words": [
+              {
+                "start": 52,
+                "end": 55,
+                "text": "非交互",
+                "information": 80
+              },
+              {
+                "start": 72,
+                "end": 78,
+                "text": "指数长的大表",
+                "information": 85
+              },
+              {
+                "start": 80,
+                "end": 82,
+                "text": "所有",
+                "information": 65
+              },
+              {
+                "start": 95,
+                "end": 103,
+                "text": "组合结果都列出来",
+                "information": 70
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b132",
+        "text": "￼：随机线性组合检验的可靠性（对应 lec26 幻灯片 15–16 的 Lemma 8）。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 45
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 45,
+            "text": "￼：随机线性组合检验的可靠性（对应 lec26 幻灯片 15–16 的 Lemma 8）。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 2,
+                "end": 14,
+                "text": "随机线性组合检验的可靠性",
+                "information": 90
+              },
+              {
+                "start": 36,
+                "end": 43,
+                "text": "Lemma 8",
+                "information": 65
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b133",
+        "text": "若 ￼ 满足所有方程，则验证者接受的概率为 ￼ ；",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 2
+          },
+          {
+            "start": 3,
+            "end": 22
+          },
+          {
+            "start": 23,
+            "end": 25
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 25,
+            "text": "若 ￼ 满足所有方程，则验证者接受的概率为 ￼ ；",
+            "importance": 95,
+            "words": [
+              {
+                "start": 4,
+                "end": 10,
+                "text": "满足所有方程",
+                "information": 85
+              },
+              {
+                "start": 15,
+                "end": 21,
+                "text": "接受的概率为",
+                "information": 90
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b134",
+        "text": "若 ￼ 至少违背一个方程，则验证者接受的概率恰好为 ￼ （无论错了 ￼ 个、 ￼ 个还是 ￼ 个，都不会出现“错错得正”导致概率变差）。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 2
+          },
+          {
+            "start": 3,
+            "end": 26
+          },
+          {
+            "start": 27,
+            "end": 34
+          },
+          {
+            "start": 35,
+            "end": 39
+          },
+          {
+            "start": 40,
+            "end": 45
+          },
+          {
+            "start": 46,
+            "end": 68
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 68,
+            "text": "若 ￼ 至少违背一个方程，则验证者接受的概率恰好为 ￼ （无论错了 ￼ 个、 ￼ 个还是 ￼ 个，都不会出现“错错得正”导致概率变差）。",
+            "importance": 95,
+            "words": [
+              {
+                "start": 4,
+                "end": 12,
+                "text": "至少违背一个方程",
+                "information": 90
+              },
+              {
+                "start": 17,
+                "end": 25,
+                "text": "接受的概率恰好为",
+                "information": 95
+              },
+              {
+                "start": 50,
+                "end": 60,
+                "text": "不会出现“错错得正”",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b135",
+        "text": "￼：对每个 ￼ ，定义误差项 ￼ 。验证者接受当且仅当 ￼ 。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 6
+          },
+          {
+            "start": 7,
+            "end": 15
+          },
+          {
+            "start": 16,
+            "end": 28
+          },
+          {
+            "start": 29,
+            "end": 31
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 18,
+            "text": "￼：对每个 ￼ ，定义误差项 ￼ 。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 9,
+                "end": 14,
+                "text": "定义误差项",
+                "information": 80
+              }
+            ]
+          },
+          {
+            "start": 18,
+            "end": 31,
+            "text": "验证者接受当且仅当 ￼ 。",
+            "importance": 80,
+            "words": [
+              {
+                "start": 21,
+                "end": 27,
+                "text": "接受当且仅当",
+                "information": 85
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b136",
+        "text": "若所有方程都被满足，则 ￼ ，于是和式恒为 ￼ ，接受概率为 ￼ 。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 12
+          },
+          {
+            "start": 13,
+            "end": 22
+          },
+          {
+            "start": 23,
+            "end": 31
+          },
+          {
+            "start": 32,
+            "end": 34
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 34,
+            "text": "若所有方程都被满足，则 ￼ ，于是和式恒为 ￼ ，接受概率为 ￼ 。",
+            "importance": 70,
+            "words": [
+              {
+                "start": 1,
+                "end": 9,
+                "text": "所有方程都被满足",
+                "information": 75
+              },
+              {
+                "start": 17,
+                "end": 21,
+                "text": "和式恒为",
+                "information": 75
+              },
+              {
+                "start": 25,
+                "end": 30,
+                "text": "接受概率为",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b137",
+        "text": "若至少有一个方程未满足，则存在某个下标 ￼ 使得 ￼ 。因为 ￼ 相互独立且均匀随机，抽取顺序无关紧要，不妨固定除 ￼ 外的所有随机比特，把 ￼ 留到最后再抽：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 20
+          },
+          {
+            "start": 21,
+            "end": 25
+          },
+          {
+            "start": 26,
+            "end": 31
+          },
+          {
+            "start": 32,
+            "end": 58
+          },
+          {
+            "start": 59,
+            "end": 71
+          },
+          {
+            "start": 72,
+            "end": 80
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 28,
+            "text": "若至少有一个方程未满足，则存在某个下标 ￼ 使得 ￼ 。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 1,
+                "end": 11,
+                "text": "至少有一个方程未满足",
+                "information": 80
+              },
+              {
+                "start": 13,
+                "end": 19,
+                "text": "存在某个下标",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 28,
+            "end": 80,
+            "text": "因为 ￼ 相互独立且均匀随机，抽取顺序无关紧要，不妨固定除 ￼ 外的所有随机比特，把 ￼ 留到最后再抽：",
+            "importance": 80,
+            "words": [
+              {
+                "start": 33,
+                "end": 42,
+                "text": "相互独立且均匀随机",
+                "information": 85
+              },
+              {
+                "start": 43,
+                "end": 51,
+                "text": "抽取顺序无关紧要",
+                "information": 70
+              },
+              {
+                "start": 54,
+                "end": 57,
+                "text": "固定除",
+                "information": 65
+              },
+              {
+                "start": 73,
+                "end": 79,
+                "text": "留到最后再抽",
+                "information": 80
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b138",
+        "text": "在 ￼ 上，不管后一项常数之和是 ￼ 还是 ￼ ，均匀随机比特 ￼ 加上一个常数后依然服从 ￼ 上的均匀分布。因此整个和式等于 ￼ 的概率恰好为 ￼ 。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 2
+          },
+          {
+            "start": 3,
+            "end": 17
+          },
+          {
+            "start": 18,
+            "end": 22
+          },
+          {
+            "start": 23,
+            "end": 32
+          },
+          {
+            "start": 33,
+            "end": 46
+          },
+          {
+            "start": 47,
+            "end": 64
+          },
+          {
+            "start": 65,
+            "end": 73
+          },
+          {
+            "start": 74,
+            "end": 76
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 55,
+            "text": "在 ￼ 上，不管后一项常数之和是 ￼ 还是 ￼ ，均匀随机比特 ￼ 加上一个常数后依然服从 ￼ 上的均匀分布。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 6,
+                "end": 16,
+                "text": "不管后一项常数之和是",
+                "information": 65
+              },
+              {
+                "start": 25,
+                "end": 31,
+                "text": "均匀随机比特",
+                "information": 80
+              },
+              {
+                "start": 34,
+                "end": 45,
+                "text": "加上一个常数后依然服从",
+                "information": 80
+              },
+              {
+                "start": 50,
+                "end": 54,
+                "text": "均匀分布",
+                "information": 85
+              }
+            ]
+          },
+          {
+            "start": 55,
+            "end": 76,
+            "text": "因此整个和式等于 ￼ 的概率恰好为 ￼ 。",
+            "importance": 80,
+            "words": [
+              {
+                "start": 57,
+                "end": 63,
+                "text": "整个和式等于",
+                "information": 65
+              },
+              {
+                "start": 67,
+                "end": 72,
+                "text": "概率恰好为",
+                "information": 85
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b139",
+        "text": "￼：PCP 证明真正的难点在于——诚实的方式只有一种，而欺骗的方式有一万种。证明者可能并不按照我们约定的表格式填写，因此后续所有细节都是为了无论证明者怎么作弊，都有至少常数概率被抓住。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 92
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 38,
+            "text": "￼：PCP 证明真正的难点在于——诚实的方式只有一种，而欺骗的方式有一万种。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 17,
+                "end": 37,
+                "text": "诚实的方式只有一种，而欺骗的方式有一万种",
+                "information": 90
+              }
+            ]
+          },
+          {
+            "start": 38,
+            "end": 92,
+            "text": "证明者可能并不按照我们约定的表格式填写，因此后续所有细节都是为了无论证明者怎么作弊，都有至少常数概率被抓住。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 44,
+                "end": 57,
+                "text": "不按照我们约定的表格式填写",
+                "information": 85
+              },
+              {
+                "start": 70,
+                "end": 79,
+                "text": "无论证明者怎么作弊",
+                "information": 80
+              },
+              {
+                "start": 82,
+                "end": 91,
+                "text": "至少常数概率被抓住",
+                "information": 85
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b140",
+        "text": "为了方便后续用纠错码检验，首先在符号上做一个 ￼ （Linearization）：定义新变量 ￼ （即矩阵 ￼ ；注意在 ￼ 上 ￼ ，所以对角线上正是 ￼ ）。无论是看作 ￼ 矩阵还是拉平成 ￼ 维向量，每个二次方程都可以写成矩阵/向量的 ￼ 形式：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 23
+          },
+          {
+            "start": 24,
+            "end": 47
+          },
+          {
+            "start": 48,
+            "end": 54
+          },
+          {
+            "start": 55,
+            "end": 61
+          },
+          {
+            "start": 62,
+            "end": 65
+          },
+          {
+            "start": 66,
+            "end": 77
+          },
+          {
+            "start": 78,
+            "end": 87
+          },
+          {
+            "start": 88,
+            "end": 97
+          },
+          {
+            "start": 98,
+            "end": 121
+          },
+          {
+            "start": 122,
+            "end": 126
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 57,
+            "text": "为了方便后续用纠错码检验，首先在符号上做一个 ￼ （Linearization）：定义新变量 ￼ （即矩阵 ￼ ；",
+            "importance": 90,
+            "words": [
+              {
+                "start": 7,
+                "end": 12,
+                "text": "纠错码检验",
+                "information": 65
+              },
+              {
+                "start": 26,
+                "end": 39,
+                "text": "Linearization",
+                "information": 90
+              },
+              {
+                "start": 41,
+                "end": 46,
+                "text": "定义新变量",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 57,
+            "end": 81,
+            "text": "注意在 ￼ 上 ￼ ，所以对角线上正是 ￼ ）。",
+            "importance": 65,
+            "words": [
+              {
+                "start": 70,
+                "end": 76,
+                "text": "对角线上正是",
+                "information": 70
+              }
+            ]
+          },
+          {
+            "start": 81,
+            "end": 126,
+            "text": "无论是看作 ￼ 矩阵还是拉平成 ￼ 维向量，每个二次方程都可以写成矩阵/向量的 ￼ 形式：",
+            "importance": 85,
+            "words": [
+              {
+                "start": 99,
+                "end": 102,
+                "text": "维向量",
+                "information": 55
+              },
+              {
+                "start": 105,
+                "end": 109,
+                "text": "二次方程",
+                "information": 70
+              },
+              {
+                "start": 114,
+                "end": 119,
+                "text": "矩阵/向量",
+                "information": 55
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b141",
+        "text": "这一步并没有减少难度，只是把二次方程改写成了关于 ￼ 的一次（线性）内积形式，从而把问题转化为：能否只读 ￼ 个比特就验证任意内积？这就需要引入纠错码。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 25
+          },
+          {
+            "start": 26,
+            "end": 53
+          },
+          {
+            "start": 54,
+            "end": 76
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 66,
+            "text": "这一步并没有减少难度，只是把二次方程改写成了关于 ￼ 的一次（线性）内积形式，从而把问题转化为：能否只读 ￼ 个比特就验证任意内积？",
+            "importance": 85,
+            "words": [
+              {
+                "start": 4,
+                "end": 10,
+                "text": "没有减少难度",
+                "information": 65
+              },
+              {
+                "start": 18,
+                "end": 24,
+                "text": "改写成了关于",
+                "information": 65
+              },
+              {
+                "start": 28,
+                "end": 38,
+                "text": "一次（线性）内积形式",
+                "information": 85
+              },
+              {
+                "start": 50,
+                "end": 52,
+                "text": "只读",
+                "information": 70
+              },
+              {
+                "start": 59,
+                "end": 65,
+                "text": "验证任意内积",
+                "information": 85
+              }
+            ]
+          },
+          {
+            "start": 66,
+            "end": 76,
+            "text": "这就需要引入纠错码。",
+            "importance": 60,
+            "words": [
+              {
+                "start": 70,
+                "end": 75,
+                "text": "引入纠错码",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b142",
+        "text": "￼： ￼ （Error-Correcting Code）。是一个从较小的消息空间到较大的码字空间的单射映射 ￼ （ ￼ ；课件一般性地写作 ￼ ）。它有三个核心参数 ￼ ：",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 3
+          },
+          {
+            "start": 4,
+            "end": 54
+          },
+          {
+            "start": 55,
+            "end": 58
+          },
+          {
+            "start": 59,
+            "end": 70
+          },
+          {
+            "start": 71,
+            "end": 83
+          },
+          {
+            "start": 84,
+            "end": 86
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 29,
+            "text": "￼： ￼ （Error-Correcting Code）。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 6,
+                "end": 27,
+                "text": "Error-Correcting Code",
+                "information": 90
+              }
+            ]
+          },
+          {
+            "start": 29,
+            "end": 61,
+            "text": "是一个从较小的消息空间到较大的码字空间的单射映射 ￼ （ ￼ ；",
+            "importance": 90,
+            "words": [
+              {
+                "start": 36,
+                "end": 40,
+                "text": "消息空间",
+                "information": 75
+              },
+              {
+                "start": 44,
+                "end": 48,
+                "text": "码字空间",
+                "information": 75
+              },
+              {
+                "start": 49,
+                "end": 53,
+                "text": "单射映射",
+                "information": 85
+              }
+            ]
+          },
+          {
+            "start": 61,
+            "end": 74,
+            "text": "课件一般性地写作 ￼ ）。",
+            "importance": 35,
+            "words": [
+              {
+                "start": 63,
+                "end": 69,
+                "text": "一般性地写作",
+                "information": 40
+              }
+            ]
+          },
+          {
+            "start": 74,
+            "end": 86,
+            "text": "它有三个核心参数 ￼ ：",
+            "importance": 75,
+            "words": [
+              {
+                "start": 76,
+                "end": 82,
+                "text": "三个核心参数",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b143",
+        "text": "消息长度 ￼ （小空间的维数）；",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          },
+          {
+            "start": 6,
+            "end": 16
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 16,
+            "text": "消息长度 ￼ （小空间的维数）；",
+            "importance": 80,
+            "words": [
+              {
+                "start": 0,
+                "end": 4,
+                "text": "消息长度",
+                "information": 85
+              },
+              {
+                "start": 8,
+                "end": 14,
+                "text": "小空间的维数",
+                "information": 65
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b144",
+        "text": "码长 ￼ （大空间的维数）， ￼ （Rate）定义为 ￼ ；",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 3
+          },
+          {
+            "start": 4,
+            "end": 15
+          },
+          {
+            "start": 16,
+            "end": 27
+          },
+          {
+            "start": 28,
+            "end": 30
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 30,
+            "text": "码长 ￼ （大空间的维数）， ￼ （Rate）定义为 ￼ ；",
+            "importance": 85,
+            "words": [
+              {
+                "start": 0,
+                "end": 2,
+                "text": "码长",
+                "information": 85
+              },
+              {
+                "start": 6,
+                "end": 12,
+                "text": "大空间的维数",
+                "information": 65
+              },
+              {
+                "start": 18,
+                "end": 22,
+                "text": "Rate",
+                "information": 80
+              },
+              {
+                "start": 23,
+                "end": 26,
+                "text": "定义为",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b145",
+        "text": "￼ （Minimum Distance） ￼ ，其中 ￼ （Hamming Distance） ￼ 表示两个向量有多少个下标位置不同（取值在 ￼ 到 ￼ 之间）。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 21
+          },
+          {
+            "start": 22,
+            "end": 27
+          },
+          {
+            "start": 28,
+            "end": 48
+          },
+          {
+            "start": 49,
+            "end": 71
+          },
+          {
+            "start": 72,
+            "end": 75
+          },
+          {
+            "start": 76,
+            "end": 81
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 81,
+            "text": "￼ （Minimum Distance） ￼ ，其中 ￼ （Hamming Distance） ￼ 表示两个向量有多少个下标位置不同（取值在 ￼ 到 ￼ 之间）。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 3,
+                "end": 19,
+                "text": "Minimum Distance",
+                "information": 90
+              },
+              {
+                "start": 30,
+                "end": 46,
+                "text": "Hamming Distance",
+                "information": 85
+              },
+              {
+                "start": 56,
+                "end": 66,
+                "text": "有多少个下标位置不同",
+                "information": 85
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b146",
+        "text": "在无线通信、打电话和存储中，纠错码通过增加冗余把短消息编成较长的码字，即使经过带噪声信道翻转了某些比特，接收端仍能解码恢复。生活中最常见的例子是共享单车的二维码（采用 ￼ ，RS 码）：即使有人搞破坏涂污了一部分，只要不是太严重仍能扫出来。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 84
+          },
+          {
+            "start": 85,
+            "end": 120
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 62,
+            "text": "在无线通信、打电话和存储中，纠错码通过增加冗余把短消息编成较长的码字，即使经过带噪声信道翻转了某些比特，接收端仍能解码恢复。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 1,
+                "end": 5,
+                "text": "无线通信",
+                "information": 40
+              },
+              {
+                "start": 10,
+                "end": 12,
+                "text": "存储",
+                "information": 40
+              },
+              {
+                "start": 19,
+                "end": 23,
+                "text": "增加冗余",
+                "information": 70
+              },
+              {
+                "start": 39,
+                "end": 44,
+                "text": "带噪声信道",
+                "information": 60
+              },
+              {
+                "start": 57,
+                "end": 61,
+                "text": "解码恢复",
+                "information": 65
+              }
+            ]
+          },
+          {
+            "start": 62,
+            "end": 120,
+            "text": "生活中最常见的例子是共享单车的二维码（采用 ￼ ，RS 码）：即使有人搞破坏涂污了一部分，只要不是太严重仍能扫出来。",
+            "importance": 35,
+            "words": [
+              {
+                "start": 72,
+                "end": 80,
+                "text": "共享单车的二维码",
+                "information": 35
+              },
+              {
+                "start": 87,
+                "end": 91,
+                "text": "RS 码",
+                "information": 55
+              },
+              {
+                "start": 100,
+                "end": 106,
+                "text": "涂污了一部分",
+                "information": 35
+              },
+              {
+                "start": 114,
+                "end": 119,
+                "text": "仍能扫出来",
+                "information": 45
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b147",
+        "text": "而在 PCP 中引入纠错码，是为了利用它 ￼ 的能力：理想情况下，最小距离可以达到 ￼ 量级。这样一来，两个原本只相差 ￼ 位的消息，编码后的码字会在 ￼ 个位置上不同——一个微小的错误被“放大到无处不在”，让懒惰的验证者只需随机抽查几处就能抓住。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 21
+          },
+          {
+            "start": 22,
+            "end": 42
+          },
+          {
+            "start": 43,
+            "end": 60
+          },
+          {
+            "start": 61,
+            "end": 76
+          },
+          {
+            "start": 77,
+            "end": 124
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 47,
+            "text": "而在 PCP 中引入纠错码，是为了利用它 ￼ 的能力：理想情况下，最小距离可以达到 ￼ 量级。",
+            "importance": 95,
+            "words": [
+              {
+                "start": 3,
+                "end": 13,
+                "text": "PCP 中引入纠错码",
+                "information": 75
+              },
+              {
+                "start": 33,
+                "end": 41,
+                "text": "最小距离可以达到",
+                "information": 80
+              },
+              {
+                "start": 44,
+                "end": 46,
+                "text": "量级",
+                "information": 45
+              }
+            ]
+          },
+          {
+            "start": 47,
+            "end": 124,
+            "text": "这样一来，两个原本只相差 ￼ 位的消息，编码后的码字会在 ￼ 个位置上不同——一个微小的错误被“放大到无处不在”，让懒惰的验证者只需随机抽查几处就能抓住。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 56,
+                "end": 59,
+                "text": "只相差",
+                "information": 65
+              },
+              {
+                "start": 67,
+                "end": 75,
+                "text": "编码后的码字会在",
+                "information": 70
+              },
+              {
+                "start": 78,
+                "end": 84,
+                "text": "个位置上不同",
+                "information": 70
+              },
+              {
+                "start": 95,
+                "end": 102,
+                "text": "放大到无处不在",
+                "information": 85
+              },
+              {
+                "start": 113,
+                "end": 123,
+                "text": "随机抽查几处就能抓住",
+                "information": 80
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b148",
+        "text": "此外，老师顺带提到编码理论的一个著名开放问题：人类研究了七八十年，至今仍未完全搞清楚究竟哪些参数 ￼ 的纠错码存在——不仅渐进性质上界和下界（如 ￼ ，GV 界）差距较大，连 ￼ 的很多小参数也未解决。课堂还插了一句闲聊，提及 AI 近期也在发明新理论（如朋友圈看到讨论“欧式张量几何”用于 VP vs VNP 证明）。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 49
+          },
+          {
+            "start": 50,
+            "end": 73
+          },
+          {
+            "start": 74,
+            "end": 88
+          },
+          {
+            "start": 89,
+            "end": 160
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 101,
+            "text": "此外，老师顺带提到编码理论的一个著名开放问题：人类研究了七八十年，至今仍未完全搞清楚究竟哪些参数 ￼ 的纠错码存在——不仅渐进性质上界和下界（如 ￼ ，GV 界）差距较大，连 ￼ 的很多小参数也未解决。",
+            "importance": 45,
+            "words": [
+              {
+                "start": 18,
+                "end": 22,
+                "text": "开放问题",
+                "information": 60
+              },
+              {
+                "start": 52,
+                "end": 57,
+                "text": "纠错码存在",
+                "information": 65
+              },
+              {
+                "start": 61,
+                "end": 70,
+                "text": "渐进性质上界和下界",
+                "information": 60
+              },
+              {
+                "start": 76,
+                "end": 80,
+                "text": "GV 界",
+                "information": 65
+              },
+              {
+                "start": 93,
+                "end": 100,
+                "text": "小参数也未解决",
+                "information": 55
+              }
+            ]
+          },
+          {
+            "start": 101,
+            "end": 160,
+            "text": "课堂还插了一句闲聊，提及 AI 近期也在发明新理论（如朋友圈看到讨论“欧式张量几何”用于 VP vs VNP 证明）。",
+            "importance": 20,
+            "words": [
+              {
+                "start": 108,
+                "end": 110,
+                "text": "闲聊",
+                "information": 15
+              },
+              {
+                "start": 114,
+                "end": 116,
+                "text": "AI",
+                "information": 30
+              },
+              {
+                "start": 136,
+                "end": 142,
+                "text": "欧式张量几何",
+                "information": 35
+              },
+              {
+                "start": 146,
+                "end": 155,
+                "text": "VP vs VNP",
+                "information": 45
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b149",
+        "text": "课堂给出 5 个基于 ￼ 的纠错码练习，要求写出参数 ￼ ，并点名同学作答（提示：对于线性码，最小距离等于非零码字的最小汉明权重，即 ￼ ）。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 11
+          },
+          {
+            "start": 12,
+            "end": 27
+          },
+          {
+            "start": 28,
+            "end": 67
+          },
+          {
+            "start": 68,
+            "end": 71
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 71,
+            "text": "课堂给出 5 个基于 ￼ 的纠错码练习，要求写出参数 ￼ ，并点名同学作答（提示：对于线性码，最小距离等于非零码字的最小汉明权重，即 ￼ ）。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 14,
+                "end": 19,
+                "text": "纠错码练习",
+                "information": 45
+              },
+              {
+                "start": 43,
+                "end": 46,
+                "text": "线性码",
+                "information": 80
+              },
+              {
+                "start": 47,
+                "end": 64,
+                "text": "最小距离等于非零码字的最小汉明权重",
+                "information": 95
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b150",
+        "text": "￼：五个二元线性码的参数判定。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 15
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 15,
+            "text": "￼：五个二元线性码的参数判定。",
+            "importance": 45,
+            "words": [
+              {
+                "start": 4,
+                "end": 9,
+                "text": "二元线性码",
+                "information": 65
+              },
+              {
+                "start": 10,
+                "end": 14,
+                "text": "参数判定",
+                "information": 55
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b151",
+        "text": "￼：所有运算都在 ￼ 上进行，求以下各码的 ￼ ：",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 9
+          },
+          {
+            "start": 10,
+            "end": 22
+          },
+          {
+            "start": 23,
+            "end": 25
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 25,
+            "text": "￼：所有运算都在 ￼ 上进行，求以下各码的 ￼ ：",
+            "importance": 45,
+            "words": [
+              {
+                "start": 15,
+                "end": 21,
+                "text": "求以下各码的",
+                "information": 45
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b152",
+        "text": "￼ 。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 3
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 3,
+            "text": "￼ 。",
+            "importance": 45,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b153",
+        "text": "￼ 。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 3
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 3,
+            "text": "￼ 。",
+            "importance": 45,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b154",
+        "text": "￼ 。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 3
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 3,
+            "text": "￼ 。",
+            "importance": 45,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b155",
+        "text": "￼ 。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 3
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 3,
+            "text": "￼ 。",
+            "importance": 45,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b156",
+        "text": "￼ 。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 3
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 3,
+            "text": "￼ 。",
+            "importance": 45,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b157",
+        "text": "￼：",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 2
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 2,
+            "text": "￼：",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b158",
+        "text": "码字长度为 ￼ ，共 ￼ 个码字，唯一非零码字权重为 ￼ ，故参数为 ￼ 。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 6
+          },
+          {
+            "start": 7,
+            "end": 11
+          },
+          {
+            "start": 12,
+            "end": 27
+          },
+          {
+            "start": 28,
+            "end": 35
+          },
+          {
+            "start": 36,
+            "end": 38
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 38,
+            "text": "码字长度为 ￼ ，共 ￼ 个码字，唯一非零码字权重为 ￼ ，故参数为 ￼ 。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 0,
+                "end": 4,
+                "text": "码字长度",
+                "information": 55
+              },
+              {
+                "start": 19,
+                "end": 25,
+                "text": "非零码字权重",
+                "information": 60
+              },
+              {
+                "start": 31,
+                "end": 34,
+                "text": "参数为",
+                "information": 60
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b159",
+        "text": "码字长度为 ￼ ，共 ￼ 个码字，非零码字权重最小为 ￼ ，故参数为 ￼ 。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 6
+          },
+          {
+            "start": 7,
+            "end": 11
+          },
+          {
+            "start": 12,
+            "end": 27
+          },
+          {
+            "start": 28,
+            "end": 35
+          },
+          {
+            "start": 36,
+            "end": 38
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 38,
+            "text": "码字长度为 ￼ ，共 ￼ 个码字，非零码字权重最小为 ￼ ，故参数为 ￼ 。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 0,
+                "end": 4,
+                "text": "码字长度",
+                "information": 55
+              },
+              {
+                "start": 17,
+                "end": 26,
+                "text": "非零码字权重最小为",
+                "information": 65
+              },
+              {
+                "start": 31,
+                "end": 34,
+                "text": "参数为",
+                "information": 60
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b160",
+        "text": "消息为 ￼ ，故 ￼ ；码长为 ￼ ；取 ￼ 得 ￼ ，最小非零权重为 ￼ ，故参数为 ￼ 。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 4
+          },
+          {
+            "start": 5,
+            "end": 9
+          },
+          {
+            "start": 10,
+            "end": 16
+          },
+          {
+            "start": 17,
+            "end": 21
+          },
+          {
+            "start": 22,
+            "end": 25
+          },
+          {
+            "start": 26,
+            "end": 36
+          },
+          {
+            "start": 37,
+            "end": 44
+          },
+          {
+            "start": 45,
+            "end": 47
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 12,
+            "text": "消息为 ￼ ，故 ￼ ；",
+            "importance": 45,
+            "words": [
+              {
+                "start": 0,
+                "end": 3,
+                "text": "消息为",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 12,
+            "end": 19,
+            "text": "码长为 ￼ ；",
+            "importance": 45,
+            "words": [
+              {
+                "start": 12,
+                "end": 15,
+                "text": "码长为",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 19,
+            "end": 47,
+            "text": "取 ￼ 得 ￼ ，最小非零权重为 ￼ ，故参数为 ￼ 。",
+            "importance": 55,
+            "words": [
+              {
+                "start": 28,
+                "end": 35,
+                "text": "最小非零权重为",
+                "information": 65
+              },
+              {
+                "start": 40,
+                "end": 43,
+                "text": "参数为",
+                "information": 60
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b161",
+        "text": "消息为 ￼ ，故 ￼ ；码长为 ￼ ；取 ￼ 得 ￼ ，最小非零权重为 ￼ ，故参数为 ￼ 。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 4
+          },
+          {
+            "start": 5,
+            "end": 9
+          },
+          {
+            "start": 10,
+            "end": 16
+          },
+          {
+            "start": 17,
+            "end": 21
+          },
+          {
+            "start": 22,
+            "end": 25
+          },
+          {
+            "start": 26,
+            "end": 36
+          },
+          {
+            "start": 37,
+            "end": 44
+          },
+          {
+            "start": 45,
+            "end": 47
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 12,
+            "text": "消息为 ￼ ，故 ￼ ；",
+            "importance": 45,
+            "words": [
+              {
+                "start": 0,
+                "end": 3,
+                "text": "消息为",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 12,
+            "end": 19,
+            "text": "码长为 ￼ ；",
+            "importance": 45,
+            "words": [
+              {
+                "start": 12,
+                "end": 15,
+                "text": "码长为",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 19,
+            "end": 47,
+            "text": "取 ￼ 得 ￼ ，最小非零权重为 ￼ ，故参数为 ￼ 。",
+            "importance": 55,
+            "words": [
+              {
+                "start": 28,
+                "end": 35,
+                "text": "最小非零权重为",
+                "information": 65
+              },
+              {
+                "start": 40,
+                "end": 43,
+                "text": "参数为",
+                "information": 60
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b162",
+        "text": "消息为 ￼ ，故 ￼ ；码长为 ￼ ；取 ￼ 得 ￼ ，所有非零码字权重至少为 ￼ ，故参数为 ￼ 。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 4
+          },
+          {
+            "start": 5,
+            "end": 9
+          },
+          {
+            "start": 10,
+            "end": 16
+          },
+          {
+            "start": 17,
+            "end": 21
+          },
+          {
+            "start": 22,
+            "end": 25
+          },
+          {
+            "start": 26,
+            "end": 40
+          },
+          {
+            "start": 41,
+            "end": 48
+          },
+          {
+            "start": 49,
+            "end": 51
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 12,
+            "text": "消息为 ￼ ，故 ￼ ；",
+            "importance": 45,
+            "words": [
+              {
+                "start": 0,
+                "end": 3,
+                "text": "消息为",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 12,
+            "end": 19,
+            "text": "码长为 ￼ ；",
+            "importance": 45,
+            "words": [
+              {
+                "start": 12,
+                "end": 15,
+                "text": "码长为",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 19,
+            "end": 51,
+            "text": "取 ￼ 得 ￼ ，所有非零码字权重至少为 ￼ ，故参数为 ￼ 。",
+            "importance": 55,
+            "words": [
+              {
+                "start": 28,
+                "end": 39,
+                "text": "所有非零码字权重至少为",
+                "information": 70
+              },
+              {
+                "start": 44,
+                "end": 47,
+                "text": "参数为",
+                "information": 60
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b163",
+        "text": "￼：五道题在课堂上依次由同学作答并经老师点评确认正确：第 1 题 ￼ 、第 2 题 ￼ 、第 3 题 ￼ 、第 4 题 ￼ （同学作答时有一处笔误，老师指出 ￼ 和 ￼ 正确，按映射定义 ￼ ）、第 5 题 ￼ 。（注：各题作答者署名在字幕前后的对应细节见末尾待核实事项。）",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 33
+          },
+          {
+            "start": 34,
+            "end": 42
+          },
+          {
+            "start": 43,
+            "end": 51
+          },
+          {
+            "start": 52,
+            "end": 60
+          },
+          {
+            "start": 61,
+            "end": 79
+          },
+          {
+            "start": 80,
+            "end": 83
+          },
+          {
+            "start": 84,
+            "end": 94
+          },
+          {
+            "start": 95,
+            "end": 104
+          },
+          {
+            "start": 105,
+            "end": 137
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 107,
+            "text": "￼：五道题在课堂上依次由同学作答并经老师点评确认正确：第 1 题 ￼ 、第 2 题 ￼ 、第 3 题 ￼ 、第 4 题 ￼ （同学作答时有一处笔误，老师指出 ￼ 和 ￼ 正确，按映射定义 ￼ ）、第 5 题 ￼ 。",
+            "importance": 30,
+            "words": [
+              {
+                "start": 20,
+                "end": 26,
+                "text": "点评确认正确",
+                "information": 35
+              }
+            ]
+          },
+          {
+            "start": 107,
+            "end": 136,
+            "text": "（注：各题作答者署名在字幕前后的对应细节见末尾待核实事项。",
+            "importance": 10,
+            "words": [
+              {
+                "start": 130,
+                "end": 135,
+                "text": "待核实事项",
+                "information": 20
+              }
+            ]
+          },
+          {
+            "start": 136,
+            "end": 137,
+            "text": "）",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b164",
+        "text": "纠错码涉及编码与解码两个过程。除了传统的全局解码（从带噪码字 ￼ 恢复整条消息 ￼ ），PCP 中还需要两个关键的“局部”性质：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 31
+          },
+          {
+            "start": 32,
+            "end": 40
+          },
+          {
+            "start": 41,
+            "end": 64
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 15,
+            "text": "纠错码涉及编码与解码两个过程。",
+            "importance": 45,
+            "words": [
+              {
+                "start": 5,
+                "end": 10,
+                "text": "编码与解码",
+                "information": 65
+              }
+            ]
+          },
+          {
+            "start": 15,
+            "end": 64,
+            "text": "除了传统的全局解码（从带噪码字 ￼ 恢复整条消息 ￼ ），PCP 中还需要两个关键的“局部”性质：",
+            "importance": 80,
+            "words": [
+              {
+                "start": 20,
+                "end": 24,
+                "text": "全局解码",
+                "information": 75
+              },
+              {
+                "start": 33,
+                "end": 39,
+                "text": "恢复整条消息",
+                "information": 65
+              },
+              {
+                "start": 58,
+                "end": 60,
+                "text": "局部",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b165",
+        "text": "￼ （Local Decoding）：不需要恢复整条消息，也不需要读完整个码字，只对消息中的某一位（例如 ￼ ）感兴趣，只需读取码字中的少数（如常数）位即可恢复该位。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 53
+          },
+          {
+            "start": 54,
+            "end": 83
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 83,
+            "text": "￼ （Local Decoding）：不需要恢复整条消息，也不需要读完整个码字，只对消息中的某一位（例如 ￼ ）感兴趣，只需读取码字中的少数（如常数）位即可恢复该位。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 3,
+                "end": 17,
+                "text": "Local Decoding",
+                "information": 90
+              },
+              {
+                "start": 19,
+                "end": 28,
+                "text": "不需要恢复整条消息",
+                "information": 80
+              },
+              {
+                "start": 30,
+                "end": 39,
+                "text": "不需要读完整个码字",
+                "information": 80
+              },
+              {
+                "start": 46,
+                "end": 49,
+                "text": "某一位",
+                "information": 70
+              },
+              {
+                "start": 62,
+                "end": 70,
+                "text": "读取码字中的少数",
+                "information": 80
+              },
+              {
+                "start": 78,
+                "end": 82,
+                "text": "恢复该位",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b166",
+        "text": "￼ （Locally Testable Code, LTC）：用来判断一个收到的串 ￼ 是合法码字，还是一个被污染了的码字。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 42
+          },
+          {
+            "start": 43,
+            "end": 62
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 62,
+            "text": "￼ （Locally Testable Code, LTC）：用来判断一个收到的串 ￼ 是合法码字，还是一个被污染了的码字。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 3,
+                "end": 24,
+                "text": "Locally Testable Code",
+                "information": 90
+              },
+              {
+                "start": 26,
+                "end": 29,
+                "text": "LTC",
+                "information": 85
+              },
+              {
+                "start": 33,
+                "end": 41,
+                "text": "判断一个收到的串",
+                "information": 70
+              },
+              {
+                "start": 45,
+                "end": 49,
+                "text": "合法码字",
+                "information": 80
+              },
+              {
+                "start": 54,
+                "end": 61,
+                "text": "被污染了的码字",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b167",
+        "text": "￼： ￼ （Locally Testable Code, LTC）。对 ￼ 和 ￼ ，定义相对汉明距离 ￼ 。称 ￼ 是 ￼-局部可测试的，若存在一个最多查询 ￼ 的 ￼ 个比特的随机测试器 ￼ ，满足：",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 3
+          },
+          {
+            "start": 4,
+            "end": 36
+          },
+          {
+            "start": 37,
+            "end": 40
+          },
+          {
+            "start": 41,
+            "end": 52
+          },
+          {
+            "start": 53,
+            "end": 57
+          },
+          {
+            "start": 58,
+            "end": 61
+          },
+          {
+            "start": 62,
+            "end": 80
+          },
+          {
+            "start": 81,
+            "end": 84
+          },
+          {
+            "start": 85,
+            "end": 96
+          },
+          {
+            "start": 97,
+            "end": 102
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 34,
+            "text": "￼： ￼ （Locally Testable Code, LTC）。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 6,
+                "end": 27,
+                "text": "Locally Testable Code",
+                "information": 90
+              },
+              {
+                "start": 29,
+                "end": 32,
+                "text": "LTC",
+                "information": 85
+              }
+            ]
+          },
+          {
+            "start": 34,
+            "end": 55,
+            "text": "对 ￼ 和 ￼ ，定义相对汉明距离 ￼ 。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 45,
+                "end": 51,
+                "text": "相对汉明距离",
+                "information": 90
+              }
+            ]
+          },
+          {
+            "start": 55,
+            "end": 102,
+            "text": "称 ￼ 是 ￼-局部可测试的，若存在一个最多查询 ￼ 的 ￼ 个比特的随机测试器 ￼ ，满足：",
+            "importance": 90,
+            "words": [
+              {
+                "start": 63,
+                "end": 68,
+                "text": "局部可测试",
+                "information": 85
+              },
+              {
+                "start": 75,
+                "end": 79,
+                "text": "最多查询",
+                "information": 80
+              },
+              {
+                "start": 90,
+                "end": 95,
+                "text": "随机测试器",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b168",
+        "text": "￼：若 ￼ ，则 ￼ ；",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 4
+          },
+          {
+            "start": 5,
+            "end": 9
+          },
+          {
+            "start": 10,
+            "end": 12
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 12,
+            "text": "￼：若 ￼ ，则 ￼ ；",
+            "importance": 95,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b169",
+        "text": "￼：对任意 ￼ ，",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 6
+          },
+          {
+            "start": 7,
+            "end": 9
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 9,
+            "text": "￼：对任意 ￼ ，",
+            "importance": 95,
+            "words": [
+              {
+                "start": 2,
+                "end": 5,
+                "text": "对任意",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b170",
+        "text": "直观上， ￼ 离合法码字子空间越远（被污染越严重），测试器拒绝它的概率就越高。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          },
+          {
+            "start": 6,
+            "end": 39
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 39,
+            "text": "直观上， ￼ 离合法码字子空间越远（被污染越严重），测试器拒绝它的概率就越高。",
+            "importance": 80,
+            "words": [
+              {
+                "start": 7,
+                "end": 17,
+                "text": "离合法码字子空间越远",
+                "information": 85
+              },
+              {
+                "start": 18,
+                "end": 24,
+                "text": "被污染越严重",
+                "information": 70
+              },
+              {
+                "start": 29,
+                "end": 38,
+                "text": "拒绝它的概率就越高",
+                "information": 85
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b171",
+        "text": "不同场景需要不同的纠错码：硬盘存储常发生连续的爆发式错误，常用 RS 码；无线通信面对的是独立的高斯白噪声，常用 ￼ （Polar Code）和 ￼ （Low-Density Parity-Check Code, LDPC）；这些日常主流码往往追求“两 C”（常数码率、常数相对距离），但各方面性能仍未达到理论最优。2021 年，编码理论取得一项重大突破—— ￼ （Dinur–Evra–Livne–Lubotzky–Mozes 与 Panteleev–Kalachev，利用高维扩展图）：构造出了同时满足“常数码率 ￼ 、常数相对距离 ￼ 、常数查询局部可测试 ￼ ”的三 C 二元线性码。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 57
+          },
+          {
+            "start": 58,
+            "end": 73
+          },
+          {
+            "start": 74,
+            "end": 180
+          },
+          {
+            "start": 181,
+            "end": 259
+          },
+          {
+            "start": 260,
+            "end": 269
+          },
+          {
+            "start": 270,
+            "end": 282
+          },
+          {
+            "start": 283,
+            "end": 296
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 37,
+            "text": "不同场景需要不同的纠错码：硬盘存储常发生连续的爆发式错误，常用 RS 码；",
+            "importance": 45,
+            "words": [
+              {
+                "start": 13,
+                "end": 17,
+                "text": "硬盘存储",
+                "information": 40
+              },
+              {
+                "start": 20,
+                "end": 28,
+                "text": "连续的爆发式错误",
+                "information": 60
+              },
+              {
+                "start": 32,
+                "end": 36,
+                "text": "RS 码",
+                "information": 65
+              }
+            ]
+          },
+          {
+            "start": 37,
+            "end": 113,
+            "text": "无线通信面对的是独立的高斯白噪声，常用 ￼ （Polar Code）和 ￼ （Low-Density Parity-Check Code, LDPC）；",
+            "importance": 45,
+            "words": [
+              {
+                "start": 37,
+                "end": 41,
+                "text": "无线通信",
+                "information": 40
+              },
+              {
+                "start": 45,
+                "end": 53,
+                "text": "独立的高斯白噪声",
+                "information": 60
+              },
+              {
+                "start": 60,
+                "end": 70,
+                "text": "Polar Code",
+                "information": 65
+              },
+              {
+                "start": 76,
+                "end": 105,
+                "text": "Low-Density Parity-Check Code",
+                "information": 65
+              },
+              {
+                "start": 107,
+                "end": 111,
+                "text": "LDPC",
+                "information": 65
+              }
+            ]
+          },
+          {
+            "start": 113,
+            "end": 158,
+            "text": "这些日常主流码往往追求“两 C”（常数码率、常数相对距离），但各方面性能仍未达到理论最优。",
+            "importance": 55,
+            "words": [
+              {
+                "start": 125,
+                "end": 128,
+                "text": "两 C",
+                "information": 65
+              },
+              {
+                "start": 130,
+                "end": 134,
+                "text": "常数码率",
+                "information": 70
+              },
+              {
+                "start": 135,
+                "end": 141,
+                "text": "常数相对距离",
+                "information": 70
+              }
+            ]
+          },
+          {
+            "start": 158,
+            "end": 296,
+            "text": "2021 年，编码理论取得一项重大突破—— ￼ （Dinur–Evra–Livne–Lubotzky–Mozes 与 Panteleev–Kalachev，利用高维扩展图）：构造出了同时满足“常数码率 ￼ 、常数相对距离 ￼ 、常数查询局部可测试 ￼ ”的三 C 二元线性码。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 158,
+                "end": 164,
+                "text": "2021 年",
+                "information": 45
+              },
+              {
+                "start": 173,
+                "end": 177,
+                "text": "重大突破",
+                "information": 55
+              },
+              {
+                "start": 238,
+                "end": 243,
+                "text": "高维扩展图",
+                "information": 75
+              },
+              {
+                "start": 254,
+                "end": 258,
+                "text": "常数码率",
+                "information": 75
+              },
+              {
+                "start": 262,
+                "end": 268,
+                "text": "常数相对距离",
+                "information": 75
+              },
+              {
+                "start": 272,
+                "end": 281,
+                "text": "常数查询局部可测试",
+                "information": 85
+              },
+              {
+                "start": 286,
+                "end": 295,
+                "text": "三 C 二元线性码",
+                "information": 85
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b172",
+        "text": "而对于本课的弱化版 PCP 证明，不需要那么精巧的码，只需要用历史上 ￼ 时在深空通信中所用的码—— ￼ 。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 35
+          },
+          {
+            "start": 36,
+            "end": 51
+          },
+          {
+            "start": 52,
+            "end": 54
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 54,
+            "text": "而对于本课的弱化版 PCP 证明，不需要那么精巧的码，只需要用历史上 ￼ 时在深空通信中所用的码—— ￼ 。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 6,
+                "end": 16,
+                "text": "弱化版 PCP 证明",
+                "information": 70
+              },
+              {
+                "start": 17,
+                "end": 26,
+                "text": "不需要那么精巧的码",
+                "information": 60
+              },
+              {
+                "start": 39,
+                "end": 43,
+                "text": "深空通信",
+                "information": 45
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b173",
+        "text": "￼： ￼ （Hadamard Code）。Hadamard 码是一个线性码 ￼ ，它将一个 ￼ 维向量 ￼ 看作一个 ￼ 元线性函数的系数，输出的码字就是该线性函数在所有 ￼ 个点 ￼ 上的真值表：",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 3
+          },
+          {
+            "start": 4,
+            "end": 38
+          },
+          {
+            "start": 39,
+            "end": 46
+          },
+          {
+            "start": 47,
+            "end": 52
+          },
+          {
+            "start": 53,
+            "end": 59
+          },
+          {
+            "start": 60,
+            "end": 86
+          },
+          {
+            "start": 87,
+            "end": 91
+          },
+          {
+            "start": 92,
+            "end": 99
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 21,
+            "text": "￼： ￼ （Hadamard Code）。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 6,
+                "end": 19,
+                "text": "Hadamard Code",
+                "information": 90
+              }
+            ]
+          },
+          {
+            "start": 21,
+            "end": 99,
+            "text": "Hadamard 码是一个线性码 ￼ ，它将一个 ￼ 维向量 ￼ 看作一个 ￼ 元线性函数的系数，输出的码字就是该线性函数在所有 ￼ 个点 ￼ 上的真值表：",
+            "importance": 95,
+            "words": [
+              {
+                "start": 21,
+                "end": 31,
+                "text": "Hadamard 码",
+                "information": 85
+              },
+              {
+                "start": 34,
+                "end": 37,
+                "text": "线性码",
+                "information": 80
+              },
+              {
+                "start": 62,
+                "end": 69,
+                "text": "线性函数的系数",
+                "information": 85
+              },
+              {
+                "start": 70,
+                "end": 75,
+                "text": "输出的码字",
+                "information": 70
+              },
+              {
+                "start": 95,
+                "end": 98,
+                "text": "真值表",
+                "information": 85
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b174",
+        "text": "它的码率非常差（例如 ￼ 时码长达到 ￼ ），看着好像很“蠢”，但它拥有我们最需要的两个性质：极好的最小距离（ ￼ ，相对距离 ￼ ），以及 ￼-局部可测试性。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 11
+          },
+          {
+            "start": 12,
+            "end": 19
+          },
+          {
+            "start": 20,
+            "end": 56
+          },
+          {
+            "start": 57,
+            "end": 64
+          },
+          {
+            "start": 65,
+            "end": 71
+          },
+          {
+            "start": 72,
+            "end": 80
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 80,
+            "text": "它的码率非常差（例如 ￼ 时码长达到 ￼ ），看着好像很“蠢”，但它拥有我们最需要的两个性质：极好的最小距离（ ￼ ，相对距离 ￼ ），以及 ￼-局部可测试性。",
+            "importance": 95,
+            "words": [
+              {
+                "start": 2,
+                "end": 7,
+                "text": "码率非常差",
+                "information": 85
+              },
+              {
+                "start": 50,
+                "end": 54,
+                "text": "最小距离",
+                "information": 80
+              },
+              {
+                "start": 59,
+                "end": 63,
+                "text": "相对距离",
+                "information": 85
+              },
+              {
+                "start": 73,
+                "end": 79,
+                "text": "局部可测试性",
+                "information": 90
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b175",
+        "text": "￼：当 ￼ 时，码长 ￼ ，距离 ￼ 。下面转写 ￼ 的完整真值表（来源核对：lec26 第 27 页，幻灯片 26）：",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 4
+          },
+          {
+            "start": 5,
+            "end": 11
+          },
+          {
+            "start": 12,
+            "end": 17
+          },
+          {
+            "start": 18,
+            "end": 25
+          },
+          {
+            "start": 26,
+            "end": 60
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 20,
+            "text": "￼：当 ￼ 时，码长 ￼ ，距离 ￼ 。",
+            "importance": 60,
+            "words": [
+              {
+                "start": 8,
+                "end": 10,
+                "text": "码长",
+                "information": 60
+              },
+              {
+                "start": 14,
+                "end": 16,
+                "text": "距离",
+                "information": 60
+              }
+            ]
+          },
+          {
+            "start": 20,
+            "end": 60,
+            "text": "下面转写 ￼ 的完整真值表（来源核对：lec26 第 27 页，幻灯片 26）：",
+            "importance": 35,
+            "words": [
+              {
+                "start": 28,
+                "end": 33,
+                "text": "完整真值表",
+                "information": 55
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b176",
+        "text": "0",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "0",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b177",
+        "text": "0",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "0",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b178",
+        "text": "0",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "0",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b179",
+        "text": "0",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "0",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b180",
+        "text": "0",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "0",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b181",
+        "text": "0",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "0",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b182",
+        "text": "0",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "0",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b183",
+        "text": "0",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "0",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b184",
+        "text": "0",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "0",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b185",
+        "text": "1",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "1",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b186",
+        "text": "0",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "0",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b187",
+        "text": "1",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "1",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b188",
+        "text": "0",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "0",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b189",
+        "text": "1",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "1",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b190",
+        "text": "0",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "0",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b191",
+        "text": "1",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "1",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b192",
+        "text": "0",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "0",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b193",
+        "text": "0",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "0",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b194",
+        "text": "1",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "1",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b195",
+        "text": "1",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "1",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b196",
+        "text": "0",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "0",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b197",
+        "text": "0",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "0",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b198",
+        "text": "1",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "1",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b199",
+        "text": "1",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "1",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b200",
+        "text": "0",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "0",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b201",
+        "text": "1",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "1",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b202",
+        "text": "1",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "1",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b203",
+        "text": "0",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "0",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b204",
+        "text": "0",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "0",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b205",
+        "text": "1",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "1",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b206",
+        "text": "1",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "1",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b207",
+        "text": "0",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "0",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b208",
+        "text": "0",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "0",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b209",
+        "text": "0",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "0",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b210",
+        "text": "0",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "0",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b211",
+        "text": "0",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "0",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b212",
+        "text": "1",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "1",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b213",
+        "text": "1",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "1",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b214",
+        "text": "1",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "1",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b215",
+        "text": "1",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "1",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b216",
+        "text": "0",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "0",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b217",
+        "text": "1",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "1",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b218",
+        "text": "0",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "0",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b219",
+        "text": "1",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "1",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b220",
+        "text": "1",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "1",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b221",
+        "text": "0",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "0",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b222",
+        "text": "1",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "1",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b223",
+        "text": "0",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "0",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b224",
+        "text": "0",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "0",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b225",
+        "text": "0",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "0",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b226",
+        "text": "1",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "1",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b227",
+        "text": "1",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "1",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b228",
+        "text": "1",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "1",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b229",
+        "text": "1",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "1",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b230",
+        "text": "0",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "0",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b231",
+        "text": "0",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "0",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b232",
+        "text": "0",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "0",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b233",
+        "text": "1",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "1",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b234",
+        "text": "1",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "1",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b235",
+        "text": "0",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "0",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b236",
+        "text": "1",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "1",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b237",
+        "text": "0",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "0",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b238",
+        "text": "0",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "0",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b239",
+        "text": "1",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "1",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b240",
+        "text": "老师重点验算了蓝色的 ￼ 这一行（对应线性函数 ￼ ）：在 ￼ 处为 ￼ ， ￼ 处为 ￼ ， ￼ 处为 ￼ ， ￼ 处为 ￼ ， ￼ 处为 ￼ ， ￼ 处为 ￼ ， ￼ 处为 ￼ ， ￼ 处为 ￼ ，因此 ￼ 。观察表中任意两行，都恰好在 ￼ 个位置上不同。正因如此，在阿波罗登月深空通信中，即便太空噪声极强，若把照片编码成比如 ￼ 万位长的码字，只要出错位数不超过 ￼ 万位（即小于相对距离 ￼ 的一半， ￼ ），就依然能正确解码还原照片。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 11
+          },
+          {
+            "start": 12,
+            "end": 24
+          },
+          {
+            "start": 25,
+            "end": 30
+          },
+          {
+            "start": 31,
+            "end": 35
+          },
+          {
+            "start": 36,
+            "end": 39
+          },
+          {
+            "start": 40,
+            "end": 44
+          },
+          {
+            "start": 45,
+            "end": 48
+          },
+          {
+            "start": 49,
+            "end": 53
+          },
+          {
+            "start": 54,
+            "end": 57
+          },
+          {
+            "start": 58,
+            "end": 62
+          },
+          {
+            "start": 63,
+            "end": 66
+          },
+          {
+            "start": 67,
+            "end": 71
+          },
+          {
+            "start": 72,
+            "end": 75
+          },
+          {
+            "start": 76,
+            "end": 80
+          },
+          {
+            "start": 81,
+            "end": 84
+          },
+          {
+            "start": 85,
+            "end": 89
+          },
+          {
+            "start": 90,
+            "end": 93
+          },
+          {
+            "start": 94,
+            "end": 98
+          },
+          {
+            "start": 99,
+            "end": 104
+          },
+          {
+            "start": 105,
+            "end": 121
+          },
+          {
+            "start": 122,
+            "end": 166
+          },
+          {
+            "start": 167,
+            "end": 185
+          },
+          {
+            "start": 186,
+            "end": 198
+          },
+          {
+            "start": 199,
+            "end": 205
+          },
+          {
+            "start": 206,
+            "end": 222
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 107,
+            "text": "老师重点验算了蓝色的 ￼ 这一行（对应线性函数 ￼ ）：在 ￼ 处为 ￼ ， ￼ 处为 ￼ ， ￼ 处为 ￼ ， ￼ 处为 ￼ ， ￼ 处为 ￼ ， ￼ 处为 ￼ ， ￼ 处为 ￼ ， ￼ 处为 ￼ ，因此 ￼ 。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 4,
+                "end": 6,
+                "text": "验算",
+                "information": 45
+              },
+              {
+                "start": 19,
+                "end": 23,
+                "text": "线性函数",
+                "information": 65
+              }
+            ]
+          },
+          {
+            "start": 107,
+            "end": 130,
+            "text": "观察表中任意两行，都恰好在 ￼ 个位置上不同。",
+            "importance": 65,
+            "words": [
+              {
+                "start": 111,
+                "end": 115,
+                "text": "任意两行",
+                "information": 65
+              },
+              {
+                "start": 124,
+                "end": 129,
+                "text": "位置上不同",
+                "information": 65
+              }
+            ]
+          },
+          {
+            "start": 130,
+            "end": 222,
+            "text": "正因如此，在阿波罗登月深空通信中，即便太空噪声极强，若把照片编码成比如 ￼ 万位长的码字，只要出错位数不超过 ￼ 万位（即小于相对距离 ￼ 的一半， ￼ ），就依然能正确解码还原照片。",
+            "importance": 55,
+            "words": [
+              {
+                "start": 136,
+                "end": 145,
+                "text": "阿波罗登月深空通信",
+                "information": 40
+              },
+              {
+                "start": 177,
+                "end": 184,
+                "text": "出错位数不超过",
+                "information": 70
+              },
+              {
+                "start": 191,
+                "end": 197,
+                "text": "小于相对距离",
+                "information": 70
+              },
+              {
+                "start": 213,
+                "end": 221,
+                "text": "正确解码还原照片",
+                "information": 65
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b241",
+        "text": "￼：Hadamard 码的距离（lec26 Theorem 12）。对任意两个不同的 ￼ ，其 Hadamard 码字的汉明距离恰好为 ￼ ，即相对距离恰好为 ￼ 。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 43
+          },
+          {
+            "start": 44,
+            "end": 68
+          },
+          {
+            "start": 69,
+            "end": 80
+          },
+          {
+            "start": 81,
+            "end": 83
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 34,
+            "text": "￼：Hadamard 码的距离（lec26 Theorem 12）。",
+            "importance": 95,
+            "words": [
+              {
+                "start": 2,
+                "end": 15,
+                "text": "Hadamard 码的距离",
+                "information": 90
+              },
+              {
+                "start": 22,
+                "end": 32,
+                "text": "Theorem 12",
+                "information": 60
+              }
+            ]
+          },
+          {
+            "start": 34,
+            "end": 83,
+            "text": "对任意两个不同的 ￼ ，其 Hadamard 码字的汉明距离恰好为 ￼ ，即相对距离恰好为 ￼ 。",
+            "importance": 95,
+            "words": [
+              {
+                "start": 35,
+                "end": 42,
+                "text": "任意两个不同的",
+                "information": 75
+              },
+              {
+                "start": 60,
+                "end": 67,
+                "text": "汉明距离恰好为",
+                "information": 90
+              },
+              {
+                "start": 72,
+                "end": 79,
+                "text": "相对距离恰好为",
+                "information": 90
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b242",
+        "text": "￼：设 ￼ 在 ￼ 上均匀随机选取，则",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 4
+          },
+          {
+            "start": 5,
+            "end": 8
+          },
+          {
+            "start": 9,
+            "end": 19
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 19,
+            "text": "￼：设 ￼ 在 ￼ 上均匀随机选取，则",
+            "importance": 65,
+            "words": [
+              {
+                "start": 11,
+                "end": 17,
+                "text": "均匀随机选取",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b243",
+        "text": "（在 ￼ 上加法、减法与异或 ￼ 是一回事。）因为 ￼ ，所以 ￼ ，至少存在一个非零分量。把该非零分量对应的随机比特留到最后取样，无论其余位之和为 ￼ 还是 ￼ ，均匀随机比特加上它之后等于 ￼ 的概率都恰好为 ￼ 。因此 ￼ 个位置中恰好有一半不同，即绝对距离为 ￼ 。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 3
+          },
+          {
+            "start": 4,
+            "end": 15
+          },
+          {
+            "start": 16,
+            "end": 26
+          },
+          {
+            "start": 27,
+            "end": 32
+          },
+          {
+            "start": 33,
+            "end": 75
+          },
+          {
+            "start": 76,
+            "end": 80
+          },
+          {
+            "start": 81,
+            "end": 97
+          },
+          {
+            "start": 98,
+            "end": 107
+          },
+          {
+            "start": 108,
+            "end": 113
+          },
+          {
+            "start": 114,
+            "end": 134
+          },
+          {
+            "start": 135,
+            "end": 137
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 22,
+            "text": "（在 ￼ 上加法、减法与异或 ￼ 是一回事。",
+            "importance": 60,
+            "words": [
+              {
+                "start": 6,
+                "end": 14,
+                "text": "加法、减法与异或",
+                "information": 75
+              },
+              {
+                "start": 17,
+                "end": 21,
+                "text": "是一回事",
+                "information": 55
+              }
+            ]
+          },
+          {
+            "start": 22,
+            "end": 46,
+            "text": "）因为 ￼ ，所以 ￼ ，至少存在一个非零分量。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 35,
+                "end": 45,
+                "text": "至少存在一个非零分量",
+                "information": 85
+              }
+            ]
+          },
+          {
+            "start": 46,
+            "end": 110,
+            "text": "把该非零分量对应的随机比特留到最后取样，无论其余位之和为 ￼ 还是 ￼ ，均匀随机比特加上它之后等于 ￼ 的概率都恰好为 ￼ 。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 48,
+                "end": 65,
+                "text": "非零分量对应的随机比特留到最后取样",
+                "information": 85
+              },
+              {
+                "start": 83,
+                "end": 89,
+                "text": "均匀随机比特",
+                "information": 75
+              },
+              {
+                "start": 100,
+                "end": 106,
+                "text": "概率都恰好为",
+                "information": 85
+              }
+            ]
+          },
+          {
+            "start": 110,
+            "end": 137,
+            "text": "因此 ￼ 个位置中恰好有一半不同，即绝对距离为 ￼ 。",
+            "importance": 80,
+            "words": [
+              {
+                "start": 119,
+                "end": 126,
+                "text": "恰好有一半不同",
+                "information": 80
+              },
+              {
+                "start": 128,
+                "end": 133,
+                "text": "绝对距离为",
+                "information": 80
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b244",
+        "text": "老师强调，当码字足够多时，二元码的相对距离上限就是 ￼ ，因此 Hadamard 码达到了最大可能的相对距离，拥有极强的纠错能力。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 26
+          },
+          {
+            "start": 27,
+            "end": 65
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 65,
+            "text": "老师强调，当码字足够多时，二元码的相对距离上限就是 ￼ ，因此 Hadamard 码达到了最大可能的相对距离，拥有极强的纠错能力。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 13,
+                "end": 23,
+                "text": "二元码的相对距离上限",
+                "information": 90
+              },
+              {
+                "start": 32,
+                "end": 42,
+                "text": "Hadamard 码",
+                "information": 75
+              },
+              {
+                "start": 45,
+                "end": 54,
+                "text": "最大可能的相对距离",
+                "information": 85
+              },
+              {
+                "start": 57,
+                "end": 64,
+                "text": "极强的纠错能力",
+                "information": 70
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b245",
+        "text": "最后，我们可以用两个等价的视角来看待一个长度为 ￼ 的二进制串：既可以把它看作一个向量，也可以把它看作一个布尔函数 ￼ 的真值表。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 24
+          },
+          {
+            "start": 25,
+            "end": 58
+          },
+          {
+            "start": 59,
+            "end": 65
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 65,
+            "text": "最后，我们可以用两个等价的视角来看待一个长度为 ￼ 的二进制串：既可以把它看作一个向量，也可以把它看作一个布尔函数 ￼ 的真值表。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 10,
+                "end": 15,
+                "text": "等价的视角",
+                "information": 70
+              },
+              {
+                "start": 27,
+                "end": 31,
+                "text": "二进制串",
+                "information": 60
+              },
+              {
+                "start": 41,
+                "end": 43,
+                "text": "向量",
+                "information": 75
+              },
+              {
+                "start": 53,
+                "end": 57,
+                "text": "布尔函数",
+                "information": 80
+              },
+              {
+                "start": 61,
+                "end": 64,
+                "text": "真值表",
+                "information": 80
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b246",
+        "text": "￼：Hadamard 码字与线性函数的等价性（lec26 Theorem 13）。一个函数 ￼ 是合法的 Hadamard 码字，当且仅当 ￼ 是一个线性函数（即对所有 ￼ 满足 ￼ ）。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 46
+          },
+          {
+            "start": 47,
+            "end": 70
+          },
+          {
+            "start": 71,
+            "end": 85
+          },
+          {
+            "start": 86,
+            "end": 90
+          },
+          {
+            "start": 91,
+            "end": 94
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 41,
+            "text": "￼：Hadamard 码字与线性函数的等价性（lec26 Theorem 13）。",
+            "importance": 95,
+            "words": [
+              {
+                "start": 2,
+                "end": 22,
+                "text": "Hadamard 码字与线性函数的等价性",
+                "information": 95
+              },
+              {
+                "start": 29,
+                "end": 39,
+                "text": "Theorem 13",
+                "information": 60
+              }
+            ]
+          },
+          {
+            "start": 41,
+            "end": 94,
+            "text": "一个函数 ￼ 是合法的 Hadamard 码字，当且仅当 ￼ 是一个线性函数（即对所有 ￼ 满足 ￼ ）。",
+            "importance": 100,
+            "words": [
+              {
+                "start": 49,
+                "end": 64,
+                "text": "合法的 Hadamard 码字",
+                "information": 85
+              },
+              {
+                "start": 65,
+                "end": 69,
+                "text": "当且仅当",
+                "information": 95
+              },
+              {
+                "start": 75,
+                "end": 79,
+                "text": "线性函数",
+                "information": 90
+              },
+              {
+                "start": 87,
+                "end": 89,
+                "text": "满足",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b247",
+        "text": "￼：",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 2
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 2,
+            "text": "￼：",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b248",
+        "text": "（ ￼ ）若 ￼ 是 Hadamard 码字，则按定义 ￼ ，显然满足 ￼ 。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 2
+          },
+          {
+            "start": 3,
+            "end": 7
+          },
+          {
+            "start": 8,
+            "end": 28
+          },
+          {
+            "start": 29,
+            "end": 36
+          },
+          {
+            "start": 37,
+            "end": 39
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 39,
+            "text": "（ ￼ ）若 ￼ 是 Hadamard 码字，则按定义 ￼ ，显然满足 ￼ 。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 11,
+                "end": 22,
+                "text": "Hadamard 码字",
+                "information": 70
+              },
+              {
+                "start": 24,
+                "end": 27,
+                "text": "按定义",
+                "information": 55
+              },
+              {
+                "start": 31,
+                "end": 35,
+                "text": "显然满足",
+                "information": 60
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b249",
+        "text": "￼：根据本节补充材料《lec26_slides_probabilistically_checkable_proof.pdf》第 29 页（幻灯片 28），反向（ ￼ ）证明在课堂上只口述了“选一组基，线性函数就是 ￼ ”，课件补全的精确步骤为：取标准基向量 ￼ ，由线性性有 ￼ ，其中 ￼ 。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 81
+          },
+          {
+            "start": 82,
+            "end": 107
+          },
+          {
+            "start": 108,
+            "end": 129
+          },
+          {
+            "start": 130,
+            "end": 138
+          },
+          {
+            "start": 139,
+            "end": 144
+          },
+          {
+            "start": 145,
+            "end": 147
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 147,
+            "text": "￼：根据本节补充材料《lec26_slides_probabilistically_checkable_proof.pdf》第 29 页（幻灯片 28），反向（ ￼ ）证明在课堂上只口述了“选一组基，线性函数就是 ￼ ”，课件补全的精确步骤为：取标准基向量 ￼ ，由线性性有 ￼ ，其中 ￼ 。",
+            "importance": 80,
+            "words": [
+              {
+                "start": 77,
+                "end": 79,
+                "text": "反向",
+                "information": 65
+              },
+              {
+                "start": 95,
+                "end": 99,
+                "text": "选一组基",
+                "information": 75
+              },
+              {
+                "start": 123,
+                "end": 128,
+                "text": "标准基向量",
+                "information": 85
+              },
+              {
+                "start": 132,
+                "end": 137,
+                "text": "由线性性有",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b250",
+        "text": "老师还讲了一个区分数学系和计算机系的小笑话：不要上来直接问别人专业，只需问他“什么是线性函数？”——学数学的通常会说“满足 ￼ 的函数”，而学计算机的通常会说“选一组基，写成 ￼ 的函数”。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 62
+          },
+          {
+            "start": 63,
+            "end": 88
+          },
+          {
+            "start": 89,
+            "end": 95
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 48,
+            "text": "老师还讲了一个区分数学系和计算机系的小笑话：不要上来直接问别人专业，只需问他“什么是线性函数？”",
+            "importance": 20,
+            "words": [
+              {
+                "start": 18,
+                "end": 21,
+                "text": "小笑话",
+                "information": 20
+              },
+              {
+                "start": 39,
+                "end": 46,
+                "text": "什么是线性函数",
+                "information": 45
+              }
+            ]
+          },
+          {
+            "start": 48,
+            "end": 95,
+            "text": "——学数学的通常会说“满足 ￼ 的函数”，而学计算机的通常会说“选一组基，写成 ￼ 的函数”。",
+            "importance": 35,
+            "words": [
+              {
+                "start": 50,
+                "end": 54,
+                "text": "学数学的",
+                "information": 35
+              },
+              {
+                "start": 70,
+                "end": 75,
+                "text": "学计算机的",
+                "information": 35
+              },
+              {
+                "start": 80,
+                "end": 84,
+                "text": "选一组基",
+                "information": 55
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b251",
+        "text": "老师在课间后提到，往年这门课主要用板书授课，今年用幻灯片讲的内容会多一些、也相对较难，但肯定了同学们至今的理解和听课状态。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 61
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 61,
+            "text": "老师在课间后提到，往年这门课主要用板书授课，今年用幻灯片讲的内容会多一些、也相对较难，但肯定了同学们至今的理解和听课状态。",
+            "importance": 20,
+            "words": [
+              {
+                "start": 17,
+                "end": 21,
+                "text": "板书授课",
+                "information": 25
+              },
+              {
+                "start": 25,
+                "end": 28,
+                "text": "幻灯片",
+                "information": 25
+              },
+              {
+                "start": 56,
+                "end": 60,
+                "text": "听课状态",
+                "information": 20
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b252",
+        "text": "关于课程周次与考核范围：课表上安排了 15 周，考试范围主要集中在平时的作业和课堂练习；之后的第 16 周内容 ￼ ，也没有作业，但因为课表上有安排，老师仍会照常上课。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 56
+          },
+          {
+            "start": 57,
+            "end": 84
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 44,
+            "text": "关于课程周次与考核范围：课表上安排了 15 周，考试范围主要集中在平时的作业和课堂练习；",
+            "importance": 30,
+            "words": [
+              {
+                "start": 7,
+                "end": 11,
+                "text": "考核范围",
+                "information": 50
+              },
+              {
+                "start": 33,
+                "end": 43,
+                "text": "平时的作业和课堂练习",
+                "information": 55
+              }
+            ]
+          },
+          {
+            "start": 44,
+            "end": 84,
+            "text": "之后的第 16 周内容 ￼ ，也没有作业，但因为课表上有安排，老师仍会照常上课。",
+            "importance": 30,
+            "words": [
+              {
+                "start": 47,
+                "end": 55,
+                "text": "第 16 周内容",
+                "information": 45
+              },
+              {
+                "start": 60,
+                "end": 64,
+                "text": "没有作业",
+                "information": 45
+              },
+              {
+                "start": 79,
+                "end": 83,
+                "text": "照常上课",
+                "information": 35
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b253",
+        "text": "下课时老师表示本周课程到此结束。课后有学生短暂提问（疑似询问考试范围），老师回复“如果不在作业里面应该不会”。课堂最后一段字幕仅余“都有双语”四个字，疑似回复试卷/题目语言问题，因缺乏前文记入待核实事项。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 102
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 16,
+            "text": "下课时老师表示本周课程到此结束。",
+            "importance": 10,
+            "words": []
+          },
+          {
+            "start": 16,
+            "end": 55,
+            "text": "课后有学生短暂提问（疑似询问考试范围），老师回复“如果不在作业里面应该不会”。",
+            "importance": 20,
+            "words": [
+              {
+                "start": 30,
+                "end": 34,
+                "text": "考试范围",
+                "information": 40
+              },
+              {
+                "start": 43,
+                "end": 53,
+                "text": "不在作业里面应该不会",
+                "information": 45
+              }
+            ]
+          },
+          {
+            "start": 55,
+            "end": 102,
+            "text": "课堂最后一段字幕仅余“都有双语”四个字，疑似回复试卷/题目语言问题，因缺乏前文记入待核实事项。",
+            "importance": 15,
+            "words": [
+              {
+                "start": 66,
+                "end": 70,
+                "text": "都有双语",
+                "information": 30
+              },
+              {
+                "start": 96,
+                "end": 101,
+                "text": "待核实事项",
+                "information": 20
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b254",
+        "text": "￼：U01，相关知识点为“去随机化与计算复杂性前沿动态”。字幕 210–211 记为“今年 OpenAI 是把所有的 rl 里面的算法全部去随机化了”，未提及具体论文标题、作者或发表链接，无法仅凭本节 SRT 核实所指结果的具体陈述范围 [00:19:22–00:19:33]。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 139
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 29,
+            "text": "￼：U01，相关知识点为“去随机化与计算复杂性前沿动态”。",
+            "importance": 20,
+            "words": [
+              {
+                "start": 2,
+                "end": 5,
+                "text": "U01",
+                "information": 25
+              },
+              {
+                "start": 13,
+                "end": 17,
+                "text": "去随机化",
+                "information": 45
+              }
+            ]
+          },
+          {
+            "start": 29,
+            "end": 139,
+            "text": "字幕 210–211 记为“今年 OpenAI 是把所有的 rl 里面的算法全部去随机化了”，未提及具体论文标题、作者或发表链接，无法仅凭本节 SRT 核实所指结果的具体陈述范围 [00:19:22–00:19:33]。",
+            "importance": 15,
+            "words": [
+              {
+                "start": 46,
+                "end": 52,
+                "text": "OpenAI",
+                "information": 25
+              },
+              {
+                "start": 94,
+                "end": 107,
+                "text": "无法仅凭本节 SRT 核实",
+                "information": 30
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b255",
+        "text": "￼：U02，相关知识点为“Cook–Levin 定理在数学大结果证明中的应用”。字幕 215–216 记为“CMU 的 rail 等等发的”，该人名读音无法从字幕与本节补充材料中唯一确定 [00:19:49–00:20:16]。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 114
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 40,
+            "text": "￼：U02，相关知识点为“Cook–Levin 定理在数学大结果证明中的应用”。",
+            "importance": 20,
+            "words": [
+              {
+                "start": 2,
+                "end": 5,
+                "text": "U02",
+                "information": 25
+              },
+              {
+                "start": 13,
+                "end": 26,
+                "text": "Cook–Levin 定理",
+                "information": 45
+              }
+            ]
+          },
+          {
+            "start": 40,
+            "end": 114,
+            "text": "字幕 215–216 记为“CMU 的 rail 等等发的”，该人名读音无法从字幕与本节补充材料中唯一确定 [00:19:49–00:20:16]。",
+            "importance": 15,
+            "words": [
+              {
+                "start": 76,
+                "end": 78,
+                "text": "无法",
+                "information": 25
+              },
+              {
+                "start": 89,
+                "end": 93,
+                "text": "唯一确定",
+                "information": 25
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b256",
+        "text": "￼：U03，相关知识点为“单调 L 与单调 NL 分离”。字幕 410–412 记为“差不多是 05 年附近，iron protection 它是有证明了对于单调的一些情况，单调的 L 不等于单调的 NL”。疑指 Aaron Potechin 等的相关工作，但人名 ASR 畸变且年份（2005 年附近 vs 文献常见年份）无法仅凭本节材料确认，故不作定论 [00:34:11–00:34:21]。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 199
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 29,
+            "text": "￼：U03，相关知识点为“单调 L 与单调 NL 分离”。",
+            "importance": 20,
+            "words": [
+              {
+                "start": 2,
+                "end": 5,
+                "text": "U03",
+                "information": 25
+              },
+              {
+                "start": 13,
+                "end": 27,
+                "text": "单调 L 与单调 NL 分离",
+                "information": 45
+              }
+            ]
+          },
+          {
+            "start": 29,
+            "end": 104,
+            "text": "字幕 410–412 记为“差不多是 05 年附近，iron protection 它是有证明了对于单调的一些情况，单调的 L 不等于单调的 NL”。",
+            "importance": 15,
+            "words": [
+              {
+                "start": 87,
+                "end": 102,
+                "text": "单调的 L 不等于单调的 NL",
+                "information": 40
+              }
+            ]
+          },
+          {
+            "start": 104,
+            "end": 199,
+            "text": "疑指 Aaron Potechin 等的相关工作，但人名 ASR 畸变且年份（2005 年附近 vs 文献常见年份）无法仅凭本节材料确认，故不作定论 [00:34:11–00:34:21]。",
+            "importance": 15,
+            "words": [
+              {
+                "start": 107,
+                "end": 121,
+                "text": "Aaron Potechin",
+                "information": 30
+              },
+              {
+                "start": 162,
+                "end": 172,
+                "text": "无法仅凭本节材料确认",
+                "information": 30
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b257",
+        "text": "￼：U04，相关知识点为“线性码课堂练习 5 题的作答学生对应关系”。字幕 1592–1596 点名顺序为“第一题 DR two、第二题 WYH、第三题 THX、第四题秋野唐生晚、第五题沈子轩同学”，而讲评时（字幕 1627–1663）依次为“邓仁同学、王涵宇同学、王子希同学、陈睿同学、沈子轩同学”。其中第 1、2、5 题可大致对应或一致，但第 3 题“THX”与“王子希”、第 4 题“秋野唐生晚”与“陈睿”可能是网名/缩写与真实姓名差异或临时换人作答，字幕无法确认 [02:10:27–02:10:42]、[02:16:50–02:18:46]。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 276
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 35,
+            "text": "￼：U04，相关知识点为“线性码课堂练习 5 题的作答学生对应关系”。",
+            "importance": 20,
+            "words": [
+              {
+                "start": 2,
+                "end": 5,
+                "text": "U04",
+                "information": 25
+              },
+              {
+                "start": 13,
+                "end": 20,
+                "text": "线性码课堂练习",
+                "information": 35
+              }
+            ]
+          },
+          {
+            "start": 35,
+            "end": 151,
+            "text": "字幕 1592–1596 点名顺序为“第一题 DR two、第二题 WYH、第三题 THX、第四题秋野唐生晚、第五题沈子轩同学”，而讲评时（字幕 1627–1663）依次为“邓仁同学、王涵宇同学、王子希同学、陈睿同学、沈子轩同学”。",
+            "importance": 10,
+            "words": []
+          },
+          {
+            "start": 151,
+            "end": 276,
+            "text": "其中第 1、2、5 题可大致对应或一致，但第 3 题“THX”与“王子希”、第 4 题“秋野唐生晚”与“陈睿”可能是网名/缩写与真实姓名差异或临时换人作答，字幕无法确认 [02:10:27–02:10:42]、[02:16:50–02:18:46]。",
+            "importance": 10,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b258",
+        "text": "￼：U05，相关知识点为“课后学生问答（试卷语言）”。整份 SRT 最后一条字幕 1961 仅记录“都有双语”，前后存在约 2 分钟空白（1960 结束于 02:38:41，1961 始于 02:41:04），缺少学生提问内容，无法确定“都有双语”具体指期末试卷还是某项课程材料 [02:41:04–02:41:06]。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 160
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 27,
+            "text": "￼：U05，相关知识点为“课后学生问答（试卷语言）”。",
+            "importance": 20,
+            "words": [
+              {
+                "start": 2,
+                "end": 5,
+                "text": "U05",
+                "information": 25
+              },
+              {
+                "start": 20,
+                "end": 24,
+                "text": "试卷语言",
+                "information": 30
+              }
+            ]
+          },
+          {
+            "start": 27,
+            "end": 160,
+            "text": "整份 SRT 最后一条字幕 1961 仅记录“都有双语”，前后存在约 2 分钟空白（1960 结束于 02:38:41，1961 始于 02:41:04），缺少学生提问内容，无法确定“都有双语”具体指期末试卷还是某项课程材料 [02:41:04–02:41:06]。",
+            "importance": 15,
+            "words": [
+              {
+                "start": 50,
+                "end": 54,
+                "text": "都有双语",
+                "information": 25
+              },
+              {
+                "start": 114,
+                "end": 118,
+                "text": "无法确定",
+                "information": 25
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "/course-note/probability/2026-12-18/": {
+    "schemaVersion": 2,
+    "method": "luna-sentence-word-v1",
+    "offsetEncoding": "utf16",
+    "snapshotHash": "a57478fb3f36bdc3e90a6fa5109728ab0913c88c3a79db4a148bb7b6dff477be",
+    "blocks": [
+      {
+        "id": "b1",
+        "text": "￼: 2026年12月18日 第6-7节￼\n￼: 独立性检验、最大似然估计、皮尔逊卡方统计量、自由度、概率论期末复习、数理统计期末复习、课程考核与考试说明",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 20
+          },
+          {
+            "start": 21,
+            "end": 22
+          },
+          {
+            "start": 23,
+            "end": 77
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 22,
+            "text": "￼: 2026年12月18日 第6-7节￼\n",
+            "importance": 0,
+            "words": []
+          },
+          {
+            "start": 22,
+            "end": 77,
+            "text": "￼: 独立性检验、最大似然估计、皮尔逊卡方统计量、自由度、概率论期末复习、数理统计期末复习、课程考核与考试说明",
+            "importance": 50,
+            "words": [
+              {
+                "start": 25,
+                "end": 30,
+                "text": "独立性检验",
+                "information": 75
+              },
+              {
+                "start": 31,
+                "end": 37,
+                "text": "最大似然估计",
+                "information": 75
+              },
+              {
+                "start": 38,
+                "end": 46,
+                "text": "皮尔逊卡方统计量",
+                "information": 75
+              },
+              {
+                "start": 47,
+                "end": 50,
+                "text": "自由度",
+                "information": 75
+              },
+              {
+                "start": 51,
+                "end": 58,
+                "text": "概率论期末复习",
+                "information": 50
+              },
+              {
+                "start": 59,
+                "end": 67,
+                "text": "数理统计期末复习",
+                "information": 50
+              },
+              {
+                "start": 68,
+                "end": 77,
+                "text": "课程考核与考试说明",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b2",
+        "text": "本节课的新授部分讨论一个重要问题： ￼ （test of independence）。设两个离散型随机变量 ￼ 与 ￼ ，其中 ￼ 取 ￼ 个值（记下标 ￼ ）， ￼ 取 ￼ 个值（记下标 ￼ ）。显然，随机向量 ￼ 总共可以取 ￼ 个不同的值对。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 18
+          },
+          {
+            "start": 19,
+            "end": 54
+          },
+          {
+            "start": 55,
+            "end": 58
+          },
+          {
+            "start": 59,
+            "end": 64
+          },
+          {
+            "start": 65,
+            "end": 68
+          },
+          {
+            "start": 69,
+            "end": 77
+          },
+          {
+            "start": 78,
+            "end": 82
+          },
+          {
+            "start": 83,
+            "end": 86
+          },
+          {
+            "start": 87,
+            "end": 95
+          },
+          {
+            "start": 96,
+            "end": 107
+          },
+          {
+            "start": 108,
+            "end": 115
+          },
+          {
+            "start": 116,
+            "end": 124
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 43,
+            "text": "本节课的新授部分讨论一个重要问题： ￼ （test of independence）。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 21,
+                "end": 41,
+                "text": "test of independence",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 43,
+            "end": 99,
+            "text": "设两个离散型随机变量 ￼ 与 ￼ ，其中 ￼ 取 ￼ 个值（记下标 ￼ ）， ￼ 取 ￼ 个值（记下标 ￼ ）。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 46,
+                "end": 53,
+                "text": "离散型随机变量",
+                "information": 75
+              },
+              {
+                "start": 74,
+                "end": 76,
+                "text": "下标",
+                "information": 25
+              }
+            ]
+          },
+          {
+            "start": 99,
+            "end": 124,
+            "text": "显然，随机向量 ￼ 总共可以取 ￼ 个不同的值对。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 102,
+                "end": 106,
+                "text": "随机向量",
+                "information": 50
+              },
+              {
+                "start": 118,
+                "end": 123,
+                "text": "不同的值对",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b3",
+        "text": "我们要检验的原假设为：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 11
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 11,
+            "text": "我们要检验的原假设为：",
+            "importance": 25,
+            "words": [
+              {
+                "start": 6,
+                "end": 9,
+                "text": "原假设",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b4",
+        "text": "利用随机变量独立性的等价条件（联合分布律等于边际分布律之积）， ￼ 等价于对所有 ￼ 和 ￼ ，都有：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 32
+          },
+          {
+            "start": 33,
+            "end": 41
+          },
+          {
+            "start": 42,
+            "end": 45
+          },
+          {
+            "start": 46,
+            "end": 51
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 51,
+            "text": "利用随机变量独立性的等价条件（联合分布律等于边际分布律之积）， ￼ 等价于对所有 ￼ 和 ￼ ，都有：",
+            "importance": 90,
+            "words": [
+              {
+                "start": 6,
+                "end": 9,
+                "text": "独立性",
+                "information": 75
+              },
+              {
+                "start": 10,
+                "end": 14,
+                "text": "等价条件",
+                "information": 50
+              },
+              {
+                "start": 15,
+                "end": 20,
+                "text": "联合分布律",
+                "information": 75
+              },
+              {
+                "start": 22,
+                "end": 29,
+                "text": "边际分布律之积",
+                "information": 75
+              },
+              {
+                "start": 34,
+                "end": 37,
+                "text": "等价于",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b5",
+        "text": "引入如下简记符号：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 9
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 9,
+            "text": "引入如下简记符号：",
+            "importance": 25,
+            "words": [
+              {
+                "start": 4,
+                "end": 8,
+                "text": "简记符号",
+                "information": 25
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b6",
+        "text": "联合概率： ￼ ；",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 6
+          },
+          {
+            "start": 7,
+            "end": 9
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 9,
+            "text": "联合概率： ￼ ；",
+            "importance": 50,
+            "words": [
+              {
+                "start": 0,
+                "end": 4,
+                "text": "联合概率",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b7",
+        "text": "￼ 的边际概率： ￼ ；",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 9
+          },
+          {
+            "start": 10,
+            "end": 12
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 12,
+            "text": "￼ 的边际概率： ￼ ；",
+            "importance": 50,
+            "words": [
+              {
+                "start": 3,
+                "end": 7,
+                "text": "边际概率",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b8",
+        "text": "￼ 的边际概率： ￼ 。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 9
+          },
+          {
+            "start": 10,
+            "end": 12
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 12,
+            "text": "￼ 的边际概率： ￼ 。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 3,
+                "end": 7,
+                "text": "边际概率",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b9",
+        "text": "于是，独立性检验问题就转化为一个关于离散分布的假设检验问题：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 30
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 30,
+            "text": "于是，独立性检验问题就转化为一个关于离散分布的假设检验问题：",
+            "importance": 75,
+            "words": [
+              {
+                "start": 3,
+                "end": 8,
+                "text": "独立性检验",
+                "information": 75
+              },
+              {
+                "start": 18,
+                "end": 22,
+                "text": "离散分布",
+                "information": 50
+              },
+              {
+                "start": 23,
+                "end": 27,
+                "text": "假设检验",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b10",
+        "text": "老师指出，这个问题与上节课讲过的已知分布拟合优度检验（原假设为 ￼ ）存在本质区别：在原来的拟合优度检验中， ￼ 是事先给定的一组已知概率分布；而在这里，虽然原假设的形式类似 ￼ ，但其中的边际概率 ￼ 和 ￼ 都是 ￼ 。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 32
+          },
+          {
+            "start": 33,
+            "end": 55
+          },
+          {
+            "start": 56,
+            "end": 88
+          },
+          {
+            "start": 89,
+            "end": 100
+          },
+          {
+            "start": 101,
+            "end": 104
+          },
+          {
+            "start": 105,
+            "end": 109
+          },
+          {
+            "start": 110,
+            "end": 112
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 72,
+            "text": "老师指出，这个问题与上节课讲过的已知分布拟合优度检验（原假设为 ￼ ）存在本质区别：在原来的拟合优度检验中， ￼ 是事先给定的一组已知概率分布；",
+            "importance": 85,
+            "words": [
+              {
+                "start": 20,
+                "end": 26,
+                "text": "拟合优度检验",
+                "information": 75
+              },
+              {
+                "start": 37,
+                "end": 41,
+                "text": "本质区别",
+                "information": 75
+              },
+              {
+                "start": 58,
+                "end": 62,
+                "text": "事先给定",
+                "information": 50
+              },
+              {
+                "start": 65,
+                "end": 71,
+                "text": "已知概率分布",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 72,
+            "end": 112,
+            "text": "而在这里，虽然原假设的形式类似 ￼ ，但其中的边际概率 ￼ 和 ￼ 都是 ￼ 。",
+            "importance": 100,
+            "words": [
+              {
+                "start": 79,
+                "end": 82,
+                "text": "原假设",
+                "information": 50
+              },
+              {
+                "start": 95,
+                "end": 99,
+                "text": "边际概率",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b11",
+        "text": "在 ￼ 为真时，可以把每个联合概率 ￼ 看成未知参数 ￼ 和 ￼ 的函数。数一数其中有多少个 ￼ 未知参数：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 2
+          },
+          {
+            "start": 3,
+            "end": 18
+          },
+          {
+            "start": 19,
+            "end": 27
+          },
+          {
+            "start": 28,
+            "end": 31
+          },
+          {
+            "start": 32,
+            "end": 47
+          },
+          {
+            "start": 48,
+            "end": 54
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 37,
+            "text": "在 ￼ 为真时，可以把每个联合概率 ￼ 看成未知参数 ￼ 和 ￼ 的函数。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 13,
+                "end": 17,
+                "text": "联合概率",
+                "information": 50
+              },
+              {
+                "start": 22,
+                "end": 26,
+                "text": "未知参数",
+                "information": 75
+              },
+              {
+                "start": 34,
+                "end": 36,
+                "text": "函数",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 37,
+            "end": 54,
+            "text": "数一数其中有多少个 ￼ 未知参数：",
+            "importance": 50,
+            "words": [
+              {
+                "start": 49,
+                "end": 53,
+                "text": "未知参数",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b12",
+        "text": "由于所有行边际概率满足归一化约束 ￼ ，只要知道前 ￼ 个，最后一个 ￼ 就完全确定，因此 ￼ 中独立的参数有 ￼ 个；",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 17
+          },
+          {
+            "start": 18,
+            "end": 26
+          },
+          {
+            "start": 27,
+            "end": 35
+          },
+          {
+            "start": 36,
+            "end": 46
+          },
+          {
+            "start": 47,
+            "end": 56
+          },
+          {
+            "start": 57,
+            "end": 60
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 60,
+            "text": "由于所有行边际概率满足归一化约束 ￼ ，只要知道前 ￼ 个，最后一个 ￼ 就完全确定，因此 ￼ 中独立的参数有 ￼ 个；",
+            "importance": 75,
+            "words": [
+              {
+                "start": 4,
+                "end": 9,
+                "text": "行边际概率",
+                "information": 50
+              },
+              {
+                "start": 11,
+                "end": 16,
+                "text": "归一化约束",
+                "information": 75
+              },
+              {
+                "start": 38,
+                "end": 42,
+                "text": "完全确定",
+                "information": 50
+              },
+              {
+                "start": 49,
+                "end": 54,
+                "text": "独立的参数",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b13",
+        "text": "同理，所有列边际概率满足 ￼ ，因此 ￼ 中独立的参数有 ￼ 个；",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 13
+          },
+          {
+            "start": 14,
+            "end": 19
+          },
+          {
+            "start": 20,
+            "end": 29
+          },
+          {
+            "start": 30,
+            "end": 33
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 33,
+            "text": "同理，所有列边际概率满足 ￼ ，因此 ￼ 中独立的参数有 ￼ 个；",
+            "importance": 75,
+            "words": [
+              {
+                "start": 5,
+                "end": 10,
+                "text": "列边际概率",
+                "information": 50
+              },
+              {
+                "start": 22,
+                "end": 27,
+                "text": "独立的参数",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b14",
+        "text": "两者合计，未知独立参数总数为 ￼ 个。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 15
+          },
+          {
+            "start": 16,
+            "end": 19
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 19,
+            "text": "两者合计，未知独立参数总数为 ￼ 个。",
+            "importance": 100,
+            "words": [
+              {
+                "start": 5,
+                "end": 13,
+                "text": "未知独立参数总数",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b15",
+        "text": "回顾上节课最后介绍的思路：当分布概率 ￼ 是未知参数 ￼ 的函数时，我们先用 ￼ （Maximum Likelihood Estimation, MLE）把这些未知参数估计出来，再代回构造卡方检验统计量。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 19
+          },
+          {
+            "start": 20,
+            "end": 27
+          },
+          {
+            "start": 28,
+            "end": 39
+          },
+          {
+            "start": 40,
+            "end": 102
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 102,
+            "text": "回顾上节课最后介绍的思路：当分布概率 ￼ 是未知参数 ￼ 的函数时，我们先用 ￼ （Maximum Likelihood Estimation, MLE）把这些未知参数估计出来，再代回构造卡方检验统计量。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 14,
+                "end": 18,
+                "text": "分布概率",
+                "information": 50
+              },
+              {
+                "start": 22,
+                "end": 26,
+                "text": "未知参数",
+                "information": 50
+              },
+              {
+                "start": 42,
+                "end": 71,
+                "text": "Maximum Likelihood Estimation",
+                "information": 75
+              },
+              {
+                "start": 73,
+                "end": 76,
+                "text": "MLE",
+                "information": 75
+              },
+              {
+                "start": 84,
+                "end": 88,
+                "text": "估计出来",
+                "information": 50
+              },
+              {
+                "start": 94,
+                "end": 101,
+                "text": "卡方检验统计量",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b16",
+        "text": "为了估计未知参数 ￼ 与 ￼ ，我们进行 ￼ 次独立同分布的简单随机抽样，得到 ￼ 个样本 ￼ （ ￼ ），表示第 ￼ 次抽样观察到 ￼ 。记 ￼ 为这 ￼ 次抽样中出现 ￼ 的频数（次数）。相应地，定义两个边际频数：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 9
+          },
+          {
+            "start": 10,
+            "end": 13
+          },
+          {
+            "start": 14,
+            "end": 21
+          },
+          {
+            "start": 22,
+            "end": 40
+          },
+          {
+            "start": 41,
+            "end": 46
+          },
+          {
+            "start": 47,
+            "end": 50
+          },
+          {
+            "start": 51,
+            "end": 58
+          },
+          {
+            "start": 59,
+            "end": 67
+          },
+          {
+            "start": 68,
+            "end": 72
+          },
+          {
+            "start": 73,
+            "end": 77
+          },
+          {
+            "start": 78,
+            "end": 86
+          },
+          {
+            "start": 87,
+            "end": 109
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 70,
+            "text": "为了估计未知参数 ￼ 与 ￼ ，我们进行 ￼ 次独立同分布的简单随机抽样，得到 ￼ 个样本 ￼ （ ￼ ），表示第 ￼ 次抽样观察到 ￼ 。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 24,
+                "end": 29,
+                "text": "独立同分布",
+                "information": 75
+              },
+              {
+                "start": 30,
+                "end": 36,
+                "text": "简单随机抽样",
+                "information": 50
+              },
+              {
+                "start": 43,
+                "end": 45,
+                "text": "样本",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 70,
+            "end": 96,
+            "text": "记 ￼ 为这 ￼ 次抽样中出现 ￼ 的频数（次数）。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 89,
+                "end": 91,
+                "text": "频数",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 96,
+            "end": 109,
+            "text": "相应地，定义两个边际频数：",
+            "importance": 25,
+            "words": [
+              {
+                "start": 104,
+                "end": 108,
+                "text": "边际频数",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b17",
+        "text": "行频数： ￼ ，表示只关注第一个变量 ￼ 取值 ￼ 的次数（不关心 ￼ 取什么值）；",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          },
+          {
+            "start": 6,
+            "end": 19
+          },
+          {
+            "start": 20,
+            "end": 24
+          },
+          {
+            "start": 25,
+            "end": 34
+          },
+          {
+            "start": 35,
+            "end": 42
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 42,
+            "text": "行频数： ￼ ，表示只关注第一个变量 ￼ 取值 ￼ 的次数（不关心 ￼ 取什么值）；",
+            "importance": 50,
+            "words": [
+              {
+                "start": 0,
+                "end": 3,
+                "text": "行频数",
+                "information": 75
+              },
+              {
+                "start": 30,
+                "end": 33,
+                "text": "不关心",
+                "information": 25
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b18",
+        "text": "列频数： ￼ ，表示只关注第二个变量 ￼ 取值 ￼ 的次数（不关心 ￼ 取什么值）。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          },
+          {
+            "start": 6,
+            "end": 19
+          },
+          {
+            "start": 20,
+            "end": 24
+          },
+          {
+            "start": 25,
+            "end": 34
+          },
+          {
+            "start": 35,
+            "end": 42
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 42,
+            "text": "列频数： ￼ ，表示只关注第二个变量 ￼ 取值 ￼ 的次数（不关心 ￼ 取什么值）。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 0,
+                "end": 3,
+                "text": "列频数",
+                "information": 75
+              },
+              {
+                "start": 30,
+                "end": 33,
+                "text": "不关心",
+                "information": 25
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b19",
+        "text": "￼：在 ￼ 成立的条件下，用最大似然法求边际概率 ￼ 与 ￼ 的估计值。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 4
+          },
+          {
+            "start": 5,
+            "end": 25
+          },
+          {
+            "start": 26,
+            "end": 29
+          },
+          {
+            "start": 30,
+            "end": 36
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 36,
+            "text": "￼：在 ￼ 成立的条件下，用最大似然法求边际概率 ￼ 与 ￼ 的估计值。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 6,
+                "end": 11,
+                "text": "成立的条件",
+                "information": 50
+              },
+              {
+                "start": 14,
+                "end": 19,
+                "text": "最大似然法",
+                "information": 75
+              },
+              {
+                "start": 20,
+                "end": 24,
+                "text": "边际概率",
+                "information": 50
+              },
+              {
+                "start": 32,
+                "end": 35,
+                "text": "估计值",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b20",
+        "text": "第一步，由于 ￼ 次抽样相互独立，观察到具体样本序列 ￼ 的联合概率（即似然函数）为：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 7
+          },
+          {
+            "start": 8,
+            "end": 27
+          },
+          {
+            "start": 28,
+            "end": 43
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 43,
+            "text": "第一步，由于 ￼ 次抽样相互独立，观察到具体样本序列 ￼ 的联合概率（即似然函数）为：",
+            "importance": 60,
+            "words": [
+              {
+                "start": 12,
+                "end": 16,
+                "text": "相互独立",
+                "information": 75
+              },
+              {
+                "start": 30,
+                "end": 34,
+                "text": "联合概率",
+                "information": 50
+              },
+              {
+                "start": 36,
+                "end": 40,
+                "text": "似然函数",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b21",
+        "text": "这里将相同的 ￼ 合并（例如若两次抽样都出现 ￼ ，则贡献因子 ￼ ）。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 7
+          },
+          {
+            "start": 8,
+            "end": 23
+          },
+          {
+            "start": 24,
+            "end": 32
+          },
+          {
+            "start": 33,
+            "end": 36
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 36,
+            "text": "这里将相同的 ￼ 合并（例如若两次抽样都出现 ￼ ，则贡献因子 ￼ ）。",
+            "importance": 25,
+            "words": [
+              {
+                "start": 9,
+                "end": 11,
+                "text": "合并",
+                "information": 50
+              },
+              {
+                "start": 27,
+                "end": 31,
+                "text": "贡献因子",
+                "information": 25
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b22",
+        "text": "第二步，在 ￼ 为真时，联合概率等于边际概率之积 ￼ ，代入上式并拆分乘积：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 6
+          },
+          {
+            "start": 7,
+            "end": 25
+          },
+          {
+            "start": 26,
+            "end": 38
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 38,
+            "text": "第二步，在 ￼ 为真时，联合概率等于边际概率之积 ￼ ，代入上式并拆分乘积：",
+            "importance": 60,
+            "words": [
+              {
+                "start": 12,
+                "end": 16,
+                "text": "联合概率",
+                "information": 50
+              },
+              {
+                "start": 18,
+                "end": 24,
+                "text": "边际概率之积",
+                "information": 75
+              },
+              {
+                "start": 33,
+                "end": 37,
+                "text": "拆分乘积",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b23",
+        "text": "第三步，利用有限乘积的交换律分别合并指数。对第一部分，固定 ￼ 后让 ￼ 从 ￼ 变到 ￼ ，指数之和 ￼ ；对第二部分，先交换乘积次序（固定 ￼ 后让 ￼ 从 ￼ 变到 ￼ ），指数之和 ￼ 。于是：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 30
+          },
+          {
+            "start": 31,
+            "end": 35
+          },
+          {
+            "start": 36,
+            "end": 39
+          },
+          {
+            "start": 40,
+            "end": 44
+          },
+          {
+            "start": 45,
+            "end": 52
+          },
+          {
+            "start": 53,
+            "end": 72
+          },
+          {
+            "start": 73,
+            "end": 77
+          },
+          {
+            "start": 78,
+            "end": 81
+          },
+          {
+            "start": 82,
+            "end": 86
+          },
+          {
+            "start": 87,
+            "end": 95
+          },
+          {
+            "start": 96,
+            "end": 101
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 21,
+            "text": "第三步，利用有限乘积的交换律分别合并指数。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 6,
+                "end": 10,
+                "text": "有限乘积",
+                "information": 50
+              },
+              {
+                "start": 11,
+                "end": 14,
+                "text": "交换律",
+                "information": 50
+              },
+              {
+                "start": 16,
+                "end": 20,
+                "text": "合并指数",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 21,
+            "end": 55,
+            "text": "对第一部分，固定 ￼ 后让 ￼ 从 ￼ 变到 ￼ ，指数之和 ￼ ；",
+            "importance": 50,
+            "words": [
+              {
+                "start": 47,
+                "end": 51,
+                "text": "指数之和",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 55,
+            "end": 98,
+            "text": "对第二部分，先交换乘积次序（固定 ￼ 后让 ￼ 从 ￼ 变到 ￼ ），指数之和 ￼ 。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 62,
+                "end": 68,
+                "text": "交换乘积次序",
+                "information": 50
+              },
+              {
+                "start": 90,
+                "end": 94,
+                "text": "指数之和",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 98,
+            "end": 101,
+            "text": "于是：",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b24",
+        "text": "第四步，对似然函数取对数，得到对数似然函数：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 22
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 22,
+            "text": "第四步，对似然函数取对数，得到对数似然函数：",
+            "importance": 50,
+            "words": [
+              {
+                "start": 9,
+                "end": 12,
+                "text": "取对数",
+                "information": 50
+              },
+              {
+                "start": 15,
+                "end": 21,
+                "text": "对数似然函数",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b25",
+        "text": "第五步，考虑归一化约束，参数之间并不独立。用 ￼ 消去最后一个行边际概率，用 ￼ 消去最后一个列边际概率，将对数似然函数写成仅含独立参数的形式：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 23
+          },
+          {
+            "start": 24,
+            "end": 39
+          },
+          {
+            "start": 40,
+            "end": 72
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 21,
+            "text": "第五步，考虑归一化约束，参数之间并不独立。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 6,
+                "end": 11,
+                "text": "归一化约束",
+                "information": 75
+              },
+              {
+                "start": 16,
+                "end": 20,
+                "text": "并不独立",
+                "information": 100
+              }
+            ]
+          },
+          {
+            "start": 21,
+            "end": 72,
+            "text": "用 ￼ 消去最后一个行边际概率，用 ￼ 消去最后一个列边际概率，将对数似然函数写成仅含独立参数的形式：",
+            "importance": 60,
+            "words": [
+              {
+                "start": 25,
+                "end": 27,
+                "text": "消去",
+                "information": 50
+              },
+              {
+                "start": 31,
+                "end": 36,
+                "text": "行边际概率",
+                "information": 50
+              },
+              {
+                "start": 47,
+                "end": 52,
+                "text": "列边际概率",
+                "information": 50
+              },
+              {
+                "start": 62,
+                "end": 68,
+                "text": "仅含独立参数",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b26",
+        "text": "第六步，对任意 ￼ 关于 ￼ 求偏导并令其等于 ￼ 。注意含 ￼ 的只有第 ￼ 项和最后一项，后者求导时还要乘上内层导数 ￼ ：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 8
+          },
+          {
+            "start": 9,
+            "end": 13
+          },
+          {
+            "start": 14,
+            "end": 24
+          },
+          {
+            "start": 25,
+            "end": 31
+          },
+          {
+            "start": 32,
+            "end": 38
+          },
+          {
+            "start": 39,
+            "end": 61
+          },
+          {
+            "start": 62,
+            "end": 64
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 27,
+            "text": "第六步，对任意 ￼ 关于 ￼ 求偏导并令其等于 ￼ 。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 15,
+                "end": 18,
+                "text": "求偏导",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 27,
+            "end": 64,
+            "text": "注意含 ￼ 的只有第 ￼ 项和最后一项，后者求导时还要乘上内层导数 ￼ ：",
+            "importance": 50,
+            "words": [
+              {
+                "start": 56,
+                "end": 60,
+                "text": "内层导数",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b27",
+        "text": "移项得到对所有 ￼ 都成立的连等式：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 8
+          },
+          {
+            "start": 9,
+            "end": 18
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 18,
+            "text": "移项得到对所有 ￼ 都成立的连等式：",
+            "importance": 50,
+            "words": [
+              {
+                "start": 14,
+                "end": 17,
+                "text": "连等式",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b28",
+        "text": "第七步，利用“小学生的知识”（即等比性质/合比性质），连等式的值等于所有分子之和除以所有分母之和：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 49
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 49,
+            "text": "第七步，利用“小学生的知识”（即等比性质/合比性质），连等式的值等于所有分子之和除以所有分母之和：",
+            "importance": 50,
+            "words": [
+              {
+                "start": 16,
+                "end": 20,
+                "text": "等比性质",
+                "information": 75
+              },
+              {
+                "start": 21,
+                "end": 25,
+                "text": "合比性质",
+                "information": 75
+              },
+              {
+                "start": 36,
+                "end": 40,
+                "text": "分子之和",
+                "information": 50
+              },
+              {
+                "start": 44,
+                "end": 48,
+                "text": "分母之和",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b29",
+        "text": "由此解得 ￼ 的最大似然估计为（对 ￼ 均成立）：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          },
+          {
+            "start": 6,
+            "end": 18
+          },
+          {
+            "start": 19,
+            "end": 25
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 25,
+            "text": "由此解得 ￼ 的最大似然估计为（对 ￼ 均成立）：",
+            "importance": 100,
+            "words": [
+              {
+                "start": 8,
+                "end": 14,
+                "text": "最大似然估计",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b30",
+        "text": "第八步，完全对称地，对任意 ￼ 关于 ￼ 求偏导并令其为 ￼ ：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 14
+          },
+          {
+            "start": 15,
+            "end": 19
+          },
+          {
+            "start": 20,
+            "end": 29
+          },
+          {
+            "start": 30,
+            "end": 32
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 32,
+            "text": "第八步，完全对称地，对任意 ￼ 关于 ￼ 求偏导并令其为 ￼ ：",
+            "importance": 50,
+            "words": [
+              {
+                "start": 4,
+                "end": 8,
+                "text": "完全对称",
+                "information": 25
+              },
+              {
+                "start": 21,
+                "end": 24,
+                "text": "求偏导",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b31",
+        "text": "同样写出连等式并将分子、分母分别相加（分子和为 ￼ ，分母和为 ￼ ），解得 ￼ 的最大似然估计为（对 ￼ 均成立）：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 24
+          },
+          {
+            "start": 25,
+            "end": 32
+          },
+          {
+            "start": 33,
+            "end": 39
+          },
+          {
+            "start": 40,
+            "end": 52
+          },
+          {
+            "start": 53,
+            "end": 59
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 59,
+            "text": "同样写出连等式并将分子、分母分别相加（分子和为 ￼ ，分母和为 ￼ ），解得 ￼ 的最大似然估计为（对 ￼ 均成立）：",
+            "importance": 100,
+            "words": [
+              {
+                "start": 4,
+                "end": 7,
+                "text": "连等式",
+                "information": 50
+              },
+              {
+                "start": 42,
+                "end": 48,
+                "text": "最大似然估计",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b32",
+        "text": "将最大似然估计 ￼ 和 ￼ 代回原假设，原假设下的联合概率估计为：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 8
+          },
+          {
+            "start": 9,
+            "end": 12
+          },
+          {
+            "start": 13,
+            "end": 33
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 33,
+            "text": "将最大似然估计 ￼ 和 ￼ 代回原假设，原假设下的联合概率估计为：",
+            "importance": 75,
+            "words": [
+              {
+                "start": 1,
+                "end": 7,
+                "text": "最大似然估计",
+                "information": 50
+              },
+              {
+                "start": 16,
+                "end": 19,
+                "text": "原假设",
+                "information": 50
+              },
+              {
+                "start": 25,
+                "end": 31,
+                "text": "联合概率估计",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b33",
+        "text": "回顾已知分布的 ￼ （Pearson's chi-square goodness-of-fit test）：对于 ￼ ，由于 ￼ 的频率估计是 ￼ ，我们希望 ￼ 足够小，即偏差 ￼ 足够小，因此构造相对平方误差统计量：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 8
+          },
+          {
+            "start": 9,
+            "end": 57
+          },
+          {
+            "start": 58,
+            "end": 63
+          },
+          {
+            "start": 64,
+            "end": 72
+          },
+          {
+            "start": 73,
+            "end": 80
+          },
+          {
+            "start": 81,
+            "end": 90
+          },
+          {
+            "start": 91,
+            "end": 110
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 110,
+            "text": "回顾已知分布的 ￼ （Pearson's chi-square goodness-of-fit test）：对于 ￼ ，由于 ￼ 的频率估计是 ￼ ，我们希望 ￼ 足够小，即偏差 ￼ 足够小，因此构造相对平方误差统计量：",
+            "importance": 75,
+            "words": [
+              {
+                "start": 11,
+                "end": 52,
+                "text": "Pearson's chi-square goodness-of-fit test",
+                "information": 75
+              },
+              {
+                "start": 66,
+                "end": 70,
+                "text": "频率估计",
+                "information": 50
+              },
+              {
+                "start": 87,
+                "end": 89,
+                "text": "偏差",
+                "information": 50
+              },
+              {
+                "start": 100,
+                "end": 109,
+                "text": "相对平方误差统计量",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b34",
+        "text": "￼：构造独立性检验的卡方统计量并确定其渐近分布的自由度。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 28
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 28,
+            "text": "￼：构造独立性检验的卡方统计量并确定其渐近分布的自由度。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 4,
+                "end": 9,
+                "text": "独立性检验",
+                "information": 75
+              },
+              {
+                "start": 10,
+                "end": 15,
+                "text": "卡方统计量",
+                "information": 75
+              },
+              {
+                "start": 19,
+                "end": 23,
+                "text": "渐近分布",
+                "information": 50
+              },
+              {
+                "start": 24,
+                "end": 27,
+                "text": "自由度",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b35",
+        "text": "第一步，将单下标 ￼ 替换为二维下标 ￼ ，把理论频数 ￼ 替换为 ￼ 下的估计期望频数 ￼ ，得到独立性检验统计量：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 9
+          },
+          {
+            "start": 10,
+            "end": 19
+          },
+          {
+            "start": 20,
+            "end": 28
+          },
+          {
+            "start": 29,
+            "end": 34
+          },
+          {
+            "start": 35,
+            "end": 45
+          },
+          {
+            "start": 46,
+            "end": 59
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 59,
+            "text": "第一步，将单下标 ￼ 替换为二维下标 ￼ ，把理论频数 ￼ 替换为 ￼ 下的估计期望频数 ￼ ，得到独立性检验统计量：",
+            "importance": 85,
+            "words": [
+              {
+                "start": 23,
+                "end": 27,
+                "text": "理论频数",
+                "information": 50
+              },
+              {
+                "start": 38,
+                "end": 44,
+                "text": "估计期望频数",
+                "information": 75
+              },
+              {
+                "start": 50,
+                "end": 58,
+                "text": "独立性检验统计量",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b36",
+        "text": "第二步，确定该统计量在 ￼ 成立时的近似（极限）分布自由度。若没有通过最大似然估计未知参数，由于 ￼ 取 ￼ 个值、 ￼ 取 ￼ 个值，总共有 ￼ 个联合概率格点；又因总概率之和为 ￼ 存在一个线性约束，所以原本的自由度为 ￼ 。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 12
+          },
+          {
+            "start": 13,
+            "end": 49
+          },
+          {
+            "start": 50,
+            "end": 53
+          },
+          {
+            "start": 54,
+            "end": 59
+          },
+          {
+            "start": 60,
+            "end": 63
+          },
+          {
+            "start": 64,
+            "end": 72
+          },
+          {
+            "start": 73,
+            "end": 91
+          },
+          {
+            "start": 92,
+            "end": 112
+          },
+          {
+            "start": 113,
+            "end": 115
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 30,
+            "text": "第二步，确定该统计量在 ￼ 成立时的近似（极限）分布自由度。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 21,
+                "end": 23,
+                "text": "极限",
+                "information": 50
+              },
+              {
+                "start": 26,
+                "end": 29,
+                "text": "自由度",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 30,
+            "end": 82,
+            "text": "若没有通过最大似然估计未知参数，由于 ￼ 取 ￼ 个值、 ￼ 取 ￼ 个值，总共有 ￼ 个联合概率格点；",
+            "importance": 50,
+            "words": [
+              {
+                "start": 31,
+                "end": 33,
+                "text": "没有",
+                "information": 50
+              },
+              {
+                "start": 35,
+                "end": 41,
+                "text": "最大似然估计",
+                "information": 50
+              },
+              {
+                "start": 75,
+                "end": 81,
+                "text": "联合概率格点",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 82,
+            "end": 115,
+            "text": "又因总概率之和为 ￼ 存在一个线性约束，所以原本的自由度为 ￼ 。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 84,
+                "end": 89,
+                "text": "总概率之和",
+                "information": 50
+              },
+              {
+                "start": 97,
+                "end": 101,
+                "text": "线性约束",
+                "information": 75
+              },
+              {
+                "start": 104,
+                "end": 110,
+                "text": "原本的自由度",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b37",
+        "text": "第三步，由于我们用最大似然估计估算了未知边际概率 ￼ 与 ￼ ，必须减去估计参数所消耗掉的自由度（参数个数），即 ￼ ：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 25
+          },
+          {
+            "start": 26,
+            "end": 29
+          },
+          {
+            "start": 30,
+            "end": 57
+          },
+          {
+            "start": 58,
+            "end": 60
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 60,
+            "text": "第三步，由于我们用最大似然估计估算了未知边际概率 ￼ 与 ￼ ，必须减去估计参数所消耗掉的自由度（参数个数），即 ￼ ：",
+            "importance": 90,
+            "words": [
+              {
+                "start": 9,
+                "end": 15,
+                "text": "最大似然估计",
+                "information": 50
+              },
+              {
+                "start": 18,
+                "end": 24,
+                "text": "未知边际概率",
+                "information": 50
+              },
+              {
+                "start": 34,
+                "end": 36,
+                "text": "减去",
+                "information": 75
+              },
+              {
+                "start": 41,
+                "end": 48,
+                "text": "消耗掉的自由度",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b38",
+        "text": "结论：在 ￼ 成立且样本量充分大时，上述检验统计量近似服从自由度为 ￼ 的 ￼ （chi-square distribution），即 ￼ 。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          },
+          {
+            "start": 6,
+            "end": 34
+          },
+          {
+            "start": 35,
+            "end": 38
+          },
+          {
+            "start": 39,
+            "end": 68
+          },
+          {
+            "start": 69,
+            "end": 71
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 71,
+            "text": "结论：在 ￼ 成立且样本量充分大时，上述检验统计量近似服从自由度为 ￼ 的 ￼ （chi-square distribution），即 ￼ 。",
+            "importance": 100,
+            "words": [
+              {
+                "start": 10,
+                "end": 16,
+                "text": "样本量充分大",
+                "information": 75
+              },
+              {
+                "start": 29,
+                "end": 32,
+                "text": "自由度",
+                "information": 75
+              },
+              {
+                "start": 41,
+                "end": 64,
+                "text": "chi-square distribution",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b39",
+        "text": "￼：做独立性检验时，最关键的就是搞清楚最后卡方分布的自由度是多少——它是 ￼ 。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 37
+          },
+          {
+            "start": 38,
+            "end": 40
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 40,
+            "text": "￼：做独立性检验时，最关键的就是搞清楚最后卡方分布的自由度是多少——它是 ￼ 。",
+            "importance": 100,
+            "words": [
+              {
+                "start": 3,
+                "end": 8,
+                "text": "独立性检验",
+                "information": 50
+              },
+              {
+                "start": 10,
+                "end": 13,
+                "text": "最关键",
+                "information": 50
+              },
+              {
+                "start": 21,
+                "end": 25,
+                "text": "卡方分布",
+                "information": 75
+              },
+              {
+                "start": 26,
+                "end": 29,
+                "text": "自由度",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b40",
+        "text": "￼：最常见的独立性检验是 ￼ 的 ￼ 情形（即两个变量都只取两个值）。例如研究“得病”与“吸烟”是否有关系：把 ￼ 看成是否得病（取值 ￼ 或 ￼ ，不可能既得病又不得病），把 ￼ 看成是否吸烟（取值 ￼ 或 ￼ ，要么吸烟要么不吸烟）。此时自由度为 ￼ ，统计量近似服从自由度为 ￼ 的卡方分布 ￼ 。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 13
+          },
+          {
+            "start": 14,
+            "end": 17
+          },
+          {
+            "start": 18,
+            "end": 56
+          },
+          {
+            "start": 57,
+            "end": 68
+          },
+          {
+            "start": 69,
+            "end": 72
+          },
+          {
+            "start": 73,
+            "end": 89
+          },
+          {
+            "start": 90,
+            "end": 101
+          },
+          {
+            "start": 102,
+            "end": 105
+          },
+          {
+            "start": 106,
+            "end": 126
+          },
+          {
+            "start": 127,
+            "end": 141
+          },
+          {
+            "start": 142,
+            "end": 149
+          },
+          {
+            "start": 150,
+            "end": 152
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 35,
+            "text": "￼：最常见的独立性检验是 ￼ 的 ￼ 情形（即两个变量都只取两个值）。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 6,
+                "end": 11,
+                "text": "独立性检验",
+                "information": 50
+              },
+              {
+                "start": 28,
+                "end": 33,
+                "text": "只取两个值",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 35,
+            "end": 119,
+            "text": "例如研究“得病”与“吸烟”是否有关系：把 ￼ 看成是否得病（取值 ￼ 或 ￼ ，不可能既得病又不得病），把 ￼ 看成是否吸烟（取值 ￼ 或 ￼ ，要么吸烟要么不吸烟）。",
+            "importance": 25,
+            "words": [
+              {
+                "start": 40,
+                "end": 42,
+                "text": "得病",
+                "information": 25
+              },
+              {
+                "start": 45,
+                "end": 47,
+                "text": "吸烟",
+                "information": 25
+              }
+            ]
+          },
+          {
+            "start": 119,
+            "end": 152,
+            "text": "此时自由度为 ￼ ，统计量近似服从自由度为 ￼ 的卡方分布 ￼ 。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 121,
+                "end": 124,
+                "text": "自由度",
+                "information": 75
+              },
+              {
+                "start": 144,
+                "end": 148,
+                "text": "卡方分布",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b41",
+        "text": "最后，老师点明了独立性检验在实际应用中的重要地位：当我们想讨论两个随机变量之间是否存在 ￼ 时，既然存在因果关系，这两个变量就不可能相互独立。因此，判断有无因果关系的第一步就是做独立性检验；只有在检验出不独立的情况下，才有资格进一步去判断它们到底是正相关还是负相关。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 44
+          },
+          {
+            "start": 45,
+            "end": 133
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 71,
+            "text": "最后，老师点明了独立性检验在实际应用中的重要地位：当我们想讨论两个随机变量之间是否存在 ￼ 时，既然存在因果关系，这两个变量就不可能相互独立。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 8,
+                "end": 13,
+                "text": "独立性检验",
+                "information": 50
+              },
+              {
+                "start": 63,
+                "end": 70,
+                "text": "不可能相互独立",
+                "information": 100
+              }
+            ]
+          },
+          {
+            "start": 71,
+            "end": 95,
+            "text": "因此，判断有无因果关系的第一步就是做独立性检验；",
+            "importance": 75,
+            "words": [
+              {
+                "start": 78,
+                "end": 82,
+                "text": "因果关系",
+                "information": 75
+              },
+              {
+                "start": 83,
+                "end": 86,
+                "text": "第一步",
+                "information": 50
+              },
+              {
+                "start": 89,
+                "end": 94,
+                "text": "独立性检验",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 95,
+            "end": 133,
+            "text": "只有在检验出不独立的情况下，才有资格进一步去判断它们到底是正相关还是负相关。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 95,
+                "end": 98,
+                "text": "只有在",
+                "information": 75
+              },
+              {
+                "start": 101,
+                "end": 104,
+                "text": "不独立",
+                "information": 100
+              },
+              {
+                "start": 124,
+                "end": 127,
+                "text": "正相关",
+                "information": 50
+              },
+              {
+                "start": 129,
+                "end": 132,
+                "text": "负相关",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b42",
+        "text": "讲完独立性检验后，本学期全部教学内容正式结束。老师随后开始回顾本学期与考试相关的主要内容，并明确说明考试不会涉及无关内容和证明题。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 65
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 23,
+            "text": "讲完独立性检验后，本学期全部教学内容正式结束。",
+            "importance": 25,
+            "words": [
+              {
+                "start": 12,
+                "end": 18,
+                "text": "全部教学内容",
+                "information": 25
+              }
+            ]
+          },
+          {
+            "start": 23,
+            "end": 65,
+            "text": "老师随后开始回顾本学期与考试相关的主要内容，并明确说明考试不会涉及无关内容和证明题。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 52,
+                "end": 56,
+                "text": "不会涉及",
+                "information": 75
+              },
+              {
+                "start": 56,
+                "end": 60,
+                "text": "无关内容",
+                "information": 50
+              },
+              {
+                "start": 61,
+                "end": 64,
+                "text": "证明题",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b43",
+        "text": "￼：所有的定理证明都不会考，不管是我补充的还是书上有的定理证明都不会考；我们只会更多地站在应用的角度来讨论问题。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 56
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 36,
+            "text": "￼：所有的定理证明都不会考，不管是我补充的还是书上有的定理证明都不会考；",
+            "importance": 100,
+            "words": [
+              {
+                "start": 5,
+                "end": 9,
+                "text": "定理证明",
+                "information": 75
+              },
+              {
+                "start": 9,
+                "end": 13,
+                "text": "都不会考",
+                "information": 100
+              }
+            ]
+          },
+          {
+            "start": 36,
+            "end": 56,
+            "text": "我们只会更多地站在应用的角度来讨论问题。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 45,
+                "end": 50,
+                "text": "应用的角度",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b44",
+        "text": "第一章主要包含三大块内容：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 13
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 13,
+            "text": "第一章主要包含三大块内容：",
+            "importance": 25,
+            "words": [
+              {
+                "start": 0,
+                "end": 3,
+                "text": "第一章",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b45",
+        "text": "第一块是 ￼ （probability space） ￼ 与概率的性质：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          },
+          {
+            "start": 6,
+            "end": 27
+          },
+          {
+            "start": 28,
+            "end": 36
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 36,
+            "text": "第一块是 ￼ （probability space） ￼ 与概率的性质：",
+            "importance": 50,
+            "words": [
+              {
+                "start": 8,
+                "end": 25,
+                "text": "probability space",
+                "information": 50
+              },
+              {
+                "start": 30,
+                "end": 35,
+                "text": "概率的性质",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b46",
+        "text": "￼ （sigma-algebra） ￼ 是由样本空间 ￼ 的一些子集组成的集合族，满足 ￼ ，对余集（补集）封闭，对可列并封闭。由对余集和可列并封闭，从而也对可列交封闭。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 18
+          },
+          {
+            "start": 19,
+            "end": 27
+          },
+          {
+            "start": 28,
+            "end": 44
+          },
+          {
+            "start": 45,
+            "end": 85
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 64,
+            "text": "￼ （sigma-algebra） ￼ 是由样本空间 ￼ 的一些子集组成的集合族，满足 ￼ ，对余集（补集）封闭，对可列并封闭。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 3,
+                "end": 16,
+                "text": "sigma-algebra",
+                "information": 75
+              },
+              {
+                "start": 22,
+                "end": 26,
+                "text": "样本空间",
+                "information": 50
+              },
+              {
+                "start": 37,
+                "end": 40,
+                "text": "集合族",
+                "information": 50
+              },
+              {
+                "start": 51,
+                "end": 53,
+                "text": "补集",
+                "information": 50
+              },
+              {
+                "start": 54,
+                "end": 56,
+                "text": "封闭",
+                "information": 75
+              },
+              {
+                "start": 58,
+                "end": 61,
+                "text": "可列并",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 64,
+            "end": 85,
+            "text": "由对余集和可列并封闭，从而也对可列交封闭。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 72,
+                "end": 74,
+                "text": "封闭",
+                "information": 50
+              },
+              {
+                "start": 79,
+                "end": 82,
+                "text": "可列交",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b47",
+        "text": "￼ （probability） ￼ 是定义在 ￼ 上的集函数，满足三条条件：规范性（ ￼ ）、有界非负（ ￼ ）、可列可加性（互不相交集合之并的概率等于各自概率之和）。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 16
+          },
+          {
+            "start": 17,
+            "end": 23
+          },
+          {
+            "start": 24,
+            "end": 43
+          },
+          {
+            "start": 44,
+            "end": 53
+          },
+          {
+            "start": 54,
+            "end": 84
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 84,
+            "text": "￼ （probability） ￼ 是定义在 ￼ 上的集函数，满足三条条件：规范性（ ￼ ）、有界非负（ ￼ ）、可列可加性（互不相交集合之并的概率等于各自概率之和）。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 3,
+                "end": 14,
+                "text": "probability",
+                "information": 75
+              },
+              {
+                "start": 27,
+                "end": 30,
+                "text": "集函数",
+                "information": 50
+              },
+              {
+                "start": 38,
+                "end": 41,
+                "text": "规范性",
+                "information": 75
+              },
+              {
+                "start": 47,
+                "end": 51,
+                "text": "有界非负",
+                "information": 75
+              },
+              {
+                "start": 57,
+                "end": 62,
+                "text": "可列可加性",
+                "information": 100
+              },
+              {
+                "start": 63,
+                "end": 67,
+                "text": "互不相交",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b48",
+        "text": "由此推出一系列概率性质：非负性、单调性，以及上下连续性（单调递增集合列之并的概率等于概率的极限，单调递减集合列之交的概率等于概率的极限）。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 69
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 69,
+            "text": "由此推出一系列概率性质：非负性、单调性，以及上下连续性（单调递增集合列之并的概率等于概率的极限，单调递减集合列之交的概率等于概率的极限）。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 12,
+                "end": 15,
+                "text": "非负性",
+                "information": 50
+              },
+              {
+                "start": 16,
+                "end": 19,
+                "text": "单调性",
+                "information": 50
+              },
+              {
+                "start": 22,
+                "end": 27,
+                "text": "上下连续性",
+                "information": 75
+              },
+              {
+                "start": 42,
+                "end": 47,
+                "text": "概率的极限",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b49",
+        "text": "第二块是 ￼ （classical probability model），要求满足两个条件：有限样本空间（ ￼ ）和等概率性。因此事件 ￼ 的概率为：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          },
+          {
+            "start": 6,
+            "end": 54
+          },
+          {
+            "start": 55,
+            "end": 68
+          },
+          {
+            "start": 69,
+            "end": 75
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 63,
+            "text": "第二块是 ￼ （classical probability model），要求满足两个条件：有限样本空间（ ￼ ）和等概率性。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 8,
+                "end": 35,
+                "text": "classical probability model",
+                "information": 75
+              },
+              {
+                "start": 46,
+                "end": 52,
+                "text": "有限样本空间",
+                "information": 100
+              },
+              {
+                "start": 58,
+                "end": 62,
+                "text": "等概率性",
+                "information": 100
+              }
+            ]
+          },
+          {
+            "start": 63,
+            "end": 75,
+            "text": "因此事件 ￼ 的概率为：",
+            "importance": 25,
+            "words": [
+              {
+                "start": 71,
+                "end": 73,
+                "text": "概率",
+                "information": 25
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b50",
+        "text": "老师提醒，不要以为古典概型简单就轻视它——“初等数学不一定比高等数学容易”，随便找一道复杂的排列组合或三角几何题就能难住任何人；但考试只要求掌握一些简单的古典概型概率计算。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 86
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 64,
+            "text": "老师提醒，不要以为古典概型简单就轻视它——“初等数学不一定比高等数学容易”，随便找一道复杂的排列组合或三角几何题就能难住任何人；",
+            "importance": 25,
+            "words": [
+              {
+                "start": 9,
+                "end": 13,
+                "text": "古典概型",
+                "information": 50
+              },
+              {
+                "start": 46,
+                "end": 50,
+                "text": "排列组合",
+                "information": 25
+              }
+            ]
+          },
+          {
+            "start": 64,
+            "end": 86,
+            "text": "但考试只要求掌握一些简单的古典概型概率计算。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 74,
+                "end": 85,
+                "text": "简单的古典概型概率计算",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b51",
+        "text": "第三块是 ￼ （geometric probability model），从某种意义上说，它就是 ￼ 维空间上某个集合上的均匀分布。它同样满足等概率性，但与古典概型的区别在于其样本空间是无限的。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          },
+          {
+            "start": 6,
+            "end": 49
+          },
+          {
+            "start": 50,
+            "end": 97
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 66,
+            "text": "第三块是 ￼ （geometric probability model），从某种意义上说，它就是 ￼ 维空间上某个集合上的均匀分布。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 8,
+                "end": 35,
+                "text": "geometric probability model",
+                "information": 75
+              },
+              {
+                "start": 61,
+                "end": 65,
+                "text": "均匀分布",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 66,
+            "end": 97,
+            "text": "它同样满足等概率性，但与古典概型的区别在于其样本空间是无限的。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 71,
+                "end": 75,
+                "text": "等概率性",
+                "information": 50
+              },
+              {
+                "start": 88,
+                "end": 96,
+                "text": "样本空间是无限的",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b52",
+        "text": "关于第一章的题型分布，老师提示：第一部分（概率空间与性质）更多可以放在填空题中考查；第二、三部分（古典概型与几何概型）可能会在第一大题中出两个小题，一个算古典概率，一个算几何概率。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 90
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 42,
+            "text": "关于第一章的题型分布，老师提示：第一部分（概率空间与性质）更多可以放在填空题中考查；",
+            "importance": 75,
+            "words": [
+              {
+                "start": 21,
+                "end": 28,
+                "text": "概率空间与性质",
+                "information": 50
+              },
+              {
+                "start": 35,
+                "end": 38,
+                "text": "填空题",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 42,
+            "end": 90,
+            "text": "第二、三部分（古典概型与几何概型）可能会在第一大题中出两个小题，一个算古典概率，一个算几何概率。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 49,
+                "end": 53,
+                "text": "古典概型",
+                "information": 50
+              },
+              {
+                "start": 54,
+                "end": 58,
+                "text": "几何概型",
+                "information": 50
+              },
+              {
+                "start": 63,
+                "end": 67,
+                "text": "第一大题",
+                "information": 50
+              },
+              {
+                "start": 77,
+                "end": 81,
+                "text": "古典概率",
+                "information": 50
+              },
+              {
+                "start": 85,
+                "end": 89,
+                "text": "几何概率",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b53",
+        "text": "第二章主要包含三部分内容：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 13
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 13,
+            "text": "第二章主要包含三部分内容：",
+            "importance": 25,
+            "words": [
+              {
+                "start": 0,
+                "end": 3,
+                "text": "第二章",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b54",
+        "text": "第一部分是 ￼ （conditional probability）及其诱导的 ￼ （multiplication rule）。之所以需要条件概率，是因为直接从概率公理出发只能算互不相交集合之并的概率，交事件的概率直接算不了，必须借助条件概率来算：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 6
+          },
+          {
+            "start": 7,
+            "end": 39
+          },
+          {
+            "start": 40,
+            "end": 123
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 63,
+            "text": "第一部分是 ￼ （conditional probability）及其诱导的 ￼ （multiplication rule）。",
+            "importance": 60,
+            "words": [
+              {
+                "start": 9,
+                "end": 32,
+                "text": "conditional probability",
+                "information": 75
+              },
+              {
+                "start": 42,
+                "end": 61,
+                "text": "multiplication rule",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 63,
+            "end": 123,
+            "text": "之所以需要条件概率，是因为直接从概率公理出发只能算互不相交集合之并的概率，交事件的概率直接算不了，必须借助条件概率来算：",
+            "importance": 75,
+            "words": [
+              {
+                "start": 79,
+                "end": 83,
+                "text": "概率公理",
+                "information": 50
+              },
+              {
+                "start": 100,
+                "end": 106,
+                "text": "交事件的概率",
+                "information": 75
+              },
+              {
+                "start": 114,
+                "end": 120,
+                "text": "借助条件概率",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b55",
+        "text": "由乘法公式进一步得到 ￼ （law of total probability）：设 ￼ 是 ￼ 的一个可列划分（ ￼ 且两两不相交），则：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 11
+          },
+          {
+            "start": 12,
+            "end": 42
+          },
+          {
+            "start": 43,
+            "end": 46
+          },
+          {
+            "start": 47,
+            "end": 57
+          },
+          {
+            "start": 58,
+            "end": 69
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 69,
+            "text": "由乘法公式进一步得到 ￼ （law of total probability）：设 ￼ 是 ￼ 的一个可列划分（ ￼ 且两两不相交），则：",
+            "importance": 85,
+            "words": [
+              {
+                "start": 1,
+                "end": 5,
+                "text": "乘法公式",
+                "information": 50
+              },
+              {
+                "start": 14,
+                "end": 38,
+                "text": "law of total probability",
+                "information": 75
+              },
+              {
+                "start": 51,
+                "end": 55,
+                "text": "可列划分",
+                "information": 75
+              },
+              {
+                "start": 60,
+                "end": 65,
+                "text": "两两不相交",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b56",
+        "text": "全概率公式对计算复杂概率非常有效，因为它能把一个复杂问题分解成若干个简单问题，逐个算出概率再求和即可。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 51
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 51,
+            "text": "全概率公式对计算复杂概率非常有效，因为它能把一个复杂问题分解成若干个简单问题，逐个算出概率再求和即可。",
+            "importance": 60,
+            "words": [
+              {
+                "start": 0,
+                "end": 5,
+                "text": "全概率公式",
+                "information": 75
+              },
+              {
+                "start": 28,
+                "end": 30,
+                "text": "分解",
+                "information": 50
+              },
+              {
+                "start": 46,
+                "end": 48,
+                "text": "求和",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b57",
+        "text": "紧接着是 ￼ （Bayes' theorem）与 ￼ （Bayes decision）。全概率公式的核心已知量是 ￼ ；反过来，已知结果 ￼ 发生，求原因 ￼ 的 ￼ （posterior probability） ￼ ，就是贝叶斯公式：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          },
+          {
+            "start": 6,
+            "end": 25
+          },
+          {
+            "start": 26,
+            "end": 57
+          },
+          {
+            "start": 58,
+            "end": 69
+          },
+          {
+            "start": 70,
+            "end": 78
+          },
+          {
+            "start": 79,
+            "end": 82
+          },
+          {
+            "start": 83,
+            "end": 108
+          },
+          {
+            "start": 109,
+            "end": 119
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 44,
+            "text": "紧接着是 ￼ （Bayes' theorem）与 ￼ （Bayes decision）。",
+            "importance": 60,
+            "words": [
+              {
+                "start": 8,
+                "end": 22,
+                "text": "Bayes' theorem",
+                "information": 75
+              },
+              {
+                "start": 28,
+                "end": 42,
+                "text": "Bayes decision",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 44,
+            "end": 60,
+            "text": "全概率公式的核心已知量是 ￼ ；",
+            "importance": 50,
+            "words": [
+              {
+                "start": 44,
+                "end": 49,
+                "text": "全概率公式",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 60,
+            "end": 119,
+            "text": "反过来，已知结果 ￼ 发生，求原因 ￼ 的 ￼ （posterior probability） ￼ ，就是贝叶斯公式：",
+            "importance": 85,
+            "words": [
+              {
+                "start": 64,
+                "end": 68,
+                "text": "已知结果",
+                "information": 50
+              },
+              {
+                "start": 74,
+                "end": 77,
+                "text": "求原因",
+                "information": 50
+              },
+              {
+                "start": 85,
+                "end": 106,
+                "text": "posterior probability",
+                "information": 75
+              },
+              {
+                "start": 113,
+                "end": 118,
+                "text": "贝叶斯公式",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b58",
+        "text": "￼：复习过程中有同学把条件概率 ￼ 误说成“先验概率”，老师当场予以纠正：这不是先验概率； ￼ （prior probability）指的是先验知识，比如根据历史统计得到的“在这个季度得各种传染病的概率 ￼ ”；而 ￼ 是“你已经得了病（事件 ￼ 发生），在此条件下问你得了哪种病 ￼ 的概率 ￼ ”。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 16
+          },
+          {
+            "start": 17,
+            "end": 46
+          },
+          {
+            "start": 47,
+            "end": 102
+          },
+          {
+            "start": 103,
+            "end": 108
+          },
+          {
+            "start": 109,
+            "end": 122
+          },
+          {
+            "start": 123,
+            "end": 141
+          },
+          {
+            "start": 142,
+            "end": 147
+          },
+          {
+            "start": 148,
+            "end": 151
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 46,
+            "text": "￼：复习过程中有同学把条件概率 ￼ 误说成“先验概率”，老师当场予以纠正：这不是先验概率； ",
+            "importance": 75,
+            "words": [
+              {
+                "start": 11,
+                "end": 15,
+                "text": "条件概率",
+                "information": 50
+              },
+              {
+                "start": 38,
+                "end": 44,
+                "text": "不是先验概率",
+                "information": 100
+              }
+            ]
+          },
+          {
+            "start": 46,
+            "end": 106,
+            "text": "￼ （prior probability）指的是先验知识，比如根据历史统计得到的“在这个季度得各种传染病的概率 ￼ ”；",
+            "importance": 75,
+            "words": [
+              {
+                "start": 49,
+                "end": 66,
+                "text": "prior probability",
+                "information": 75
+              },
+              {
+                "start": 70,
+                "end": 74,
+                "text": "先验知识",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 106,
+            "end": 151,
+            "text": "而 ￼ 是“你已经得了病（事件 ￼ 发生），在此条件下问你得了哪种病 ￼ 的概率 ￼ ”。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 128,
+                "end": 133,
+                "text": "在此条件下",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b59",
+        "text": "知道了后验概率之后，该如何做决策判断到底得了什么病？使得后验概率达到最大的那个 ￼ 最有可能，这就是 ￼ ：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 40
+          },
+          {
+            "start": 41,
+            "end": 51
+          },
+          {
+            "start": 52,
+            "end": 54
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 26,
+            "text": "知道了后验概率之后，该如何做决策判断到底得了什么病？",
+            "importance": 25,
+            "words": [
+              {
+                "start": 3,
+                "end": 7,
+                "text": "后验概率",
+                "information": 50
+              },
+              {
+                "start": 14,
+                "end": 16,
+                "text": "决策",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 26,
+            "end": 54,
+            "text": "使得后验概率达到最大的那个 ￼ 最有可能，这就是 ￼ ：",
+            "importance": 85,
+            "words": [
+              {
+                "start": 28,
+                "end": 36,
+                "text": "后验概率达到最大",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b60",
+        "text": "￼：贝叶斯决策是到目前为止最有效的决策方法，没有第二。哪怕在人工智能领域也是一样的，因为它有严格的数学支撑。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 54
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 27,
+            "text": "￼：贝叶斯决策是到目前为止最有效的决策方法，没有第二。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 2,
+                "end": 7,
+                "text": "贝叶斯决策",
+                "information": 75
+              },
+              {
+                "start": 13,
+                "end": 21,
+                "text": "最有效的决策方法",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 27,
+            "end": 54,
+            "text": "哪怕在人工智能领域也是一样的，因为它有严格的数学支撑。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 46,
+                "end": 53,
+                "text": "严格的数学支撑",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b61",
+        "text": "老师明确提示：考试肯定会考一道类似全概率公式或贝叶斯公式的题目。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 32
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 32,
+            "text": "老师明确提示：考试肯定会考一道类似全概率公式或贝叶斯公式的题目。",
+            "importance": 100,
+            "words": [
+              {
+                "start": 9,
+                "end": 13,
+                "text": "肯定会考",
+                "information": 100
+              },
+              {
+                "start": 17,
+                "end": 22,
+                "text": "全概率公式",
+                "information": 75
+              },
+              {
+                "start": 23,
+                "end": 28,
+                "text": "贝叶斯公式",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b62",
+        "text": "第二部分老师顺带回顾了 ￼ （random walk）：课堂介绍过两种随机游动——不带吸收壁的和带吸收壁的。对于带吸收壁的随机游动，曾严格证明过一个经典而美丽的结论：“只要喝醉酒站在楼顶上，一定会融化在蔚蓝的天空中（即一定会被吸收壁吸收下来）。”",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 12
+          },
+          {
+            "start": 13,
+            "end": 123
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 54,
+            "text": "第二部分老师顺带回顾了 ￼ （random walk）：课堂介绍过两种随机游动——不带吸收壁的和带吸收壁的。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 15,
+                "end": 26,
+                "text": "random walk",
+                "information": 50
+              },
+              {
+                "start": 41,
+                "end": 46,
+                "text": "不带吸收壁",
+                "information": 50
+              },
+              {
+                "start": 48,
+                "end": 52,
+                "text": "带吸收壁",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 54,
+            "end": 123,
+            "text": "对于带吸收壁的随机游动，曾严格证明过一个经典而美丽的结论：“只要喝醉酒站在楼顶上，一定会融化在蔚蓝的天空中（即一定会被吸收壁吸收下来）。”",
+            "importance": 50,
+            "words": [
+              {
+                "start": 56,
+                "end": 65,
+                "text": "带吸收壁的随机游动",
+                "information": 50
+              },
+              {
+                "start": 109,
+                "end": 118,
+                "text": "一定会被吸收壁吸收",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b63",
+        "text": "第三部分是一个非常重要的随机过程—— ￼ （Poisson process）。如果一个随机过程 ￼ 满足以下三个性质，它就是泊松过程：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 19
+          },
+          {
+            "start": 20,
+            "end": 48
+          },
+          {
+            "start": 49,
+            "end": 67
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 39,
+            "text": "第三部分是一个非常重要的随机过程—— ￼ （Poisson process）。",
+            "importance": 60,
+            "words": [
+              {
+                "start": 12,
+                "end": 16,
+                "text": "随机过程",
+                "information": 50
+              },
+              {
+                "start": 22,
+                "end": 37,
+                "text": "Poisson process",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 39,
+            "end": 67,
+            "text": "如果一个随机过程 ￼ 满足以下三个性质，它就是泊松过程：",
+            "importance": 75,
+            "words": [
+              {
+                "start": 54,
+                "end": 58,
+                "text": "三个性质",
+                "information": 50
+              },
+              {
+                "start": 62,
+                "end": 66,
+                "text": "泊松过程",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b64",
+        "text": "￼ （stationarity）：事件发生只与时间间隔长度有关，与初始时刻无关（“七点钟发生和八点钟发生没有任何关系”）；",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 61
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 61,
+            "text": "￼ （stationarity）：事件发生只与时间间隔长度有关，与初始时刻无关（“七点钟发生和八点钟发生没有任何关系”）；",
+            "importance": 85,
+            "words": [
+              {
+                "start": 3,
+                "end": 15,
+                "text": "stationarity",
+                "information": 75
+              },
+              {
+                "start": 23,
+                "end": 29,
+                "text": "时间间隔长度",
+                "information": 75
+              },
+              {
+                "start": 32,
+                "end": 39,
+                "text": "与初始时刻无关",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b65",
+        "text": "￼ （independent increments）：不相交时间区间上的增量相互独立（例如 ￼ 与 ￼ 独立）；",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 46
+          },
+          {
+            "start": 47,
+            "end": 50
+          },
+          {
+            "start": 51,
+            "end": 56
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 56,
+            "text": "￼ （independent increments）：不相交时间区间上的增量相互独立（例如 ￼ 与 ￼ 独立）；",
+            "importance": 85,
+            "words": [
+              {
+                "start": 3,
+                "end": 25,
+                "text": "independent increments",
+                "information": 75
+              },
+              {
+                "start": 27,
+                "end": 34,
+                "text": "不相交时间区间",
+                "information": 75
+              },
+              {
+                "start": 36,
+                "end": 42,
+                "text": "增量相互独立",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b66",
+        "text": "￼ （orderliness）：在微小时间间隔 ￼ 内发生超过一次事件的概率是 ￼ 的高阶无穷小量，即 ￼ 。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 24
+          },
+          {
+            "start": 25,
+            "end": 40
+          },
+          {
+            "start": 41,
+            "end": 52
+          },
+          {
+            "start": 53,
+            "end": 55
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 55,
+            "text": "￼ （orderliness）：在微小时间间隔 ￼ 内发生超过一次事件的概率是 ￼ 的高阶无穷小量，即 ￼ 。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 3,
+                "end": 14,
+                "text": "orderliness",
+                "information": 75
+              },
+              {
+                "start": 43,
+                "end": 49,
+                "text": "高阶无穷小量",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b67",
+        "text": "满足这三个条件的泊松过程，其在时间间隔 ￼ 内发生 ￼ 次事件的概率分布律为：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 20
+          },
+          {
+            "start": 21,
+            "end": 26
+          },
+          {
+            "start": 27,
+            "end": 39
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 39,
+            "text": "满足这三个条件的泊松过程，其在时间间隔 ￼ 内发生 ￼ 次事件的概率分布律为：",
+            "importance": 85,
+            "words": [
+              {
+                "start": 8,
+                "end": 12,
+                "text": "泊松过程",
+                "information": 50
+              },
+              {
+                "start": 32,
+                "end": 37,
+                "text": "概率分布律",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b68",
+        "text": "第三章的核心是 ￼ （random variable）及其分布：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 8
+          },
+          {
+            "start": 9,
+            "end": 32
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 32,
+            "text": "第三章的核心是 ￼ （random variable）及其分布：",
+            "importance": 50,
+            "words": [
+              {
+                "start": 0,
+                "end": 3,
+                "text": "第三章",
+                "information": 25
+              },
+              {
+                "start": 11,
+                "end": 26,
+                "text": "random variable",
+                "information": 75
+              },
+              {
+                "start": 29,
+                "end": 31,
+                "text": "分布",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b69",
+        "text": "￼ ：设映射 ￼ 。称 ￼ 为随机变量的充要条件是对任意 Borel 集 ￼ ，都有 ￼ ；这等价于对任意实数 ￼ ， ￼ 。一个随机变量一定会诱导 ￼ 上的一个概率分布 ￼ ，定义为 ￼ 。这样一来，只要我们只研究与 ￼ 相关的性质，就无需再回到原来的概率空间，只需在像空间 ￼ 及其诱导概率分布上考虑即可。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 7
+          },
+          {
+            "start": 8,
+            "end": 12
+          },
+          {
+            "start": 13,
+            "end": 37
+          },
+          {
+            "start": 38,
+            "end": 43
+          },
+          {
+            "start": 44,
+            "end": 56
+          },
+          {
+            "start": 57,
+            "end": 60
+          },
+          {
+            "start": 61,
+            "end": 75
+          },
+          {
+            "start": 76,
+            "end": 86
+          },
+          {
+            "start": 87,
+            "end": 93
+          },
+          {
+            "start": 94,
+            "end": 110
+          },
+          {
+            "start": 111,
+            "end": 139
+          },
+          {
+            "start": 140,
+            "end": 155
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 10,
+            "text": "￼ ：设映射 ￼ 。",
+            "importance": 25,
+            "words": [
+              {
+                "start": 4,
+                "end": 6,
+                "text": "映射",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 10,
+            "end": 46,
+            "text": "称 ￼ 为随机变量的充要条件是对任意 Borel 集 ￼ ，都有 ￼ ；",
+            "importance": 90,
+            "words": [
+              {
+                "start": 15,
+                "end": 19,
+                "text": "随机变量",
+                "information": 75
+              },
+              {
+                "start": 20,
+                "end": 24,
+                "text": "充要条件",
+                "information": 75
+              },
+              {
+                "start": 29,
+                "end": 36,
+                "text": "Borel 集",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 46,
+            "end": 63,
+            "text": "这等价于对任意实数 ￼ ， ￼ 。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 47,
+                "end": 50,
+                "text": "等价于",
+                "information": 50
+              },
+              {
+                "start": 51,
+                "end": 55,
+                "text": "任意实数",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 63,
+            "end": 96,
+            "text": "一个随机变量一定会诱导 ￼ 上的一个概率分布 ￼ ，定义为 ￼ 。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 72,
+                "end": 74,
+                "text": "诱导",
+                "information": 50
+              },
+              {
+                "start": 81,
+                "end": 85,
+                "text": "概率分布",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 96,
+            "end": 155,
+            "text": "这样一来，只要我们只研究与 ￼ 相关的性质，就无需再回到原来的概率空间，只需在像空间 ￼ 及其诱导概率分布上考虑即可。",
+            "importance": 60,
+            "words": [
+              {
+                "start": 119,
+                "end": 131,
+                "text": "无需再回到原来的概率空间",
+                "information": 50
+              },
+              {
+                "start": 143,
+                "end": 149,
+                "text": "诱导概率分布",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b70",
+        "text": "￼ （distribution function）：定义为 ￼ 。它满足：单调递增、非负、 ￼ 、 ￼ 且右连续。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 30
+          },
+          {
+            "start": 31,
+            "end": 46
+          },
+          {
+            "start": 47,
+            "end": 50
+          },
+          {
+            "start": 51,
+            "end": 57
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 33,
+            "text": "￼ （distribution function）：定义为 ￼ 。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 3,
+                "end": 24,
+                "text": "distribution function",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 33,
+            "end": 57,
+            "text": "它满足：单调递增、非负、 ￼ 、 ￼ 且右连续。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 37,
+                "end": 41,
+                "text": "单调递增",
+                "information": 75
+              },
+              {
+                "start": 42,
+                "end": 44,
+                "text": "非负",
+                "information": 50
+              },
+              {
+                "start": 53,
+                "end": 56,
+                "text": "右连续",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b71",
+        "text": "￼ （probability density function, PDF）：如果分布函数 ￼ 可以写成某个可积函数的变上限积分（老师口述“不定积分”），即 ￼ ，则称该随机变量具有密度函数 ￼ 。因为可积函数的变上限积分一定是连续函数，所以具有密度函数的随机变量其分布函数必连续，从而 ￼ 。反过来，如果某个随机变量存在单点概率不为零的点，它一定不存在密度函数。知道密度函数最大的意义在于可以精确计算诱导分布的概率： ￼ 。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 45
+          },
+          {
+            "start": 46,
+            "end": 78
+          },
+          {
+            "start": 79,
+            "end": 95
+          },
+          {
+            "start": 96,
+            "end": 143
+          },
+          {
+            "start": 144,
+            "end": 209
+          },
+          {
+            "start": 210,
+            "end": 212
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 98,
+            "text": "￼ （probability density function, PDF）：如果分布函数 ￼ 可以写成某个可积函数的变上限积分（老师口述“不定积分”），即 ￼ ，则称该随机变量具有密度函数 ￼ 。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 3,
+                "end": 31,
+                "text": "probability density function",
+                "information": 75
+              },
+              {
+                "start": 33,
+                "end": 36,
+                "text": "PDF",
+                "information": 50
+              },
+              {
+                "start": 53,
+                "end": 57,
+                "text": "可积函数",
+                "information": 75
+              },
+              {
+                "start": 58,
+                "end": 63,
+                "text": "变上限积分",
+                "information": 75
+              },
+              {
+                "start": 90,
+                "end": 94,
+                "text": "密度函数",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 98,
+            "end": 146,
+            "text": "因为可积函数的变上限积分一定是连续函数，所以具有密度函数的随机变量其分布函数必连续，从而 ￼ 。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 113,
+                "end": 117,
+                "text": "连续函数",
+                "information": 75
+              },
+              {
+                "start": 132,
+                "end": 139,
+                "text": "分布函数必连续",
+                "information": 100
+              }
+            ]
+          },
+          {
+            "start": 146,
+            "end": 181,
+            "text": "反过来，如果某个随机变量存在单点概率不为零的点，它一定不存在密度函数。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 160,
+                "end": 167,
+                "text": "单点概率不为零",
+                "information": 100
+              },
+              {
+                "start": 171,
+                "end": 180,
+                "text": "一定不存在密度函数",
+                "information": 100
+              }
+            ]
+          },
+          {
+            "start": 181,
+            "end": 212,
+            "text": "知道密度函数最大的意义在于可以精确计算诱导分布的概率： ￼ 。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 183,
+                "end": 187,
+                "text": "密度函数",
+                "information": 50
+              },
+              {
+                "start": 200,
+                "end": 207,
+                "text": "诱导分布的概率",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b72",
+        "text": "￼ ：",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 3
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 3,
+            "text": "￼ ：",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b73",
+        "text": "离散型（以伯努利试验及 ￼ 次独立重复伯努利试验为基础）：成功 ￼ 次的 ￼ （binomial distribution）、首次成功出现在第 ￼ 次的 ￼ （geometric distribution）、第 ￼ 次成功发生在第 ￼ 时刻（即前 ￼ 次中成功 ￼ 次且第 ￼ 次成功）的负二项（帕斯卡）分布，以及 ￼ （Poisson distribution）。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 12
+          },
+          {
+            "start": 13,
+            "end": 32
+          },
+          {
+            "start": 33,
+            "end": 37
+          },
+          {
+            "start": 38,
+            "end": 72
+          },
+          {
+            "start": 73,
+            "end": 77
+          },
+          {
+            "start": 78,
+            "end": 106
+          },
+          {
+            "start": 107,
+            "end": 116
+          },
+          {
+            "start": 117,
+            "end": 124
+          },
+          {
+            "start": 125,
+            "end": 131
+          },
+          {
+            "start": 132,
+            "end": 137
+          },
+          {
+            "start": 138,
+            "end": 158
+          },
+          {
+            "start": 159,
+            "end": 183
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 183,
+            "text": "离散型（以伯努利试验及 ￼ 次独立重复伯努利试验为基础）：成功 ￼ 次的 ￼ （binomial distribution）、首次成功出现在第 ￼ 次的 ￼ （geometric distribution）、第 ￼ 次成功发生在第 ￼ 时刻（即前 ￼ 次中成功 ￼ 次且第 ￼ 次成功）的负二项（帕斯卡）分布，以及 ￼ （Poisson distribution）。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 0,
+                "end": 3,
+                "text": "离散型",
+                "information": 50
+              },
+              {
+                "start": 5,
+                "end": 10,
+                "text": "伯努利试验",
+                "information": 75
+              },
+              {
+                "start": 40,
+                "end": 61,
+                "text": "binomial distribution",
+                "information": 75
+              },
+              {
+                "start": 80,
+                "end": 102,
+                "text": "geometric distribution",
+                "information": 75
+              },
+              {
+                "start": 144,
+                "end": 154,
+                "text": "负二项（帕斯卡）分布",
+                "information": 75
+              },
+              {
+                "start": 161,
+                "end": 181,
+                "text": "Poisson distribution",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b74",
+        "text": "连续型：最常见的是 ￼ （uniform distribution）、 ￼ （exponential distribution）和 ￼ （normal distribution）。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 10
+          },
+          {
+            "start": 11,
+            "end": 36
+          },
+          {
+            "start": 37,
+            "end": 66
+          },
+          {
+            "start": 67,
+            "end": 90
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 90,
+            "text": "连续型：最常见的是 ￼ （uniform distribution）、 ￼ （exponential distribution）和 ￼ （normal distribution）。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 0,
+                "end": 3,
+                "text": "连续型",
+                "information": 50
+              },
+              {
+                "start": 13,
+                "end": 33,
+                "text": "uniform distribution",
+                "information": 75
+              },
+              {
+                "start": 39,
+                "end": 63,
+                "text": "exponential distribution",
+                "information": 75
+              },
+              {
+                "start": 69,
+                "end": 88,
+                "text": "normal distribution",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b75",
+        "text": "￼ ：对于联合分布函数 ￼ ，满足非负、对每个分量单调递增、任意一个分量趋于 ￼ 时取值为 ￼ 、所有分量趋于 ￼ 时取值为 ￼ ——老师特别强调，这些只是 ￼ ，不是充分条件。要成为充要条件，还必须加上：在任何一个超立方体（矩形）上由分布函数算出的概率都大于等于 ￼ 。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 12
+          },
+          {
+            "start": 13,
+            "end": 39
+          },
+          {
+            "start": 40,
+            "end": 46
+          },
+          {
+            "start": 47,
+            "end": 56
+          },
+          {
+            "start": 57,
+            "end": 63
+          },
+          {
+            "start": 64,
+            "end": 79
+          },
+          {
+            "start": 80,
+            "end": 133
+          },
+          {
+            "start": 134,
+            "end": 136
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 89,
+            "text": "￼ ：对于联合分布函数 ￼ ，满足非负、对每个分量单调递增、任意一个分量趋于 ￼ 时取值为 ￼ 、所有分量趋于 ￼ 时取值为 ￼ ——老师特别强调，这些只是 ￼ ，不是充分条件。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 5,
+                "end": 11,
+                "text": "联合分布函数",
+                "information": 75
+              },
+              {
+                "start": 17,
+                "end": 19,
+                "text": "非负",
+                "information": 50
+              },
+              {
+                "start": 25,
+                "end": 29,
+                "text": "单调递增",
+                "information": 50
+              },
+              {
+                "start": 82,
+                "end": 88,
+                "text": "不是充分条件",
+                "information": 100
+              }
+            ]
+          },
+          {
+            "start": 89,
+            "end": 136,
+            "text": "要成为充要条件，还必须加上：在任何一个超立方体（矩形）上由分布函数算出的概率都大于等于 ￼ 。",
+            "importance": 100,
+            "words": [
+              {
+                "start": 92,
+                "end": 96,
+                "text": "充要条件",
+                "information": 75
+              },
+              {
+                "start": 108,
+                "end": 112,
+                "text": "超立方体",
+                "information": 75
+              },
+              {
+                "start": 122,
+                "end": 132,
+                "text": "算出的概率都大于等于",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b76",
+        "text": "￼ ：两个随机变量 ￼ 独立，本质上是指它们各自生成的 ￼-代数 ￼ 与 ￼ 相互独立。判断独立的常用等价条件包括：",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 10
+          },
+          {
+            "start": 11,
+            "end": 28
+          },
+          {
+            "start": 29,
+            "end": 33
+          },
+          {
+            "start": 34,
+            "end": 37
+          },
+          {
+            "start": 38,
+            "end": 58
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 44,
+            "text": "￼ ：两个随机变量 ￼ 独立，本质上是指它们各自生成的 ￼-代数 ￼ 与 ￼ 相互独立。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 12,
+                "end": 14,
+                "text": "独立",
+                "information": 75
+              },
+              {
+                "start": 15,
+                "end": 18,
+                "text": "本质上",
+                "information": 50
+              },
+              {
+                "start": 39,
+                "end": 43,
+                "text": "相互独立",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 44,
+            "end": 58,
+            "text": "判断独立的常用等价条件包括：",
+            "importance": 25,
+            "words": [
+              {
+                "start": 51,
+                "end": 55,
+                "text": "等价条件",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b77",
+        "text": "集合形式： ￼ ；",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 6
+          },
+          {
+            "start": 7,
+            "end": 9
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 9,
+            "text": "集合形式： ￼ ；",
+            "importance": 50,
+            "words": [
+              {
+                "start": 0,
+                "end": 4,
+                "text": "集合形式",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b78",
+        "text": "分布函数形式：联合分布函数等于边际分布函数之积， ￼ ；",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 25
+          },
+          {
+            "start": 26,
+            "end": 28
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 28,
+            "text": "分布函数形式：联合分布函数等于边际分布函数之积， ￼ ；",
+            "importance": 75,
+            "words": [
+              {
+                "start": 0,
+                "end": 6,
+                "text": "分布函数形式",
+                "information": 50
+              },
+              {
+                "start": 7,
+                "end": 23,
+                "text": "联合分布函数等于边际分布函数之积",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b79",
+        "text": "密度函数形式（若存在联合密度）：联合密度等于边际密度之积， ￼ ；进一步，只要联合密度能写成可分离变量的形式 ￼ ，它们就一定独立（因为 ￼ 与各自边际密度只差一个常数因子，“换汤不换药”）；",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 30
+          },
+          {
+            "start": 31,
+            "end": 55
+          },
+          {
+            "start": 56,
+            "end": 69
+          },
+          {
+            "start": 70,
+            "end": 96
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 33,
+            "text": "密度函数形式（若存在联合密度）：联合密度等于边际密度之积， ￼ ；",
+            "importance": 75,
+            "words": [
+              {
+                "start": 0,
+                "end": 6,
+                "text": "密度函数形式",
+                "information": 50
+              },
+              {
+                "start": 16,
+                "end": 28,
+                "text": "联合密度等于边际密度之积",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 33,
+            "end": 96,
+            "text": "进一步，只要联合密度能写成可分离变量的形式 ￼ ，它们就一定独立（因为 ￼ 与各自边际密度只差一个常数因子，“换汤不换药”）；",
+            "importance": 90,
+            "words": [
+              {
+                "start": 46,
+                "end": 51,
+                "text": "可分离变量",
+                "information": 100
+              },
+              {
+                "start": 61,
+                "end": 65,
+                "text": "一定独立",
+                "information": 75
+              },
+              {
+                "start": 78,
+                "end": 86,
+                "text": "只差一个常数因子",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b80",
+        "text": "积分（期望）形式：对任意非负可测函数 ￼ ，有 ￼ ；",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 19
+          },
+          {
+            "start": 20,
+            "end": 24
+          },
+          {
+            "start": 25,
+            "end": 27
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 27,
+            "text": "积分（期望）形式：对任意非负可测函数 ￼ ，有 ￼ ；",
+            "importance": 75,
+            "words": [
+              {
+                "start": 3,
+                "end": 5,
+                "text": "期望",
+                "information": 50
+              },
+              {
+                "start": 12,
+                "end": 18,
+                "text": "非负可测函数",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b81",
+        "text": "特征函数形式：联合特征函数等于边际特征函数之积。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 24
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 24,
+            "text": "特征函数形式：联合特征函数等于边际特征函数之积。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 0,
+                "end": 6,
+                "text": "特征函数形式",
+                "information": 50
+              },
+              {
+                "start": 7,
+                "end": 23,
+                "text": "联合特征函数等于边际特征函数之积",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b82",
+        "text": "￼ ：本章核心计算技能就是求随机变量（或随机向量）变换后的密度函数，以及判断随机变量是否独立。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 47
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 47,
+            "text": "￼ ：本章核心计算技能就是求随机变量（或随机向量）变换后的密度函数，以及判断随机变量是否独立。",
+            "importance": 100,
+            "words": [
+              {
+                "start": 5,
+                "end": 11,
+                "text": "核心计算技能",
+                "information": 75
+              },
+              {
+                "start": 25,
+                "end": 33,
+                "text": "变换后的密度函数",
+                "information": 100
+              },
+              {
+                "start": 36,
+                "end": 46,
+                "text": "判断随机变量是否独立",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b83",
+        "text": "第四章复习了三块内容：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 11
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 11,
+            "text": "第四章复习了三块内容：",
+            "importance": 25,
+            "words": [
+              {
+                "start": 0,
+                "end": 3,
+                "text": "第四章",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b84",
+        "text": "￼ ：老师特别提醒，计算随机变量变换 ￼ 的数学期望时，不需要先求出 ￼ 的密度函数，可以直接用原随机变量 ￼ 的密度函数积分计算：",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 19
+          },
+          {
+            "start": 20,
+            "end": 35
+          },
+          {
+            "start": 36,
+            "end": 54
+          },
+          {
+            "start": 55,
+            "end": 66
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 66,
+            "text": "￼ ：老师特别提醒，计算随机变量变换 ￼ 的数学期望时，不需要先求出 ￼ 的密度函数，可以直接用原随机变量 ￼ 的密度函数积分计算：",
+            "importance": 90,
+            "words": [
+              {
+                "start": 22,
+                "end": 26,
+                "text": "数学期望",
+                "information": 75
+              },
+              {
+                "start": 28,
+                "end": 34,
+                "text": "不需要先求出",
+                "information": 100
+              },
+              {
+                "start": 38,
+                "end": 42,
+                "text": "密度函数",
+                "information": 50
+              },
+              {
+                "start": 61,
+                "end": 65,
+                "text": "积分计算",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b85",
+        "text": "￼ ：包括 ￼ 阶原点矩 ￼ 和 ￼ 阶中心矩（例如课堂曾计算过正态分布的 ￼ 阶矩）。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 6
+          },
+          {
+            "start": 7,
+            "end": 13
+          },
+          {
+            "start": 14,
+            "end": 17
+          },
+          {
+            "start": 18,
+            "end": 38
+          },
+          {
+            "start": 39,
+            "end": 44
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 44,
+            "text": "￼ ：包括 ￼ 阶原点矩 ￼ 和 ￼ 阶中心矩（例如课堂曾计算过正态分布的 ￼ 阶矩）。",
+            "importance": 60,
+            "words": [
+              {
+                "start": 9,
+                "end": 12,
+                "text": "原点矩",
+                "information": 75
+              },
+              {
+                "start": 20,
+                "end": 23,
+                "text": "中心矩",
+                "information": 75
+              },
+              {
+                "start": 32,
+                "end": 36,
+                "text": "正态分布",
+                "information": 25
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b86",
+        "text": "￼ （characteristic function）：定义为 ￼ 。相比于分布函数，特征函数具有好得多的分析性质：",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 32
+          },
+          {
+            "start": 33,
+            "end": 58
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 35,
+            "text": "￼ （characteristic function）：定义为 ￼ 。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 3,
+                "end": 26,
+                "text": "characteristic function",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 35,
+            "end": 58,
+            "text": "相比于分布函数，特征函数具有好得多的分析性质：",
+            "importance": 50,
+            "words": [
+              {
+                "start": 43,
+                "end": 47,
+                "text": "特征函数",
+                "information": 50
+              },
+              {
+                "start": 53,
+                "end": 57,
+                "text": "分析性质",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b87",
+        "text": "它是一致连续的（老师同时提到“或等度连续”）；",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 23
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 23,
+            "text": "它是一致连续的（老师同时提到“或等度连续”）；",
+            "importance": 75,
+            "words": [
+              {
+                "start": 2,
+                "end": 6,
+                "text": "一致连续",
+                "information": 75
+              },
+              {
+                "start": 16,
+                "end": 20,
+                "text": "等度连续",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b88",
+        "text": "只要原随机变量存在 ￼ 阶矩，特征函数就有 ￼ 阶导数，且求导与积分号可以交换顺序，因此理论上只要算出特征函数就能求出各阶原点矩；",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 10
+          },
+          {
+            "start": 11,
+            "end": 22
+          },
+          {
+            "start": 23,
+            "end": 65
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 65,
+            "text": "只要原随机变量存在 ￼ 阶矩，特征函数就有 ￼ 阶导数，且求导与积分号可以交换顺序，因此理论上只要算出特征函数就能求出各阶原点矩；",
+            "importance": 85,
+            "words": [
+              {
+                "start": 12,
+                "end": 14,
+                "text": "阶矩",
+                "information": 50
+              },
+              {
+                "start": 24,
+                "end": 27,
+                "text": "阶导数",
+                "information": 75
+              },
+              {
+                "start": 37,
+                "end": 41,
+                "text": "交换顺序",
+                "information": 75
+              },
+              {
+                "start": 59,
+                "end": 64,
+                "text": "各阶原点矩",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b89",
+        "text": "最重要的性质之一是 ￼ （inversion formula），它说明特征函数与分布函数之间是一一对应的。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 10
+          },
+          {
+            "start": 11,
+            "end": 53
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 53,
+            "text": "最重要的性质之一是 ￼ （inversion formula），它说明特征函数与分布函数之间是一一对应的。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 13,
+                "end": 30,
+                "text": "inversion formula",
+                "information": 75
+              },
+              {
+                "start": 35,
+                "end": 39,
+                "text": "特征函数",
+                "information": 50
+              },
+              {
+                "start": 40,
+                "end": 44,
+                "text": "分布函数",
+                "information": 50
+              },
+              {
+                "start": 47,
+                "end": 51,
+                "text": "一一对应",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b90",
+        "text": "第五章包含两部分：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 9
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 9,
+            "text": "第五章包含两部分：",
+            "importance": 25,
+            "words": [
+              {
+                "start": 0,
+                "end": 3,
+                "text": "第五章",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b91",
+        "text": "\n￼\n\n￼\n￼\n￼\n￼\n￼\n\n￼\n\n\n\n蕴含方向\n说明\n\n\n\n\n￼\n￼\n\n\n￼\n￼\n\n\n￼\n￼\n\n\n￼\n￼\n\n\n￼\n￼\n\n\n\n",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 1
+          },
+          {
+            "start": 2,
+            "end": 3
+          },
+          {
+            "start": 3,
+            "end": 4
+          },
+          {
+            "start": 5,
+            "end": 6
+          },
+          {
+            "start": 7,
+            "end": 8
+          },
+          {
+            "start": 9,
+            "end": 10
+          },
+          {
+            "start": 11,
+            "end": 12
+          },
+          {
+            "start": 13,
+            "end": 14
+          },
+          {
+            "start": 14,
+            "end": 15
+          },
+          {
+            "start": 16,
+            "end": 17
+          },
+          {
+            "start": 17,
+            "end": 18
+          },
+          {
+            "start": 18,
+            "end": 19
+          },
+          {
+            "start": 19,
+            "end": 20
+          },
+          {
+            "start": 20,
+            "end": 24
+          },
+          {
+            "start": 24,
+            "end": 25
+          },
+          {
+            "start": 25,
+            "end": 27
+          },
+          {
+            "start": 27,
+            "end": 28
+          },
+          {
+            "start": 28,
+            "end": 29
+          },
+          {
+            "start": 29,
+            "end": 30
+          },
+          {
+            "start": 30,
+            "end": 31
+          },
+          {
+            "start": 31,
+            "end": 32
+          },
+          {
+            "start": 33,
+            "end": 34
+          },
+          {
+            "start": 35,
+            "end": 36
+          },
+          {
+            "start": 36,
+            "end": 37
+          },
+          {
+            "start": 37,
+            "end": 38
+          },
+          {
+            "start": 39,
+            "end": 40
+          },
+          {
+            "start": 41,
+            "end": 42
+          },
+          {
+            "start": 42,
+            "end": 43
+          },
+          {
+            "start": 43,
+            "end": 44
+          },
+          {
+            "start": 45,
+            "end": 46
+          },
+          {
+            "start": 47,
+            "end": 48
+          },
+          {
+            "start": 48,
+            "end": 49
+          },
+          {
+            "start": 49,
+            "end": 50
+          },
+          {
+            "start": 51,
+            "end": 52
+          },
+          {
+            "start": 53,
+            "end": 54
+          },
+          {
+            "start": 54,
+            "end": 55
+          },
+          {
+            "start": 55,
+            "end": 56
+          },
+          {
+            "start": 57,
+            "end": 58
+          },
+          {
+            "start": 59,
+            "end": 60
+          },
+          {
+            "start": 60,
+            "end": 61
+          },
+          {
+            "start": 61,
+            "end": 62
+          },
+          {
+            "start": 62,
+            "end": 63
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "\n",
+            "importance": 0,
+            "words": []
+          },
+          {
+            "start": 1,
+            "end": 4,
+            "text": "￼\n\n",
+            "importance": 0,
+            "words": []
+          },
+          {
+            "start": 4,
+            "end": 6,
+            "text": "￼\n",
+            "importance": 0,
+            "words": []
+          },
+          {
+            "start": 6,
+            "end": 8,
+            "text": "￼\n",
+            "importance": 0,
+            "words": []
+          },
+          {
+            "start": 8,
+            "end": 10,
+            "text": "￼\n",
+            "importance": 0,
+            "words": []
+          },
+          {
+            "start": 10,
+            "end": 12,
+            "text": "￼\n",
+            "importance": 0,
+            "words": []
+          },
+          {
+            "start": 12,
+            "end": 15,
+            "text": "￼\n\n",
+            "importance": 0,
+            "words": []
+          },
+          {
+            "start": 15,
+            "end": 20,
+            "text": "￼\n\n\n\n",
+            "importance": 0,
+            "words": []
+          },
+          {
+            "start": 20,
+            "end": 25,
+            "text": "蕴含方向\n",
+            "importance": 25,
+            "words": [
+              {
+                "start": 20,
+                "end": 24,
+                "text": "蕴含方向",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 25,
+            "end": 32,
+            "text": "说明\n\n\n\n\n",
+            "importance": 0,
+            "words": []
+          },
+          {
+            "start": 32,
+            "end": 34,
+            "text": "￼\n",
+            "importance": 0,
+            "words": []
+          },
+          {
+            "start": 34,
+            "end": 38,
+            "text": "￼\n\n\n",
+            "importance": 0,
+            "words": []
+          },
+          {
+            "start": 38,
+            "end": 40,
+            "text": "￼\n",
+            "importance": 0,
+            "words": []
+          },
+          {
+            "start": 40,
+            "end": 44,
+            "text": "￼\n\n\n",
+            "importance": 0,
+            "words": []
+          },
+          {
+            "start": 44,
+            "end": 46,
+            "text": "￼\n",
+            "importance": 0,
+            "words": []
+          },
+          {
+            "start": 46,
+            "end": 50,
+            "text": "￼\n\n\n",
+            "importance": 0,
+            "words": []
+          },
+          {
+            "start": 50,
+            "end": 52,
+            "text": "￼\n",
+            "importance": 0,
+            "words": []
+          },
+          {
+            "start": 52,
+            "end": 56,
+            "text": "￼\n\n\n",
+            "importance": 0,
+            "words": []
+          },
+          {
+            "start": 56,
+            "end": 58,
+            "text": "￼\n",
+            "importance": 0,
+            "words": []
+          },
+          {
+            "start": 58,
+            "end": 63,
+            "text": "￼\n\n\n\n",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b92",
+        "text": "￼ ：",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 3
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 3,
+            "text": "￼ ：",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b93",
+        "text": "点态收敛（逐点收敛）；",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 11
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 11,
+            "text": "点态收敛（逐点收敛）；",
+            "importance": 50,
+            "words": [
+              {
+                "start": 0,
+                "end": 4,
+                "text": "点态收敛",
+                "information": 75
+              },
+              {
+                "start": 5,
+                "end": 9,
+                "text": "逐点收敛",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b94",
+        "text": "￼ （almost surely convergence, a.s.）：允许点态收敛存在零概率的例外集；",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 52
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 52,
+            "text": "￼ （almost surely convergence, a.s.）：允许点态收敛存在零概率的例外集；",
+            "importance": 75,
+            "words": [
+              {
+                "start": 3,
+                "end": 28,
+                "text": "almost surely convergence",
+                "information": 75
+              },
+              {
+                "start": 30,
+                "end": 34,
+                "text": "a.s.",
+                "information": 50
+              },
+              {
+                "start": 44,
+                "end": 51,
+                "text": "零概率的例外集",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b95",
+        "text": "￼ （convergence in probability）：其最有效的充要判别法是——随机变量序列的每一个子列都存在一个几乎处处收敛的子子列；",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 72
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 72,
+            "text": "￼ （convergence in probability）：其最有效的充要判别法是——随机变量序列的每一个子列都存在一个几乎处处收敛的子子列；",
+            "importance": 100,
+            "words": [
+              {
+                "start": 3,
+                "end": 29,
+                "text": "convergence in probability",
+                "information": 75
+              },
+              {
+                "start": 36,
+                "end": 41,
+                "text": "充要判别法",
+                "information": 75
+              },
+              {
+                "start": 51,
+                "end": 56,
+                "text": "每一个子列",
+                "information": 75
+              },
+              {
+                "start": 61,
+                "end": 71,
+                "text": "几乎处处收敛的子子列",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b96",
+        "text": "￼ （mean-square convergence, ￼ 收敛）；",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 28
+          },
+          {
+            "start": 29,
+            "end": 34
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 34,
+            "text": "￼ （mean-square convergence, ￼ 收敛）；",
+            "importance": 50,
+            "words": [
+              {
+                "start": 3,
+                "end": 26,
+                "text": "mean-square convergence",
+                "information": 75
+              },
+              {
+                "start": 30,
+                "end": 32,
+                "text": "收敛",
+                "information": 25
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b97",
+        "text": "￼ （convergence in distribution）。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 32
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 32,
+            "text": "￼ （convergence in distribution）。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 3,
+                "end": 30,
+                "text": "convergence in distribution",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b98",
+        "text": "五种收敛性的强弱蕴含关系（老师梳理的脉络）：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 22
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 22,
+            "text": "五种收敛性的强弱蕴含关系（老师梳理的脉络）：",
+            "importance": 50,
+            "words": [
+              {
+                "start": 0,
+                "end": 5,
+                "text": "五种收敛性",
+                "information": 50
+              },
+              {
+                "start": 6,
+                "end": 12,
+                "text": "强弱蕴含关系",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b99",
+        "text": "点态收敛 ￼ 几乎处处收敛",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          },
+          {
+            "start": 6,
+            "end": 13
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 13,
+            "text": "点态收敛 ￼ 几乎处处收敛",
+            "importance": 75,
+            "words": [
+              {
+                "start": 0,
+                "end": 4,
+                "text": "点态收敛",
+                "information": 75
+              },
+              {
+                "start": 7,
+                "end": 13,
+                "text": "几乎处处收敛",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b100",
+        "text": "零概率例外集为空是特例",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 11
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 11,
+            "text": "零概率例外集为空是特例",
+            "importance": 50,
+            "words": [
+              {
+                "start": 0,
+                "end": 8,
+                "text": "零概率例外集为空",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b101",
+        "text": "几乎处处收敛 ￼ 依概率收敛",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 7
+          },
+          {
+            "start": 8,
+            "end": 14
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 14,
+            "text": "几乎处处收敛 ￼ 依概率收敛",
+            "importance": 75,
+            "words": [
+              {
+                "start": 0,
+                "end": 6,
+                "text": "几乎处处收敛",
+                "information": 75
+              },
+              {
+                "start": 9,
+                "end": 14,
+                "text": "依概率收敛",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b102",
+        "text": "严格更强",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 4
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 4,
+            "text": "严格更强",
+            "importance": 50,
+            "words": [
+              {
+                "start": 0,
+                "end": 4,
+                "text": "严格更强",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b103",
+        "text": "均方收敛 ￼ 依概率收敛",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          },
+          {
+            "start": 6,
+            "end": 12
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 12,
+            "text": "均方收敛 ￼ 依概率收敛",
+            "importance": 75,
+            "words": [
+              {
+                "start": 0,
+                "end": 4,
+                "text": "均方收敛",
+                "information": 75
+              },
+              {
+                "start": 7,
+                "end": 12,
+                "text": "依概率收敛",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b104",
+        "text": "严格更强",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 4
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 4,
+            "text": "严格更强",
+            "importance": 50,
+            "words": [
+              {
+                "start": 0,
+                "end": 4,
+                "text": "严格更强",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b105",
+        "text": "依概率收敛 ￼ 依分布收敛",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 6
+          },
+          {
+            "start": 7,
+            "end": 13
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 13,
+            "text": "依概率收敛 ￼ 依分布收敛",
+            "importance": 75,
+            "words": [
+              {
+                "start": 0,
+                "end": 5,
+                "text": "依概率收敛",
+                "information": 75
+              },
+              {
+                "start": 8,
+                "end": 13,
+                "text": "依分布收敛",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b106",
+        "text": "一般情形下严格更强",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 9
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 9,
+            "text": "一般情形下严格更强",
+            "importance": 50,
+            "words": [
+              {
+                "start": 0,
+                "end": 5,
+                "text": "一般情形下",
+                "information": 50
+              },
+              {
+                "start": 5,
+                "end": 9,
+                "text": "严格更强",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b107",
+        "text": "依分布收敛到常数 ￼ 依概率收敛到该常数",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 9
+          },
+          {
+            "start": 10,
+            "end": 20
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 20,
+            "text": "依分布收敛到常数 ￼ 依概率收敛到该常数",
+            "importance": 100,
+            "words": [
+              {
+                "start": 0,
+                "end": 8,
+                "text": "依分布收敛到常数",
+                "information": 100
+              },
+              {
+                "start": 11,
+                "end": 20,
+                "text": "依概率收敛到该常数",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b108",
+        "text": "仅当极限是常数时二者等价",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 12
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 12,
+            "text": "仅当极限是常数时二者等价",
+            "importance": 100,
+            "words": [
+              {
+                "start": 0,
+                "end": 2,
+                "text": "仅当",
+                "information": 100
+              },
+              {
+                "start": 2,
+                "end": 7,
+                "text": "极限是常数",
+                "information": 100
+              },
+              {
+                "start": 8,
+                "end": 12,
+                "text": "二者等价",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b109",
+        "text": "￼ ：依分布收敛等价于对应的特征函数点态收敛到一个在 ￼ 点连续的函数，此时该极限函数必为某个随机变量的特征函数。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 27
+          },
+          {
+            "start": 28,
+            "end": 57
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 57,
+            "text": "￼ ：依分布收敛等价于对应的特征函数点态收敛到一个在 ￼ 点连续的函数，此时该极限函数必为某个随机变量的特征函数。",
+            "importance": 100,
+            "words": [
+              {
+                "start": 3,
+                "end": 8,
+                "text": "依分布收敛",
+                "information": 75
+              },
+              {
+                "start": 8,
+                "end": 11,
+                "text": "等价于",
+                "information": 50
+              },
+              {
+                "start": 14,
+                "end": 22,
+                "text": "特征函数点态收敛",
+                "information": 100
+              },
+              {
+                "start": 30,
+                "end": 35,
+                "text": "连续的函数",
+                "information": 75
+              },
+              {
+                "start": 47,
+                "end": 56,
+                "text": "随机变量的特征函数",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b110",
+        "text": "￼ ：",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 3
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 3,
+            "text": "￼ ：",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b111",
+        "text": "￼ （law of large numbers）：分为弱大数定律（依概率收敛）和强大数定律（几乎处处收敛）。课堂上虽然只证明了弱大数定律，但实际上在相应条件下几乎处处收敛的强大数定律也成立。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 95
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 54,
+            "text": "￼ （law of large numbers）：分为弱大数定律（依概率收敛）和强大数定律（几乎处处收敛）。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 3,
+                "end": 23,
+                "text": "law of large numbers",
+                "information": 75
+              },
+              {
+                "start": 27,
+                "end": 32,
+                "text": "弱大数定律",
+                "information": 75
+              },
+              {
+                "start": 33,
+                "end": 38,
+                "text": "依概率收敛",
+                "information": 75
+              },
+              {
+                "start": 40,
+                "end": 45,
+                "text": "强大数定律",
+                "information": 75
+              },
+              {
+                "start": 46,
+                "end": 52,
+                "text": "几乎处处收敛",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 54,
+            "end": 95,
+            "text": "课堂上虽然只证明了弱大数定律，但实际上在相应条件下几乎处处收敛的强大数定律也成立。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 63,
+                "end": 68,
+                "text": "弱大数定律",
+                "information": 50
+              },
+              {
+                "start": 86,
+                "end": 91,
+                "text": "强大数定律",
+                "information": 50
+              },
+              {
+                "start": 91,
+                "end": 94,
+                "text": "也成立",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b112",
+        "text": "￼ （central limit theorem）。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 26
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 26,
+            "text": "￼ （central limit theorem）。",
+            "importance": 60,
+            "words": [
+              {
+                "start": 3,
+                "end": 24,
+                "text": "central limit theorem",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b113",
+        "text": "老师总结证明方法：研究收敛到常数的弱大数定律以及中心极限定理时，最有力的方法是利用特征函数的点态收敛来论证。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 54
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 54,
+            "text": "老师总结证明方法：研究收敛到常数的弱大数定律以及中心极限定理时，最有力的方法是利用特征函数的点态收敛来论证。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 17,
+                "end": 22,
+                "text": "弱大数定律",
+                "information": 75
+              },
+              {
+                "start": 24,
+                "end": 30,
+                "text": "中心极限定理",
+                "information": 75
+              },
+              {
+                "start": 41,
+                "end": 50,
+                "text": "特征函数的点态收敛",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b114",
+        "text": "关于第五章的考法，老师说明主要有两类：一是判断收敛性，二是利用极限定理判断一些结果，并现场给出一个判断收敛性的例子。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 58
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 58,
+            "text": "关于第五章的考法，老师说明主要有两类：一是判断收敛性，二是利用极限定理判断一些结果，并现场给出一个判断收敛性的例子。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 6,
+                "end": 8,
+                "text": "考法",
+                "information": 50
+              },
+              {
+                "start": 21,
+                "end": 26,
+                "text": "判断收敛性",
+                "information": 75
+              },
+              {
+                "start": 29,
+                "end": 35,
+                "text": "利用极限定理",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b115",
+        "text": "￼：乘积序列的依概率收敛性判断。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 16
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 16,
+            "text": "￼：乘积序列的依概率收敛性判断。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 2,
+                "end": 6,
+                "text": "乘积序列",
+                "information": 50
+              },
+              {
+                "start": 7,
+                "end": 13,
+                "text": "依概率收敛性",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b116",
+        "text": "￼：设两列随机变量满足 ￼ 且 ￼ ，判断 ￼ 是否依概率收敛到 ￼ ？",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 12
+          },
+          {
+            "start": 13,
+            "end": 16
+          },
+          {
+            "start": 17,
+            "end": 22
+          },
+          {
+            "start": 23,
+            "end": 33
+          },
+          {
+            "start": 34,
+            "end": 36
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 36,
+            "text": "￼：设两列随机变量满足 ￼ 且 ￼ ，判断 ￼ 是否依概率收敛到 ￼ ？",
+            "importance": 75,
+            "words": [
+              {
+                "start": 5,
+                "end": 9,
+                "text": "随机变量",
+                "information": 50
+              },
+              {
+                "start": 26,
+                "end": 31,
+                "text": "依概率收敛",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b117",
+        "text": "￼：结论是对的。因为 ￼ 等价于 ￼ 的任意子列都存在一个几乎处处收敛到 ￼ 的子子列；同样 ￼ 也满足此性质。对 ￼ 的任意子列，先取出使 ￼ 几乎处处收敛到 ￼ 的子列，再从中进一步取出使 ￼ 也几乎处处收敛到 ￼ 的子子列，在该子子列上乘积当然几乎处处收敛到 ￼ 。由依概率收敛的子列判别充要条件，得 ￼ 。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 11
+          },
+          {
+            "start": 12,
+            "end": 17
+          },
+          {
+            "start": 18,
+            "end": 37
+          },
+          {
+            "start": 38,
+            "end": 47
+          },
+          {
+            "start": 48,
+            "end": 58
+          },
+          {
+            "start": 59,
+            "end": 71
+          },
+          {
+            "start": 72,
+            "end": 81
+          },
+          {
+            "start": 82,
+            "end": 97
+          },
+          {
+            "start": 98,
+            "end": 108
+          },
+          {
+            "start": 109,
+            "end": 133
+          },
+          {
+            "start": 134,
+            "end": 154
+          },
+          {
+            "start": 155,
+            "end": 157
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 8,
+            "text": "￼：结论是对的。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 2,
+                "end": 7,
+                "text": "结论是对的",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 8,
+            "end": 44,
+            "text": "因为 ￼ 等价于 ￼ 的任意子列都存在一个几乎处处收敛到 ￼ 的子子列；",
+            "importance": 75,
+            "words": [
+              {
+                "start": 13,
+                "end": 16,
+                "text": "等价于",
+                "information": 50
+              },
+              {
+                "start": 20,
+                "end": 24,
+                "text": "任意子列",
+                "information": 75
+              },
+              {
+                "start": 29,
+                "end": 35,
+                "text": "几乎处处收敛",
+                "information": 75
+              },
+              {
+                "start": 40,
+                "end": 43,
+                "text": "子子列",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 44,
+            "end": 56,
+            "text": "同样 ￼ 也满足此性质。",
+            "importance": 25,
+            "words": [
+              {
+                "start": 50,
+                "end": 55,
+                "text": "满足此性质",
+                "information": 25
+              }
+            ]
+          },
+          {
+            "start": 56,
+            "end": 136,
+            "text": "对 ￼ 的任意子列，先取出使 ￼ 几乎处处收敛到 ￼ 的子列，再从中进一步取出使 ￼ 也几乎处处收敛到 ￼ 的子子列，在该子子列上乘积当然几乎处处收敛到 ￼ 。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 61,
+                "end": 65,
+                "text": "任意子列",
+                "information": 50
+              },
+              {
+                "start": 73,
+                "end": 79,
+                "text": "几乎处处收敛",
+                "information": 75
+              },
+              {
+                "start": 90,
+                "end": 95,
+                "text": "进一步取出",
+                "information": 50
+              },
+              {
+                "start": 111,
+                "end": 114,
+                "text": "子子列",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 136,
+            "end": 157,
+            "text": "由依概率收敛的子列判别充要条件，得 ￼ 。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 137,
+                "end": 142,
+                "text": "依概率收敛",
+                "information": 50
+              },
+              {
+                "start": 143,
+                "end": 151,
+                "text": "子列判别充要条件",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b118",
+        "text": "￼：利用“任意子列存在几乎处处收敛的子子列”这一充要条件来判断依概率收敛，非常直接有效。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 44
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 44,
+            "text": "￼：利用“任意子列存在几乎处处收敛的子子列”这一充要条件来判断依概率收敛，非常直接有效。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 5,
+                "end": 21,
+                "text": "任意子列存在几乎处处收敛的子子列",
+                "information": 100
+              },
+              {
+                "start": 24,
+                "end": 28,
+                "text": "充要条件",
+                "information": 75
+              },
+              {
+                "start": 31,
+                "end": 36,
+                "text": "依概率收敛",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b119",
+        "text": "￼ （statistic）的定义核心：统计量中不能含有任何未知参数。因为统计的目的正是利用样本去估计与未知参数相关的信息，如果统计量本身还含有未知参数，就根本无法计算和估计。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 87
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 34,
+            "text": "￼ （statistic）的定义核心：统计量中不能含有任何未知参数。",
+            "importance": 100,
+            "words": [
+              {
+                "start": 3,
+                "end": 12,
+                "text": "statistic",
+                "information": 75
+              },
+              {
+                "start": 23,
+                "end": 33,
+                "text": "不能含有任何未知参数",
+                "information": 100
+              }
+            ]
+          },
+          {
+            "start": 34,
+            "end": 87,
+            "text": "因为统计的目的正是利用样本去估计与未知参数相关的信息，如果统计量本身还含有未知参数，就根本无法计算和估计。",
+            "importance": 60,
+            "words": [
+              {
+                "start": 43,
+                "end": 47,
+                "text": "利用样本",
+                "information": 50
+              },
+              {
+                "start": 48,
+                "end": 50,
+                "text": "估计",
+                "information": 50
+              },
+              {
+                "start": 51,
+                "end": 55,
+                "text": "未知参数",
+                "information": 50
+              },
+              {
+                "start": 79,
+                "end": 86,
+                "text": "无法计算和估计",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b120",
+        "text": "￼ （point estimation）的两种方法： ￼ （method of moments）与 ￼ （MLE）。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 27
+          },
+          {
+            "start": 28,
+            "end": 50
+          },
+          {
+            "start": 51,
+            "end": 58
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 58,
+            "text": "￼ （point estimation）的两种方法： ￼ （method of moments）与 ￼ （MLE）。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 3,
+                "end": 19,
+                "text": "point estimation",
+                "information": 75
+              },
+              {
+                "start": 30,
+                "end": 47,
+                "text": "method of moments",
+                "information": 75
+              },
+              {
+                "start": 53,
+                "end": 56,
+                "text": "MLE",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b121",
+        "text": "￼ ：矩估计和最大似然估计并非在所有情况下都相等。不相等时如何比较谁好谁坏？首先希望它们都是 ￼ （unbiased estimator）；在都是无偏估计的前提下，方差更小的那个更好。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 47
+          },
+          {
+            "start": 48,
+            "end": 92
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 25,
+            "text": "￼ ：矩估计和最大似然估计并非在所有情况下都相等。",
+            "importance": 60,
+            "words": [
+              {
+                "start": 3,
+                "end": 6,
+                "text": "矩估计",
+                "information": 50
+              },
+              {
+                "start": 7,
+                "end": 13,
+                "text": "最大似然估计",
+                "information": 50
+              },
+              {
+                "start": 13,
+                "end": 24,
+                "text": "并非在所有情况下都相等",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 25,
+            "end": 38,
+            "text": "不相等时如何比较谁好谁坏？",
+            "importance": 25,
+            "words": [
+              {
+                "start": 29,
+                "end": 33,
+                "text": "如何比较",
+                "information": 25
+              }
+            ]
+          },
+          {
+            "start": 38,
+            "end": 70,
+            "text": "首先希望它们都是 ￼ （unbiased estimator）；",
+            "importance": 75,
+            "words": [
+              {
+                "start": 50,
+                "end": 68,
+                "text": "unbiased estimator",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 70,
+            "end": 92,
+            "text": "在都是无偏估计的前提下，方差更小的那个更好。",
+            "importance": 100,
+            "words": [
+              {
+                "start": 73,
+                "end": 77,
+                "text": "无偏估计",
+                "information": 75
+              },
+              {
+                "start": 82,
+                "end": 86,
+                "text": "方差更小",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b122",
+        "text": "三大常用抽样分布： ￼ （ ￼ 分布）、 ￼ （Student's ￼-distribution）和 ￼ 。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 10
+          },
+          {
+            "start": 11,
+            "end": 14
+          },
+          {
+            "start": 15,
+            "end": 21
+          },
+          {
+            "start": 22,
+            "end": 34
+          },
+          {
+            "start": 35,
+            "end": 51
+          },
+          {
+            "start": 52,
+            "end": 54
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 54,
+            "text": "三大常用抽样分布： ￼ （ ￼ 分布）、 ￼ （Student's ￼-distribution）和 ￼ 。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 0,
+                "end": 8,
+                "text": "三大常用抽样分布",
+                "information": 75
+              },
+              {
+                "start": 24,
+                "end": 33,
+                "text": "Student's",
+                "information": 50
+              },
+              {
+                "start": 36,
+                "end": 48,
+                "text": "distribution",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b123",
+        "text": "￼：不需要大家背这三个分布的密度函数，背密度函数没有意义；只要求你能判断一个统计量服从什么样的分布。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 50
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 29,
+            "text": "￼：不需要大家背这三个分布的密度函数，背密度函数没有意义；",
+            "importance": 75,
+            "words": [
+              {
+                "start": 2,
+                "end": 5,
+                "text": "不需要",
+                "information": 75
+              },
+              {
+                "start": 7,
+                "end": 18,
+                "text": "背这三个分布的密度函数",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 29,
+            "end": 50,
+            "text": "只要求你能判断一个统计量服从什么样的分布。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 34,
+                "end": 49,
+                "text": "判断一个统计量服从什么样的分布",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b124",
+        "text": "￼ ：当总体（母体）服从正态分布 ￼ 时，有三条最基本的结论：\n\n￼\n￼\n￼\n\n",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 17
+          },
+          {
+            "start": 18,
+            "end": 31
+          },
+          {
+            "start": 31,
+            "end": 32
+          },
+          {
+            "start": 32,
+            "end": 33
+          },
+          {
+            "start": 34,
+            "end": 35
+          },
+          {
+            "start": 36,
+            "end": 37
+          },
+          {
+            "start": 38,
+            "end": 39
+          },
+          {
+            "start": 39,
+            "end": 40
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 33,
+            "text": "￼ ：当总体（母体）服从正态分布 ￼ 时，有三条最基本的结论：\n\n",
+            "importance": 75,
+            "words": [
+              {
+                "start": 12,
+                "end": 16,
+                "text": "正态分布",
+                "information": 75
+              },
+              {
+                "start": 22,
+                "end": 30,
+                "text": "三条最基本的结论",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 33,
+            "end": 35,
+            "text": "￼\n",
+            "importance": 0,
+            "words": []
+          },
+          {
+            "start": 35,
+            "end": 37,
+            "text": "￼\n",
+            "importance": 0,
+            "words": []
+          },
+          {
+            "start": 37,
+            "end": 40,
+            "text": "￼\n\n",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b125",
+        "text": "样本均值 ￼ ；",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          },
+          {
+            "start": 6,
+            "end": 8
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 8,
+            "text": "样本均值 ￼ ；",
+            "importance": 75,
+            "words": [
+              {
+                "start": 0,
+                "end": 4,
+                "text": "样本均值",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b126",
+        "text": "￼ （注：此处 ￼ 为除以 ￼ 的样本方差；若采用除以 ￼ 的修正样本方差 ￼ ，则写作 ￼ ）；",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 8
+          },
+          {
+            "start": 9,
+            "end": 14
+          },
+          {
+            "start": 15,
+            "end": 28
+          },
+          {
+            "start": 29,
+            "end": 38
+          },
+          {
+            "start": 39,
+            "end": 45
+          },
+          {
+            "start": 46,
+            "end": 49
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 22,
+            "text": "￼ （注：此处 ￼ 为除以 ￼ 的样本方差；",
+            "importance": 50,
+            "words": [
+              {
+                "start": 17,
+                "end": 21,
+                "text": "样本方差",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 22,
+            "end": 49,
+            "text": "若采用除以 ￼ 的修正样本方差 ￼ ，则写作 ￼ ）；",
+            "importance": 50,
+            "words": [
+              {
+                "start": 31,
+                "end": 37,
+                "text": "修正样本方差",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b127",
+        "text": "￼ 与 ￼ 相互独立。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 4
+          },
+          {
+            "start": 5,
+            "end": 11
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 11,
+            "text": "￼ 与 ￼ 相互独立。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 6,
+                "end": 10,
+                "text": "相互独立",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b128",
+        "text": "第三章只包含三块内容：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 11
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 11,
+            "text": "第三章只包含三块内容：",
+            "importance": 25,
+            "words": [
+              {
+                "start": 0,
+                "end": 3,
+                "text": "第三章",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b129",
+        "text": "正态总体下关于均值 ￼ 与方差 ￼ 的 ￼ （hypothesis testing）；",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 10
+          },
+          {
+            "start": 11,
+            "end": 16
+          },
+          {
+            "start": 17,
+            "end": 20
+          },
+          {
+            "start": 21,
+            "end": 43
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 43,
+            "text": "正态总体下关于均值 ￼ 与方差 ￼ 的 ￼ （hypothesis testing）；",
+            "importance": 75,
+            "words": [
+              {
+                "start": 0,
+                "end": 4,
+                "text": "正态总体",
+                "information": 50
+              },
+              {
+                "start": 7,
+                "end": 9,
+                "text": "均值",
+                "information": 50
+              },
+              {
+                "start": 13,
+                "end": 15,
+                "text": "方差",
+                "information": 50
+              },
+              {
+                "start": 23,
+                "end": 41,
+                "text": "hypothesis testing",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b130",
+        "text": "￼ （confidence interval），即 ￼ （interval estimation）；",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 26
+          },
+          {
+            "start": 27,
+            "end": 50
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 50,
+            "text": "￼ （confidence interval），即 ￼ （interval estimation）；",
+            "importance": 75,
+            "words": [
+              {
+                "start": 3,
+                "end": 22,
+                "text": "confidence interval",
+                "information": 75
+              },
+              {
+                "start": 29,
+                "end": 48,
+                "text": "interval estimation",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b131",
+        "text": "本节课刚刚讲完的 ￼ 。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 9
+          },
+          {
+            "start": 10,
+            "end": 12
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 12,
+            "text": "本节课刚刚讲完的 ￼ 。",
+            "importance": 50,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b132",
+        "text": "考试时间为 ￼ 。由于学校排考冲突，同一时间老师还要去监考《微积分》，因此考试当天老师本人不会在场。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 6
+          },
+          {
+            "start": 7,
+            "end": 50
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 9,
+            "text": "考试时间为 ￼ 。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 0,
+                "end": 4,
+                "text": "考试时间",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 9,
+            "end": 50,
+            "text": "由于学校排考冲突，同一时间老师还要去监考《微积分》，因此考试当天老师本人不会在场。",
+            "importance": 25,
+            "words": [
+              {
+                "start": 13,
+                "end": 17,
+                "text": "排考冲突",
+                "information": 25
+              },
+              {
+                "start": 45,
+                "end": 49,
+                "text": "不会在场",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b133",
+        "text": "本节课讲完独立性检验和期末复习后，本学期规定讲授的全部教学内容已经结束；课堂中途说明不下课、直接讲完提前结束。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 55
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 36,
+            "text": "本节课讲完独立性检验和期末复习后，本学期规定讲授的全部教学内容已经结束；",
+            "importance": 25,
+            "words": [
+              {
+                "start": 25,
+                "end": 35,
+                "text": "全部教学内容已经结束",
+                "information": 25
+              }
+            ]
+          },
+          {
+            "start": 36,
+            "end": 55,
+            "text": "课堂中途说明不下课、直接讲完提前结束。",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b134",
+        "text": "下周课程将安排习题课，介绍一些习题供大家练习。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 23
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 23,
+            "text": "下周课程将安排习题课，介绍一些习题供大家练习。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 0,
+                "end": 4,
+                "text": "下周课程",
+                "information": 50
+              },
+              {
+                "start": 7,
+                "end": 10,
+                "text": "习题课",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b135",
+        "text": "概率论部分每章一道大题（前文复习第一章时提到第一部分偏填空题，第二、三部分可能在第一大题中出两个小题，分别考查古典概率与几何概率）；第二章肯定会考一道类似全概率公式或贝叶斯公式的题；所有定理证明均不考。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 101
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 66,
+            "text": "概率论部分每章一道大题（前文复习第一章时提到第一部分偏填空题，第二、三部分可能在第一大题中出两个小题，分别考查古典概率与几何概率）；",
+            "importance": 75,
+            "words": [
+              {
+                "start": 5,
+                "end": 11,
+                "text": "每章一道大题",
+                "information": 75
+              },
+              {
+                "start": 27,
+                "end": 30,
+                "text": "填空题",
+                "information": 50
+              },
+              {
+                "start": 55,
+                "end": 59,
+                "text": "古典概率",
+                "information": 50
+              },
+              {
+                "start": 60,
+                "end": 64,
+                "text": "几何概率",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 66,
+            "end": 91,
+            "text": "第二章肯定会考一道类似全概率公式或贝叶斯公式的题；",
+            "importance": 85,
+            "words": [
+              {
+                "start": 69,
+                "end": 73,
+                "text": "肯定会考",
+                "information": 75
+              },
+              {
+                "start": 77,
+                "end": 82,
+                "text": "全概率公式",
+                "information": 75
+              },
+              {
+                "start": 83,
+                "end": 88,
+                "text": "贝叶斯公式",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 91,
+            "end": 101,
+            "text": "所有定理证明均不考。",
+            "importance": 100,
+            "words": [
+              {
+                "start": 91,
+                "end": 97,
+                "text": "所有定理证明",
+                "information": 75
+              },
+              {
+                "start": 97,
+                "end": 100,
+                "text": "均不考",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b136",
+        "text": "试卷总共 ￼ ，后面每一章一道，严格按照章节顺序出题（关于其中“一道补充题”的具体范围见第五章待核实事项 U01）。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          },
+          {
+            "start": 6,
+            "end": 58
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 58,
+            "text": "试卷总共 ￼ ，后面每一章一道，严格按照章节顺序出题（关于其中“一道补充题”的具体范围见第五章待核实事项 U01）。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 16,
+                "end": 26,
+                "text": "严格按照章节顺序出题",
+                "information": 75
+              },
+              {
+                "start": 34,
+                "end": 37,
+                "text": "补充题",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b137",
+        "text": "￼ ：由于独立性检验统计量的计算涉及繁琐的算术除法与平方，老师明确表示考试允许使用计算器。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 45
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 45,
+            "text": "￼ ：由于独立性检验统计量的计算涉及繁琐的算术除法与平方，老师明确表示考试允许使用计算器。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 5,
+                "end": 13,
+                "text": "独立性检验统计量",
+                "information": 50
+              },
+              {
+                "start": 37,
+                "end": 44,
+                "text": "允许使用计算器",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b138",
+        "text": "￼ ：由于本学期没有助教（字幕误作“汽车老师”），无法统计大家的平时作业情况。本着假设大家都是好学生的原则，平时分 ￼ ，期末大考占 ￼ 。（下课后老师还半开玩笑补充了一句：“如果大家说不要这 30 分了也可以啊。”）",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 58
+          },
+          {
+            "start": 59,
+            "end": 67
+          },
+          {
+            "start": 68,
+            "end": 109
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 39,
+            "text": "￼ ：由于本学期没有助教（字幕误作“汽车老师”），无法统计大家的平时作业情况。",
+            "importance": 25,
+            "words": [
+              {
+                "start": 8,
+                "end": 12,
+                "text": "没有助教",
+                "information": 50
+              },
+              {
+                "start": 32,
+                "end": 36,
+                "text": "平时作业",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 39,
+            "end": 70,
+            "text": "本着假设大家都是好学生的原则，平时分 ￼ ，期末大考占 ￼ 。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 54,
+                "end": 57,
+                "text": "平时分",
+                "information": 75
+              },
+              {
+                "start": 61,
+                "end": 65,
+                "text": "期末大考",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 70,
+            "end": 108,
+            "text": "（下课后老师还半开玩笑补充了一句：“如果大家说不要这 30 分了也可以啊。”",
+            "importance": 0,
+            "words": []
+          },
+          {
+            "start": 108,
+            "end": 109,
+            "text": "）",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b139",
+        "text": "￼ ：卷面绝对分数不重要，重要的是相对排名。前约 30% 给 A，接下来约 30% 给 A-（A 与 A- 合计约 60%），其余学生往后依次排列。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 74
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 22,
+            "text": "￼ ：卷面绝对分数不重要，重要的是相对排名。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 3,
+                "end": 12,
+                "text": "卷面绝对分数不重要",
+                "information": 75
+              },
+              {
+                "start": 17,
+                "end": 21,
+                "text": "相对排名",
+                "information": 100
+              }
+            ]
+          },
+          {
+            "start": 22,
+            "end": 74,
+            "text": "前约 30% 给 A，接下来约 30% 给 A-（A 与 A- 合计约 60%），其余学生往后依次排列。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 22,
+                "end": 28,
+                "text": "前约 30%",
+                "information": 75
+              },
+              {
+                "start": 29,
+                "end": 32,
+                "text": "给 A",
+                "information": 75
+              },
+              {
+                "start": 54,
+                "end": 61,
+                "text": "合计约 60%",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b140",
+        "text": "￼ ：虽然每个人都加 30 分不改变相对次序，但会对“是否触及不及格底线”产生实质影响。老师举例说明：假设规定不及格底线是 30 分，因为平时分白送了 30 分，大家实际上就不可能不及格；如果底线提高到 36 分，则期末需要再拿 6 分，折算到百分制卷面分约为 ￼ 分（约八九分）就及格了。所以不能认为这 30 分没有影响——若不给平时分，学生得实实在在考出 30 分以上；给了 30 分平时分，只要考七到九分就能过线。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 131
+          },
+          {
+            "start": 132,
+            "end": 210
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 44,
+            "text": "￼ ：虽然每个人都加 30 分不改变相对次序，但会对“是否触及不及格底线”产生实质影响。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 15,
+                "end": 22,
+                "text": "不改变相对次序",
+                "information": 75
+              },
+              {
+                "start": 31,
+                "end": 36,
+                "text": "不及格底线",
+                "information": 100
+              },
+              {
+                "start": 39,
+                "end": 43,
+                "text": "实质影响",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 44,
+            "end": 94,
+            "text": "老师举例说明：假设规定不及格底线是 30 分，因为平时分白送了 30 分，大家实际上就不可能不及格；",
+            "importance": 50,
+            "words": [
+              {
+                "start": 55,
+                "end": 60,
+                "text": "不及格底线",
+                "information": 50
+              },
+              {
+                "start": 87,
+                "end": 93,
+                "text": "不可能不及格",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 94,
+            "end": 145,
+            "text": "如果底线提高到 36 分，则期末需要再拿 6 分，折算到百分制卷面分约为 ￼ 分（约八九分）就及格了。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 141,
+                "end": 143,
+                "text": "及格",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 145,
+            "end": 187,
+            "text": "所以不能认为这 30 分没有影响——若不给平时分，学生得实实在在考出 30 分以上；",
+            "importance": 50,
+            "words": [
+              {
+                "start": 147,
+                "end": 161,
+                "text": "不能认为这 30 分没有影响",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 187,
+            "end": 210,
+            "text": "给了 30 分平时分，只要考七到九分就能过线。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 207,
+                "end": 209,
+                "text": "过线",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b141",
+        "text": "￼：U01，相关知识点为期末试卷总题数与题目构成。字幕此处记为：“所以总共的题目刚才说了一共九道，一道就是补充题，你后面每一张一道反正严格的按照这个顺序出的” [01:12:50–01:13:05]。概率论 5 章加数理统计 3 章共 8 章，若每章一道再加 1 道补充题恰好为 9 道；但已回查整份 SRT 前文，并未出现明确提及“补充题”具体内容或题号的片段，无法判断该“补充题”是指补充的证明外应用内容、还是其他具体章外知识点。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 217
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 25,
+            "text": "￼：U01，相关知识点为期末试卷总题数与题目构成。",
+            "importance": 25,
+            "words": [
+              {
+                "start": 2,
+                "end": 5,
+                "text": "U01",
+                "information": 50
+              },
+              {
+                "start": 12,
+                "end": 24,
+                "text": "期末试卷总题数与题目构成",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 25,
+            "end": 100,
+            "text": "字幕此处记为：“所以总共的题目刚才说了一共九道，一道就是补充题，你后面每一张一道反正严格的按照这个顺序出的” [01:12:50–01:13:05]。",
+            "importance": 25,
+            "words": [
+              {
+                "start": 44,
+                "end": 48,
+                "text": "一共九道",
+                "information": 50
+              },
+              {
+                "start": 53,
+                "end": 56,
+                "text": "补充题",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 100,
+            "end": 144,
+            "text": "概率论 5 章加数理统计 3 章共 8 章，若每章一道再加 1 道补充题恰好为 9 道；",
+            "importance": 50,
+            "words": [
+              {
+                "start": 100,
+                "end": 107,
+                "text": "概率论 5 章",
+                "information": 50
+              },
+              {
+                "start": 108,
+                "end": 116,
+                "text": "数理统计 3 章",
+                "information": 50
+              },
+              {
+                "start": 140,
+                "end": 143,
+                "text": "9 道",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 144,
+            "end": 217,
+            "text": "但已回查整份 SRT 前文，并未出现明确提及“补充题”具体内容或题号的片段，无法判断该“补充题”是指补充的证明外应用内容、还是其他具体章外知识点。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 167,
+                "end": 170,
+                "text": "补充题",
+                "information": 50
+              },
+              {
+                "start": 182,
+                "end": 186,
+                "text": "无法判断",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "/course-note/probability/2026-12-16/": {
+    "schemaVersion": 2,
+    "method": "luna-sentence-word-v1",
+    "offsetEncoding": "utf16",
+    "snapshotHash": "a16b0bbc0bba464ba1ee9b3f28a91e31c12f6c65f767bca517e195da08b41426",
+    "blocks": [
+      {
+        "id": "b1",
+        "text": "￼: 2026年12月16日 第6-8节￼\n￼: 两正态总体方差相等的假设检验（F 检验）、区间估计与联合置信区域、参数统计与非参数统计、多项分布的卡方拟合优度检验及极限分布推导、含未知参数的分布拟合检验、独立性检验预告、课程事务与期末考试说明",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 20
+          },
+          {
+            "start": 21,
+            "end": 22
+          },
+          {
+            "start": 23,
+            "end": 122
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 22,
+            "text": "￼: 2026年12月16日 第6-8节￼\n",
+            "importance": 20,
+            "words": [
+              {
+                "start": 3,
+                "end": 14,
+                "text": "2026年12月16日",
+                "information": 50
+              },
+              {
+                "start": 15,
+                "end": 20,
+                "text": "第6-8节",
+                "information": 25
+              }
+            ]
+          },
+          {
+            "start": 22,
+            "end": 122,
+            "text": "￼: 两正态总体方差相等的假设检验（F 检验）、区间估计与联合置信区域、参数统计与非参数统计、多项分布的卡方拟合优度检验及极限分布推导、含未知参数的分布拟合检验、独立性检验预告、课程事务与期末考试说明",
+            "importance": 60,
+            "words": [
+              {
+                "start": 25,
+                "end": 39,
+                "text": "两正态总体方差相等的假设检验",
+                "information": 75
+              },
+              {
+                "start": 40,
+                "end": 44,
+                "text": "F 检验",
+                "information": 75
+              },
+              {
+                "start": 46,
+                "end": 50,
+                "text": "区间估计",
+                "information": 75
+              },
+              {
+                "start": 51,
+                "end": 57,
+                "text": "联合置信区域",
+                "information": 75
+              },
+              {
+                "start": 58,
+                "end": 62,
+                "text": "参数统计",
+                "information": 50
+              },
+              {
+                "start": 63,
+                "end": 68,
+                "text": "非参数统计",
+                "information": 50
+              },
+              {
+                "start": 69,
+                "end": 73,
+                "text": "多项分布",
+                "information": 75
+              },
+              {
+                "start": 74,
+                "end": 82,
+                "text": "卡方拟合优度检验",
+                "information": 75
+              },
+              {
+                "start": 83,
+                "end": 89,
+                "text": "极限分布推导",
+                "information": 50
+              },
+              {
+                "start": 90,
+                "end": 102,
+                "text": "含未知参数的分布拟合检验",
+                "information": 75
+              },
+              {
+                "start": 103,
+                "end": 108,
+                "text": "独立性检验",
+                "information": 50
+              },
+              {
+                "start": 116,
+                "end": 122,
+                "text": "期末考试说明",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b2",
+        "text": "上节课在母体（总体）服从正态分布的条件下，讨论了关于数学期望的各种假设检验以及单总体方差的检验。本节首先考虑比较两类独立正态总体方差是否相等的假设检验。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 76
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 48,
+            "text": "上节课在母体（总体）服从正态分布的条件下，讨论了关于数学期望的各种假设检验以及单总体方差的检验。",
+            "importance": 25,
+            "words": [
+              {
+                "start": 12,
+                "end": 16,
+                "text": "正态分布",
+                "information": 50
+              },
+              {
+                "start": 26,
+                "end": 30,
+                "text": "数学期望",
+                "information": 50
+              },
+              {
+                "start": 33,
+                "end": 37,
+                "text": "假设检验",
+                "information": 50
+              },
+              {
+                "start": 39,
+                "end": 44,
+                "text": "单总体方差",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 48,
+            "end": 76,
+            "text": "本节首先考虑比较两类独立正态总体方差是否相等的假设检验。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 56,
+                "end": 64,
+                "text": "两类独立正态总体",
+                "information": 75
+              },
+              {
+                "start": 64,
+                "end": 70,
+                "text": "方差是否相等",
+                "information": 100
+              },
+              {
+                "start": 71,
+                "end": 75,
+                "text": "假设检验",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b3",
+        "text": "设两个总体 ￼ 与 ￼ 相互独立，且分别服从正态分布：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 6
+          },
+          {
+            "start": 7,
+            "end": 10
+          },
+          {
+            "start": 11,
+            "end": 27
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 27,
+            "text": "设两个总体 ￼ 与 ￼ 相互独立，且分别服从正态分布：",
+            "importance": 75,
+            "words": [
+              {
+                "start": 1,
+                "end": 5,
+                "text": "两个总体",
+                "information": 50
+              },
+              {
+                "start": 12,
+                "end": 16,
+                "text": "相互独立",
+                "information": 100
+              },
+              {
+                "start": 22,
+                "end": 26,
+                "text": "正态分布",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b4",
+        "text": "其中四个参数 ￼ 均未知。我们要检验的原假设与备择假设为：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 7
+          },
+          {
+            "start": 8,
+            "end": 29
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 13,
+            "text": "其中四个参数 ￼ 均未知。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 2,
+                "end": 6,
+                "text": "四个参数",
+                "information": 50
+              },
+              {
+                "start": 9,
+                "end": 12,
+                "text": "均未知",
+                "information": 100
+              }
+            ]
+          },
+          {
+            "start": 13,
+            "end": 29,
+            "text": "我们要检验的原假设与备择假设为：",
+            "importance": 50,
+            "words": [
+              {
+                "start": 19,
+                "end": 22,
+                "text": "原假设",
+                "information": 75
+              },
+              {
+                "start": 23,
+                "end": 27,
+                "text": "备择假设",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b5",
+        "text": "其中从总体 ￼ 抽取容量为 ￼ 的样本，样本方差记为 ￼（本课程采用 ￼ 的记号）；从总体 ￼ 抽取容量为 ￼ 的样本，样本方差记为 ￼。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 6
+          },
+          {
+            "start": 7,
+            "end": 14
+          },
+          {
+            "start": 15,
+            "end": 27
+          },
+          {
+            "start": 28,
+            "end": 35
+          },
+          {
+            "start": 36,
+            "end": 46
+          },
+          {
+            "start": 47,
+            "end": 54
+          },
+          {
+            "start": 55,
+            "end": 67
+          },
+          {
+            "start": 68,
+            "end": 69
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 42,
+            "text": "其中从总体 ￼ 抽取容量为 ￼ 的样本，样本方差记为 ￼（本课程采用 ￼ 的记号）；",
+            "importance": 55,
+            "words": [
+              {
+                "start": 20,
+                "end": 24,
+                "text": "样本方差",
+                "information": 75
+              },
+              {
+                "start": 38,
+                "end": 40,
+                "text": "记号",
+                "information": 25
+              }
+            ]
+          },
+          {
+            "start": 42,
+            "end": 69,
+            "text": "从总体 ￼ 抽取容量为 ￼ 的样本，样本方差记为 ￼。",
+            "importance": 45,
+            "words": [
+              {
+                "start": 60,
+                "end": 64,
+                "text": "样本方差",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b6",
+        "text": "对于方差 ￼ 的估计，我们通常使用样本方差，且已知两个 ￼ （chi-square distribution）统计量：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          },
+          {
+            "start": 6,
+            "end": 28
+          },
+          {
+            "start": 29,
+            "end": 59
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 59,
+            "text": "对于方差 ￼ 的估计，我们通常使用样本方差，且已知两个 ￼ （chi-square distribution）统计量：",
+            "importance": 75,
+            "words": [
+              {
+                "start": 2,
+                "end": 4,
+                "text": "方差",
+                "information": 50
+              },
+              {
+                "start": 17,
+                "end": 21,
+                "text": "样本方差",
+                "information": 75
+              },
+              {
+                "start": 31,
+                "end": 54,
+                "text": "chi-square distribution",
+                "information": 75
+              },
+              {
+                "start": 55,
+                "end": 58,
+                "text": "统计量",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b7",
+        "text": "由于两类总体相互独立，我们可以将这两个统计量除以各自自由度后求比值，从而构造 ￼ （F-distribution）统计量。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 39
+          },
+          {
+            "start": 40,
+            "end": 61
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 61,
+            "text": "由于两类总体相互独立，我们可以将这两个统计量除以各自自由度后求比值，从而构造 ￼ （F-distribution）统计量。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 6,
+                "end": 10,
+                "text": "相互独立",
+                "information": 100
+              },
+              {
+                "start": 22,
+                "end": 29,
+                "text": "除以各自自由度",
+                "information": 75
+              },
+              {
+                "start": 30,
+                "end": 33,
+                "text": "求比值",
+                "information": 75
+              },
+              {
+                "start": 42,
+                "end": 56,
+                "text": "F-distribution",
+                "information": 100
+              },
+              {
+                "start": 57,
+                "end": 60,
+                "text": "统计量",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b8",
+        "text": "￼：两正态总体方差相等检验统计量与拒绝域的构造。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 24
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 24,
+            "text": "￼：两正态总体方差相等检验统计量与拒绝域的构造。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 11,
+                "end": 16,
+                "text": "检验统计量",
+                "information": 75
+              },
+              {
+                "start": 17,
+                "end": 20,
+                "text": "拒绝域",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b9",
+        "text": "￼：将两个卡方统计量相除，得到",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 15
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 15,
+            "text": "￼：将两个卡方统计量相除，得到",
+            "importance": 50,
+            "words": [
+              {
+                "start": 5,
+                "end": 10,
+                "text": "卡方统计量",
+                "information": 75
+              },
+              {
+                "start": 10,
+                "end": 12,
+                "text": "相除",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b10",
+        "text": "因为分子分母中仍含有未知参数 ￼ 与 ￼，所以它本身还不是统计量。\n2. ￼：在原假设 ￼ 成立的条件下，￼ 与 ￼ 相互抵消，比值化简为只含样本的量。\n3. ￼：老师在板书过程中特别纠正，构成 ￼ 分布时分子与分母必须各自再除以对应的自由度 ￼ 与 ￼。因此最终构造的检验统计量为：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 15
+          },
+          {
+            "start": 16,
+            "end": 19
+          },
+          {
+            "start": 20,
+            "end": 37
+          },
+          {
+            "start": 38,
+            "end": 44
+          },
+          {
+            "start": 45,
+            "end": 53
+          },
+          {
+            "start": 54,
+            "end": 57
+          },
+          {
+            "start": 58,
+            "end": 80
+          },
+          {
+            "start": 81,
+            "end": 98
+          },
+          {
+            "start": 99,
+            "end": 122
+          },
+          {
+            "start": 123,
+            "end": 126
+          },
+          {
+            "start": 127,
+            "end": 142
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 34,
+            "text": "因为分子分母中仍含有未知参数 ￼ 与 ￼，所以它本身还不是统计量。\n",
+            "importance": 80,
+            "words": [
+              {
+                "start": 10,
+                "end": 14,
+                "text": "未知参数",
+                "information": 75
+              },
+              {
+                "start": 26,
+                "end": 32,
+                "text": "还不是统计量",
+                "information": 100
+              }
+            ]
+          },
+          {
+            "start": 34,
+            "end": 37,
+            "text": "2. ",
+            "importance": 0,
+            "words": []
+          },
+          {
+            "start": 37,
+            "end": 77,
+            "text": "￼：在原假设 ￼ 成立的条件下，￼ 与 ￼ 相互抵消，比值化简为只含样本的量。\n",
+            "importance": 85,
+            "words": [
+              {
+                "start": 40,
+                "end": 43,
+                "text": "原假设",
+                "information": 75
+              },
+              {
+                "start": 46,
+                "end": 52,
+                "text": "成立的条件下",
+                "information": 75
+              },
+              {
+                "start": 59,
+                "end": 63,
+                "text": "相互抵消",
+                "information": 75
+              },
+              {
+                "start": 69,
+                "end": 75,
+                "text": "只含样本的量",
+                "information": 100
+              }
+            ]
+          },
+          {
+            "start": 77,
+            "end": 80,
+            "text": "3. ",
+            "importance": 0,
+            "words": []
+          },
+          {
+            "start": 80,
+            "end": 128,
+            "text": "￼：老师在板书过程中特别纠正，构成 ￼ 分布时分子与分母必须各自再除以对应的自由度 ￼ 与 ￼。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 103,
+                "end": 108,
+                "text": "分子与分母",
+                "information": 50
+              },
+              {
+                "start": 108,
+                "end": 115,
+                "text": "必须各自再除以",
+                "information": 100
+              },
+              {
+                "start": 115,
+                "end": 121,
+                "text": "对应的自由度",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 128,
+            "end": 142,
+            "text": "因此最终构造的检验统计量为：",
+            "importance": 65,
+            "words": [
+              {
+                "start": 135,
+                "end": 140,
+                "text": "检验统计量",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b11",
+        "text": "在 ￼ 为真时，有",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 2
+          },
+          {
+            "start": 3,
+            "end": 9
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 9,
+            "text": "在 ￼ 为真时，有",
+            "importance": 50,
+            "words": [
+              {
+                "start": 4,
+                "end": 7,
+                "text": "为真时",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b12",
+        "text": "￼：在 ￼ 为真时，￼ 的取值应当处于“不大不小”、相对中等的水平；如果 ￼ 的取值很小或很大，就应该怀疑 ￼ 与 ￼ 是否真的相等。因此，拒绝域取双侧形式：",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 4
+          },
+          {
+            "start": 5,
+            "end": 10
+          },
+          {
+            "start": 11,
+            "end": 37
+          },
+          {
+            "start": 38,
+            "end": 54
+          },
+          {
+            "start": 55,
+            "end": 58
+          },
+          {
+            "start": 59,
+            "end": 79
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 34,
+            "text": "￼：在 ￼ 为真时，￼ 的取值应当处于“不大不小”、相对中等的水平；",
+            "importance": 75,
+            "words": [
+              {
+                "start": 6,
+                "end": 9,
+                "text": "为真时",
+                "information": 50
+              },
+              {
+                "start": 20,
+                "end": 24,
+                "text": "不大不小",
+                "information": 75
+              },
+              {
+                "start": 26,
+                "end": 30,
+                "text": "相对中等",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 34,
+            "end": 67,
+            "text": "如果 ￼ 的取值很小或很大，就应该怀疑 ￼ 与 ￼ 是否真的相等。",
+            "importance": 80,
+            "words": [
+              {
+                "start": 42,
+                "end": 47,
+                "text": "很小或很大",
+                "information": 100
+              },
+              {
+                "start": 51,
+                "end": 53,
+                "text": "怀疑",
+                "information": 50
+              },
+              {
+                "start": 60,
+                "end": 66,
+                "text": "是否真的相等",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 67,
+            "end": 79,
+            "text": "因此，拒绝域取双侧形式：",
+            "importance": 90,
+            "words": [
+              {
+                "start": 70,
+                "end": 73,
+                "text": "拒绝域",
+                "information": 75
+              },
+              {
+                "start": 74,
+                "end": 78,
+                "text": "双侧形式",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b13",
+        "text": "（其中 ￼ 为正实数，且 ￼；课堂初期口述曾用 ￼ 暂代，随后统一记为 ￼）。\n5. ￼：在显著性水平 ￼ 下，要求在 ￼ 为真时落入拒绝域的概率等于 ￼：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 4
+          },
+          {
+            "start": 5,
+            "end": 13
+          },
+          {
+            "start": 14,
+            "end": 24
+          },
+          {
+            "start": 25,
+            "end": 36
+          },
+          {
+            "start": 37,
+            "end": 43
+          },
+          {
+            "start": 44,
+            "end": 52
+          },
+          {
+            "start": 53,
+            "end": 60
+          },
+          {
+            "start": 61,
+            "end": 76
+          },
+          {
+            "start": 77,
+            "end": 78
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 15,
+            "text": "（其中 ￼ 为正实数，且 ￼；",
+            "importance": 40,
+            "words": [
+              {
+                "start": 7,
+                "end": 10,
+                "text": "正实数",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 15,
+            "end": 40,
+            "text": "课堂初期口述曾用 ￼ 暂代，随后统一记为 ￼）。\n",
+            "importance": 15,
+            "words": [
+              {
+                "start": 26,
+                "end": 28,
+                "text": "暂代",
+                "information": 25
+              },
+              {
+                "start": 31,
+                "end": 35,
+                "text": "统一记为",
+                "information": 25
+              }
+            ]
+          },
+          {
+            "start": 40,
+            "end": 43,
+            "text": "5. ",
+            "importance": 0,
+            "words": []
+          },
+          {
+            "start": 43,
+            "end": 78,
+            "text": "￼：在显著性水平 ￼ 下，要求在 ￼ 为真时落入拒绝域的概率等于 ￼：",
+            "importance": 85,
+            "words": [
+              {
+                "start": 46,
+                "end": 51,
+                "text": "显著性水平",
+                "information": 75
+              },
+              {
+                "start": 65,
+                "end": 73,
+                "text": "落入拒绝域的概率",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b14",
+        "text": "这里面临与上节课相同的问题：有两个未知参数 ￼，却只有一个约束方程，无法唯一求解。尽管此前曾尝试增加关于数学期望的约束，但那样并不足以方便在实际应用中算出 ￼ 和 ￼。因此采用“各打五十大板”的等尾分配策略，让左右两侧尾部各自承担 ￼ 的错误概率：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 22
+          },
+          {
+            "start": 23,
+            "end": 78
+          },
+          {
+            "start": 79,
+            "end": 82
+          },
+          {
+            "start": 83,
+            "end": 116
+          },
+          {
+            "start": 117,
+            "end": 124
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 41,
+            "text": "这里面临与上节课相同的问题：有两个未知参数 ￼，却只有一个约束方程，无法唯一求解。",
+            "importance": 80,
+            "words": [
+              {
+                "start": 15,
+                "end": 21,
+                "text": "两个未知参数",
+                "information": 75
+              },
+              {
+                "start": 25,
+                "end": 33,
+                "text": "只有一个约束方程",
+                "information": 75
+              },
+              {
+                "start": 34,
+                "end": 40,
+                "text": "无法唯一求解",
+                "information": 100
+              }
+            ]
+          },
+          {
+            "start": 41,
+            "end": 84,
+            "text": "尽管此前曾尝试增加关于数学期望的约束，但那样并不足以方便在实际应用中算出 ￼ 和 ￼。",
+            "importance": 40,
+            "words": [
+              {
+                "start": 52,
+                "end": 59,
+                "text": "数学期望的约束",
+                "information": 50
+              },
+              {
+                "start": 64,
+                "end": 69,
+                "text": "不足以方便",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 84,
+            "end": 124,
+            "text": "因此采用“各打五十大板”的等尾分配策略，让左右两侧尾部各自承担 ￼ 的错误概率：",
+            "importance": 95,
+            "words": [
+              {
+                "start": 97,
+                "end": 103,
+                "text": "等尾分配策略",
+                "information": 100
+              },
+              {
+                "start": 105,
+                "end": 111,
+                "text": "左右两侧尾部",
+                "information": 75
+              },
+              {
+                "start": 119,
+                "end": 123,
+                "text": "错误概率",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b15",
+        "text": "￼：由左侧概率直接得下分位点：",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 15
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 15,
+            "text": "￼：由左侧概率直接得下分位点：",
+            "importance": 60,
+            "words": [
+              {
+                "start": 3,
+                "end": 7,
+                "text": "左侧概率",
+                "information": 50
+              },
+              {
+                "start": 10,
+                "end": 14,
+                "text": "下分位点",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b16",
+        "text": "同时，由 ￼ 得上分位点：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          },
+          {
+            "start": 6,
+            "end": 13
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 13,
+            "text": "同时，由 ￼ 得上分位点：",
+            "importance": 60,
+            "words": [
+              {
+                "start": 8,
+                "end": 12,
+                "text": "上分位点",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b17",
+        "text": "￼：两个未知参数只有一个方程解不出来时，既然总共允许犯错的概率是 ￼，干脆“各打五十大板”，每人分一半，左右各取 ￼。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 33
+          },
+          {
+            "start": 34,
+            "end": 57
+          },
+          {
+            "start": 58,
+            "end": 59
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 59,
+            "text": "￼：两个未知参数只有一个方程解不出来时，既然总共允许犯错的概率是 ￼，干脆“各打五十大板”，每人分一半，左右各取 ￼。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 38,
+                "end": 44,
+                "text": "各打五十大板",
+                "information": 75
+              },
+              {
+                "start": 46,
+                "end": 51,
+                "text": "每人分一半",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b18",
+        "text": "在实际查书后的 ￼ 分布表时，有一个需要注意的限制：教材给出的 ￼ 分布表通常只覆盖第一自由度小于等于第二自由度的情形（即 ￼，严格对应自由度 ￼）。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 8
+          },
+          {
+            "start": 9,
+            "end": 32
+          },
+          {
+            "start": 33,
+            "end": 62
+          },
+          {
+            "start": 63,
+            "end": 72
+          },
+          {
+            "start": 73,
+            "end": 75
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 75,
+            "text": "在实际查书后的 ￼ 分布表时，有一个需要注意的限制：教材给出的 ￼ 分布表通常只覆盖第一自由度小于等于第二自由度的情形（即 ￼，严格对应自由度 ￼）。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 10,
+                "end": 13,
+                "text": "分布表",
+                "information": 50
+              },
+              {
+                "start": 42,
+                "end": 56,
+                "text": "第一自由度小于等于第二自由度",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b19",
+        "text": "当遇到 ￼ 的情况时，可以直接利用 ￼ 分布的倒数性质进行转换。回顾 ￼ 的定义，它的分子是自由度为 ￼ 的卡方变量除以 ￼，分母是自由度为 ￼ 的卡方变量除以 ￼。将分子与分母倒过来以后，分子就变成了自由度为 ￼ 的卡方分布除以 ￼，分母变成了自由度为 ￼ 的卡方分布除以 ￼，即若 ￼，则",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 4
+          },
+          {
+            "start": 5,
+            "end": 18
+          },
+          {
+            "start": 19,
+            "end": 35
+          },
+          {
+            "start": 36,
+            "end": 51
+          },
+          {
+            "start": 52,
+            "end": 61
+          },
+          {
+            "start": 62,
+            "end": 71
+          },
+          {
+            "start": 72,
+            "end": 81
+          },
+          {
+            "start": 82,
+            "end": 106
+          },
+          {
+            "start": 107,
+            "end": 116
+          },
+          {
+            "start": 117,
+            "end": 128
+          },
+          {
+            "start": 129,
+            "end": 138
+          },
+          {
+            "start": 139,
+            "end": 143
+          },
+          {
+            "start": 144,
+            "end": 146
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 32,
+            "text": "当遇到 ￼ 的情况时，可以直接利用 ￼ 分布的倒数性质进行转换。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 23,
+                "end": 27,
+                "text": "倒数性质",
+                "information": 100
+              },
+              {
+                "start": 29,
+                "end": 31,
+                "text": "转换",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 32,
+            "end": 83,
+            "text": "回顾 ￼ 的定义，它的分子是自由度为 ￼ 的卡方变量除以 ￼，分母是自由度为 ￼ 的卡方变量除以 ￼。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 43,
+                "end": 45,
+                "text": "分子",
+                "information": 25
+              },
+              {
+                "start": 54,
+                "end": 58,
+                "text": "卡方变量",
+                "information": 50
+              },
+              {
+                "start": 63,
+                "end": 65,
+                "text": "分母",
+                "information": 25
+              }
+            ]
+          },
+          {
+            "start": 83,
+            "end": 146,
+            "text": "将分子与分母倒过来以后，分子就变成了自由度为 ￼ 的卡方分布除以 ￼，分母变成了自由度为 ￼ 的卡方分布除以 ￼，即若 ￼，则",
+            "importance": 70,
+            "words": [
+              {
+                "start": 84,
+                "end": 92,
+                "text": "分子与分母倒过来",
+                "information": 75
+              },
+              {
+                "start": 109,
+                "end": 113,
+                "text": "卡方分布",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b20",
+        "text": "因此，当 ￼ 时，只需利用倒数关系即可将其转化为第一自由度不超过第二自由度的情形来查表。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          },
+          {
+            "start": 6,
+            "end": 44
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 44,
+            "text": "因此，当 ￼ 时，只需利用倒数关系即可将其转化为第一自由度不超过第二自由度的情形来查表。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 13,
+                "end": 17,
+                "text": "倒数关系",
+                "information": 75
+              },
+              {
+                "start": 24,
+                "end": 37,
+                "text": "第一自由度不超过第二自由度",
+                "information": 75
+              },
+              {
+                "start": 41,
+                "end": 43,
+                "text": "查表",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b21",
+        "text": "上节课在讨论比较两类正态总体数学期望是否相等（￼）的假设检验时，曾考虑过一种情形：￼ 未知，但事先假设了 ￼。在那个前提下，可以把共同的 ￼ 抵消掉，从而使用 ￼ （t-distribution）完成检验。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 23
+          },
+          {
+            "start": 24,
+            "end": 41
+          },
+          {
+            "start": 42,
+            "end": 53
+          },
+          {
+            "start": 54,
+            "end": 69
+          },
+          {
+            "start": 70,
+            "end": 80
+          },
+          {
+            "start": 81,
+            "end": 103
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 55,
+            "text": "上节课在讨论比较两类正态总体数学期望是否相等（￼）的假设检验时，曾考虑过一种情形：￼ 未知，但事先假设了 ￼。",
+            "importance": 60,
+            "words": [
+              {
+                "start": 14,
+                "end": 22,
+                "text": "数学期望是否相等",
+                "information": 75
+              },
+              {
+                "start": 47,
+                "end": 51,
+                "text": "事先假设",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 55,
+            "end": 103,
+            "text": "在那个前提下，可以把共同的 ￼ 抵消掉，从而使用 ￼ （t-distribution）完成检验。",
+            "importance": 65,
+            "words": [
+              {
+                "start": 71,
+                "end": 74,
+                "text": "抵消掉",
+                "information": 50
+              },
+              {
+                "start": 83,
+                "end": 97,
+                "text": "t-distribution",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b22",
+        "text": "但在实际问题中，我们并没有理由事先保证 ￼ 一定成立。因此，当方差未知且要比较两类正态总体均值是否相等时，完整流程实际上需要做 ￼：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 20
+          },
+          {
+            "start": 21,
+            "end": 64
+          },
+          {
+            "start": 65,
+            "end": 66
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 27,
+            "text": "但在实际问题中，我们并没有理由事先保证 ￼ 一定成立。",
+            "importance": 80,
+            "words": [
+              {
+                "start": 2,
+                "end": 6,
+                "text": "实际问题",
+                "information": 25
+              },
+              {
+                "start": 11,
+                "end": 19,
+                "text": "没有理由事先保证",
+                "information": 100
+              }
+            ]
+          },
+          {
+            "start": 27,
+            "end": 66,
+            "text": "因此，当方差未知且要比较两类正态总体均值是否相等时，完整流程实际上需要做 ￼：",
+            "importance": 90,
+            "words": [
+              {
+                "start": 31,
+                "end": 35,
+                "text": "方差未知",
+                "information": 75
+              },
+              {
+                "start": 37,
+                "end": 47,
+                "text": "比较两类正态总体均值",
+                "information": 75
+              },
+              {
+                "start": 53,
+                "end": 57,
+                "text": "完整流程",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b23",
+        "text": "￼：先用 ￼ 检验验证 ￼；",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 5
+          },
+          {
+            "start": 6,
+            "end": 12
+          },
+          {
+            "start": 13,
+            "end": 14
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 14,
+            "text": "￼：先用 ￼ 检验验证 ￼；",
+            "importance": 85,
+            "words": [
+              {
+                "start": 2,
+                "end": 4,
+                "text": "先用",
+                "information": 50
+              },
+              {
+                "start": 7,
+                "end": 11,
+                "text": "检验验证",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b24",
+        "text": "￼：只有在第一次检验通过、认为 ￼ 与 ￼ 相等之后，才能使用 ￼ 分布去检验 ￼。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 16
+          },
+          {
+            "start": 17,
+            "end": 20
+          },
+          {
+            "start": 21,
+            "end": 32
+          },
+          {
+            "start": 33,
+            "end": 40
+          },
+          {
+            "start": 41,
+            "end": 42
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 42,
+            "text": "￼：只有在第一次检验通过、认为 ￼ 与 ￼ 相等之后，才能使用 ￼ 分布去检验 ￼。",
+            "importance": 95,
+            "words": [
+              {
+                "start": 2,
+                "end": 12,
+                "text": "只有在第一次检验通过",
+                "information": 100
+              },
+              {
+                "start": 22,
+                "end": 26,
+                "text": "相等之后",
+                "information": 75
+              },
+              {
+                "start": 27,
+                "end": 31,
+                "text": "才能使用",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b25",
+        "text": "￼：如果考试出题要求你这样分两步做，第一次的方差相等检验“一定为真”（即一定不会被拒绝），因为一旦第一次拒绝了，方差不相等，就没有办法用这套方法继续做第二次检验了。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 82
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 82,
+            "text": "￼：如果考试出题要求你这样分两步做，第一次的方差相等检验“一定为真”（即一定不会被拒绝），因为一旦第一次拒绝了，方差不相等，就没有办法用这套方法继续做第二次检验了。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 13,
+                "end": 17,
+                "text": "分两步做",
+                "information": 50
+              },
+              {
+                "start": 36,
+                "end": 43,
+                "text": "一定不会被拒绝",
+                "information": 75
+              },
+              {
+                "start": 63,
+                "end": 67,
+                "text": "没有办法",
+                "information": 75
+              },
+              {
+                "start": 72,
+                "end": 80,
+                "text": "继续做第二次检验",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b26",
+        "text": "到此为止，母体为正态分布条件下关于数学期望与方差的假设检验全部介绍完毕。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 36
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 36,
+            "text": "到此为止，母体为正态分布条件下关于数学期望与方差的假设检验全部介绍完毕。",
+            "importance": 25,
+            "words": [
+              {
+                "start": 25,
+                "end": 29,
+                "text": "假设检验",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b27",
+        "text": "在讲参数统计时，我们曾划分过三大核心问题：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 21
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 21,
+            "text": "在讲参数统计时，我们曾划分过三大核心问题：",
+            "importance": 45,
+            "words": [
+              {
+                "start": 2,
+                "end": 6,
+                "text": "参数统计",
+                "information": 75
+              },
+              {
+                "start": 14,
+                "end": 20,
+                "text": "三大核心问题",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b28",
+        "text": "￼ （point estimation）",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 20
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 20,
+            "text": "￼ （point estimation）",
+            "importance": 50,
+            "words": [
+              {
+                "start": 3,
+                "end": 19,
+                "text": "point estimation",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b29",
+        "text": "对未知参数的具体取值进行估计（如矩估计、最大似然估计）",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 27
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 27,
+            "text": "对未知参数的具体取值进行估计（如矩估计、最大似然估计）",
+            "importance": 60,
+            "words": [
+              {
+                "start": 6,
+                "end": 10,
+                "text": "具体取值",
+                "information": 75
+              },
+              {
+                "start": 16,
+                "end": 19,
+                "text": "矩估计",
+                "information": 50
+              },
+              {
+                "start": 20,
+                "end": 26,
+                "text": "最大似然估计",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b30",
+        "text": "不需要知道精确或近似分布",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 12
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 12,
+            "text": "不需要知道精确或近似分布",
+            "importance": 85,
+            "words": [
+              {
+                "start": 0,
+                "end": 5,
+                "text": "不需要知道",
+                "information": 100
+              },
+              {
+                "start": 5,
+                "end": 12,
+                "text": "精确或近似分布",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b31",
+        "text": "￼ （hypothesis testing）",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 22
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 22,
+            "text": "￼ （hypothesis testing）",
+            "importance": 50,
+            "words": [
+              {
+                "start": 3,
+                "end": 21,
+                "text": "hypothesis testing",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b32",
+        "text": "对关于未知参数的某个论断判断真假",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 16
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 16,
+            "text": "对关于未知参数的某个论断判断真假",
+            "importance": 60,
+            "words": [
+              {
+                "start": 10,
+                "end": 12,
+                "text": "论断",
+                "information": 50
+              },
+              {
+                "start": 12,
+                "end": 16,
+                "text": "判断真假",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b33",
+        "text": "需要（用于计算拒绝域临界值）",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 14
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 14,
+            "text": "需要（用于计算拒绝域临界值）",
+            "importance": 80,
+            "words": [
+              {
+                "start": 0,
+                "end": 2,
+                "text": "需要",
+                "information": 100
+              },
+              {
+                "start": 7,
+                "end": 13,
+                "text": "拒绝域临界值",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b34",
+        "text": "￼ （interval estimation）",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 23
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 23,
+            "text": "￼ （interval estimation）",
+            "importance": 50,
+            "words": [
+              {
+                "start": 3,
+                "end": 22,
+                "text": "interval estimation",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b35",
+        "text": "估计未知参数可能的取值范围（置信区间/置信区域）",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 24
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 24,
+            "text": "估计未知参数可能的取值范围（置信区间/置信区域）",
+            "importance": 75,
+            "words": [
+              {
+                "start": 6,
+                "end": 13,
+                "text": "可能的取值范围",
+                "information": 100
+              },
+              {
+                "start": 14,
+                "end": 18,
+                "text": "置信区间",
+                "information": 75
+              },
+              {
+                "start": 19,
+                "end": 23,
+                "text": "置信区域",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b36",
+        "text": "需要（用于计算区间端点系数）",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 14
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 14,
+            "text": "需要（用于计算区间端点系数）",
+            "importance": 80,
+            "words": [
+              {
+                "start": 0,
+                "end": 2,
+                "text": "需要",
+                "information": 100
+              },
+              {
+                "start": 7,
+                "end": 13,
+                "text": "区间端点系数",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b37",
+        "text": "在很多实际问题中，去估计未知参数某个具体的值往往没有意义，真正有价值的是估计该参数可能的取值范围，这就是区间估计。而且区间估计与假设检验是紧密相关的。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 75
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 57,
+            "text": "在很多实际问题中，去估计未知参数某个具体的值往往没有意义，真正有价值的是估计该参数可能的取值范围，这就是区间估计。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 36,
+                "end": 48,
+                "text": "估计该参数可能的取值范围",
+                "information": 100
+              },
+              {
+                "start": 52,
+                "end": 56,
+                "text": "区间估计",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 57,
+            "end": 75,
+            "text": "而且区间估计与假设检验是紧密相关的。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 59,
+                "end": 63,
+                "text": "区间估计",
+                "information": 50
+              },
+              {
+                "start": 64,
+                "end": 68,
+                "text": "假设检验",
+                "information": 50
+              },
+              {
+                "start": 69,
+                "end": 73,
+                "text": "紧密相关",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b38",
+        "text": "下面以正态总体 ￼ 为例，讨论单参数置信区间和双参数联合置信区域的构造。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 8
+          },
+          {
+            "start": 9,
+            "end": 36
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 36,
+            "text": "下面以正态总体 ￼ 为例，讨论单参数置信区间和双参数联合置信区域的构造。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 15,
+                "end": 22,
+                "text": "单参数置信区间",
+                "information": 75
+              },
+              {
+                "start": 23,
+                "end": 32,
+                "text": "双参数联合置信区域",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b39",
+        "text": "假设总体服从 ￼，且 ￼ 已知，我们希望对均值 ￼ 做区间估计（不是点估计）。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 7
+          },
+          {
+            "start": 8,
+            "end": 11
+          },
+          {
+            "start": 12,
+            "end": 24
+          },
+          {
+            "start": 25,
+            "end": 39
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 39,
+            "text": "假设总体服从 ￼，且 ￼ 已知，我们希望对均值 ￼ 做区间估计（不是点估计）。",
+            "importance": 65,
+            "words": [
+              {
+                "start": 13,
+                "end": 15,
+                "text": "已知",
+                "information": 75
+              },
+              {
+                "start": 27,
+                "end": 31,
+                "text": "区间估计",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b40",
+        "text": "￼：方差已知时 ￼ 的置信水平为 ￼ 的置信区间。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 8
+          },
+          {
+            "start": 9,
+            "end": 17
+          },
+          {
+            "start": 18,
+            "end": 25
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 25,
+            "text": "￼：方差已知时 ￼ 的置信水平为 ￼ 的置信区间。",
+            "importance": 60,
+            "words": [
+              {
+                "start": 2,
+                "end": 6,
+                "text": "方差已知",
+                "information": 75
+              },
+              {
+                "start": 11,
+                "end": 15,
+                "text": "置信水平",
+                "information": 75
+              },
+              {
+                "start": 20,
+                "end": 24,
+                "text": "置信区间",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b41",
+        "text": "￼：当 ￼ 已知时，样本均值 ￼。标准化后得",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 4
+          },
+          {
+            "start": 5,
+            "end": 15
+          },
+          {
+            "start": 16,
+            "end": 22
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 17,
+            "text": "￼：当 ￼ 已知时，样本均值 ￼。",
+            "importance": 65,
+            "words": [
+              {
+                "start": 10,
+                "end": 14,
+                "text": "样本均值",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 17,
+            "end": 22,
+            "text": "标准化后得",
+            "importance": 50,
+            "words": [
+              {
+                "start": 17,
+                "end": 20,
+                "text": "标准化",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b42",
+        "text": "￼：给定水平 ￼，一定存在 ￼，使得",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 7
+          },
+          {
+            "start": 8,
+            "end": 14
+          },
+          {
+            "start": 15,
+            "end": 18
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 18,
+            "text": "￼：给定水平 ￼，一定存在 ￼，使得",
+            "importance": 55,
+            "words": [
+              {
+                "start": 2,
+                "end": 6,
+                "text": "给定水平",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b43",
+        "text": "￼：由 ￼ 的概率为 ￼，可知 ￼ 的概率为 ￼。由于标准正态分布密度关于原点对称，左侧 ￼ 与右侧 ￼ 相等，故 ￼，即",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 4
+          },
+          {
+            "start": 5,
+            "end": 11
+          },
+          {
+            "start": 12,
+            "end": 16
+          },
+          {
+            "start": 17,
+            "end": 23
+          },
+          {
+            "start": 24,
+            "end": 45
+          },
+          {
+            "start": 46,
+            "end": 51
+          },
+          {
+            "start": 52,
+            "end": 58
+          },
+          {
+            "start": 59,
+            "end": 61
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 25,
+            "text": "￼：由 ￼ 的概率为 ￼，可知 ￼ 的概率为 ￼。",
+            "importance": 55,
+            "words": [
+              {
+                "start": 7,
+                "end": 9,
+                "text": "概率",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 25,
+            "end": 61,
+            "text": "由于标准正态分布密度关于原点对称，左侧 ￼ 与右侧 ￼ 相等，故 ￼，即",
+            "importance": 75,
+            "words": [
+              {
+                "start": 27,
+                "end": 33,
+                "text": "标准正态分布",
+                "information": 75
+              },
+              {
+                "start": 35,
+                "end": 41,
+                "text": "关于原点对称",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b44",
+        "text": "（等价地，￼）。\n4. ￼：将绝对值不等式展开为",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          },
+          {
+            "start": 6,
+            "end": 12
+          },
+          {
+            "start": 13,
+            "end": 24
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 9,
+            "text": "（等价地，￼）。\n",
+            "importance": 40,
+            "words": [
+              {
+                "start": 1,
+                "end": 4,
+                "text": "等价地",
+                "information": 25
+              }
+            ]
+          },
+          {
+            "start": 9,
+            "end": 12,
+            "text": "4. ",
+            "importance": 0,
+            "words": []
+          },
+          {
+            "start": 12,
+            "end": 24,
+            "text": "￼：将绝对值不等式展开为",
+            "importance": 45,
+            "words": [
+              {
+                "start": 15,
+                "end": 21,
+                "text": "绝对值不等式",
+                "information": 50
+              },
+              {
+                "start": 21,
+                "end": 23,
+                "text": "展开",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b45",
+        "text": "两边同时乘以 ￼ 并加上 ￼，得到",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 7
+          },
+          {
+            "start": 8,
+            "end": 13
+          },
+          {
+            "start": 14,
+            "end": 17
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 17,
+            "text": "两边同时乘以 ￼ 并加上 ￼，得到",
+            "importance": 45,
+            "words": [
+              {
+                "start": 0,
+                "end": 6,
+                "text": "两边同时乘以",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b46",
+        "text": "￼：于是区间",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 6
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 6,
+            "text": "￼：于是区间",
+            "importance": 40,
+            "words": [
+              {
+                "start": 4,
+                "end": 6,
+                "text": "区间",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b47",
+        "text": "称为 ￼ 的水平为 ￼ 的 ￼ （confidence interval）。它保证了 ￼ 落入该随机区间的概率为 ￼。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 3
+          },
+          {
+            "start": 4,
+            "end": 10
+          },
+          {
+            "start": 11,
+            "end": 14
+          },
+          {
+            "start": 15,
+            "end": 43
+          },
+          {
+            "start": 44,
+            "end": 57
+          },
+          {
+            "start": 58,
+            "end": 59
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 38,
+            "text": "称为 ￼ 的水平为 ￼ 的 ￼ （confidence interval）。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 17,
+                "end": 36,
+                "text": "confidence interval",
+                "information": 100
+              }
+            ]
+          },
+          {
+            "start": 38,
+            "end": 59,
+            "text": "它保证了 ￼ 落入该随机区间的概率为 ￼。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 45,
+                "end": 55,
+                "text": "落入该随机区间的概率",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b48",
+        "text": "老师特别强调，这个区间的两个端点都含有随机变量 ￼，因此它是一个 ￼ （random interval）：做一次采样会得到一个具体的区间，再做一次采样会得到另一个不同的区间。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 24
+          },
+          {
+            "start": 25,
+            "end": 33
+          },
+          {
+            "start": 34,
+            "end": 87
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 87,
+            "text": "老师特别强调，这个区间的两个端点都含有随机变量 ￼，因此它是一个 ￼ （random interval）：做一次采样会得到一个具体的区间，再做一次采样会得到另一个不同的区间。",
+            "importance": 95,
+            "words": [
+              {
+                "start": 12,
+                "end": 16,
+                "text": "两个端点",
+                "information": 75
+              },
+              {
+                "start": 19,
+                "end": 23,
+                "text": "随机变量",
+                "information": 75
+              },
+              {
+                "start": 36,
+                "end": 51,
+                "text": "random interval",
+                "information": 100
+              },
+              {
+                "start": 63,
+                "end": 68,
+                "text": "具体的区间",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b49",
+        "text": "当 ￼ 未知时，上述置信区间中仍含有未知参数 ￼，因此无法直接计算使用。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 2
+          },
+          {
+            "start": 3,
+            "end": 23
+          },
+          {
+            "start": 24,
+            "end": 36
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 36,
+            "text": "当 ￼ 未知时，上述置信区间中仍含有未知参数 ￼，因此无法直接计算使用。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 4,
+                "end": 7,
+                "text": "未知时",
+                "information": 75
+              },
+              {
+                "start": 27,
+                "end": 35,
+                "text": "无法直接计算使用",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b50",
+        "text": "￼：方差未知时 ￼ 的置信水平为 ￼ 的置信区间。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 8
+          },
+          {
+            "start": 9,
+            "end": 17
+          },
+          {
+            "start": 18,
+            "end": 25
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 25,
+            "text": "￼：方差未知时 ￼ 的置信水平为 ￼ 的置信区间。",
+            "importance": 60,
+            "words": [
+              {
+                "start": 2,
+                "end": 6,
+                "text": "方差未知",
+                "information": 75
+              },
+              {
+                "start": 11,
+                "end": 15,
+                "text": "置信水平",
+                "information": 75
+              },
+              {
+                "start": 20,
+                "end": 24,
+                "text": "置信区间",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b51",
+        "text": "￼：样本均值依然满足 ￼，而样本方差满足 ￼，且两者相互独立。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 11
+          },
+          {
+            "start": 12,
+            "end": 21
+          },
+          {
+            "start": 22,
+            "end": 31
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 31,
+            "text": "￼：样本均值依然满足 ￼，而样本方差满足 ￼，且两者相互独立。",
+            "importance": 80,
+            "words": [
+              {
+                "start": 2,
+                "end": 6,
+                "text": "样本均值",
+                "information": 75
+              },
+              {
+                "start": 14,
+                "end": 18,
+                "text": "样本方差",
+                "information": 75
+              },
+              {
+                "start": 26,
+                "end": 30,
+                "text": "相互独立",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b52",
+        "text": "￼：令",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 3
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 3,
+            "text": "￼：令",
+            "importance": 30,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b53",
+        "text": "分子与分母同乘 ￼ 后，未知参数 ￼ 与因子 ￼ 恰好全部抵消，化简为",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 8
+          },
+          {
+            "start": 9,
+            "end": 17
+          },
+          {
+            "start": 18,
+            "end": 23
+          },
+          {
+            "start": 24,
+            "end": 35
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 35,
+            "text": "分子与分母同乘 ￼ 后，未知参数 ￼ 与因子 ￼ 恰好全部抵消，化简为",
+            "importance": 75,
+            "words": [
+              {
+                "start": 12,
+                "end": 16,
+                "text": "未知参数",
+                "information": 50
+              },
+              {
+                "start": 27,
+                "end": 31,
+                "text": "全部抵消",
+                "information": 100
+              },
+              {
+                "start": 32,
+                "end": 34,
+                "text": "化简",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b54",
+        "text": "￼：同样寻找 ￼，使得 ￼。由 ￼ 分布的对称性，￼ 的概率为 ￼，故 ￼，即",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 7
+          },
+          {
+            "start": 8,
+            "end": 12
+          },
+          {
+            "start": 13,
+            "end": 16
+          },
+          {
+            "start": 17,
+            "end": 25
+          },
+          {
+            "start": 26,
+            "end": 32
+          },
+          {
+            "start": 33,
+            "end": 36
+          },
+          {
+            "start": 37,
+            "end": 39
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 14,
+            "text": "￼：同样寻找 ￼，使得 ￼。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 4,
+                "end": 6,
+                "text": "寻找",
+                "information": 25
+              }
+            ]
+          },
+          {
+            "start": 14,
+            "end": 39,
+            "text": "由 ￼ 分布的对称性，￼ 的概率为 ￼，故 ￼，即",
+            "importance": 70,
+            "words": [
+              {
+                "start": 18,
+                "end": 24,
+                "text": "分布的对称性",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b55",
+        "text": "￼：由 ￼ 反解出 ￼ 的范围，得到",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 4
+          },
+          {
+            "start": 5,
+            "end": 10
+          },
+          {
+            "start": 11,
+            "end": 18
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 18,
+            "text": "￼：由 ￼ 反解出 ￼ 的范围，得到",
+            "importance": 55,
+            "words": [
+              {
+                "start": 6,
+                "end": 8,
+                "text": "反解",
+                "information": 50
+              },
+              {
+                "start": 13,
+                "end": 15,
+                "text": "范围",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b56",
+        "text": "￼：于是",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 4
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 4,
+            "text": "￼：于是",
+            "importance": 30,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b57",
+        "text": "就是 ￼ 未知时 ￼ 的置信水平为 ￼ 的置信区间。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 3
+          },
+          {
+            "start": 4,
+            "end": 9
+          },
+          {
+            "start": 10,
+            "end": 18
+          },
+          {
+            "start": 19,
+            "end": 26
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 26,
+            "text": "就是 ￼ 未知时 ￼ 的置信水平为 ￼ 的置信区间。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 5,
+                "end": 8,
+                "text": "未知时",
+                "information": 75
+              },
+              {
+                "start": 21,
+                "end": 25,
+                "text": "置信区间",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b58",
+        "text": "接下来考虑同时对两个未知参数 ￼ 与 ￼ 构造水平为 ￼ 的 ￼ （joint confidence region）。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 15
+          },
+          {
+            "start": 16,
+            "end": 19
+          },
+          {
+            "start": 20,
+            "end": 27
+          },
+          {
+            "start": 28,
+            "end": 31
+          },
+          {
+            "start": 32,
+            "end": 59
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 59,
+            "text": "接下来考虑同时对两个未知参数 ￼ 与 ￼ 构造水平为 ￼ 的 ￼ （joint confidence region）。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 5,
+                "end": 14,
+                "text": "同时对两个未知参数",
+                "information": 75
+              },
+              {
+                "start": 34,
+                "end": 57,
+                "text": "joint confidence region",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b59",
+        "text": "￼：￼ 的联合置信区域及其几何形状。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 2
+          },
+          {
+            "start": 3,
+            "end": 18
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 18,
+            "text": "￼：￼ 的联合置信区域及其几何形状。",
+            "importance": 55,
+            "words": [
+              {
+                "start": 5,
+                "end": 11,
+                "text": "联合置信区域",
+                "information": 75
+              },
+              {
+                "start": 13,
+                "end": 17,
+                "text": "几何形状",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b60",
+        "text": "￼：我们已知",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 6
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 6,
+            "text": "￼：我们已知",
+            "importance": 35,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b61",
+        "text": "并且 ￼ 与 ￼ 相互独立。\n2. ￼：希望寻找常数 ￼，使得",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 3
+          },
+          {
+            "start": 4,
+            "end": 7
+          },
+          {
+            "start": 8,
+            "end": 18
+          },
+          {
+            "start": 19,
+            "end": 27
+          },
+          {
+            "start": 28,
+            "end": 31
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 15,
+            "text": "并且 ￼ 与 ￼ 相互独立。\n",
+            "importance": 80,
+            "words": [
+              {
+                "start": 9,
+                "end": 13,
+                "text": "相互独立",
+                "information": 100
+              }
+            ]
+          },
+          {
+            "start": 15,
+            "end": 18,
+            "text": "2. ",
+            "importance": 0,
+            "words": []
+          },
+          {
+            "start": 18,
+            "end": 31,
+            "text": "￼：希望寻找常数 ￼，使得",
+            "importance": 50,
+            "words": [
+              {
+                "start": 22,
+                "end": 26,
+                "text": "寻找常数",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b62",
+        "text": "这里有三个未知数 ￼，却只有一个方程，无法唯一求解。\n3. ￼：利用 ￼ 与 ￼ 的独立性，联合概率拆为乘积：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 9
+          },
+          {
+            "start": 10,
+            "end": 30
+          },
+          {
+            "start": 31,
+            "end": 35
+          },
+          {
+            "start": 36,
+            "end": 39
+          },
+          {
+            "start": 40,
+            "end": 55
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 27,
+            "text": "这里有三个未知数 ￼，却只有一个方程，无法唯一求解。\n",
+            "importance": 80,
+            "words": [
+              {
+                "start": 3,
+                "end": 8,
+                "text": "三个未知数",
+                "information": 75
+              },
+              {
+                "start": 12,
+                "end": 18,
+                "text": "只有一个方程",
+                "information": 75
+              },
+              {
+                "start": 19,
+                "end": 25,
+                "text": "无法唯一求解",
+                "information": 100
+              }
+            ]
+          },
+          {
+            "start": 27,
+            "end": 30,
+            "text": "3. ",
+            "importance": 0,
+            "words": []
+          },
+          {
+            "start": 30,
+            "end": 55,
+            "text": "￼：利用 ￼ 与 ￼ 的独立性，联合概率拆为乘积：",
+            "importance": 85,
+            "words": [
+              {
+                "start": 42,
+                "end": 45,
+                "text": "独立性",
+                "information": 75
+              },
+              {
+                "start": 46,
+                "end": 54,
+                "text": "联合概率拆为乘积",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b63",
+        "text": "令这两个概率各自相等，都等于 ￼：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 15
+          },
+          {
+            "start": 16,
+            "end": 17
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 17,
+            "text": "令这两个概率各自相等，都等于 ￼：",
+            "importance": 80,
+            "words": [
+              {
+                "start": 6,
+                "end": 10,
+                "text": "各自相等",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b64",
+        "text": "由第一式（利用标准正态分布对称性）即可唯一确定 ￼。\n4. ￼：第二个方程中仍有 ￼ 和 ￼ 两个未知数，仍然解不出。因此再次等尾分配，令左右两个尾部的概率相等：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 24
+          },
+          {
+            "start": 25,
+            "end": 30
+          },
+          {
+            "start": 31,
+            "end": 41
+          },
+          {
+            "start": 42,
+            "end": 45
+          },
+          {
+            "start": 46,
+            "end": 81
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 27,
+            "text": "由第一式（利用标准正态分布对称性）即可唯一确定 ￼。\n",
+            "importance": 65,
+            "words": [
+              {
+                "start": 7,
+                "end": 16,
+                "text": "标准正态分布对称性",
+                "information": 75
+              },
+              {
+                "start": 19,
+                "end": 23,
+                "text": "唯一确定",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 27,
+            "end": 30,
+            "text": "4. ",
+            "importance": 0,
+            "words": []
+          },
+          {
+            "start": 30,
+            "end": 59,
+            "text": "￼：第二个方程中仍有 ￼ 和 ￼ 两个未知数，仍然解不出。",
+            "importance": 70,
+            "words": [
+              {
+                "start": 47,
+                "end": 52,
+                "text": "两个未知数",
+                "information": 50
+              },
+              {
+                "start": 53,
+                "end": 58,
+                "text": "仍然解不出",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 59,
+            "end": 81,
+            "text": "因此再次等尾分配，令左右两个尾部的概率相等：",
+            "importance": 85,
+            "words": [
+              {
+                "start": 63,
+                "end": 67,
+                "text": "等尾分配",
+                "information": 100
+              },
+              {
+                "start": 69,
+                "end": 75,
+                "text": "左右两个尾部",
+                "information": 75
+              },
+              {
+                "start": 76,
+                "end": 80,
+                "text": "概率相等",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b65",
+        "text": "由此唯一确定 ￼ 和 ￼。经过两次“各打五十大板”，￼ 全部定下来。\n5. ￼：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 7
+          },
+          {
+            "start": 8,
+            "end": 11
+          },
+          {
+            "start": 12,
+            "end": 26
+          },
+          {
+            "start": 27,
+            "end": 38
+          },
+          {
+            "start": 39,
+            "end": 40
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 13,
+            "text": "由此唯一确定 ￼ 和 ￼。",
+            "importance": 60,
+            "words": [
+              {
+                "start": 2,
+                "end": 6,
+                "text": "唯一确定",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 13,
+            "end": 35,
+            "text": "经过两次“各打五十大板”，￼ 全部定下来。\n",
+            "importance": 50,
+            "words": [
+              {
+                "start": 18,
+                "end": 24,
+                "text": "各打五十大板",
+                "information": 75
+              },
+              {
+                "start": 28,
+                "end": 33,
+                "text": "全部定下来",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 35,
+            "end": 38,
+            "text": "5. ",
+            "importance": 0,
+            "words": []
+          },
+          {
+            "start": 38,
+            "end": 40,
+            "text": "￼：",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b66",
+        "text": "由 ￼ 取倒数得 ￼，从而得到方差的范围：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 2
+          },
+          {
+            "start": 3,
+            "end": 9
+          },
+          {
+            "start": 10,
+            "end": 21
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 21,
+            "text": "由 ￼ 取倒数得 ￼，从而得到方差的范围：",
+            "importance": 65,
+            "words": [
+              {
+                "start": 4,
+                "end": 7,
+                "text": "取倒数",
+                "information": 75
+              },
+              {
+                "start": 15,
+                "end": 20,
+                "text": "方差的范围",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b67",
+        "text": "由 ￼ 得到 ￼。两边平方写成更简洁的形式：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 2
+          },
+          {
+            "start": 3,
+            "end": 7
+          },
+          {
+            "start": 8,
+            "end": 22
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 9,
+            "text": "由 ￼ 得到 ￼。",
+            "importance": 45,
+            "words": []
+          },
+          {
+            "start": 9,
+            "end": 22,
+            "text": "两边平方写成更简洁的形式：",
+            "importance": 45,
+            "words": [
+              {
+                "start": 9,
+                "end": 13,
+                "text": "两边平方",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b68",
+        "text": "￼：在以 ￼ 为横轴、￼ 为纵轴（将 ￼ 视为一个整体变量，注意 ￼）的平面直角坐标系中：\n\n￼\n￼\n\n",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 5
+          },
+          {
+            "start": 6,
+            "end": 11
+          },
+          {
+            "start": 12,
+            "end": 19
+          },
+          {
+            "start": 20,
+            "end": 33
+          },
+          {
+            "start": 34,
+            "end": 45
+          },
+          {
+            "start": 45,
+            "end": 46
+          },
+          {
+            "start": 46,
+            "end": 47
+          },
+          {
+            "start": 48,
+            "end": 49
+          },
+          {
+            "start": 50,
+            "end": 51
+          },
+          {
+            "start": 51,
+            "end": 52
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 47,
+            "text": "￼：在以 ￼ 为横轴、￼ 为纵轴（将 ￼ 视为一个整体变量，注意 ￼）的平面直角坐标系中：\n\n",
+            "importance": 75,
+            "words": [
+              {
+                "start": 8,
+                "end": 10,
+                "text": "横轴",
+                "information": 50
+              },
+              {
+                "start": 14,
+                "end": 16,
+                "text": "纵轴",
+                "information": 50
+              },
+              {
+                "start": 25,
+                "end": 29,
+                "text": "整体变量",
+                "information": 75
+              },
+              {
+                "start": 36,
+                "end": 43,
+                "text": "平面直角坐标系",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 47,
+            "end": 49,
+            "text": "￼\n",
+            "importance": 0,
+            "words": []
+          },
+          {
+            "start": 49,
+            "end": 52,
+            "text": "￼\n\n",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b69",
+        "text": "条件 ￼ 表示参数点位于两条水平线 ￼ 与 ￼ 之间的水平带内；",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 3
+          },
+          {
+            "start": 4,
+            "end": 18
+          },
+          {
+            "start": 19,
+            "end": 22
+          },
+          {
+            "start": 23,
+            "end": 32
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 32,
+            "text": "条件 ￼ 表示参数点位于两条水平线 ￼ 与 ￼ 之间的水平带内；",
+            "importance": 80,
+            "words": [
+              {
+                "start": 12,
+                "end": 17,
+                "text": "两条水平线",
+                "information": 75
+              },
+              {
+                "start": 27,
+                "end": 30,
+                "text": "水平带",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b70",
+        "text": "边界方程 ￼ 是一条对称轴为直线 ￼、开口朝上（因为左侧平方非负，要求 ￼）的抛物线。\n因此，￼ 的联合置信区域就是被这两条水平线所截、且位于该抛物线内部（含边界）的那一块区域。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          },
+          {
+            "start": 6,
+            "end": 17
+          },
+          {
+            "start": 18,
+            "end": 36
+          },
+          {
+            "start": 37,
+            "end": 47
+          },
+          {
+            "start": 48,
+            "end": 89
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 44,
+            "text": "边界方程 ￼ 是一条对称轴为直线 ￼、开口朝上（因为左侧平方非负，要求 ￼）的抛物线。\n",
+            "importance": 85,
+            "words": [
+              {
+                "start": 10,
+                "end": 13,
+                "text": "对称轴",
+                "information": 50
+              },
+              {
+                "start": 19,
+                "end": 23,
+                "text": "开口朝上",
+                "information": 75
+              },
+              {
+                "start": 39,
+                "end": 42,
+                "text": "抛物线",
+                "information": 100
+              }
+            ]
+          },
+          {
+            "start": 44,
+            "end": 89,
+            "text": "因此，￼ 的联合置信区域就是被这两条水平线所截、且位于该抛物线内部（含边界）的那一块区域。",
+            "importance": 95,
+            "words": [
+              {
+                "start": 50,
+                "end": 56,
+                "text": "联合置信区域",
+                "information": 75
+              },
+              {
+                "start": 58,
+                "end": 67,
+                "text": "被这两条水平线所截",
+                "information": 75
+              },
+              {
+                "start": 72,
+                "end": 77,
+                "text": "抛物线内部",
+                "information": 100
+              },
+              {
+                "start": 78,
+                "end": 81,
+                "text": "含边界",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b71",
+        "text": "通过上面的计算可以看到，区间估计与假设检验紧密相连，都与点估计存在本质区别：做点估计（无论是矩估计还是最大似然估计）时，不需要知道统计量的精确或近似分布也能算出来；但做区间估计和假设检验时，如果不知道统计量的分布，就根本算不出临界常数 ￼。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 118
+          },
+          {
+            "start": 119,
+            "end": 120
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 82,
+            "text": "通过上面的计算可以看到，区间估计与假设检验紧密相连，都与点估计存在本质区别：做点估计（无论是矩估计还是最大似然估计）时，不需要知道统计量的精确或近似分布也能算出来；",
+            "importance": 85,
+            "words": [
+              {
+                "start": 33,
+                "end": 37,
+                "text": "本质区别",
+                "information": 75
+              },
+              {
+                "start": 39,
+                "end": 42,
+                "text": "点估计",
+                "information": 75
+              },
+              {
+                "start": 60,
+                "end": 65,
+                "text": "不需要知道",
+                "information": 100
+              },
+              {
+                "start": 69,
+                "end": 76,
+                "text": "精确或近似分布",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 82,
+            "end": 120,
+            "text": "但做区间估计和假设检验时，如果不知道统计量的分布，就根本算不出临界常数 ￼。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 84,
+                "end": 88,
+                "text": "区间估计",
+                "information": 75
+              },
+              {
+                "start": 89,
+                "end": 93,
+                "text": "假设检验",
+                "information": 75
+              },
+              {
+                "start": 97,
+                "end": 106,
+                "text": "不知道统计量的分布",
+                "information": 100
+              },
+              {
+                "start": 113,
+                "end": 117,
+                "text": "临界常数",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b72",
+        "text": "直到目前为止，课程所介绍的内容都属于 ￼ （parametric statistics）——即母体的分布形式是已知的，唯一未知的是分布中所包含的若干参数。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 19
+          },
+          {
+            "start": 20,
+            "end": 77
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 77,
+            "text": "直到目前为止，课程所介绍的内容都属于 ￼ （parametric statistics）——即母体的分布形式是已知的，唯一未知的是分布中所包含的若干参数。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 22,
+                "end": 43,
+                "text": "parametric statistics",
+                "information": 75
+              },
+              {
+                "start": 50,
+                "end": 58,
+                "text": "分布形式是已知的",
+                "information": 100
+              },
+              {
+                "start": 72,
+                "end": 76,
+                "text": "若干参数",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b73",
+        "text": "下面开始讨论 ￼ （nonparametric statistics），此时母体的分布本身是未知的。为了从参数统计过渡到非参数统计，我们需要建立一座桥梁，而这座桥梁就是 ￼ （multinomial distribution）。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 7
+          },
+          {
+            "start": 8,
+            "end": 85
+          },
+          {
+            "start": 86,
+            "end": 114
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 50,
+            "text": "下面开始讨论 ￼ （nonparametric statistics），此时母体的分布本身是未知的。",
+            "importance": 95,
+            "words": [
+              {
+                "start": 10,
+                "end": 34,
+                "text": "nonparametric statistics",
+                "information": 75
+              },
+              {
+                "start": 41,
+                "end": 49,
+                "text": "分布本身是未知的",
+                "information": 100
+              }
+            ]
+          },
+          {
+            "start": 50,
+            "end": 114,
+            "text": "为了从参数统计过渡到非参数统计，我们需要建立一座桥梁，而这座桥梁就是 ￼ （multinomial distribution）。",
+            "importance": 95,
+            "words": [
+              {
+                "start": 74,
+                "end": 76,
+                "text": "桥梁",
+                "information": 75
+              },
+              {
+                "start": 88,
+                "end": 112,
+                "text": "multinomial distribution",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b74",
+        "text": "设母体 ￼ 为离散型随机变量，可以取 ￼ 个不同的值 ￼（老师特意核对教材记号，采用 ￼ 到 ￼ 而非 ￼ 到 ￼，以便与书上结果保持一致），且",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 4
+          },
+          {
+            "start": 5,
+            "end": 19
+          },
+          {
+            "start": 20,
+            "end": 27
+          },
+          {
+            "start": 28,
+            "end": 43
+          },
+          {
+            "start": 44,
+            "end": 47
+          },
+          {
+            "start": 48,
+            "end": 52
+          },
+          {
+            "start": 53,
+            "end": 56
+          },
+          {
+            "start": 57,
+            "end": 72
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 72,
+            "text": "设母体 ￼ 为离散型随机变量，可以取 ￼ 个不同的值 ￼（老师特意核对教材记号，采用 ￼ 到 ￼ 而非 ￼ 到 ￼，以便与书上结果保持一致），且",
+            "importance": 65,
+            "words": [
+              {
+                "start": 7,
+                "end": 14,
+                "text": "离散型随机变量",
+                "information": 75
+              },
+              {
+                "start": 35,
+                "end": 39,
+                "text": "教材记号",
+                "information": 25
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b75",
+        "text": "我们要做的假设检验是判断这组未知概率是否等于一组已知的常数 ￼：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 30
+          },
+          {
+            "start": 31,
+            "end": 32
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 32,
+            "text": "我们要做的假设检验是判断这组未知概率是否等于一组已知的常数 ￼：",
+            "importance": 75,
+            "words": [
+              {
+                "start": 14,
+                "end": 18,
+                "text": "未知概率",
+                "information": 75
+              },
+              {
+                "start": 24,
+                "end": 29,
+                "text": "已知的常数",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b76",
+        "text": "表面上看这里共有 ￼ 个概率 ￼，但因为它们必须满足归一化约束",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 9
+          },
+          {
+            "start": 10,
+            "end": 15
+          },
+          {
+            "start": 16,
+            "end": 31
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 31,
+            "text": "表面上看这里共有 ￼ 个概率 ￼，但因为它们必须满足归一化约束",
+            "importance": 75,
+            "words": [
+              {
+                "start": 26,
+                "end": 31,
+                "text": "归一化约束",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b77",
+        "text": "所以真正独立的概率只有 ￼ 个。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 12
+          },
+          {
+            "start": 13,
+            "end": 16
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 16,
+            "text": "所以真正独立的概率只有 ￼ 个。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 2,
+                "end": 9,
+                "text": "真正独立的概率",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b78",
+        "text": "￼：做假设检验最重要的一步是寻求一个好的统计量。一个好的统计量必须满足两个条件：第一，当原假设 ￼ 为真时，该统计量的取值应当有明确的趋势；第二，必须能够知道该统计量的精确分布，或者至少知道它的近似（极限）分布——因为不知道分布就算不出假设检验的拒绝域。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 48
+          },
+          {
+            "start": 49,
+            "end": 127
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 24,
+            "text": "￼：做假设检验最重要的一步是寻求一个好的统计量。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 14,
+                "end": 23,
+                "text": "寻求一个好的统计量",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 24,
+            "end": 70,
+            "text": "一个好的统计量必须满足两个条件：第一，当原假设 ￼ 为真时，该统计量的取值应当有明确的趋势；",
+            "importance": 95,
+            "words": [
+              {
+                "start": 35,
+                "end": 39,
+                "text": "两个条件",
+                "information": 50
+              },
+              {
+                "start": 50,
+                "end": 53,
+                "text": "为真时",
+                "information": 50
+              },
+              {
+                "start": 64,
+                "end": 69,
+                "text": "明确的趋势",
+                "information": 100
+              }
+            ]
+          },
+          {
+            "start": 70,
+            "end": 127,
+            "text": "第二，必须能够知道该统计量的精确分布，或者至少知道它的近似（极限）分布——因为不知道分布就算不出假设检验的拒绝域。",
+            "importance": 95,
+            "words": [
+              {
+                "start": 84,
+                "end": 88,
+                "text": "精确分布",
+                "information": 75
+              },
+              {
+                "start": 97,
+                "end": 105,
+                "text": "近似（极限）分布",
+                "information": 100
+              },
+              {
+                "start": 123,
+                "end": 126,
+                "text": "拒绝域",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b79",
+        "text": "设独立重复进行 ￼ 次试验，记 ￼ 为取值 ￼ 出现的次数（显然 ￼）。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 8
+          },
+          {
+            "start": 9,
+            "end": 16
+          },
+          {
+            "start": 17,
+            "end": 22
+          },
+          {
+            "start": 23,
+            "end": 33
+          },
+          {
+            "start": 34,
+            "end": 36
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 36,
+            "text": "设独立重复进行 ￼ 次试验，记 ￼ 为取值 ￼ 出现的次数（显然 ￼）。",
+            "importance": 60,
+            "words": [
+              {
+                "start": 1,
+                "end": 5,
+                "text": "独立重复",
+                "information": 75
+              },
+              {
+                "start": 24,
+                "end": 29,
+                "text": "出现的次数",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b80",
+        "text": "根据 ￼ （strong law of large numbers），频率 ￼ 收敛到概率 ￼。因此，当 ￼ 为真时，￼ 应当偏小，等价地，￼ 也应当偏小。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 3
+          },
+          {
+            "start": 4,
+            "end": 38
+          },
+          {
+            "start": 39,
+            "end": 46
+          },
+          {
+            "start": 47,
+            "end": 53
+          },
+          {
+            "start": 54,
+            "end": 59
+          },
+          {
+            "start": 60,
+            "end": 70
+          },
+          {
+            "start": 71,
+            "end": 78
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 48,
+            "text": "根据 ￼ （strong law of large numbers），频率 ￼ 收敛到概率 ￼。",
+            "importance": 80,
+            "words": [
+              {
+                "start": 6,
+                "end": 33,
+                "text": "strong law of large numbers",
+                "information": 100
+              },
+              {
+                "start": 35,
+                "end": 37,
+                "text": "频率",
+                "information": 75
+              },
+              {
+                "start": 40,
+                "end": 45,
+                "text": "收敛到概率",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 48,
+            "end": 78,
+            "text": "因此，当 ￼ 为真时，￼ 应当偏小，等价地，￼ 也应当偏小。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 61,
+                "end": 65,
+                "text": "应当偏小",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b81",
+        "text": "然而，直接用绝对值之和并不理想，需要依次做两步改进：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 26
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 26,
+            "text": "然而，直接用绝对值之和并不理想，需要依次做两步改进：",
+            "importance": 65,
+            "words": [
+              {
+                "start": 6,
+                "end": 11,
+                "text": "绝对值之和",
+                "information": 75
+              },
+              {
+                "start": 21,
+                "end": 25,
+                "text": "两步改进",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b82",
+        "text": "￼：绝对值在数学上虽然有很多好性质，但它有一个致命的缺点——在零点不可导。为了解决这个问题，改用平方 ￼，它在 ￼ 为真时同样具有偏小的趋势。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 51
+          },
+          {
+            "start": 52,
+            "end": 56
+          },
+          {
+            "start": 57,
+            "end": 71
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 37,
+            "text": "￼：绝对值在数学上虽然有很多好性质，但它有一个致命的缺点——在零点不可导。",
+            "importance": 80,
+            "words": [
+              {
+                "start": 2,
+                "end": 5,
+                "text": "绝对值",
+                "information": 50
+              },
+              {
+                "start": 30,
+                "end": 36,
+                "text": "在零点不可导",
+                "information": 100
+              }
+            ]
+          },
+          {
+            "start": 37,
+            "end": 71,
+            "text": "为了解决这个问题，改用平方 ￼，它在 ￼ 为真时同样具有偏小的趋势。",
+            "importance": 80,
+            "words": [
+              {
+                "start": 46,
+                "end": 50,
+                "text": "改用平方",
+                "information": 100
+              },
+              {
+                "start": 65,
+                "end": 70,
+                "text": "偏小的趋势",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b83",
+        "text": "￼：直接对 ￼ 求和是不合适的，因为它反映的是绝对误差，而与 ￼ 本身的大小无关。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 6
+          },
+          {
+            "start": 7,
+            "end": 31
+          },
+          {
+            "start": 32,
+            "end": 41
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 41,
+            "text": "￼：直接对 ￼ 求和是不合适的，因为它反映的是绝对误差，而与 ￼ 本身的大小无关。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 23,
+                "end": 27,
+                "text": "绝对误差",
+                "information": 100
+              },
+              {
+                "start": 38,
+                "end": 40,
+                "text": "无关",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b84",
+        "text": "￼：两个关于绝对误差与相对误差的说明。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 19
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 19,
+            "text": "￼：两个关于绝对误差与相对误差的说明。",
+            "importance": 30,
+            "words": [
+              {
+                "start": 6,
+                "end": 10,
+                "text": "绝对误差",
+                "information": 50
+              },
+              {
+                "start": 11,
+                "end": 15,
+                "text": "相对误差",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b85",
+        "text": "￼：假如做一次测量，误差为 5 厘米，你无法笼统地说这个误差好还是不好。如果测量对象是 1 米，误差 5 厘米还凑合；但如果测量对象只有 1 毫米，误差却是 5 厘米，那这次测量就毫无意义。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 95
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 36,
+            "text": "￼：假如做一次测量，误差为 5 厘米，你无法笼统地说这个误差好还是不好。",
+            "importance": 40,
+            "words": [
+              {
+                "start": 10,
+                "end": 12,
+                "text": "误差",
+                "information": 50
+              },
+              {
+                "start": 22,
+                "end": 24,
+                "text": "笼统",
+                "information": 25
+              }
+            ]
+          },
+          {
+            "start": 36,
+            "end": 59,
+            "text": "如果测量对象是 1 米，误差 5 厘米还凑合；",
+            "importance": 35,
+            "words": [
+              {
+                "start": 44,
+                "end": 47,
+                "text": "1 米",
+                "information": 25
+              },
+              {
+                "start": 51,
+                "end": 55,
+                "text": "5 厘米",
+                "information": 25
+              }
+            ]
+          },
+          {
+            "start": 59,
+            "end": 95,
+            "text": "但如果测量对象只有 1 毫米，误差却是 5 厘米，那这次测量就毫无意义。",
+            "importance": 45,
+            "words": [
+              {
+                "start": 69,
+                "end": 73,
+                "text": "1 毫米",
+                "information": 50
+              },
+              {
+                "start": 90,
+                "end": 94,
+                "text": "毫无意义",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b86",
+        "text": "￼：如果 ￼，观测频率与它差 ￼ 非常正常；但如果 ￼，你说它差了 ￼，那就完全不对劲了。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 5
+          },
+          {
+            "start": 6,
+            "end": 15
+          },
+          {
+            "start": 16,
+            "end": 26
+          },
+          {
+            "start": 27,
+            "end": 34
+          },
+          {
+            "start": 35,
+            "end": 45
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 22,
+            "text": "￼：如果 ￼，观测频率与它差 ￼ 非常正常；",
+            "importance": 40,
+            "words": [
+              {
+                "start": 7,
+                "end": 11,
+                "text": "观测频率",
+                "information": 50
+              },
+              {
+                "start": 17,
+                "end": 21,
+                "text": "非常正常",
+                "information": 25
+              }
+            ]
+          },
+          {
+            "start": 22,
+            "end": 45,
+            "text": "但如果 ￼，你说它差了 ￼，那就完全不对劲了。",
+            "importance": 45,
+            "words": [
+              {
+                "start": 38,
+                "end": 43,
+                "text": "完全不对劲",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b87",
+        "text": "为了衡量相对偏差（同时也是后续计算极限分布的需要），我们在每一项的分母上除以 ￼，构造出皮尔逊统计量：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 39
+          },
+          {
+            "start": 40,
+            "end": 51
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 51,
+            "text": "为了衡量相对偏差（同时也是后续计算极限分布的需要），我们在每一项的分母上除以 ￼，构造出皮尔逊统计量：",
+            "importance": 95,
+            "words": [
+              {
+                "start": 4,
+                "end": 8,
+                "text": "相对偏差",
+                "information": 100
+              },
+              {
+                "start": 33,
+                "end": 38,
+                "text": "分母上除以",
+                "information": 75
+              },
+              {
+                "start": 44,
+                "end": 50,
+                "text": "皮尔逊统计量",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b88",
+        "text": "当 ￼ 为真时，￼ 的取值应当偏小。与点估计不同，做假设检验需要知道 ￼ 的分布；由于它的精确分布难以求出，我们退而求其次，计算它当 ￼ 时的 ￼ （limiting distribution）。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 2
+          },
+          {
+            "start": 3,
+            "end": 8
+          },
+          {
+            "start": 9,
+            "end": 35
+          },
+          {
+            "start": 36,
+            "end": 67
+          },
+          {
+            "start": 68,
+            "end": 72
+          },
+          {
+            "start": 73,
+            "end": 98
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 18,
+            "text": "当 ￼ 为真时，￼ 的取值应当偏小。",
+            "importance": 70,
+            "words": [
+              {
+                "start": 13,
+                "end": 17,
+                "text": "应当偏小",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 18,
+            "end": 41,
+            "text": "与点估计不同，做假设检验需要知道 ￼ 的分布；",
+            "importance": 65,
+            "words": [
+              {
+                "start": 26,
+                "end": 30,
+                "text": "假设检验",
+                "information": 50
+              },
+              {
+                "start": 38,
+                "end": 40,
+                "text": "分布",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 41,
+            "end": 98,
+            "text": "由于它的精确分布难以求出，我们退而求其次，计算它当 ￼ 时的 ￼ （limiting distribution）。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 45,
+                "end": 53,
+                "text": "精确分布难以求出",
+                "information": 75
+              },
+              {
+                "start": 75,
+                "end": 96,
+                "text": "limiting distribution",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b89",
+        "text": "在概率论中，随机变量序列依分布收敛等价于其 ￼ （characteristic function）点态收敛。因此，我们的策略是先求出标准化向量的联合特征函数，取对数做泰勒展开求极限，再通过正交变换辨认出极限分布。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 22
+          },
+          {
+            "start": 23,
+            "end": 106
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 54,
+            "text": "在概率论中，随机变量序列依分布收敛等价于其 ￼ （characteristic function）点态收敛。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 12,
+                "end": 17,
+                "text": "依分布收敛",
+                "information": 100
+              },
+              {
+                "start": 25,
+                "end": 48,
+                "text": "characteristic function",
+                "information": 100
+              },
+              {
+                "start": 49,
+                "end": 53,
+                "text": "点态收敛",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 54,
+            "end": 106,
+            "text": "因此，我们的策略是先求出标准化向量的联合特征函数，取对数做泰勒展开求极限，再通过正交变换辨认出极限分布。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 66,
+                "end": 71,
+                "text": "标准化向量",
+                "information": 50
+              },
+              {
+                "start": 72,
+                "end": 78,
+                "text": "联合特征函数",
+                "information": 75
+              },
+              {
+                "start": 79,
+                "end": 82,
+                "text": "取对数",
+                "information": 50
+              },
+              {
+                "start": 83,
+                "end": 87,
+                "text": "泰勒展开",
+                "information": 75
+              },
+              {
+                "start": 94,
+                "end": 98,
+                "text": "正交变换",
+                "information": 75
+              },
+              {
+                "start": 101,
+                "end": 105,
+                "text": "极限分布",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b90",
+        "text": "￼：在 ￼ 为真时，￼ 的完整证明。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 4
+          },
+          {
+            "start": 5,
+            "end": 10
+          },
+          {
+            "start": 11,
+            "end": 18
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 18,
+            "text": "￼：在 ￼ 为真时，￼ 的完整证明。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 13,
+                "end": 17,
+                "text": "完整证明",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b91",
+        "text": "￼：由定义并利用多项分布的概率公式：",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 18
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 18,
+            "text": "￼：由定义并利用多项分布的概率公式：",
+            "importance": 50,
+            "words": [
+              {
+                "start": 8,
+                "end": 12,
+                "text": "多项分布",
+                "information": 50
+              },
+              {
+                "start": 13,
+                "end": 17,
+                "text": "概率公式",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b92",
+        "text": "将指数因子合并进每一项的幂次中，由多项式定理直接得到：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 27
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 27,
+            "text": "将指数因子合并进每一项的幂次中，由多项式定理直接得到：",
+            "importance": 65,
+            "words": [
+              {
+                "start": 17,
+                "end": 22,
+                "text": "多项式定理",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b93",
+        "text": "￼：简记 ￼，令",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 5
+          },
+          {
+            "start": 6,
+            "end": 8
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 8,
+            "text": "￼：简记 ￼，令",
+            "importance": 35,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b94",
+        "text": "记向量 ￼，则原统计量恰好写成二次型：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 4
+          },
+          {
+            "start": 5,
+            "end": 19
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 19,
+            "text": "记向量 ￼，则原统计量恰好写成二次型：",
+            "importance": 70,
+            "words": [
+              {
+                "start": 15,
+                "end": 18,
+                "text": "二次型",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b95",
+        "text": "￼：",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 2
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 2,
+            "text": "￼：",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b96",
+        "text": "￼：面对乘法与 ￼ 次方，最有效的手段是两边取对数：",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 8
+          },
+          {
+            "start": 9,
+            "end": 26
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 26,
+            "text": "￼：面对乘法与 ￼ 次方，最有效的手段是两边取对数：",
+            "importance": 65,
+            "words": [
+              {
+                "start": 20,
+                "end": 25,
+                "text": "两边取对数",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b97",
+        "text": "注意到 ￼，因此当 ￼ 时，对数内的和趋于 ￼，第二项属于 ￼ 不定型。利用 ￼ 将其改写为：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 4
+          },
+          {
+            "start": 5,
+            "end": 10
+          },
+          {
+            "start": 11,
+            "end": 22
+          },
+          {
+            "start": 23,
+            "end": 30
+          },
+          {
+            "start": 31,
+            "end": 39
+          },
+          {
+            "start": 40,
+            "end": 47
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 36,
+            "text": "注意到 ￼，因此当 ￼ 时，对数内的和趋于 ￼，第二项属于 ￼ 不定型。",
+            "importance": 70,
+            "words": [
+              {
+                "start": 32,
+                "end": 35,
+                "text": "不定型",
+                "information": 100
+              }
+            ]
+          },
+          {
+            "start": 36,
+            "end": 47,
+            "text": "利用 ￼ 将其改写为：",
+            "importance": 45,
+            "words": [
+              {
+                "start": 43,
+                "end": 45,
+                "text": "改写",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b98",
+        "text": "￼：为了与前面的因子 ￼ 抵消，对数项需要展开到 ￼。因为 ￼ 是 ￼ 量级，所以将 ￼ 与 ￼ 都展开到二阶：",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 11
+          },
+          {
+            "start": 12,
+            "end": 25
+          },
+          {
+            "start": 26,
+            "end": 30
+          },
+          {
+            "start": 31,
+            "end": 34
+          },
+          {
+            "start": 35,
+            "end": 43
+          },
+          {
+            "start": 44,
+            "end": 47
+          },
+          {
+            "start": 48,
+            "end": 56
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 27,
+            "text": "￼：为了与前面的因子 ￼ 抵消，对数项需要展开到 ￼。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 13,
+                "end": 15,
+                "text": "抵消",
+                "information": 50
+              },
+              {
+                "start": 21,
+                "end": 24,
+                "text": "展开到",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 27,
+            "end": 56,
+            "text": "因为 ￼ 是 ￼ 量级，所以将 ￼ 与 ￼ 都展开到二阶：",
+            "importance": 70,
+            "words": [
+              {
+                "start": 50,
+                "end": 55,
+                "text": "展开到二阶",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b99",
+        "text": "具体对指数项展开得：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 10
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 10,
+            "text": "具体对指数项展开得：",
+            "importance": 45,
+            "words": [
+              {
+                "start": 3,
+                "end": 8,
+                "text": "指数项展开",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b100",
+        "text": "记 ￼，代入 ￼ 并乘以 ￼：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 2
+          },
+          {
+            "start": 3,
+            "end": 7
+          },
+          {
+            "start": 8,
+            "end": 13
+          },
+          {
+            "start": 14,
+            "end": 15
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 15,
+            "text": "记 ￼，代入 ￼ 并乘以 ￼：",
+            "importance": 45,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b101",
+        "text": "￼ ￼：",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 2
+          },
+          {
+            "start": 3,
+            "end": 4
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 4,
+            "text": "￼ ￼：",
+            "importance": 25,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b102",
+        "text": "￼ ￼：把每个展开项中的 ￼ 提到括号外，平方后得 ￼ 并与前面的 ￼ 抵消：",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 2
+          },
+          {
+            "start": 3,
+            "end": 13
+          },
+          {
+            "start": 14,
+            "end": 26
+          },
+          {
+            "start": 27,
+            "end": 34
+          },
+          {
+            "start": 35,
+            "end": 39
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 39,
+            "text": "￼ ￼：把每个展开项中的 ￼ 提到括号外，平方后得 ￼ 并与前面的 ￼ 抵消：",
+            "importance": 55,
+            "words": [
+              {
+                "start": 36,
+                "end": 38,
+                "text": "抵消",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b103",
+        "text": "￼：当 ￼ 时，￼，于是",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 4
+          },
+          {
+            "start": 5,
+            "end": 8
+          },
+          {
+            "start": 9,
+            "end": 12
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 12,
+            "text": "￼：当 ￼ 时，￼，于是",
+            "importance": 50,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b104",
+        "text": "￼：如果没有第二项，这就是 ￼ 个独立标准正态随机变量的联合对数特征函数。为了消去第二项，注意到行向量 ￼ 的平方和为 ￼，它是一个单位向量。因此存在一个正交矩阵 ￼（满足 ￼），使得 ￼ 的最后一行恰好是 ￼，即",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 14
+          },
+          {
+            "start": 15,
+            "end": 52
+          },
+          {
+            "start": 53,
+            "end": 60
+          },
+          {
+            "start": 61,
+            "end": 82
+          },
+          {
+            "start": 83,
+            "end": 87
+          },
+          {
+            "start": 88,
+            "end": 93
+          },
+          {
+            "start": 94,
+            "end": 104
+          },
+          {
+            "start": 105,
+            "end": 107
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 37,
+            "text": "￼：如果没有第二项，这就是 ￼ 个独立标准正态随机变量的联合对数特征函数。",
+            "importance": 80,
+            "words": [
+              {
+                "start": 17,
+                "end": 27,
+                "text": "独立标准正态随机变量",
+                "information": 100
+              },
+              {
+                "start": 28,
+                "end": 36,
+                "text": "联合对数特征函数",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 37,
+            "end": 71,
+            "text": "为了消去第二项，注意到行向量 ￼ 的平方和为 ￼，它是一个单位向量。",
+            "importance": 80,
+            "words": [
+              {
+                "start": 48,
+                "end": 51,
+                "text": "行向量",
+                "information": 50
+              },
+              {
+                "start": 66,
+                "end": 70,
+                "text": "单位向量",
+                "information": 100
+              }
+            ]
+          },
+          {
+            "start": 71,
+            "end": 107,
+            "text": "因此存在一个正交矩阵 ￼（满足 ￼），使得 ￼ 的最后一行恰好是 ￼，即",
+            "importance": 85,
+            "words": [
+              {
+                "start": 77,
+                "end": 81,
+                "text": "正交矩阵",
+                "information": 100
+              },
+              {
+                "start": 96,
+                "end": 100,
+                "text": "最后一行",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b105",
+        "text": "其中 ￼。作线性变换 ￼，由正交性有：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 3
+          },
+          {
+            "start": 4,
+            "end": 11
+          },
+          {
+            "start": 12,
+            "end": 19
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 5,
+            "text": "其中 ￼。",
+            "importance": 30,
+            "words": []
+          },
+          {
+            "start": 5,
+            "end": 19,
+            "text": "作线性变换 ￼，由正交性有：",
+            "importance": 65,
+            "words": [
+              {
+                "start": 6,
+                "end": 10,
+                "text": "线性变换",
+                "information": 75
+              },
+              {
+                "start": 14,
+                "end": 17,
+                "text": "正交性",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b106",
+        "text": "再计算 ￼ 的联合特征函数：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 4
+          },
+          {
+            "start": 5,
+            "end": 14
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 14,
+            "text": "再计算 ￼ 的联合特征函数：",
+            "importance": 50,
+            "words": [
+              {
+                "start": 7,
+                "end": 13,
+                "text": "联合特征函数",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b107",
+        "text": "将上述对数极限式写成向量形式 ￼，把 ￼ 代入得：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 15
+          },
+          {
+            "start": 16,
+            "end": 19
+          },
+          {
+            "start": 20,
+            "end": 25
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 25,
+            "text": "将上述对数极限式写成向量形式 ￼，把 ￼ 代入得：",
+            "importance": 50,
+            "words": [
+              {
+                "start": 10,
+                "end": 14,
+                "text": "向量形式",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b108",
+        "text": "￼：老师在课间休息前将“￼ 代表什么分布”留作思考题；课后接着给出结论——极限特征函数中只含有 ￼ 而完全不含 ￼，这说明：\n\n￼\n￼\n\n",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 12
+          },
+          {
+            "start": 13,
+            "end": 48
+          },
+          {
+            "start": 49,
+            "end": 56
+          },
+          {
+            "start": 57,
+            "end": 62
+          },
+          {
+            "start": 62,
+            "end": 63
+          },
+          {
+            "start": 63,
+            "end": 64
+          },
+          {
+            "start": 65,
+            "end": 66
+          },
+          {
+            "start": 67,
+            "end": 68
+          },
+          {
+            "start": 68,
+            "end": 69
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 27,
+            "text": "￼：老师在课间休息前将“￼ 代表什么分布”留作思考题；",
+            "importance": 30,
+            "words": [
+              {
+                "start": 23,
+                "end": 26,
+                "text": "思考题",
+                "information": 25
+              }
+            ]
+          },
+          {
+            "start": 27,
+            "end": 64,
+            "text": "课后接着给出结论——极限特征函数中只含有 ￼ 而完全不含 ￼，这说明：\n\n",
+            "importance": 85,
+            "words": [
+              {
+                "start": 37,
+                "end": 43,
+                "text": "极限特征函数",
+                "information": 75
+              },
+              {
+                "start": 51,
+                "end": 55,
+                "text": "完全不含",
+                "information": 100
+              }
+            ]
+          },
+          {
+            "start": 64,
+            "end": 66,
+            "text": "￼\n",
+            "importance": 0,
+            "words": []
+          },
+          {
+            "start": 66,
+            "end": 69,
+            "text": "￼\n\n",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b109",
+        "text": "￼ 渐近相互独立，且都服从标准正态分布 ￼；",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 20
+          },
+          {
+            "start": 21,
+            "end": 22
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 22,
+            "text": "￼ 渐近相互独立，且都服从标准正态分布 ￼；",
+            "importance": 90,
+            "words": [
+              {
+                "start": 2,
+                "end": 8,
+                "text": "渐近相互独立",
+                "information": 100
+              },
+              {
+                "start": 13,
+                "end": 19,
+                "text": "标准正态分布",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b110",
+        "text": "￼ 渐近恒等于 ￼。\n由于 ￼，它等于 ￼ 个独立标准正态随机变量的平方和，因此当 ￼ 为真且 ￼ 时，",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 8
+          },
+          {
+            "start": 9,
+            "end": 14
+          },
+          {
+            "start": 15,
+            "end": 20
+          },
+          {
+            "start": 21,
+            "end": 42
+          },
+          {
+            "start": 43,
+            "end": 48
+          },
+          {
+            "start": 49,
+            "end": 52
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 11,
+            "text": "￼ 渐近恒等于 ￼。\n",
+            "importance": 85,
+            "words": [
+              {
+                "start": 2,
+                "end": 7,
+                "text": "渐近恒等于",
+                "information": 100
+              }
+            ]
+          },
+          {
+            "start": 11,
+            "end": 52,
+            "text": "由于 ￼，它等于 ￼ 个独立标准正态随机变量的平方和，因此当 ￼ 为真且 ￼ 时，",
+            "importance": 95,
+            "words": [
+              {
+                "start": 23,
+                "end": 37,
+                "text": "独立标准正态随机变量的平方和",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b111",
+        "text": "为什么自由度是 ￼ 而不是 ￼？直观上非常清楚：虽然有 ￼ 共 ￼ 个概率，但它们不是完全独立的，只要确定了 ￼，最后一个 ￼ 就再也动不了了，因此自由度少 ￼。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 8
+          },
+          {
+            "start": 9,
+            "end": 14
+          },
+          {
+            "start": 15,
+            "end": 28
+          },
+          {
+            "start": 29,
+            "end": 32
+          },
+          {
+            "start": 33,
+            "end": 55
+          },
+          {
+            "start": 56,
+            "end": 62
+          },
+          {
+            "start": 63,
+            "end": 79
+          },
+          {
+            "start": 80,
+            "end": 81
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 16,
+            "text": "为什么自由度是 ￼ 而不是 ￼？",
+            "importance": 65,
+            "words": [
+              {
+                "start": 3,
+                "end": 6,
+                "text": "自由度",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 16,
+            "end": 81,
+            "text": "直观上非常清楚：虽然有 ￼ 共 ￼ 个概率，但它们不是完全独立的，只要确定了 ￼，最后一个 ￼ 就再也动不了了，因此自由度少 ￼。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 41,
+                "end": 48,
+                "text": "不是完全独立的",
+                "information": 100
+              },
+              {
+                "start": 74,
+                "end": 78,
+                "text": "自由度少",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b112",
+        "text": "当 ￼ 为真时，统计量 ￼ 的取值具有偏小的趋势；反之，取值偏大就应该拒绝原假设。因此拒绝域采用右侧形式：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 2
+          },
+          {
+            "start": 3,
+            "end": 12
+          },
+          {
+            "start": 13,
+            "end": 53
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 25,
+            "text": "当 ￼ 为真时，统计量 ￼ 的取值具有偏小的趋势；",
+            "importance": 70,
+            "words": [
+              {
+                "start": 19,
+                "end": 24,
+                "text": "偏小的趋势",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 25,
+            "end": 41,
+            "text": "反之，取值偏大就应该拒绝原假设。",
+            "importance": 80,
+            "words": [
+              {
+                "start": 28,
+                "end": 32,
+                "text": "取值偏大",
+                "information": 100
+              },
+              {
+                "start": 35,
+                "end": 40,
+                "text": "拒绝原假设",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 41,
+            "end": 53,
+            "text": "因此拒绝域采用右侧形式：",
+            "importance": 90,
+            "words": [
+              {
+                "start": 43,
+                "end": 46,
+                "text": "拒绝域",
+                "information": 75
+              },
+              {
+                "start": 48,
+                "end": 52,
+                "text": "右侧形式",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b113",
+        "text": "在显著性水平 ￼ 下，要求 ￼（等价于 ￼），利用极限分布 ￼ 得临界值：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 7
+          },
+          {
+            "start": 8,
+            "end": 14
+          },
+          {
+            "start": 15,
+            "end": 20
+          },
+          {
+            "start": 21,
+            "end": 30
+          },
+          {
+            "start": 31,
+            "end": 37
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 37,
+            "text": "在显著性水平 ￼ 下，要求 ￼（等价于 ￼），利用极限分布 ￼ 得临界值：",
+            "importance": 85,
+            "words": [
+              {
+                "start": 1,
+                "end": 6,
+                "text": "显著性水平",
+                "information": 75
+              },
+              {
+                "start": 25,
+                "end": 29,
+                "text": "极限分布",
+                "information": 50
+              },
+              {
+                "start": 33,
+                "end": 36,
+                "text": "临界值",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b114",
+        "text": "现在来解释为什么说多项分布检验建立了参数统计与非参数统计之间的桥梁。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 34
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 34,
+            "text": "现在来解释为什么说多项分布检验建立了参数统计与非参数统计之间的桥梁。",
+            "importance": 60,
+            "words": [
+              {
+                "start": 9,
+                "end": 15,
+                "text": "多项分布检验",
+                "information": 75
+              },
+              {
+                "start": 31,
+                "end": 33,
+                "text": "桥梁",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b115",
+        "text": "假设我们要检验原假设 ￼：母体服从正态分布 ￼。注意，在这个问题里我们并没有预先知道母体的分布类型，而是在检验它到底是不是正态分布，因此这本质上是一个非参数统计问题。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 11
+          },
+          {
+            "start": 12,
+            "end": 22
+          },
+          {
+            "start": 23,
+            "end": 83
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 24,
+            "text": "假设我们要检验原假设 ￼：母体服从正态分布 ￼。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 7,
+                "end": 10,
+                "text": "原假设",
+                "information": 50
+              },
+              {
+                "start": 15,
+                "end": 21,
+                "text": "服从正态分布",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 24,
+            "end": 83,
+            "text": "注意，在这个问题里我们并没有预先知道母体的分布类型，而是在检验它到底是不是正态分布，因此这本质上是一个非参数统计问题。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 36,
+                "end": 42,
+                "text": "没有预先知道",
+                "information": 100
+              },
+              {
+                "start": 45,
+                "end": 49,
+                "text": "分布类型",
+                "information": 75
+              },
+              {
+                "start": 75,
+                "end": 82,
+                "text": "非参数统计问题",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b116",
+        "text": "在理论上，检验母体服从 ￼ 等价于检验其分布函数 ￼ 对所有实数 ￼ 都成立，但在连续无穷多个点上直接验证是做不到的。为此，我们退而求其次，采用 ￼ 的办法：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 12
+          },
+          {
+            "start": 13,
+            "end": 25
+          },
+          {
+            "start": 26,
+            "end": 33
+          },
+          {
+            "start": 34,
+            "end": 73
+          },
+          {
+            "start": 74,
+            "end": 79
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 59,
+            "text": "在理论上，检验母体服从 ￼ 等价于检验其分布函数 ￼ 对所有实数 ￼ 都成立，但在连续无穷多个点上直接验证是做不到的。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 20,
+                "end": 24,
+                "text": "分布函数",
+                "information": 75
+              },
+              {
+                "start": 41,
+                "end": 48,
+                "text": "连续无穷多个点",
+                "information": 75
+              },
+              {
+                "start": 54,
+                "end": 58,
+                "text": "做不到的",
+                "information": 100
+              }
+            ]
+          },
+          {
+            "start": 59,
+            "end": 79,
+            "text": "为此，我们退而求其次，采用 ￼ 的办法：",
+            "importance": 80,
+            "words": [
+              {
+                "start": 64,
+                "end": 69,
+                "text": "退而求其次",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b117",
+        "text": "在实轴上选取 ￼ 个分点 ￼，将实轴划分为 ￼ 段互不相交的区间：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 7
+          },
+          {
+            "start": 8,
+            "end": 13
+          },
+          {
+            "start": 14,
+            "end": 22
+          },
+          {
+            "start": 23,
+            "end": 33
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 33,
+            "text": "在实轴上选取 ￼ 个分点 ￼，将实轴划分为 ￼ 段互不相交的区间：",
+            "importance": 80,
+            "words": [
+              {
+                "start": 10,
+                "end": 12,
+                "text": "分点",
+                "information": 75
+              },
+              {
+                "start": 25,
+                "end": 32,
+                "text": "互不相交的区间",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b118",
+        "text": "如果 ￼ 与 ￼ 已知，那么在 ￼ 为真时，随机变量 ￼ 落入每一段的概率都可以算出来，记为：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 3
+          },
+          {
+            "start": 4,
+            "end": 7
+          },
+          {
+            "start": 8,
+            "end": 16
+          },
+          {
+            "start": 17,
+            "end": 27
+          },
+          {
+            "start": 28,
+            "end": 47
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 47,
+            "text": "如果 ￼ 与 ￼ 已知，那么在 ￼ 为真时，随机变量 ￼ 落入每一段的概率都可以算出来，记为：",
+            "importance": 75,
+            "words": [
+              {
+                "start": 9,
+                "end": 11,
+                "text": "已知",
+                "information": 75
+              },
+              {
+                "start": 29,
+                "end": 37,
+                "text": "落入每一段的概率",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b119",
+        "text": "（约定 ￼）。\n3. 抽样后，统计样本落入第 ￼ 段的频数 ￼（把落入第 ￼ 段记作取值 ￼）。这样，原来的分布拟合问题就转化为了多项分布假设检验 ￼。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 4
+          },
+          {
+            "start": 5,
+            "end": 23
+          },
+          {
+            "start": 24,
+            "end": 30
+          },
+          {
+            "start": 31,
+            "end": 37
+          },
+          {
+            "start": 38,
+            "end": 45
+          },
+          {
+            "start": 46,
+            "end": 74
+          },
+          {
+            "start": 75,
+            "end": 76
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 8,
+            "text": "（约定 ￼）。\n",
+            "importance": 25,
+            "words": []
+          },
+          {
+            "start": 8,
+            "end": 11,
+            "text": "3. ",
+            "importance": 0,
+            "words": []
+          },
+          {
+            "start": 11,
+            "end": 48,
+            "text": "抽样后，统计样本落入第 ￼ 段的频数 ￼（把落入第 ￼ 段记作取值 ￼）。",
+            "importance": 65,
+            "words": [
+              {
+                "start": 27,
+                "end": 29,
+                "text": "频数",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 48,
+            "end": 76,
+            "text": "这样，原来的分布拟合问题就转化为了多项分布假设检验 ￼。",
+            "importance": 95,
+            "words": [
+              {
+                "start": 54,
+                "end": 60,
+                "text": "分布拟合问题",
+                "information": 75
+              },
+              {
+                "start": 61,
+                "end": 63,
+                "text": "转化",
+                "information": 75
+              },
+              {
+                "start": 65,
+                "end": 73,
+                "text": "多项分布假设检验",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b120",
+        "text": "￼：这种拟合检验在“拒绝”与“接受”上是不对称的。如果我们推翻了原假设 ￼，那么我们有足够的理由说明母体不服从正态分布；但如果我们接受了原假设 ￼，实际上并不能保证母体真的服从正态分布。原因在于：完全可以构造两个不同的分布函数，使它们在所有分点 ￼ 上的函数值完全相同（从而在每一段区间上的概率完全相等），但在各区间内部取值并不一样。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 36
+          },
+          {
+            "start": 37,
+            "end": 72
+          },
+          {
+            "start": 73,
+            "end": 123
+          },
+          {
+            "start": 124,
+            "end": 167
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 25,
+            "text": "￼：这种拟合检验在“拒绝”与“接受”上是不对称的。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 10,
+                "end": 12,
+                "text": "拒绝",
+                "information": 50
+              },
+              {
+                "start": 15,
+                "end": 17,
+                "text": "接受",
+                "information": 50
+              },
+              {
+                "start": 20,
+                "end": 23,
+                "text": "不对称",
+                "information": 100
+              }
+            ]
+          },
+          {
+            "start": 25,
+            "end": 60,
+            "text": "如果我们推翻了原假设 ￼，那么我们有足够的理由说明母体不服从正态分布；",
+            "importance": 85,
+            "words": [
+              {
+                "start": 29,
+                "end": 35,
+                "text": "推翻了原假设",
+                "information": 75
+              },
+              {
+                "start": 52,
+                "end": 59,
+                "text": "不服从正态分布",
+                "information": 100
+              }
+            ]
+          },
+          {
+            "start": 60,
+            "end": 93,
+            "text": "但如果我们接受了原假设 ￼，实际上并不能保证母体真的服从正态分布。",
+            "importance": 95,
+            "words": [
+              {
+                "start": 65,
+                "end": 71,
+                "text": "接受了原假设",
+                "information": 75
+              },
+              {
+                "start": 77,
+                "end": 82,
+                "text": "并不能保证",
+                "information": 100
+              }
+            ]
+          },
+          {
+            "start": 93,
+            "end": 167,
+            "text": "原因在于：完全可以构造两个不同的分布函数，使它们在所有分点 ￼ 上的函数值完全相同（从而在每一段区间上的概率完全相等），但在各区间内部取值并不一样。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 106,
+                "end": 113,
+                "text": "不同的分布函数",
+                "information": 75
+              },
+              {
+                "start": 127,
+                "end": 134,
+                "text": "函数值完全相同",
+                "information": 75
+              },
+              {
+                "start": 156,
+                "end": 166,
+                "text": "区间内部取值并不一样",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b121",
+        "text": "既然离散化检验只能检查各区间概率是否相等，那么怎样提高它的精度呢？老师给出了两种思路：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 43
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 33,
+            "text": "既然离散化检验只能检查各区间概率是否相等，那么怎样提高它的精度呢？",
+            "importance": 50,
+            "words": [
+              {
+                "start": 2,
+                "end": 7,
+                "text": "离散化检验",
+                "information": 50
+              },
+              {
+                "start": 25,
+                "end": 31,
+                "text": "提高它的精度",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 33,
+            "end": 43,
+            "text": "老师给出了两种思路：",
+            "importance": 25,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b122",
+        "text": "￼：把 ￼ 取大，划分得越来越密，精度自然提高。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 4
+          },
+          {
+            "start": 5,
+            "end": 24
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 24,
+            "text": "￼：把 ￼ 取大，划分得越来越密，精度自然提高。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 9,
+                "end": 16,
+                "text": "划分得越来越密",
+                "information": 75
+              },
+              {
+                "start": 17,
+                "end": 23,
+                "text": "精度自然提高",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b123",
+        "text": "￼：当 ￼ 固定不动时，取决于 ￼ 选得好不好。原来分布函数越平缓（导数/密度函数越小）的地方，区间间隔可以取大一些；越陡峭（导数/密度函数越大）的地方，区间间隔应当取密一些。这样在相同的 ￼ 下，能更有效地分辨实际分布与目标分布的差异。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 4
+          },
+          {
+            "start": 5,
+            "end": 16
+          },
+          {
+            "start": 17,
+            "end": 95
+          },
+          {
+            "start": 96,
+            "end": 119
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 24,
+            "text": "￼：当 ￼ 固定不动时，取决于 ￼ 选得好不好。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 6,
+                "end": 10,
+                "text": "固定不动",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 24,
+            "end": 59,
+            "text": "原来分布函数越平缓（导数/密度函数越小）的地方，区间间隔可以取大一些；",
+            "importance": 80,
+            "words": [
+              {
+                "start": 30,
+                "end": 33,
+                "text": "越平缓",
+                "information": 75
+              },
+              {
+                "start": 48,
+                "end": 58,
+                "text": "区间间隔可以取大一些",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 59,
+            "end": 88,
+            "text": "越陡峭（导数/密度函数越大）的地方，区间间隔应当取密一些。",
+            "importance": 80,
+            "words": [
+              {
+                "start": 59,
+                "end": 62,
+                "text": "越陡峭",
+                "information": 75
+              },
+              {
+                "start": 77,
+                "end": 87,
+                "text": "区间间隔应当取密一些",
+                "information": 100
+              }
+            ]
+          },
+          {
+            "start": 88,
+            "end": 119,
+            "text": "这样在相同的 ￼ 下，能更有效地分辨实际分布与目标分布的差异。",
+            "importance": 65,
+            "words": [
+              {
+                "start": 104,
+                "end": 106,
+                "text": "分辨",
+                "information": 50
+              },
+              {
+                "start": 116,
+                "end": 118,
+                "text": "差异",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b124",
+        "text": "上面的讨论要求提前知道 ￼ 与 ￼，但在现实中这往往不合理：既然连母体是不是正态分布都不知道，又凭什么事先知道它的均值和方差？更合理的逻辑是先检验",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 12
+          },
+          {
+            "start": 13,
+            "end": 16
+          },
+          {
+            "start": 17,
+            "end": 73
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 63,
+            "text": "上面的讨论要求提前知道 ￼ 与 ￼，但在现实中这往往不合理：既然连母体是不是正态分布都不知道，又凭什么事先知道它的均值和方差？",
+            "importance": 80,
+            "words": [
+              {
+                "start": 7,
+                "end": 11,
+                "text": "提前知道",
+                "information": 75
+              },
+              {
+                "start": 26,
+                "end": 29,
+                "text": "不合理",
+                "information": 75
+              },
+              {
+                "start": 57,
+                "end": 62,
+                "text": "均值和方差",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 63,
+            "end": 73,
+            "text": "更合理的逻辑是先检验",
+            "importance": 45,
+            "words": [
+              {
+                "start": 70,
+                "end": 73,
+                "text": "先检验",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b125",
+        "text": "如果检验通过了，再去做点估计或区间估计来推断 ￼ 和 ￼。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 23
+          },
+          {
+            "start": 24,
+            "end": 27
+          },
+          {
+            "start": 28,
+            "end": 29
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 29,
+            "text": "如果检验通过了，再去做点估计或区间估计来推断 ￼ 和 ￼。",
+            "importance": 65,
+            "words": [
+              {
+                "start": 2,
+                "end": 6,
+                "text": "检验通过",
+                "information": 75
+              },
+              {
+                "start": 11,
+                "end": 14,
+                "text": "点估计",
+                "information": 50
+              },
+              {
+                "start": 15,
+                "end": 19,
+                "text": "区间估计",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b126",
+        "text": "一旦参数未知，各区间的理论概率 ￼ 也就不知道了，它变成了若干未知参数的函数：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 16
+          },
+          {
+            "start": 17,
+            "end": 39
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 39,
+            "text": "一旦参数未知，各区间的理论概率 ￼ 也就不知道了，它变成了若干未知参数的函数：",
+            "importance": 75,
+            "words": [
+              {
+                "start": 2,
+                "end": 6,
+                "text": "参数未知",
+                "information": 75
+              },
+              {
+                "start": 31,
+                "end": 38,
+                "text": "未知参数的函数",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b127",
+        "text": "其中 ￼ 为未知参数。显然在实际应用中有意义的只能是 ￼（甚至远小于 ￼），因为不可能用比区间数更多的未知参数去拟合更少的约束，若 ￼ 则等价于所有概率都未知，检验毫无意义。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 3
+          },
+          {
+            "start": 4,
+            "end": 27
+          },
+          {
+            "start": 28,
+            "end": 35
+          },
+          {
+            "start": 36,
+            "end": 66
+          },
+          {
+            "start": 67,
+            "end": 87
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 11,
+            "text": "其中 ￼ 为未知参数。",
+            "importance": 35,
+            "words": [
+              {
+                "start": 6,
+                "end": 10,
+                "text": "未知参数",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 11,
+            "end": 87,
+            "text": "显然在实际应用中有意义的只能是 ￼（甚至远小于 ￼），因为不可能用比区间数更多的未知参数去拟合更少的约束，若 ￼ 则等价于所有概率都未知，检验毫无意义。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 19,
+                "end": 26,
+                "text": "有意义的只能是",
+                "information": 75
+              },
+              {
+                "start": 80,
+                "end": 86,
+                "text": "检验毫无意义",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b128",
+        "text": "解决的方法是：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 7
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 7,
+            "text": "解决的方法是：",
+            "importance": 25,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b129",
+        "text": "先用 ￼ （maximum likelihood estimation, MLE）求出未知参数的估计值 ￼；",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 3
+          },
+          {
+            "start": 4,
+            "end": 52
+          },
+          {
+            "start": 53,
+            "end": 54
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 54,
+            "text": "先用 ￼ （maximum likelihood estimation, MLE）求出未知参数的估计值 ￼；",
+            "importance": 85,
+            "words": [
+              {
+                "start": 6,
+                "end": 40,
+                "text": "maximum likelihood estimation, MLE",
+                "information": 100
+              },
+              {
+                "start": 48,
+                "end": 51,
+                "text": "估计值",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b130",
+        "text": "将估计值代入计算各区间概率 ￼；",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 14
+          },
+          {
+            "start": 15,
+            "end": 16
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 16,
+            "text": "将估计值代入计算各区间概率 ￼；",
+            "importance": 65,
+            "words": [
+              {
+                "start": 1,
+                "end": 6,
+                "text": "估计值代入",
+                "information": 75
+              },
+              {
+                "start": 8,
+                "end": 13,
+                "text": "各区间概率",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b131",
+        "text": "构造修正后的皮尔逊统计量：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 13
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 13,
+            "text": "构造修正后的皮尔逊统计量：",
+            "importance": 65,
+            "words": [
+              {
+                "start": 2,
+                "end": 12,
+                "text": "修正后的皮尔逊统计量",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b132",
+        "text": "￼：含估计参数时 ￼ 统计量的极限分布。当用最大似然估计确定 ￼ 个未知参数 ￼ 后，在 ￼ 为真且 ￼ 时，上述 ￼ 统计量的极限分布自由度从 ￼ 变为 ￼（即每估计一个未知参数，自由度减少 ￼）：",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 9
+          },
+          {
+            "start": 10,
+            "end": 31
+          },
+          {
+            "start": 32,
+            "end": 39
+          },
+          {
+            "start": 40,
+            "end": 45
+          },
+          {
+            "start": 46,
+            "end": 51
+          },
+          {
+            "start": 52,
+            "end": 58
+          },
+          {
+            "start": 59,
+            "end": 73
+          },
+          {
+            "start": 74,
+            "end": 78
+          },
+          {
+            "start": 79,
+            "end": 97
+          },
+          {
+            "start": 98,
+            "end": 100
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 20,
+            "text": "￼：含估计参数时 ￼ 统计量的极限分布。",
+            "importance": 60,
+            "words": [
+              {
+                "start": 2,
+                "end": 7,
+                "text": "含估计参数",
+                "information": 75
+              },
+              {
+                "start": 15,
+                "end": 19,
+                "text": "极限分布",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 20,
+            "end": 100,
+            "text": "当用最大似然估计确定 ￼ 个未知参数 ￼ 后，在 ￼ 为真且 ￼ 时，上述 ￼ 统计量的极限分布自由度从 ￼ 变为 ￼（即每估计一个未知参数，自由度减少 ￼）：",
+            "importance": 100,
+            "words": [
+              {
+                "start": 22,
+                "end": 28,
+                "text": "最大似然估计",
+                "information": 75
+              },
+              {
+                "start": 34,
+                "end": 38,
+                "text": "未知参数",
+                "information": 50
+              },
+              {
+                "start": 68,
+                "end": 71,
+                "text": "自由度",
+                "information": 75
+              },
+              {
+                "start": 81,
+                "end": 90,
+                "text": "每估计一个未知参数",
+                "information": 75
+              },
+              {
+                "start": 91,
+                "end": 96,
+                "text": "自由度减少",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b133",
+        "text": "套用到“检验母体是否服从未知参数的正态分布”这一具体问题上，完整步骤为：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 36
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 36,
+            "text": "套用到“检验母体是否服从未知参数的正态分布”这一具体问题上，完整步骤为：",
+            "importance": 50,
+            "words": [
+              {
+                "start": 12,
+                "end": 21,
+                "text": "未知参数的正态分布",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b134",
+        "text": "￼：利用样本计算 ￼ 和 ￼；",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 9
+          },
+          {
+            "start": 10,
+            "end": 13
+          },
+          {
+            "start": 14,
+            "end": 15
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 15,
+            "text": "￼：利用样本计算 ￼ 和 ￼；",
+            "importance": 65,
+            "words": [
+              {
+                "start": 2,
+                "end": 8,
+                "text": "利用样本计算",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b135",
+        "text": "￼：给定 ￼ 个分点 ￼，用估计出的正态分布 ￼ 计算各段概率 ￼；",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 5
+          },
+          {
+            "start": 6,
+            "end": 11
+          },
+          {
+            "start": 12,
+            "end": 23
+          },
+          {
+            "start": 24,
+            "end": 32
+          },
+          {
+            "start": 33,
+            "end": 34
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 34,
+            "text": "￼：给定 ￼ 个分点 ￼，用估计出的正态分布 ￼ 计算各段概率 ￼；",
+            "importance": 65,
+            "words": [
+              {
+                "start": 14,
+                "end": 22,
+                "text": "估计出的正态分布",
+                "information": 75
+              },
+              {
+                "start": 27,
+                "end": 31,
+                "text": "各段概率",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b136",
+        "text": "￼：做多项分布检验 ￼。由于引入并估计了 ￼ 共 ￼ 个未知参数，此时 ￼ 统计量的极限分布自由度为 ￼。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 10
+          },
+          {
+            "start": 11,
+            "end": 21
+          },
+          {
+            "start": 22,
+            "end": 25
+          },
+          {
+            "start": 26,
+            "end": 36
+          },
+          {
+            "start": 37,
+            "end": 51
+          },
+          {
+            "start": 52,
+            "end": 53
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 12,
+            "text": "￼：做多项分布检验 ￼。",
+            "importance": 60,
+            "words": [
+              {
+                "start": 3,
+                "end": 9,
+                "text": "多项分布检验",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 12,
+            "end": 53,
+            "text": "由于引入并估计了 ￼ 共 ￼ 个未知参数，此时 ￼ 统计量的极限分布自由度为 ￼。",
+            "importance": 90,
+            "words": [
+              {
+                "start": 28,
+                "end": 32,
+                "text": "未知参数",
+                "information": 50
+              },
+              {
+                "start": 42,
+                "end": 49,
+                "text": "极限分布自由度",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b137",
+        "text": "￼：通过多项分布检验，我们把原本“母体分布未知”的非参数统计问题，转化成了一个参数统计问题来解决——这就是多项分布检验在参数统计与非参数统计之间架起的桥梁。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 78
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 78,
+            "text": "￼：通过多项分布检验，我们把原本“母体分布未知”的非参数统计问题，转化成了一个参数统计问题来解决——这就是多项分布检验在参数统计与非参数统计之间架起的桥梁。",
+            "importance": 95,
+            "words": [
+              {
+                "start": 4,
+                "end": 10,
+                "text": "多项分布检验",
+                "information": 75
+              },
+              {
+                "start": 25,
+                "end": 32,
+                "text": "非参数统计问题",
+                "information": 75
+              },
+              {
+                "start": 33,
+                "end": 35,
+                "text": "转化",
+                "information": 75
+              },
+              {
+                "start": 39,
+                "end": 45,
+                "text": "参数统计问题",
+                "information": 75
+              },
+              {
+                "start": 75,
+                "end": 77,
+                "text": "桥梁",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b138",
+        "text": "本课程到目前为止只剩下最后一点内容没有讲，那就是 ￼ （test of independence），计划在周五的课上讲完。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 25
+          },
+          {
+            "start": 26,
+            "end": 61
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 61,
+            "text": "本课程到目前为止只剩下最后一点内容没有讲，那就是 ￼ （test of independence），计划在周五的课上讲完。",
+            "importance": 60,
+            "words": [
+              {
+                "start": 28,
+                "end": 48,
+                "text": "test of independence",
+                "information": 100
+              },
+              {
+                "start": 53,
+                "end": 57,
+                "text": "周五的课",
+                "information": 25
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b139",
+        "text": "老师以医学与流行病学为例，解释了独立性检验为何极其重要：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 28
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 28,
+            "text": "老师以医学与流行病学为例，解释了独立性检验为何极其重要：",
+            "importance": 40,
+            "words": [
+              {
+                "start": 3,
+                "end": 10,
+                "text": "医学与流行病学",
+                "information": 50
+              },
+              {
+                "start": 16,
+                "end": 21,
+                "text": "独立性检验",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b140",
+        "text": "￼：每一包香烟上都印着“吸烟有害健康”。烟草商显然不愿意印这句话，但之所以不得不印，正是因为有两个变量——“吸烟”和“得某些疾病”。如果能证明吸烟与得病相互独立，那抽不抽烟就与得病无关；但通过假设检验否定了独立性，烟草商就没办法否认两者的关联。（老师还顺带提到新冠期间曾有人声称抽烟者得病概率小的说法。）",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 152
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 20,
+            "text": "￼：每一包香烟上都印着“吸烟有害健康”。",
+            "importance": 25,
+            "words": [
+              {
+                "start": 12,
+                "end": 18,
+                "text": "吸烟有害健康",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 20,
+            "end": 66,
+            "text": "烟草商显然不愿意印这句话，但之所以不得不印，正是因为有两个变量——“吸烟”和“得某些疾病”。",
+            "importance": 45,
+            "words": [
+              {
+                "start": 47,
+                "end": 51,
+                "text": "两个变量",
+                "information": 50
+              },
+              {
+                "start": 54,
+                "end": 56,
+                "text": "吸烟",
+                "information": 50
+              },
+              {
+                "start": 59,
+                "end": 64,
+                "text": "得某些疾病",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 66,
+            "end": 93,
+            "text": "如果能证明吸烟与得病相互独立，那抽不抽烟就与得病无关；",
+            "importance": 70,
+            "words": [
+              {
+                "start": 76,
+                "end": 80,
+                "text": "相互独立",
+                "information": 100
+              },
+              {
+                "start": 90,
+                "end": 92,
+                "text": "无关",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 93,
+            "end": 122,
+            "text": "但通过假设检验否定了独立性，烟草商就没办法否认两者的关联。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 96,
+                "end": 100,
+                "text": "假设检验",
+                "information": 50
+              },
+              {
+                "start": 100,
+                "end": 106,
+                "text": "否定了独立性",
+                "information": 100
+              },
+              {
+                "start": 119,
+                "end": 121,
+                "text": "关联",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 122,
+            "end": 151,
+            "text": "（老师还顺带提到新冠期间曾有人声称抽烟者得病概率小的说法。",
+            "importance": 10,
+            "words": [
+              {
+                "start": 139,
+                "end": 147,
+                "text": "抽烟者得病概率小",
+                "information": 25
+              }
+            ]
+          },
+          {
+            "start": 151,
+            "end": 152,
+            "text": "）",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b141",
+        "text": "￼：最主要的工作就是判断某种条件与疾病是否相互独立。若独立，说明没有关系；若不独立，则进一步判断是 ￼ （做这件事有助于那件事发生）还是 ￼ （做这件事会抑制那件事发生）。流行病学尤其希望找出能抑制疾病发生的负相关因素。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 50
+          },
+          {
+            "start": 51,
+            "end": 69
+          },
+          {
+            "start": 70,
+            "end": 110
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 26,
+            "text": "￼：最主要的工作就是判断某种条件与疾病是否相互独立。",
+            "importance": 70,
+            "words": [
+              {
+                "start": 19,
+                "end": 25,
+                "text": "是否相互独立",
+                "information": 100
+              }
+            ]
+          },
+          {
+            "start": 26,
+            "end": 37,
+            "text": "若独立，说明没有关系；",
+            "importance": 60,
+            "words": [
+              {
+                "start": 26,
+                "end": 29,
+                "text": "若独立",
+                "information": 75
+              },
+              {
+                "start": 32,
+                "end": 36,
+                "text": "没有关系",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 37,
+            "end": 86,
+            "text": "若不独立，则进一步判断是 ￼ （做这件事有助于那件事发生）还是 ￼ （做这件事会抑制那件事发生）。",
+            "importance": 80,
+            "words": [
+              {
+                "start": 37,
+                "end": 41,
+                "text": "若不独立",
+                "information": 75
+              },
+              {
+                "start": 57,
+                "end": 60,
+                "text": "有助于",
+                "information": 50
+              },
+              {
+                "start": 77,
+                "end": 79,
+                "text": "抑制",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 86,
+            "end": 110,
+            "text": "流行病学尤其希望找出能抑制疾病发生的负相关因素。",
+            "importance": 55,
+            "words": [
+              {
+                "start": 86,
+                "end": 90,
+                "text": "流行病学",
+                "information": 50
+              },
+              {
+                "start": 104,
+                "end": 109,
+                "text": "负相关因素",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b142",
+        "text": "￼：医学面对的最大问题是人存在显著的个体差异——同样的病、同样的药和治疗方案，可能对 A 很有效，对 B 完全没用，对 C 甚至致命。所以有良心的医生从不敢拍胸脯说“百分之百能治好”；哪怕以前做过一万例全成功的手术，也不敢保证下一例一定达到预期。正是引入了统计学，医学才成为真正意义上的科学。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 146
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 67,
+            "text": "￼：医学面对的最大问题是人存在显著的个体差异——同样的病、同样的药和治疗方案，可能对 A 很有效，对 B 完全没用，对 C 甚至致命。",
+            "importance": 55,
+            "words": [
+              {
+                "start": 18,
+                "end": 22,
+                "text": "个体差异",
+                "information": 100
+              }
+            ]
+          },
+          {
+            "start": 67,
+            "end": 92,
+            "text": "所以有良心的医生从不敢拍胸脯说“百分之百能治好”；",
+            "importance": 30,
+            "words": [
+              {
+                "start": 83,
+                "end": 90,
+                "text": "百分之百能治好",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 92,
+            "end": 123,
+            "text": "哪怕以前做过一万例全成功的手术，也不敢保证下一例一定达到预期。",
+            "importance": 30,
+            "words": [
+              {
+                "start": 109,
+                "end": 113,
+                "text": "不敢保证",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 123,
+            "end": 146,
+            "text": "正是引入了统计学，医学才成为真正意义上的科学。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 128,
+                "end": 131,
+                "text": "统计学",
+                "information": 75
+              },
+              {
+                "start": 132,
+                "end": 134,
+                "text": "医学",
+                "information": 50
+              },
+              {
+                "start": 137,
+                "end": 145,
+                "text": "真正意义上的科学",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b143",
+        "text": "本节课布置一道作业题：做课本上的第六题，内容为一个非参数假设检验，检验数据是否服从 ￼ （Poisson distribution）。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 42
+          },
+          {
+            "start": 43,
+            "end": 67
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 67,
+            "text": "本节课布置一道作业题：做课本上的第六题，内容为一个非参数假设检验，检验数据是否服从 ￼ （Poisson distribution）。",
+            "importance": 70,
+            "words": [
+              {
+                "start": 7,
+                "end": 10,
+                "text": "作业题",
+                "information": 50
+              },
+              {
+                "start": 16,
+                "end": 19,
+                "text": "第六题",
+                "information": 75
+              },
+              {
+                "start": 25,
+                "end": 32,
+                "text": "非参数假设检验",
+                "information": 75
+              },
+              {
+                "start": 45,
+                "end": 65,
+                "text": "Poisson distribution",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b144",
+        "text": "课间老师初步估计有 80% 的概率本周讲完、最坏情况下下周三讲完；正式下课前明确：本周五课讲完最后一部分“独立性检验”。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 60
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 33,
+            "text": "课间老师初步估计有 80% 的概率本周讲完、最坏情况下下周三讲完；",
+            "importance": 25,
+            "words": [
+              {
+                "start": 10,
+                "end": 13,
+                "text": "80%",
+                "information": 25
+              }
+            ]
+          },
+          {
+            "start": 33,
+            "end": 60,
+            "text": "正式下课前明确：本周五课讲完最后一部分“独立性检验”。",
+            "importance": 60,
+            "words": [
+              {
+                "start": 41,
+                "end": 45,
+                "text": "本周五课",
+                "information": 50
+              },
+              {
+                "start": 53,
+                "end": 58,
+                "text": "独立性检验",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b145",
+        "text": "剩余时间（下周课程）专门用来讲解题目，因为本课程没有单独的习题课。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 33
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 33,
+            "text": "剩余时间（下周课程）专门用来讲解题目，因为本课程没有单独的习题课。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 14,
+                "end": 18,
+                "text": "讲解题目",
+                "information": 75
+              },
+              {
+                "start": 24,
+                "end": 32,
+                "text": "没有单独的习题课",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b146",
+        "text": "课间及下课时确认：考试周为第 17、18 周，本门课在考试周第一周考，具体日期为12月30日（周三）左右，考完大约1月10日放寒假（寒假约一个半月）。",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 75
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 75,
+            "text": "课间及下课时确认：考试周为第 17、18 周，本门课在考试周第一周考，具体日期为12月30日（周三）左右，考完大约1月10日放寒假（寒假约一个半月）。",
+            "importance": 75,
+            "words": [
+              {
+                "start": 13,
+                "end": 22,
+                "text": "第 17、18 周",
+                "information": 50
+              },
+              {
+                "start": 40,
+                "end": 46,
+                "text": "12月30日",
+                "information": 100
+              },
+              {
+                "start": 47,
+                "end": 49,
+                "text": "周三",
+                "information": 50
+              },
+              {
+                "start": 57,
+                "end": 65,
+                "text": "1月10日放寒假",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b147",
+        "text": "老师在课间及正式下课前两次说明了期末考试安排，以正式说明为准：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 31
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 31,
+            "text": "老师在课间及正式下课前两次说明了期末考试安排，以正式说明为准：",
+            "importance": 35,
+            "words": [
+              {
+                "start": 16,
+                "end": 22,
+                "text": "期末考试安排",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b148",
+        "text": "￼：试卷一共 9 道大题，满分 100 分。其中第一大题为填空题，占 20 分（把各章适合出小题的简单内容做成填空）；其余 8 道大题，每道 10 分，共 80 分。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 83
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 22,
+            "text": "￼：试卷一共 9 道大题，满分 100 分。",
+            "importance": 70,
+            "words": [
+              {
+                "start": 7,
+                "end": 12,
+                "text": "9 道大题",
+                "information": 75
+              },
+              {
+                "start": 13,
+                "end": 21,
+                "text": "满分 100 分",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 22,
+            "end": 59,
+            "text": "其中第一大题为填空题，占 20 分（把各章适合出小题的简单内容做成填空）；",
+            "importance": 65,
+            "words": [
+              {
+                "start": 29,
+                "end": 32,
+                "text": "填空题",
+                "information": 75
+              },
+              {
+                "start": 35,
+                "end": 39,
+                "text": "20 分",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 59,
+            "end": 83,
+            "text": "其余 8 道大题，每道 10 分，共 80 分。",
+            "importance": 60,
+            "words": [
+              {
+                "start": 62,
+                "end": 67,
+                "text": "8 道大题",
+                "information": 50
+              },
+              {
+                "start": 68,
+                "end": 75,
+                "text": "每道 10 分",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b149",
+        "text": "￼：假设检验题允许携带计算器；考场不需要自己查分布表，试卷会像高考一样，把解题需要的临界值与一些无用的干扰值混在一起给出，由考生自行挑选使用。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 71
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 15,
+            "text": "￼：假设检验题允许携带计算器；",
+            "importance": 85,
+            "words": [
+              {
+                "start": 2,
+                "end": 7,
+                "text": "假设检验题",
+                "information": 50
+              },
+              {
+                "start": 7,
+                "end": 14,
+                "text": "允许携带计算器",
+                "information": 100
+              }
+            ]
+          },
+          {
+            "start": 15,
+            "end": 71,
+            "text": "考场不需要自己查分布表，试卷会像高考一样，把解题需要的临界值与一些无用的干扰值混在一起给出，由考生自行挑选使用。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 17,
+                "end": 26,
+                "text": "不需要自己查分布表",
+                "information": 100
+              },
+              {
+                "start": 42,
+                "end": 45,
+                "text": "临界值",
+                "information": 75
+              },
+              {
+                "start": 51,
+                "end": 54,
+                "text": "干扰值",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b150",
+        "text": "￼：不会超过课堂讲过的题目难度，也不会超过平时作业的难度。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 29
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 29,
+            "text": "￼：不会超过课堂讲过的题目难度，也不会超过平时作业的难度。",
+            "importance": 65,
+            "words": [
+              {
+                "start": 2,
+                "end": 6,
+                "text": "不会超过",
+                "information": 75
+              },
+              {
+                "start": 6,
+                "end": 15,
+                "text": "课堂讲过的题目难度",
+                "information": 75
+              },
+              {
+                "start": 21,
+                "end": 28,
+                "text": "平时作业的难度",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b151",
+        "text": "￼：由于本学期情况特殊，没有期中考试，也没有平时作业分，平时成绩 30 分直接给满。最终总评成绩按“期末卷面成绩 × 70% + 30 分”计算。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 73
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 42,
+            "text": "￼：由于本学期情况特殊，没有期中考试，也没有平时作业分，平时成绩 30 分直接给满。",
+            "importance": 80,
+            "words": [
+              {
+                "start": 12,
+                "end": 18,
+                "text": "没有期中考试",
+                "information": 50
+              },
+              {
+                "start": 20,
+                "end": 27,
+                "text": "没有平时作业分",
+                "information": 50
+              },
+              {
+                "start": 28,
+                "end": 41,
+                "text": "平时成绩 30 分直接给满",
+                "information": 100
+              }
+            ]
+          },
+          {
+            "start": 42,
+            "end": 73,
+            "text": "最终总评成绩按“期末卷面成绩 × 70% + 30 分”计算。",
+            "importance": 85,
+            "words": [
+              {
+                "start": 50,
+                "end": 69,
+                "text": "期末卷面成绩 × 70% + 30 分",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b152",
+        "text": "9 道大题按章节顺序固定排列：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 15
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 15,
+            "text": "9 道大题按章节顺序固定排列：",
+            "importance": 50,
+            "words": [
+              {
+                "start": 5,
+                "end": 14,
+                "text": "按章节顺序固定排列",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b153",
+        "text": "第 1 题",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 5,
+            "text": "第 1 题",
+            "importance": 25,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b154",
+        "text": "综合",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 2
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 2,
+            "text": "综合",
+            "importance": 25,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b155",
+        "text": "填空题（20 分），从各章选取适合出小题的基础内容",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 25
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 25,
+            "text": "填空题（20 分），从各章选取适合出小题的基础内容",
+            "importance": 60,
+            "words": [
+              {
+                "start": 0,
+                "end": 3,
+                "text": "填空题",
+                "information": 75
+              },
+              {
+                "start": 4,
+                "end": 8,
+                "text": "20 分",
+                "information": 50
+              },
+              {
+                "start": 21,
+                "end": 25,
+                "text": "基础内容",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b156",
+        "text": "第 2 题",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 5,
+            "text": "第 2 题",
+            "importance": 25,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b157",
+        "text": "概率论第一章",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 6
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 6,
+            "text": "概率论第一章",
+            "importance": 30,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b158",
+        "text": "1 道大题含 2 小题：古典概型、几何概率",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 21
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 21,
+            "text": "1 道大题含 2 小题：古典概型、几何概率",
+            "importance": 70,
+            "words": [
+              {
+                "start": 7,
+                "end": 11,
+                "text": "2 小题",
+                "information": 50
+              },
+              {
+                "start": 12,
+                "end": 16,
+                "text": "古典概型",
+                "information": 100
+              },
+              {
+                "start": 17,
+                "end": 21,
+                "text": "几何概率",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b159",
+        "text": "第 3 题",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 5,
+            "text": "第 3 题",
+            "importance": 25,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b160",
+        "text": "概率论第二章",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 6
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 6,
+            "text": "概率论第二章",
+            "importance": 30,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b161",
+        "text": "条件概率、全概率公式、贝叶斯公式",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 16
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 16,
+            "text": "条件概率、全概率公式、贝叶斯公式",
+            "importance": 75,
+            "words": [
+              {
+                "start": 0,
+                "end": 4,
+                "text": "条件概率",
+                "information": 100
+              },
+              {
+                "start": 5,
+                "end": 10,
+                "text": "全概率公式",
+                "information": 100
+              },
+              {
+                "start": 11,
+                "end": 16,
+                "text": "贝叶斯公式",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b162",
+        "text": "第 4 题",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 5,
+            "text": "第 4 题",
+            "importance": 25,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b163",
+        "text": "概率论第三章",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 6
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 6,
+            "text": "概率论第三章",
+            "importance": 30,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b164",
+        "text": "随机变量的分布、独立性、随机变量变换的分布",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 21
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 21,
+            "text": "随机变量的分布、独立性、随机变量变换的分布",
+            "importance": 75,
+            "words": [
+              {
+                "start": 0,
+                "end": 7,
+                "text": "随机变量的分布",
+                "information": 75
+              },
+              {
+                "start": 8,
+                "end": 11,
+                "text": "独立性",
+                "information": 75
+              },
+              {
+                "start": 12,
+                "end": 21,
+                "text": "随机变量变换的分布",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b165",
+        "text": "第 5 题",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 5,
+            "text": "第 5 题",
+            "importance": 25,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b166",
+        "text": "概率论第四章",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 6
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 6,
+            "text": "概率论第四章",
+            "importance": 30,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b167",
+        "text": "数字特征（重点：变换后的数学期望可直接用原密度计算，不必先求新密度）、特征函数",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 39
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 39,
+            "text": "数字特征（重点：变换后的数学期望可直接用原密度计算，不必先求新密度）、特征函数",
+            "importance": 85,
+            "words": [
+              {
+                "start": 0,
+                "end": 4,
+                "text": "数字特征",
+                "information": 75
+              },
+              {
+                "start": 8,
+                "end": 16,
+                "text": "变换后的数学期望",
+                "information": 75
+              },
+              {
+                "start": 17,
+                "end": 25,
+                "text": "直接用原密度计算",
+                "information": 100
+              },
+              {
+                "start": 26,
+                "end": 33,
+                "text": "不必先求新密度",
+                "information": 75
+              },
+              {
+                "start": 35,
+                "end": 39,
+                "text": "特征函数",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b168",
+        "text": "第 6 题",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 5,
+            "text": "第 6 题",
+            "importance": 25,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b169",
+        "text": "概率论第五章",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 6
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 6,
+            "text": "概率论第五章",
+            "importance": 30,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b170",
+        "text": "各种收敛性、极限定理及其应用",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 14
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 14,
+            "text": "各种收敛性、极限定理及其应用",
+            "importance": 75,
+            "words": [
+              {
+                "start": 0,
+                "end": 5,
+                "text": "各种收敛性",
+                "information": 75
+              },
+              {
+                "start": 6,
+                "end": 10,
+                "text": "极限定理",
+                "information": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b171",
+        "text": "第 7 题",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 5,
+            "text": "第 7 题",
+            "importance": 25,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b172",
+        "text": "统计第一章",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 5,
+            "text": "统计第一章",
+            "importance": 30,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b173",
+        "text": "点估计（矩估计、最大似然估计、无偏性判断与方差大小比较）",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 28
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 28,
+            "text": "点估计（矩估计、最大似然估计、无偏性判断与方差大小比较）",
+            "importance": 80,
+            "words": [
+              {
+                "start": 0,
+                "end": 3,
+                "text": "点估计",
+                "information": 75
+              },
+              {
+                "start": 4,
+                "end": 7,
+                "text": "矩估计",
+                "information": 75
+              },
+              {
+                "start": 8,
+                "end": 14,
+                "text": "最大似然估计",
+                "information": 75
+              },
+              {
+                "start": 15,
+                "end": 20,
+                "text": "无偏性判断",
+                "information": 75
+              },
+              {
+                "start": 21,
+                "end": 27,
+                "text": "方差大小比较",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b174",
+        "text": "第 8 题",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 5,
+            "text": "第 8 题",
+            "importance": 25,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b175",
+        "text": "统计第二章",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 5,
+            "text": "统计第二章",
+            "importance": 30,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b176",
+        "text": "正态总体常用统计量的分布（不要求背密度函数，只需指出是什么分布及参数/自由度）",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 39
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 39,
+            "text": "正态总体常用统计量的分布（不要求背密度函数，只需指出是什么分布及参数/自由度）",
+            "importance": 80,
+            "words": [
+              {
+                "start": 0,
+                "end": 12,
+                "text": "正态总体常用统计量的分布",
+                "information": 100
+              },
+              {
+                "start": 13,
+                "end": 21,
+                "text": "不要求背密度函数",
+                "information": 75
+              },
+              {
+                "start": 32,
+                "end": 38,
+                "text": "参数/自由度",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b177",
+        "text": "第 9 题",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 5,
+            "text": "第 9 题",
+            "importance": 25,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b178",
+        "text": "统计第三章",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 5
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 5,
+            "text": "统计第三章",
+            "importance": 30,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b179",
+        "text": "假设检验（可带计算器，不查表，题目给出含干扰项的临界值）",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 28
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 28,
+            "text": "假设检验（可带计算器，不查表，题目给出含干扰项的临界值）",
+            "importance": 80,
+            "words": [
+              {
+                "start": 0,
+                "end": 4,
+                "text": "假设检验",
+                "information": 100
+              },
+              {
+                "start": 5,
+                "end": 10,
+                "text": "可带计算器",
+                "information": 75
+              },
+              {
+                "start": 11,
+                "end": 14,
+                "text": "不查表",
+                "information": 75
+              },
+              {
+                "start": 19,
+                "end": 27,
+                "text": "含干扰项的临界值",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b180",
+        "text": "（说明：课前杂音、课间关于复旦当年寒假十天与新疆同学坐火车返乡、学校聚餐和发月饼、联想拯救者电脑标识以及下课后零星闲聊等非授课内容已过滤。）",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 70
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 69,
+            "text": "（说明：课前杂音、课间关于复旦当年寒假十天与新疆同学坐火车返乡、学校聚餐和发月饼、联想拯救者电脑标识以及下课后零星闲聊等非授课内容已过滤。",
+            "importance": 10,
+            "words": [
+              {
+                "start": 60,
+                "end": 68,
+                "text": "非授课内容已过滤",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 69,
+            "end": 70,
+            "text": "）",
+            "importance": 0,
+            "words": []
+          }
+        ]
+      },
+      {
+        "id": "b181",
+        "text": "￼：U01，相关知识点为期末考试的具体时间与周次。字幕 #515（￼）与 #548（￼）明确提到“12月30号”，#553（￼）记为“礼拜三上午下午八点半”；下课前 #1674–#1677（￼）又记为“第一周的周三考是吧 / 17周的周末 / 那就是第一周”。其中“12月30日（周三）”可以确定，但考试具体是上午八点半还是下午，以及“17周的周末”是否为“17周的周三”的误识别，仅凭字幕无法完全确认，请以学校教务系统最终排考通知为准 [00:56:39–00:56:44]、[02:32:29–02:32:38]。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 33
+          },
+          {
+            "start": 34,
+            "end": 42
+          },
+          {
+            "start": 43,
+            "end": 62
+          },
+          {
+            "start": 63,
+            "end": 95
+          },
+          {
+            "start": 96,
+            "end": 259
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 25,
+            "text": "￼：U01，相关知识点为期末考试的具体时间与周次。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 2,
+                "end": 5,
+                "text": "U01",
+                "information": 50
+              },
+              {
+                "start": 12,
+                "end": 24,
+                "text": "期末考试的具体时间与周次",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 25,
+            "end": 79,
+            "text": "字幕 #515（￼）与 #548（￼）明确提到“12月30号”，#553（￼）记为“礼拜三上午下午八点半”；",
+            "importance": 40,
+            "words": [
+              {
+                "start": 49,
+                "end": 55,
+                "text": "12月30号",
+                "information": 75
+              },
+              {
+                "start": 67,
+                "end": 77,
+                "text": "礼拜三上午下午八点半",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 79,
+            "end": 130,
+            "text": "下课前 #1674–#1677（￼）又记为“第一周的周三考是吧 / 17周的周末 / 那就是第一周”。",
+            "importance": 35,
+            "words": [
+              {
+                "start": 101,
+                "end": 107,
+                "text": "第一周的周三",
+                "information": 50
+              },
+              {
+                "start": 113,
+                "end": 119,
+                "text": "17周的周末",
+                "information": 50
+              }
+            ]
+          },
+          {
+            "start": 130,
+            "end": 259,
+            "text": "其中“12月30日（周三）”可以确定，但考试具体是上午八点半还是下午，以及“17周的周末”是否为“17周的周三”的误识别，仅凭字幕无法完全确认，请以学校教务系统最终排考通知为准 [00:56:39–00:56:44]、[02:32:29–02:32:38]。",
+            "importance": 70,
+            "words": [
+              {
+                "start": 133,
+                "end": 143,
+                "text": "12月30日（周三）",
+                "information": 75
+              },
+              {
+                "start": 144,
+                "end": 148,
+                "text": "可以确定",
+                "information": 50
+              },
+              {
+                "start": 195,
+                "end": 201,
+                "text": "无法完全确认",
+                "information": 100
+              },
+              {
+                "start": 204,
+                "end": 216,
+                "text": "学校教务系统最终排考通知",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b182",
+        "text": "￼：U02，相关知识点为本节布置的作业题位置。字幕 #1570–#1572（￼）仅提到“我们做第六题，书上第六题就是做一个非参数检验，检验是不是服从泊松分布”，未读出具体教材章节编号与页码；因本节无补充材料，具体题目位置请对照课程教材对应章节核实 [02:27:42–02:27:51]。",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 38
+          },
+          {
+            "start": 39,
+            "end": 144
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 23,
+            "text": "￼：U02，相关知识点为本节布置的作业题位置。",
+            "importance": 50,
+            "words": [
+              {
+                "start": 2,
+                "end": 5,
+                "text": "U02",
+                "information": 50
+              },
+              {
+                "start": 17,
+                "end": 22,
+                "text": "作业题位置",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 23,
+            "end": 95,
+            "text": "字幕 #1570–#1572（￼）仅提到“我们做第六题，书上第六题就是做一个非参数检验，检验是不是服从泊松分布”，未读出具体教材章节编号与页码；",
+            "importance": 55,
+            "words": [
+              {
+                "start": 47,
+                "end": 50,
+                "text": "第六题",
+                "information": 50
+              },
+              {
+                "start": 61,
+                "end": 66,
+                "text": "非参数检验",
+                "information": 50
+              },
+              {
+                "start": 74,
+                "end": 78,
+                "text": "泊松分布",
+                "information": 50
+              },
+              {
+                "start": 80,
+                "end": 94,
+                "text": "未读出具体教材章节编号与页码",
+                "information": 75
+              }
+            ]
+          },
+          {
+            "start": 95,
+            "end": 144,
+            "text": "因本节无补充材料，具体题目位置请对照课程教材对应章节核实 [02:27:42–02:27:51]。",
+            "importance": 60,
+            "words": [
+              {
+                "start": 111,
+                "end": 123,
+                "text": "对照课程教材对应章节核实",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "/course-note/vision/2026-12-10/": {
     "schemaVersion": 2,
     "method": "luna-sentence-word-v1",
