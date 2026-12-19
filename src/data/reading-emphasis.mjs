@@ -14369,7 +14369,7 @@ export const READING_EMPHASIS = {
     "schemaVersion": 2,
     "method": "luna-sentence-word-v1",
     "offsetEncoding": "utf16",
-    "snapshotHash": "a57478fb3f36bdc3e90a6fa5109728ab0913c88c3a79db4a148bb7b6dff477be",
+    "snapshotHash": "67a630de61d933d39c1adf6d54910b5f9898770962c44edc637f26ea0f68a4f1",
     "blocks": [
       {
         "id": "b1",
@@ -22174,7 +22174,7 @@ export const READING_EMPHASIS = {
     "schemaVersion": 2,
     "method": "luna-sentence-word-v1",
     "offsetEncoding": "utf16",
-    "snapshotHash": "fca093c913c7695658d42428effc6793cd5245fbf90e9a46adee80846bda883e",
+    "snapshotHash": "7c33b5a4e301b33fba00d361bbf4dc07341b016040818e4ae7019dfd4c1227df",
     "blocks": [
       {
         "id": "b1",
