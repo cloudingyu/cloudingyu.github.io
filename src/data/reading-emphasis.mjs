@@ -22174,7 +22174,7 @@ export const READING_EMPHASIS = {
     "schemaVersion": 2,
     "method": "luna-sentence-word-v1",
     "offsetEncoding": "utf16",
-    "snapshotHash": "a16b0bbc0bba464ba1ee9b3f28a91e31c12f6c65f767bca517e195da08b41426",
+    "snapshotHash": "fca093c913c7695658d42428effc6793cd5245fbf90e9a46adee80846bda883e",
     "blocks": [
       {
         "id": "b1",
@@ -25464,7 +25464,7 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b65",
-        "text": "由此唯一确定 ￼ 和 ￼。经过两次“各打五十大板”，￼ 全部定下来。\n5. ￼：",
+        "text": "由此唯一确定 ￼ 和 ￼。经过两次“各打五十大板”，￼ 全部定下来。\n5. ￼：\n由 ￼ 取倒数得 ￼，从而得到方差的范围：",
         "ranges": [
           {
             "start": 0,
@@ -25484,7 +25484,15 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 39,
-            "end": 40
+            "end": 43
+          },
+          {
+            "start": 44,
+            "end": 50
+          },
+          {
+            "start": 51,
+            "end": 62
           }
         ],
         "sentences": [
@@ -25531,46 +25539,26 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 38,
-            "end": 40,
-            "text": "￼：",
+            "end": 41,
+            "text": "￼：\n",
             "importance": 0,
             "words": []
-          }
-        ]
-      },
-      {
-        "id": "b66",
-        "text": "由 ￼ 取倒数得 ￼，从而得到方差的范围：",
-        "ranges": [
-          {
-            "start": 0,
-            "end": 2
           },
           {
-            "start": 3,
-            "end": 9
-          },
-          {
-            "start": 10,
-            "end": 21
-          }
-        ],
-        "sentences": [
-          {
-            "start": 0,
-            "end": 21,
+            "start": 41,
+            "end": 62,
             "text": "由 ￼ 取倒数得 ￼，从而得到方差的范围：",
             "importance": 65,
             "words": [
               {
-                "start": 4,
-                "end": 7,
+                "start": 45,
+                "end": 48,
                 "text": "取倒数",
                 "information": 75
               },
               {
-                "start": 15,
-                "end": 20,
+                "start": 56,
+                "end": 61,
                 "text": "方差的范围",
                 "information": 75
               }
@@ -25579,7 +25567,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b67",
+        "id": "b66",
         "text": "由 ￼ 得到 ￼。两边平方写成更简洁的形式：",
         "ranges": [
           {
@@ -25620,7 +25608,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b68",
+        "id": "b67",
         "text": "￼：在以 ￼ 为横轴、￼ 为纵轴（将 ￼ 视为一个整体变量，注意 ￼）的平面直角坐标系中：\n\n￼\n￼\n\n",
         "ranges": [
           {
@@ -25714,7 +25702,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b69",
+        "id": "b68",
         "text": "条件 ￼ 表示参数点位于两条水平线 ￼ 与 ￼ 之间的水平带内；",
         "ranges": [
           {
@@ -25758,7 +25746,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b70",
+        "id": "b69",
         "text": "边界方程 ￼ 是一条对称轴为直线 ￼、开口朝上（因为左侧平方非负，要求 ￼）的抛物线。\n因此，￼ 的联合置信区域就是被这两条水平线所截、且位于该抛物线内部（含边界）的那一块区域。",
         "ranges": [
           {
@@ -25844,7 +25832,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b71",
+        "id": "b70",
         "text": "通过上面的计算可以看到，区间估计与假设检验紧密相连，都与点估计存在本质区别：做点估计（无论是矩估计还是最大似然估计）时，不需要知道统计量的精确或近似分布也能算出来；但做区间估计和假设检验时，如果不知道统计量的分布，就根本算不出临界常数 ￼。",
         "ranges": [
           {
@@ -25924,7 +25912,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b72",
+        "id": "b71",
         "text": "直到目前为止，课程所介绍的内容都属于 ￼ （parametric statistics）——即母体的分布形式是已知的，唯一未知的是分布中所包含的若干参数。",
         "ranges": [
           {
@@ -25966,7 +25954,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b73",
+        "id": "b72",
         "text": "下面开始讨论 ￼ （nonparametric statistics），此时母体的分布本身是未知的。为了从参数统计过渡到非参数统计，我们需要建立一座桥梁，而这座桥梁就是 ￼ （multinomial distribution）。",
         "ranges": [
           {
@@ -26026,7 +26014,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b74",
+        "id": "b73",
         "text": "设母体 ￼ 为离散型随机变量，可以取 ￼ 个不同的值 ￼（老师特意核对教材记号，采用 ￼ 到 ￼ 而非 ￼ 到 ￼，以便与书上结果保持一致），且",
         "ranges": [
           {
@@ -26086,7 +26074,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b75",
+        "id": "b74",
         "text": "我们要做的假设检验是判断这组未知概率是否等于一组已知的常数 ￼：",
         "ranges": [
           {
@@ -26122,7 +26110,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b76",
+        "id": "b75",
         "text": "表面上看这里共有 ￼ 个概率 ￼，但因为它们必须满足归一化约束",
         "ranges": [
           {
@@ -26156,7 +26144,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b77",
+        "id": "b76",
         "text": "所以真正独立的概率只有 ￼ 个。",
         "ranges": [
           {
@@ -26186,7 +26174,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b78",
+        "id": "b77",
         "text": "￼：做假设检验最重要的一步是寻求一个好的统计量。一个好的统计量必须满足两个条件：第一，当原假设 ￼ 为真时，该统计量的取值应当有明确的趋势；第二，必须能够知道该统计量的精确分布，或者至少知道它的近似（极限）分布——因为不知道分布就算不出假设检验的拒绝域。",
         "ranges": [
           {
@@ -26268,7 +26256,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b79",
+        "id": "b78",
         "text": "设独立重复进行 ￼ 次试验，记 ￼ 为取值 ￼ 出现的次数（显然 ￼）。",
         "ranges": [
           {
@@ -26316,7 +26304,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b80",
+        "id": "b79",
         "text": "根据 ￼ （strong law of large numbers），频率 ￼ 收敛到概率 ￼。因此，当 ￼ 为真时，￼ 应当偏小，等价地，￼ 也应当偏小。",
         "ranges": [
           {
@@ -26392,7 +26380,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b81",
+        "id": "b80",
         "text": "然而，直接用绝对值之和并不理想，需要依次做两步改进：",
         "ranges": [
           {
@@ -26424,7 +26412,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b82",
+        "id": "b81",
         "text": "￼：绝对值在数学上虽然有很多好性质，但它有一个致命的缺点——在零点不可导。为了解决这个问题，改用平方 ￼，它在 ￼ 为真时同样具有偏小的趋势。",
         "ranges": [
           {
@@ -26484,7 +26472,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b83",
+        "id": "b82",
         "text": "￼：直接对 ￼ 求和是不合适的，因为它反映的是绝对误差，而与 ￼ 本身的大小无关。",
         "ranges": [
           {
@@ -26524,7 +26512,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b84",
+        "id": "b83",
         "text": "￼：两个关于绝对误差与相对误差的说明。",
         "ranges": [
           {
@@ -26556,7 +26544,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b85",
+        "id": "b84",
         "text": "￼：假如做一次测量，误差为 5 厘米，你无法笼统地说这个误差好还是不好。如果测量对象是 1 米，误差 5 厘米还凑合；但如果测量对象只有 1 毫米，误差却是 5 厘米，那这次测量就毫无意义。",
         "ranges": [
           {
@@ -26628,7 +26616,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b86",
+        "id": "b85",
         "text": "￼：如果 ￼，观测频率与它差 ￼ 非常正常；但如果 ￼，你说它差了 ￼，那就完全不对劲了。",
         "ranges": [
           {
@@ -26690,7 +26678,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b87",
+        "id": "b86",
         "text": "为了衡量相对偏差（同时也是后续计算极限分布的需要），我们在每一项的分母上除以 ￼，构造出皮尔逊统计量：",
         "ranges": [
           {
@@ -26732,7 +26720,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b88",
+        "id": "b87",
         "text": "当 ￼ 为真时，￼ 的取值应当偏小。与点估计不同，做假设检验需要知道 ￼ 的分布；由于它的精确分布难以求出，我们退而求其次，计算它当 ￼ 时的 ￼ （limiting distribution）。",
         "ranges": [
           {
@@ -26818,7 +26806,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b89",
+        "id": "b88",
         "text": "在概率论中，随机变量序列依分布收敛等价于其 ￼ （characteristic function）点态收敛。因此，我们的策略是先求出标准化向量的联合特征函数，取对数做泰勒展开求极限，再通过正交变换辨认出极限分布。",
         "ranges": [
           {
@@ -26904,7 +26892,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b90",
+        "id": "b89",
         "text": "￼：在 ￼ 为真时，￼ 的完整证明。",
         "ranges": [
           {
@@ -26938,7 +26926,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b91",
+        "id": "b90",
         "text": "￼：由定义并利用多项分布的概率公式：",
         "ranges": [
           {
@@ -26970,7 +26958,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b92",
+        "id": "b91",
         "text": "将指数因子合并进每一项的幂次中，由多项式定理直接得到：",
         "ranges": [
           {
@@ -26996,7 +26984,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b93",
+        "id": "b92",
         "text": "￼：简记 ￼，令",
         "ranges": [
           {
@@ -27019,7 +27007,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b94",
+        "id": "b93",
         "text": "记向量 ￼，则原统计量恰好写成二次型：",
         "ranges": [
           {
@@ -27049,7 +27037,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b95",
+        "id": "b94",
         "text": "￼：",
         "ranges": [
           {
@@ -27068,7 +27056,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b96",
+        "id": "b95",
         "text": "￼：面对乘法与 ￼ 次方，最有效的手段是两边取对数：",
         "ranges": [
           {
@@ -27098,7 +27086,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b97",
+        "id": "b96",
         "text": "注意到 ￼，因此当 ￼ 时，对数内的和趋于 ￼，第二项属于 ￼ 不定型。利用 ￼ 将其改写为：",
         "ranges": [
           {
@@ -27158,7 +27146,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b98",
+        "id": "b97",
         "text": "￼：为了与前面的因子 ￼ 抵消，对数项需要展开到 ￼。因为 ￼ 是 ￼ 量级，所以将 ￼ 与 ￼ 都展开到二阶：",
         "ranges": [
           {
@@ -27228,7 +27216,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b99",
+        "id": "b98",
         "text": "具体对指数项展开得：",
         "ranges": [
           {
@@ -27254,7 +27242,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b100",
+        "id": "b99",
         "text": "记 ￼，代入 ￼ 并乘以 ￼：",
         "ranges": [
           {
@@ -27285,8 +27273,8 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b101",
-        "text": "￼ ￼：",
+        "id": "b100",
+        "text": "￼ ￼ ：",
         "ranges": [
           {
             "start": 1,
@@ -27294,22 +27282,56 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 3,
-            "end": 4
+            "end": 5
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 4,
-            "text": "￼ ￼：",
+            "end": 5,
+            "text": "￼ ￼ ：",
             "importance": 25,
             "words": []
           }
         ]
       },
       {
+        "id": "b101",
+        "text": "其中 ￼ 与最前面的 ￼ 恰好完全抵消！",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 3
+          },
+          {
+            "start": 4,
+            "end": 11
+          },
+          {
+            "start": 12,
+            "end": 20
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 20,
+            "text": "其中 ￼ 与最前面的 ￼ 恰好完全抵消！",
+            "importance": 60,
+            "words": [
+              {
+                "start": 13,
+                "end": 19,
+                "text": "恰好完全抵消",
+                "information": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
         "id": "b102",
-        "text": "￼ ￼：把每个展开项中的 ￼ 提到括号外，平方后得 ￼ 并与前面的 ￼ 抵消：",
+        "text": "￼ ￼ ：把每个展开项中的 ￼ 提到括号外，平方后得 ￼ 并与前面的 ￼ 抵消：",
         "ranges": [
           {
             "start": 1,
@@ -27317,31 +27339,37 @@ export const READING_EMPHASIS = {
           },
           {
             "start": 3,
-            "end": 13
+            "end": 14
           },
           {
-            "start": 14,
-            "end": 26
+            "start": 15,
+            "end": 27
           },
           {
-            "start": 27,
-            "end": 34
+            "start": 28,
+            "end": 35
           },
           {
-            "start": 35,
-            "end": 39
+            "start": 36,
+            "end": 40
           }
         ],
         "sentences": [
           {
             "start": 0,
-            "end": 39,
-            "text": "￼ ￼：把每个展开项中的 ￼ 提到括号外，平方后得 ￼ 并与前面的 ￼ 抵消：",
+            "end": 40,
+            "text": "￼ ￼ ：把每个展开项中的 ￼ 提到括号外，平方后得 ￼ 并与前面的 ￼ 抵消：",
             "importance": 55,
             "words": [
               {
-                "start": 36,
-                "end": 38,
+                "start": 22,
+                "end": 25,
+                "text": "平方后",
+                "information": 50
+              },
+              {
+                "start": 37,
+                "end": 39,
                 "text": "抵消",
                 "information": 50
               }
@@ -27351,6 +27379,40 @@ export const READING_EMPHASIS = {
       },
       {
         "id": "b103",
+        "text": "由于 ￼，展开并合并高阶无穷小量到 ￼ 后，这一项等于：",
+        "ranges": [
+          {
+            "start": 0,
+            "end": 3
+          },
+          {
+            "start": 4,
+            "end": 18
+          },
+          {
+            "start": 19,
+            "end": 28
+          }
+        ],
+        "sentences": [
+          {
+            "start": 0,
+            "end": 28,
+            "text": "由于 ￼，展开并合并高阶无穷小量到 ￼ 后，这一项等于：",
+            "importance": 55,
+            "words": [
+              {
+                "start": 8,
+                "end": 16,
+                "text": "合并高阶无穷小量",
+                "information": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b104",
         "text": "￼：当 ￼ 时，￼，于是",
         "ranges": [
           {
@@ -27377,7 +27439,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b104",
+        "id": "b105",
         "text": "￼：如果没有第二项，这就是 ￼ 个独立标准正态随机变量的联合对数特征函数。为了消去第二项，注意到行向量 ￼ 的平方和为 ￼，它是一个单位向量。因此存在一个正交矩阵 ￼（满足 ￼），使得 ￼ 的最后一行恰好是 ￼，即",
         "ranges": [
           {
@@ -27477,7 +27539,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b105",
+        "id": "b106",
         "text": "其中 ￼。作线性变换 ￼，由正交性有：",
         "ranges": [
           {
@@ -27524,7 +27586,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b106",
+        "id": "b107",
         "text": "再计算 ￼ 的联合特征函数：",
         "ranges": [
           {
@@ -27554,7 +27616,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b107",
+        "id": "b108",
         "text": "将上述对数极限式写成向量形式 ￼，把 ￼ 代入得：",
         "ranges": [
           {
@@ -27588,7 +27650,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b108",
+        "id": "b109",
         "text": "￼：老师在课间休息前将“￼ 代表什么分布”留作思考题；课后接着给出结论——极限特征函数中只含有 ￼ 而完全不含 ￼，这说明：\n\n￼\n￼\n\n",
         "ranges": [
           {
@@ -27680,7 +27742,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b109",
+        "id": "b110",
         "text": "￼ 渐近相互独立，且都服从标准正态分布 ￼；",
         "ranges": [
           {
@@ -27716,7 +27778,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b110",
+        "id": "b111",
         "text": "￼ 渐近恒等于 ￼。\n由于 ￼，它等于 ￼ 个独立标准正态随机变量的平方和，因此当 ￼ 为真且 ￼ 时，",
         "ranges": [
           {
@@ -27776,7 +27838,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b111",
+        "id": "b112",
         "text": "为什么自由度是 ￼ 而不是 ￼？直观上非常清楚：虽然有 ￼ 共 ￼ 个概率，但它们不是完全独立的，只要确定了 ￼，最后一个 ￼ 就再也动不了了，因此自由度少 ￼。",
         "ranges": [
           {
@@ -27850,7 +27912,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b112",
+        "id": "b113",
         "text": "当 ￼ 为真时，统计量 ￼ 的取值具有偏小的趋势；反之，取值偏大就应该拒绝原假设。因此拒绝域采用右侧形式：",
         "ranges": [
           {
@@ -27924,7 +27986,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b113",
+        "id": "b114",
         "text": "在显著性水平 ￼ 下，要求 ￼（等价于 ￼），利用极限分布 ￼ 得临界值：",
         "ranges": [
           {
@@ -27978,7 +28040,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b114",
+        "id": "b115",
         "text": "现在来解释为什么说多项分布检验建立了参数统计与非参数统计之间的桥梁。",
         "ranges": [
           {
@@ -28010,7 +28072,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b115",
+        "id": "b116",
         "text": "假设我们要检验原假设 ￼：母体服从正态分布 ￼。注意，在这个问题里我们并没有预先知道母体的分布类型，而是在检验它到底是不是正态分布，因此这本质上是一个非参数统计问题。",
         "ranges": [
           {
@@ -28076,7 +28138,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b116",
+        "id": "b117",
         "text": "在理论上，检验母体服从 ￼ 等价于检验其分布函数 ￼ 对所有实数 ￼ 都成立，但在连续无穷多个点上直接验证是做不到的。为此，我们退而求其次，采用 ￼ 的办法：",
         "ranges": [
           {
@@ -28144,7 +28206,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b117",
+        "id": "b118",
         "text": "在实轴上选取 ￼ 个分点 ￼，将实轴划分为 ￼ 段互不相交的区间：",
         "ranges": [
           {
@@ -28188,7 +28250,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b118",
+        "id": "b119",
         "text": "如果 ￼ 与 ￼ 已知，那么在 ￼ 为真时，随机变量 ￼ 落入每一段的概率都可以算出来，记为：",
         "ranges": [
           {
@@ -28236,7 +28298,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b119",
+        "id": "b120",
         "text": "（约定 ￼）。\n3. 抽样后，统计样本落入第 ￼ 段的频数 ￼（把落入第 ￼ 段记作取值 ￼）。这样，原来的分布拟合问题就转化为了多项分布假设检验 ￼。",
         "ranges": [
           {
@@ -28326,7 +28388,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b120",
+        "id": "b121",
         "text": "￼：这种拟合检验在“拒绝”与“接受”上是不对称的。如果我们推翻了原假设 ￼，那么我们有足够的理由说明母体不服从正态分布；但如果我们接受了原假设 ￼，实际上并不能保证母体真的服从正态分布。原因在于：完全可以构造两个不同的分布函数，使它们在所有分点 ￼ 上的函数值完全相同（从而在每一段区间上的概率完全相等），但在各区间内部取值并不一样。",
         "ranges": [
           {
@@ -28442,7 +28504,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b121",
+        "id": "b122",
         "text": "既然离散化检验只能检查各区间概率是否相等，那么怎样提高它的精度呢？老师给出了两种思路：",
         "ranges": [
           {
@@ -28481,7 +28543,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b122",
+        "id": "b123",
         "text": "￼：把 ￼ 取大，划分得越来越密，精度自然提高。",
         "ranges": [
           {
@@ -28517,7 +28579,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b123",
+        "id": "b124",
         "text": "￼：当 ￼ 固定不动时，取决于 ￼ 选得好不好。原来分布函数越平缓（导数/密度函数越小）的地方，区间间隔可以取大一些；越陡峭（导数/密度函数越大）的地方，区间间隔应当取密一些。这样在相同的 ￼ 下，能更有效地分辨实际分布与目标分布的差异。",
         "ranges": [
           {
@@ -28615,7 +28677,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b124",
+        "id": "b125",
         "text": "上面的讨论要求提前知道 ￼ 与 ￼，但在现实中这往往不合理：既然连母体是不是正态分布都不知道，又凭什么事先知道它的均值和方差？更合理的逻辑是先检验",
         "ranges": [
           {
@@ -28675,7 +28737,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b125",
+        "id": "b126",
         "text": "如果检验通过了，再去做点估计或区间估计来推断 ￼ 和 ￼。",
         "ranges": [
           {
@@ -28721,7 +28783,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b126",
+        "id": "b127",
         "text": "一旦参数未知，各区间的理论概率 ￼ 也就不知道了，它变成了若干未知参数的函数：",
         "ranges": [
           {
@@ -28757,7 +28819,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b127",
+        "id": "b128",
         "text": "其中 ￼ 为未知参数。显然在实际应用中有意义的只能是 ￼（甚至远小于 ￼），因为不可能用比区间数更多的未知参数去拟合更少的约束，若 ￼ 则等价于所有概率都未知，检验毫无意义。",
         "ranges": [
           {
@@ -28819,7 +28881,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b128",
+        "id": "b129",
         "text": "解决的方法是：",
         "ranges": [
           {
@@ -28838,7 +28900,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b129",
+        "id": "b130",
         "text": "先用 ￼ （maximum likelihood estimation, MLE）求出未知参数的估计值 ￼；",
         "ranges": [
           {
@@ -28878,7 +28940,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b130",
+        "id": "b131",
         "text": "将估计值代入计算各区间概率 ￼；",
         "ranges": [
           {
@@ -28914,7 +28976,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b131",
+        "id": "b132",
         "text": "构造修正后的皮尔逊统计量：",
         "ranges": [
           {
@@ -28940,7 +29002,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b132",
+        "id": "b133",
         "text": "￼：含估计参数时 ￼ 统计量的极限分布。当用最大似然估计确定 ￼ 个未知参数 ￼ 后，在 ￼ 为真且 ￼ 时，上述 ￼ 统计量的极限分布自由度从 ￼ 变为 ￼（即每估计一个未知参数，自由度减少 ￼）：",
         "ranges": [
           {
@@ -29046,7 +29108,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b133",
+        "id": "b134",
         "text": "套用到“检验母体是否服从未知参数的正态分布”这一具体问题上，完整步骤为：",
         "ranges": [
           {
@@ -29072,7 +29134,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b134",
+        "id": "b135",
         "text": "￼：利用样本计算 ￼ 和 ￼；",
         "ranges": [
           {
@@ -29106,7 +29168,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b135",
+        "id": "b136",
         "text": "￼：给定 ￼ 个分点 ￼，用估计出的正态分布 ￼ 计算各段概率 ￼；",
         "ranges": [
           {
@@ -29154,7 +29216,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b136",
+        "id": "b137",
         "text": "￼：做多项分布检验 ￼。由于引入并估计了 ￼ 共 ￼ 个未知参数，此时 ￼ 统计量的极限分布自由度为 ￼。",
         "ranges": [
           {
@@ -29220,7 +29282,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b137",
+        "id": "b138",
         "text": "￼：通过多项分布检验，我们把原本“母体分布未知”的非参数统计问题，转化成了一个参数统计问题来解决——这就是多项分布检验在参数统计与非参数统计之间架起的桥梁。",
         "ranges": [
           {
@@ -29270,7 +29332,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b138",
+        "id": "b139",
         "text": "本课程到目前为止只剩下最后一点内容没有讲，那就是 ￼ （test of independence），计划在周五的课上讲完。",
         "ranges": [
           {
@@ -29306,7 +29368,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b139",
+        "id": "b140",
         "text": "老师以医学与流行病学为例，解释了独立性检验为何极其重要：",
         "ranges": [
           {
@@ -29338,7 +29400,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b140",
+        "id": "b141",
         "text": "￼：每一包香烟上都印着“吸烟有害健康”。烟草商显然不愿意印这句话，但之所以不得不印，正是因为有两个变量——“吸烟”和“得某些疾病”。如果能证明吸烟与得病相互独立，那抽不抽烟就与得病无关；但通过假设检验否定了独立性，烟草商就没办法否认两者的关联。（老师还顺带提到新冠期间曾有人声称抽烟者得病概率小的说法。）",
         "ranges": [
           {
@@ -29457,7 +29519,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b141",
+        "id": "b142",
         "text": "￼：最主要的工作就是判断某种条件与疾病是否相互独立。若独立，说明没有关系；若不独立，则进一步判断是 ￼ （做这件事有助于那件事发生）还是 ￼ （做这件事会抑制那件事发生）。流行病学尤其希望找出能抑制疾病发生的负相关因素。",
         "ranges": [
           {
@@ -29557,7 +29619,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b142",
+        "id": "b143",
         "text": "￼：医学面对的最大问题是人存在显著的个体差异——同样的病、同样的药和治疗方案，可能对 A 很有效，对 B 完全没用，对 C 甚至致命。所以有良心的医生从不敢拍胸脯说“百分之百能治好”；哪怕以前做过一万例全成功的手术，也不敢保证下一例一定达到预期。正是引入了统计学，医学才成为真正意义上的科学。",
         "ranges": [
           {
@@ -29637,7 +29699,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b143",
+        "id": "b144",
         "text": "本节课布置一道作业题：做课本上的第六题，内容为一个非参数假设检验，检验数据是否服从 ￼ （Poisson distribution）。",
         "ranges": [
           {
@@ -29685,7 +29747,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b144",
+        "id": "b145",
         "text": "课间老师初步估计有 80% 的概率本周讲完、最坏情况下下周三讲完；正式下课前明确：本周五课讲完最后一部分“独立性检验”。",
         "ranges": [
           {
@@ -29731,7 +29793,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b145",
+        "id": "b146",
         "text": "剩余时间（下周课程）专门用来讲解题目，因为本课程没有单独的习题课。",
         "ranges": [
           {
@@ -29763,7 +29825,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b146",
+        "id": "b147",
         "text": "课间及下课时确认：考试周为第 17、18 周，本门课在考试周第一周考，具体日期为12月30日（周三）左右，考完大约1月10日放寒假（寒假约一个半月）。",
         "ranges": [
           {
@@ -29807,7 +29869,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b147",
+        "id": "b148",
         "text": "老师在课间及正式下课前两次说明了期末考试安排，以正式说明为准：",
         "ranges": [
           {
@@ -29833,7 +29895,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b148",
+        "id": "b149",
         "text": "￼：试卷一共 9 道大题，满分 100 分。其中第一大题为填空题，占 20 分（把各章适合出小题的简单内容做成填空）；其余 8 道大题，每道 10 分，共 80 分。",
         "ranges": [
           {
@@ -29905,7 +29967,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b149",
+        "id": "b150",
         "text": "￼：假设检验题允许携带计算器；考场不需要自己查分布表，试卷会像高考一样，把解题需要的临界值与一些无用的干扰值混在一起给出，由考生自行挑选使用。",
         "ranges": [
           {
@@ -29963,7 +30025,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b150",
+        "id": "b151",
         "text": "￼：不会超过课堂讲过的题目难度，也不会超过平时作业的难度。",
         "ranges": [
           {
@@ -30001,7 +30063,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b151",
+        "id": "b152",
         "text": "￼：由于本学期情况特殊，没有期中考试，也没有平时作业分，平时成绩 30 分直接给满。最终总评成绩按“期末卷面成绩 × 70% + 30 分”计算。",
         "ranges": [
           {
@@ -30053,7 +30115,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b152",
+        "id": "b153",
         "text": "9 道大题按章节顺序固定排列：",
         "ranges": [
           {
@@ -30079,7 +30141,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b153",
+        "id": "b154",
         "text": "第 1 题",
         "ranges": [
           {
@@ -30098,7 +30160,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b154",
+        "id": "b155",
         "text": "综合",
         "ranges": [
           {
@@ -30117,7 +30179,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b155",
+        "id": "b156",
         "text": "填空题（20 分），从各章选取适合出小题的基础内容",
         "ranges": [
           {
@@ -30155,7 +30217,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b156",
+        "id": "b157",
         "text": "第 2 题",
         "ranges": [
           {
@@ -30174,7 +30236,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b157",
+        "id": "b158",
         "text": "概率论第一章",
         "ranges": [
           {
@@ -30193,7 +30255,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b158",
+        "id": "b159",
         "text": "1 道大题含 2 小题：古典概型、几何概率",
         "ranges": [
           {
@@ -30231,7 +30293,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b159",
+        "id": "b160",
         "text": "第 3 题",
         "ranges": [
           {
@@ -30250,7 +30312,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b160",
+        "id": "b161",
         "text": "概率论第二章",
         "ranges": [
           {
@@ -30269,7 +30331,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b161",
+        "id": "b162",
         "text": "条件概率、全概率公式、贝叶斯公式",
         "ranges": [
           {
@@ -30307,7 +30369,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b162",
+        "id": "b163",
         "text": "第 4 题",
         "ranges": [
           {
@@ -30326,7 +30388,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b163",
+        "id": "b164",
         "text": "概率论第三章",
         "ranges": [
           {
@@ -30345,7 +30407,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b164",
+        "id": "b165",
         "text": "随机变量的分布、独立性、随机变量变换的分布",
         "ranges": [
           {
@@ -30383,7 +30445,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b165",
+        "id": "b166",
         "text": "第 5 题",
         "ranges": [
           {
@@ -30402,7 +30464,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b166",
+        "id": "b167",
         "text": "概率论第四章",
         "ranges": [
           {
@@ -30421,7 +30483,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b167",
+        "id": "b168",
         "text": "数字特征（重点：变换后的数学期望可直接用原密度计算，不必先求新密度）、特征函数",
         "ranges": [
           {
@@ -30471,7 +30533,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b168",
+        "id": "b169",
         "text": "第 6 题",
         "ranges": [
           {
@@ -30490,7 +30552,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b169",
+        "id": "b170",
         "text": "概率论第五章",
         "ranges": [
           {
@@ -30509,7 +30571,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b170",
+        "id": "b171",
         "text": "各种收敛性、极限定理及其应用",
         "ranges": [
           {
@@ -30541,7 +30603,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b171",
+        "id": "b172",
         "text": "第 7 题",
         "ranges": [
           {
@@ -30560,7 +30622,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b172",
+        "id": "b173",
         "text": "统计第一章",
         "ranges": [
           {
@@ -30579,7 +30641,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b173",
+        "id": "b174",
         "text": "点估计（矩估计、最大似然估计、无偏性判断与方差大小比较）",
         "ranges": [
           {
@@ -30629,7 +30691,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b174",
+        "id": "b175",
         "text": "第 8 题",
         "ranges": [
           {
@@ -30648,7 +30710,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b175",
+        "id": "b176",
         "text": "统计第二章",
         "ranges": [
           {
@@ -30667,7 +30729,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b176",
+        "id": "b177",
         "text": "正态总体常用统计量的分布（不要求背密度函数，只需指出是什么分布及参数/自由度）",
         "ranges": [
           {
@@ -30705,7 +30767,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b177",
+        "id": "b178",
         "text": "第 9 题",
         "ranges": [
           {
@@ -30724,7 +30786,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b178",
+        "id": "b179",
         "text": "统计第三章",
         "ranges": [
           {
@@ -30743,7 +30805,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b179",
+        "id": "b180",
         "text": "假设检验（可带计算器，不查表，题目给出含干扰项的临界值）",
         "ranges": [
           {
@@ -30787,7 +30849,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b180",
+        "id": "b181",
         "text": "（说明：课前杂音、课间关于复旦当年寒假十天与新疆同学坐火车返乡、学校聚餐和发月饼、联想拯救者电脑标识以及下课后零星闲聊等非授课内容已过滤。）",
         "ranges": [
           {
@@ -30820,7 +30882,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b181",
+        "id": "b182",
         "text": "￼：U01，相关知识点为期末考试的具体时间与周次。字幕 #515（￼）与 #548（￼）明确提到“12月30号”，#553（￼）记为“礼拜三上午下午八点半”；下课前 #1674–#1677（￼）又记为“第一周的周三考是吧 / 17周的周末 / 那就是第一周”。其中“12月30日（周三）”可以确定，但考试具体是上午八点半还是下午，以及“17周的周末”是否为“17周的周三”的误识别，仅凭字幕无法完全确认，请以学校教务系统最终排考通知为准 [00:56:39–00:56:44]、[02:32:29–02:32:38]。",
         "ranges": [
           {
@@ -30940,7 +31002,7 @@ export const READING_EMPHASIS = {
         ]
       },
       {
-        "id": "b182",
+        "id": "b183",
         "text": "￼：U02，相关知识点为本节布置的作业题位置。字幕 #1570–#1572（￼）仅提到“我们做第六题，书上第六题就是做一个非参数检验，检验是不是服从泊松分布”，未读出具体教材章节编号与页码；因本节无补充材料，具体题目位置请对照课程教材对应章节核实 [02:27:42–02:27:51]。",
         "ranges": [
           {
